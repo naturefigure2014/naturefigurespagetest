@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "kirin002.jpg"
 coverImage: "kirin002.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "tennoji014.jpg"
 coverImage: "tennoji014.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

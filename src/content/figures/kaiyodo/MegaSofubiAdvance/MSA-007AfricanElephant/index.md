@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "img/africazou013.jpg"
 coverImage: "img/africazou013.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

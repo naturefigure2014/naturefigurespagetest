@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "樹山"
 figureTopImage: "WR1_001.jpg"
 coverImage: "WR1_001.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

@@ -5,6 +5,9 @@ contentType: 'figure'
 titleId: 'sculptors/RBenStudio'
 figureTopImage: 'kabachan001.jpg'
 coverImage: 'kabachan001.jpg'
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ''
     images:

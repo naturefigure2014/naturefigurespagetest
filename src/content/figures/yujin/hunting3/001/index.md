@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "animalhead008.jpg"
 coverImage: "animalhead008.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

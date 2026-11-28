@@ -11,6 +11,8 @@ figureTopImage: "yotsubatoshirokuro2_005.jpg"
 coverImage: "yotsubatoshirokuro2_005.jpg"
 themes:
   - "よつばと"
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

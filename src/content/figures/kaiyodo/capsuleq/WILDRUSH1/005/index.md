@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 figureTopImage: "WR1_009.jpg"
 coverImage: "WR1_009.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "rojohakubutsukan_soshoku001.jpg"
 coverImage: "rojohakubutsukan_soshoku001.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:
