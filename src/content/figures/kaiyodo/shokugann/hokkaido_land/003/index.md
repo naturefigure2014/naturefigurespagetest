@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "hokkaido_land037.jpg"
 coverImage: "hokkaido_land037.jpg"
+themes:
+  - "極地"
+  - "北極"
 topics:
   - title: ""
     images:

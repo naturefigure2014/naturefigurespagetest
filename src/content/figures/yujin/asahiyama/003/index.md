@@ -15,6 +15,10 @@ tags:
   - "-"
 figureTopImage: "genn308.jpg"
 coverImage: "genn308.jpg"
+themes:
+  - "極地"
+  - "寒い海"
+  - "南極"
 topics:
   - title: ""
     images:

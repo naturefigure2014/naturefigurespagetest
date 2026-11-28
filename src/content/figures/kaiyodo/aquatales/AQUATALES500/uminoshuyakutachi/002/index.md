@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "umino007.jpg"
 coverImage: "umino007.jpg"
+themes:
+  - "海"
+  - "アフリカ"
 topics:
   - title: ""
     images:

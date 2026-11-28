@@ -17,6 +17,10 @@ tags:
   - "-"
 figureTopImage: "cocacola011.jpg"
 coverImage: "cocacola011.jpg"
+themes:
+  - "極地"
+  - "寒い海"
+  - "北極"
 topics:
   - title: ""
     images:

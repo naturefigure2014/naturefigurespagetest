@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku6_006.jpg"
 coverImage: "zuroku6_006.jpg"
+themes:
+  - "海"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

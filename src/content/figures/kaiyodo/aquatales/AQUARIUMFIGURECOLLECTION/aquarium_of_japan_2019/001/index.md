@@ -17,6 +17,10 @@ tags:
   - "-"
 figureTopImage: "nihonno2019_024.jpg"
 coverImage: "nihonno2019_024.jpg"
+themes:
+  - "極地"
+  - "寒い海"
+  - "南極"
 topics:
   - title: ""
     images:

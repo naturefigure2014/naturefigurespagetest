@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "tobasui003.jpg"
 coverImage: "tobasui003.jpg"
+themes:
+  - "海"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

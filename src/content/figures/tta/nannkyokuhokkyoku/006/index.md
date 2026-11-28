@@ -15,6 +15,10 @@ tags:
   - "-"
 figureTopImage: "nannkyokuhokkyoku010.jpg"
 coverImage: "nannkyokuhokkyoku010.jpg"
+themes:
+  - "極地"
+  - "寒い海"
+  - "北極"
 topics:
   - title: ""
     images:

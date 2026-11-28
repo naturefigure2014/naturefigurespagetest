@@ -17,6 +17,10 @@ tags:
   - "-"
 figureTopImage: "tennoji006.jpg"
 coverImage: "tennoji006.jpg"
+themes:
+  - "極地"
+  - "寒い海"
+  - "北極"
 topics:
   - title: ""
     images:

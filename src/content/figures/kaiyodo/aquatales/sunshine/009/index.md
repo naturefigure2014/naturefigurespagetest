@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "sunshine012.jpg"
 coverImage: "sunshine012.jpg"
+themes:
+  - "海"
+  - "アフリカ"
 topics:
   - title: ""
     images:

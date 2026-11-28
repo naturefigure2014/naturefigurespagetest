@@ -17,6 +17,10 @@ tags:
   - "-"
 figureTopImage: "asahiyama2_003.jpg"
 coverImage: "asahiyama2_003.jpg"
+themes:
+  - "極地"
+  - "寒い海"
+  - "北極"
 topics:
   - title: ""
     images:

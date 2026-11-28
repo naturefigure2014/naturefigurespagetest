@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1020.jpg"
 coverImage: "zuroku1020.jpg"
+themes:
+  - "寒い海"
+  - "北極"
 topics:
   - title: ""
     images:

@@ -9,6 +9,9 @@ speciesGroup: "猛禽類"
 maker: "海洋堂"
 figureTopImage: "hukurou3_013.jpg"
 coverImage: "hukurou3_013.jpg"
+themes:
+  - "極地"
+  - "北極"
 topics:
   - title: ""
     images:

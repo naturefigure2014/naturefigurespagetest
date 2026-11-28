@@ -26,6 +26,9 @@ resources:
     image: "img/toukisei004.jpg"
     description: |
       フィギュアミュージアムで購入した際のパッケージ。
+themes:
+  - "寒い海"
+  - "北極"
 topics:
   - title: "全体"
     images:

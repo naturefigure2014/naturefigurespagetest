@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "asahiyama6_006.jpg"
 coverImage: "asahiyama6_006.jpg"
+themes:
+  - "極地"
+  - "北極"
 topics:
   - title: ""
     images:

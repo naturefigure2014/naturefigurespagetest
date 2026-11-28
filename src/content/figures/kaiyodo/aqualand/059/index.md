@@ -18,6 +18,9 @@ tags:
   - "-"
 figureTopImage: "AQ-059.jpg"
 coverImage: "AQ-059.jpg"
+themes:
+  - "寒い海"
+  - "北極"
 topics:
   - title: ""
     images:
