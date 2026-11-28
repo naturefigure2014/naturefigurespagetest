@@ -16,6 +16,8 @@ figureTopImage: "img/oomizunagidori_toukotsu010.jpg"
 coverImage: "img/oomizunagidori_toukotsu010.jpg"
 themes:
   - "骨格標本"
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

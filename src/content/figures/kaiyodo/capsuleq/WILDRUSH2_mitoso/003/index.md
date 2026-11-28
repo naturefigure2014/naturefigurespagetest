@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "菅谷 中"
 figureTopImage: "WR2mitoso003.jpg"
 coverImage: "WR2mitoso003.jpg"
+themes:
+  - "湿地"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

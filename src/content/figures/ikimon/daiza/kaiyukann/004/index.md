@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "kaiyukan119.jpg"
 coverImage: "kaiyukan119.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

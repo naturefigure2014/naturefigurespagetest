@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "syutenn095.jpg"
 coverImage: "syutenn095.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

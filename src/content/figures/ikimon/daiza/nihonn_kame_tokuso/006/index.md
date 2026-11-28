@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "nihonn_kame_tokuso030.jpg"
 coverImage: "nihonn_kame_tokuso030.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

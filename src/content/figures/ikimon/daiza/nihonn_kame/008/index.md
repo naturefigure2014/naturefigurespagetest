@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "nihonn_kame061.jpg"
 coverImage: "nihonn_kame061.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

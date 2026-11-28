@@ -18,6 +18,8 @@ tags:
   - "-"
 figureTopImage: "img/bluewhale010.jpg"
 coverImage: "img/bluewhale010.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

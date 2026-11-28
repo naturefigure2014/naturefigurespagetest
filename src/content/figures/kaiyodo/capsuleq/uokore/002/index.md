@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "田熊勝夫"
 figureTopImage: "uokore004.jpg"
 coverImage: "uokore004.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

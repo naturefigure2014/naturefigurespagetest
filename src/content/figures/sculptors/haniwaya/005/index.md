@@ -8,6 +8,7 @@ figureTopImage: 'iruka001.jpg'
 coverImage: 'iruka001.jpg'
 themes:
   - "骨格標本"
+  - "海"
 topics:
   - title: ''
     images:

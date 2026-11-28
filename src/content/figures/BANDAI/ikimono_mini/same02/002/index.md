@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "same02_006.jpg"
 coverImage: "same02_006.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

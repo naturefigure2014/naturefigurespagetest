@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "ogasawara_tokuso001.jpg"
 coverImage: "ogasawara_tokuso001.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

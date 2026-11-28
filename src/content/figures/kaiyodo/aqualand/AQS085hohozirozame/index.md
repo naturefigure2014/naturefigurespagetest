@@ -18,6 +18,8 @@ tags:
   - "-"
 figureTopImage: "img/AQS085hohozirozame011.jpg"
 coverImage: "img/hohozirozame003.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

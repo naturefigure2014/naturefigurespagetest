@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "sumida008.jpg"
 coverImage: "sumida008.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

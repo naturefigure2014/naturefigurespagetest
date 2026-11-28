@@ -19,6 +19,7 @@ figureTopImage: "komekko1_035.jpg"
 coverImage: "komekko1_035.jpg"
 themes:
   - "ダイビング"
+  - "海"
 topics:
   - title: ""
     images:

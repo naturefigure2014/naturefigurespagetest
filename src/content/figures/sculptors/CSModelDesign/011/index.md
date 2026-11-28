@@ -6,6 +6,8 @@ titleId: 'sculptors/CSModelDesign'
 species: 'アカウミガメ'
 figureTopImage: 'akaumi.jpg'
 coverImage: 'akaumi.jpg'
+themes:
+  - "海"
 topics:
   - title: ''
     images:

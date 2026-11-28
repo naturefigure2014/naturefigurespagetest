@@ -21,6 +21,8 @@ freetag:
     value: "松村さんのもの）に切り替わった？"
 figureTopImage: "img/zinbeS001.jpg"
 coverImage: "img/zinbeS001.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:
