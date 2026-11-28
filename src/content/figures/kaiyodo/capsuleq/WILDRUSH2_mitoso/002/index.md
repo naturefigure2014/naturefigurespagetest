@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "吉良かずや"
 figureTopImage: "WR2mitoso001.jpg"
 coverImage: "WR2mitoso001.jpg"
+themes:
+  - "サバンナ"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

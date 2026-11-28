@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zoorasia009.jpg"
 coverImage: "zoorasia009.jpg"
+themes:
+  - "サバンナ"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

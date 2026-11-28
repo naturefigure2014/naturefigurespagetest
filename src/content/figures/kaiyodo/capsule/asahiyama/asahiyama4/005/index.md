@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "asahiyama4_002.jpg"
 coverImage: "asahiyama4_002.jpg"
+themes:
+  - "北アメリカ"
 topics:
   - title: ""
     images:

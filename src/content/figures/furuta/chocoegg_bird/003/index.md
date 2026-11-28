@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "chocoegg_bird002.jpg"
 coverImage: "chocoegg_bird002.jpg"
+themes:
+  - "北アメリカ"
 topics:
   - title: ""
     images:
