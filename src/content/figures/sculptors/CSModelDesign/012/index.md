@@ -6,6 +6,9 @@ titleId: 'sculptors/CSModelDesign'
 species: 'カブトムシ'
 figureTopImage: 'CSMD013.jpg'
 coverImage: 'CSMD013.jpg'
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ''
     images:

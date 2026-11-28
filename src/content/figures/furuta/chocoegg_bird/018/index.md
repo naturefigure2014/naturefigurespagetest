@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "chocoegg_bird032.jpg"
 coverImage: "chocoegg_bird032.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "hokkaido1_003.jpg"
 coverImage: "hokkaido1_003.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

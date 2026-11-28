@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "anima_japV020.jpg"
 coverImage: "anima_japV020.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

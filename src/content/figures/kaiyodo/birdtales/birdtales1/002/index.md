@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "bird1_014.jpg"
 coverImage: "bird1_014.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

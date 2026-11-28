@@ -4,6 +4,8 @@ description: ""
 contentType: figure
 themes:
   - "動物"
+  - "里地・里山"
+  - "日本"
 titleId: kaiyodo/bussanntenn/Hokkaido
 figureId: "009"
 maker: "海洋堂"

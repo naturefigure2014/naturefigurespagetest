@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "noj3_026.jpg"
 coverImage: "noj3_026.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:
