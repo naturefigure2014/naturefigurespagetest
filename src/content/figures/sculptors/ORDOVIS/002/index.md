@@ -6,6 +6,8 @@ titleId: 'sculptors/ORDOVIS'
 species: 'シーラカンス'
 figureTopImage: 'coela001.jpg'
 coverImage: 'coela001.jpg'
+themes:
+  - "深海"
 topics:
   - title: ''
     images:

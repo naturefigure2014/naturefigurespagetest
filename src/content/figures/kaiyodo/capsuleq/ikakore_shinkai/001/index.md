@@ -11,6 +11,8 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 figureTopImage: "ikakore_shinkai003.jpg"
 coverImage: "ikakore_shinkai003.jpg"
+themes:
+  - "深海"
 topics:
   - title: ""
     images:
