@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zoorasia004.jpg"
 coverImage: "zoorasia004.jpg"
+themes:
+  - "砂漠"
+  - "オセアニア"
 topics:
   - title: ""
     images:
