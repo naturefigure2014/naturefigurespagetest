@@ -24,6 +24,9 @@ resources:
   package:
     image: "img/suzumebachi017.jpg"
     description: "今回は裏面に製品写真が載せられています。"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "goliathus017.jpg"
 coverImage: "goliathus017.jpg"
+themes:
+  - "熱帯雨林"
+  - "アフリカ"
 topics:
   - title: ""
     images:

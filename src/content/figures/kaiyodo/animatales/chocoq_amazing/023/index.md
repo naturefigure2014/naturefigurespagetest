@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "amazing_051.jpg"
 coverImage: "amazing_051.jpg"
+themes:
+  - "熱帯雨林"
 topics:
   - title: ""
     images:

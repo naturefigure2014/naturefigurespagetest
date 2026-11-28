@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "zuroku1003.jpg"
 coverImage: "zuroku1003.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

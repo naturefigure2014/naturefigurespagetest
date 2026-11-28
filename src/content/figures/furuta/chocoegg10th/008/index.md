@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "choco10th_028.jpg"
 coverImage: "choco10th_028.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

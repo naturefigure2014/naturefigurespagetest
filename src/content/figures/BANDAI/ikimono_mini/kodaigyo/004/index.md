@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "kodaigyo017.jpg"
 coverImage: "kodaigyo017.jpg"
+themes:
+  - "深海"
 topics:
   - title: ""
     images:

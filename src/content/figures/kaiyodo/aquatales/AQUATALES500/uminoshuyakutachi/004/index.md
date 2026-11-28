@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "umino018.jpg"
 coverImage: "umino018.jpg"
+themes:
+  - "川と湖"
+  - "東南アジア"
 topics:
   - title: ""
     images:

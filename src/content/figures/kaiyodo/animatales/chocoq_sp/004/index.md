@@ -18,6 +18,9 @@ tags:
   - "-"
 figureTopImage: "anima_chocoq_sp008.jpg"
 coverImage: "anima_chocoq_sp008.jpg"
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ""
     images:

@@ -6,6 +6,9 @@ titleId: 'sculptors/kanimushi'
 species: 'オニタマオヤモリ'
 figureTopImage: 'onitama001.jpg'
 coverImage: 'onitama001.jpg'
+themes:
+  - "砂漠"
+  - "オセアニア"
 topics:
   - title: ''
     images:

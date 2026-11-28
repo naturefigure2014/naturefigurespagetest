@@ -19,6 +19,9 @@ tags:
   - "-"
 figureTopImage: "oohiratakuwagata031.jpg"
 coverImage: "oohiratakuwagata031.jpg"
+themes:
+  - "熱帯雨林"
+  - "東南アジア"
 topics:
   - title: ""
     images:

@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "omoshiro6_027.jpg"
 coverImage: "omoshiro6_027.jpg"
+themes:
+  - "寒い海"
+  - "日本"
 topics:
   - title: ""
     images:

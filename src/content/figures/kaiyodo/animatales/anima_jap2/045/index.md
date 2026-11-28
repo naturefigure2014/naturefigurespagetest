@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "anima_jap2_030.jpg"
 coverImage: "anima_jap2_030.jpg"
+themes:
+  - "サンゴ礁"
 topics:
   - title: ""
     images:

@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "onitama005.jpg"
 coverImage: "onitama005.jpg"
+themes:
+  - "砂漠"
+  - "オセアニア"
 topics:
   - title: ""
     images:

@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "oosannsyouuo004.jpg"
 coverImage: "oosannsyouuo004.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

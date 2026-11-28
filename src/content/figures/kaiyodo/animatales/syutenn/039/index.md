@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "syutenn054.jpg"
 coverImage: "syutenn054.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

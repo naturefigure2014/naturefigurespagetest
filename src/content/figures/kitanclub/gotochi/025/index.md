@@ -17,6 +17,8 @@ figureTopImage: "gotochi025_005.jpg"
 coverImage: "gotochi025_005.jpg"
 themes:
   - "特産品"
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

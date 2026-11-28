@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "sharks1_001.jpg"
 coverImage: "sharks1_001.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

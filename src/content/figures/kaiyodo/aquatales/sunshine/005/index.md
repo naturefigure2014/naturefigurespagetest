@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "sunshine008.jpg"
 coverImage: "sunshine008.jpg"
+themes:
+  - "サンゴ礁"
 topics:
   - title: ""
     images:
