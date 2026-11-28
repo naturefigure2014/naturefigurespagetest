@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "omoshiro6_024.jpg"
 coverImage: "omoshiro6_024.jpg"
+themes:
+  - "砂漠"
+  - "オセアニア"
 topics:
   - title: ""
     images:
