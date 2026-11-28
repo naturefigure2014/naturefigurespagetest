@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "松本栄一郎"
 figureTopImage: "kabuto015.jpg"
 coverImage: "kabuto015.jpg"
+themes:
+  - "熱帯雨林"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

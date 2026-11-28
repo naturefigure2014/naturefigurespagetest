@@ -11,6 +11,8 @@ figureTopImage: "yotsubatoshirokuro2_010.jpg"
 coverImage: "yotsubatoshirokuro2_010.jpg"
 themes:
   - "よつばと"
+  - "熱帯雨林"
+  - "東南アジア"
 topics:
   - title: ""
     images:

@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "amazing_006.jpg"
 coverImage: "amazing_006.jpg"
+themes:
+  - "熱帯雨林"
+  - "アフリカ"
 topics:
   - title: ""
     images:
