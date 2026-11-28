@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "lion035.jpg"
 coverImage: "lion035.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

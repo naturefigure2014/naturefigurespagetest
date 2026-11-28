@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "kinoama2_010.jpg"
 coverImage: "kinoama2_010.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

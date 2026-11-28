@@ -17,6 +17,8 @@ tags:
   - "-"
 themes:
   - "河鍋暁斎"
+  - "里地・里山"
+  - "日本"
 figureTopImage: "gakibonkei_014.jpg"
 coverImage: "gakibonkei_014.jpg"
 topics:

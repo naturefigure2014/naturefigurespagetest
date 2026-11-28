@@ -22,6 +22,9 @@ freetag:
     value: "ユニオンクリエイティブのページ 、 海洋堂のページ"
 figureTopImage: "img/imomushi003.jpg"
 coverImage: "img/imomushi003.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

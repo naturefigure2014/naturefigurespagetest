@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "松村しのぶ/木下隆志"
 figureTopImage: "kuwagata012.jpg"
 coverImage: "kuwagata012.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

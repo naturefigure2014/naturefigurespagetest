@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "ryoserui01_007.jpg"
 coverImage: "ryoserui01_007.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

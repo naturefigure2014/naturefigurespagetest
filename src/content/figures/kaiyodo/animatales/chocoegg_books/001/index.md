@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "chocoeggbook001.jpg"
 coverImage: "chocoeggbook001.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

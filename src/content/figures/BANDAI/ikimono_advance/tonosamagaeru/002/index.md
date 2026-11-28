@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "tonosamagaeru001.jpg"
 coverImage: "tonosamagaeru001.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

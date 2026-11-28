@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "hyakka2_014.jpg"
 coverImage: "hyakka2_014.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

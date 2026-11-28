@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "mcr1_005.jpg"
 coverImage: "mcr1_005.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

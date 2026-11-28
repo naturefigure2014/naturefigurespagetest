@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "syutenn066.jpg"
 coverImage: "syutenn066.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

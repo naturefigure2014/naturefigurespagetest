@@ -9,6 +9,9 @@ speciesGroup: "チョウ・ガ類"
 maker: "海洋堂"
 figureTopImage: "imokore2_025.jpg"
 coverImage: "imokore2_025.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

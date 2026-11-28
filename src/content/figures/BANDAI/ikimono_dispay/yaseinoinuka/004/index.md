@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "yaseinoinuka014.jpg"
 coverImage: "yaseinoinuka014.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

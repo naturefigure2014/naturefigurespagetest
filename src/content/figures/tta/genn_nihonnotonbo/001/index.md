@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "tonbo001.jpg"
 coverImage: "tonbo001.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:
