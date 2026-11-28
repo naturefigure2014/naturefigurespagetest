@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "penguin2_013.jpg"
 coverImage: "penguin2_013.jpg"
+themes:
+  - "寒い海"
+  - "オセアニア"
 topics:
   - title: ""
     images:
