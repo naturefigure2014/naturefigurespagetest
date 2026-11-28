@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "asahiyama5_032.jpg"
 coverImage: "asahiyama5_032.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

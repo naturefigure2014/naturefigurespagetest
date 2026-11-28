@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "img/serval_p003.jpg"
 coverImage: "img/serval_p003.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: "塗装したもの-全体"
     images:

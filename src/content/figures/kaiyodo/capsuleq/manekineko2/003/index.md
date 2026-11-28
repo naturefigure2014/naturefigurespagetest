@@ -9,6 +9,9 @@ speciesGroup: "食肉類"
 maker: "海洋堂"
 figureTopImage: "manekineko2_001.jpg"
 coverImage: "manekineko2_001.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

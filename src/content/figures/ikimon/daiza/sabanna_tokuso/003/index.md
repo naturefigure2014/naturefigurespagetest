@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "sabanna_tokusou033.jpg"
 coverImage: "sabanna_tokusou033.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

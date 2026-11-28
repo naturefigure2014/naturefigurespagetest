@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "hunting006.jpg"
 coverImage: "hunting006.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:
