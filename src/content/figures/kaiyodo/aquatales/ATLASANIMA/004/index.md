@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "atlasanima013.jpg"
 coverImage: "atlasanima013.jpg"
+themes:
+  - "寒い海"
+  - "北極"
 topics:
   - title: ""
     images:

@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "enosui2_020.jpg"
 coverImage: "enosui2_020.jpg"
+themes:
+  - "海"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

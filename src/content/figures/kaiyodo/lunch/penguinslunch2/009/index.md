@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "penguin2_022.jpg"
 coverImage: "penguin2_022.jpg"
+themes:
+  - "海"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

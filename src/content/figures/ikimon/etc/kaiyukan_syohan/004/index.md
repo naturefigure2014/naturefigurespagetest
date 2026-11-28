@@ -19,6 +19,10 @@ tags:
   - "-"
 figureTopImage: "kaiyukan_syohan025.jpg"
 coverImage: "kaiyukan_syohan025.jpg"
+themes:
+  - "極地"
+  - "寒い海"
+  - "南極"
 topics:
   - title: ""
     images:

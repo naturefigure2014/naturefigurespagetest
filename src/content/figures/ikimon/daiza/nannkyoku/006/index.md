@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "nannkyoku051.jpg"
 coverImage: "nannkyoku051.jpg"
+themes:
+  - "寒い海"
+  - "南極"
 topics:
   - title: ""
     images:

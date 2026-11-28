@@ -23,6 +23,10 @@ resources:
     image: "img/koutei001.jpg"
     description: |
       再販版のパッケージ。 カラーコピーが貼られたシンプルな白い箱。
+themes:
+  - "極地"
+  - "寒い海"
+  - "南極"
 topics:
   - title: ""
     images:

@@ -17,6 +17,10 @@ tags:
   - "-"
 figureTopImage: "iwatobi003.jpg"
 coverImage: "iwatobi003.jpg"
+themes:
+  - "極地"
+  - "寒い海"
+  - "南極"
 topics:
   - title: ""
     images:

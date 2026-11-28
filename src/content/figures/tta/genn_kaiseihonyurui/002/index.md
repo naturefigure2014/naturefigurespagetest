@@ -17,6 +17,8 @@ figureTopImage: "kaiseihonyurui009.jpg"
 coverImage: "kaiseihonyurui009.jpg"
 themes:
   - "骨格標本"
+  - "寒い海"
+  - "北極"
 topics:
   - title: ""
     images:

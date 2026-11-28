@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "kuzira004.jpg"
 coverImage: "kuzira004.jpg"
+themes:
+  - "寒い海"
+  - "北極"
 topics:
   - title: ""
     images:

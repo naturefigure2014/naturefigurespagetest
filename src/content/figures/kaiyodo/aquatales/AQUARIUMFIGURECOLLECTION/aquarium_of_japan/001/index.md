@@ -17,6 +17,10 @@ tags:
   - "-"
 figureTopImage: "aqua_jap003.jpg"
 coverImage: "aqua_jap003.jpg"
+themes:
+  - "極地"
+  - "寒い海"
+  - "南極"
 topics:
   - title: ""
     images:

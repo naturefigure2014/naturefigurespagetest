@@ -22,6 +22,9 @@ figureTopImage: "asahiyama3_027.jpg"
 coverImage: "asahiyama3_027.jpg"
 themes:
   - "ダイビング"
+  - "極地"
+  - "寒い海"
+  - "南極"
 topics:
   - title: ""
     images:
