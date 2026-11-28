@@ -6,6 +6,9 @@ titleId: 'sculptors/kaerukobo'
 species: 'オオサンショウウオ'
 figureTopImage: 'oosann002.jpg'
 coverImage: 'oosann002.jpg'
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ''
     images:

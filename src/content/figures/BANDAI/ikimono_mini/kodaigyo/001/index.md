@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "kodaigyo001.jpg"
 coverImage: "kodaigyo001.jpg"
+themes:
+  - "川と湖"
+  - "東南アジア"
 topics:
   - title: ""
     images:

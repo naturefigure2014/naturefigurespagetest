@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "aqua_pet4_054.jpg"
 coverImage: "aqua_pet4_054.jpg"
+themes:
+  - "川と湖"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

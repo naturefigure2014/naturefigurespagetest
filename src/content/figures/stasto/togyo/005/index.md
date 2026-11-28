@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "togyo005.jpg"
 coverImage: "togyo005.jpg"
+themes:
+  - "川と湖"
+  - "東南アジア"
 topics:
   - title: ""
     images:

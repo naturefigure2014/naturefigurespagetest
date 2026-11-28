@@ -18,6 +18,9 @@ tags:
   - "-"
 figureTopImage: "pirarucu.jpg"
 coverImage: "pirarucu.jpg"
+themes:
+  - "川と湖"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

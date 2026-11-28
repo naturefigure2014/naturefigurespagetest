@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "tannsuigyo_strap001.jpg"
 coverImage: "tannsuigyo_strap001.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:
