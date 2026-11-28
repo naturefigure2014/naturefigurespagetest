@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "enosui_hukkoku018.jpg"
 coverImage: "enosui_hukkoku018.jpg"
+themes:
+  - "サンゴ礁"
 topics:
   - title: ""
     images:

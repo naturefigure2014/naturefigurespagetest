@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "kaiyo1_069.jpg"
 coverImage: "kaiyo1_069.jpg"
+themes:
+  - "サンゴ礁"
 topics:
   - title: ""
     images:

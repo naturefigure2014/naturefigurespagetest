@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "enosui2_010.jpg"
 coverImage: "enosui2_010.jpg"
+themes:
+  - "サンゴ礁"
 topics:
   - title: ""
     images:
