@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "magurost001.jpg"
 coverImage: "magurost001.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

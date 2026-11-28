@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "tobasui007.jpg"
 coverImage: "tobasui007.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

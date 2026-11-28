@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "sf_shimano001.jpg"
 coverImage: "sf_shimano001.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "michinoku2_009.jpg"
 coverImage: "michinoku2_009.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

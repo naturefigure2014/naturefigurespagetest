@@ -9,6 +9,9 @@ maker: "海洋堂"
 sculptor: "田熊勝夫"
 figureTopImage: "magnet010.jpg"
 coverImage: "magnet010.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

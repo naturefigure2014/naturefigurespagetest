@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "sameei018.jpg"
 coverImage: "sameei018.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

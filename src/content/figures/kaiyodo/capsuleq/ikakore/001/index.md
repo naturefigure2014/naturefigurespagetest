@@ -9,6 +9,9 @@ speciesGroup: "イカ類"
 maker: "海洋堂"
 figureTopImage: "surumeika001.jpg"
 coverImage: "surumeika001.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

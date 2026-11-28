@@ -22,6 +22,9 @@ freetag:
     value: "コチラ"
 figureTopImage: "img/aoriika001.jpg"
 coverImage: "img/aoriika001.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

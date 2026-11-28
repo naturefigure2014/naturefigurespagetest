@@ -24,6 +24,8 @@ freetag:
     value: "海中イメージも発売中。"
 figureTopImage: "img/kuzira003.jpg"
 coverImage: "img/kuzira003.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

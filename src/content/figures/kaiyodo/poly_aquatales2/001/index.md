@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "poly_aqua2_006.jpg"
 coverImage: "poly_aqua2_006.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

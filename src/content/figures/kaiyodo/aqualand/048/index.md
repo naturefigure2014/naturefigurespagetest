@@ -21,6 +21,8 @@ tags:
   - "-"
 figureTopImage: "go_out008.jpg"
 coverImage: "go_out008.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "aqua_jap021.jpg"
 coverImage: "aqua_jap021.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

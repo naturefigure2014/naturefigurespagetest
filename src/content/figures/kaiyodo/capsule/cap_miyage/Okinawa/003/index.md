@@ -19,6 +19,7 @@ figureTopImage: "okinawa004.jpg"
 coverImage: "okinawa004.jpg"
 themes:
   - "ダイビング"
+  - "海"
 topics:
   - title: ""
     images:

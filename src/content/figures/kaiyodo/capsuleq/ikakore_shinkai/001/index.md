@@ -13,6 +13,7 @@ figureTopImage: "ikakore_shinkai003.jpg"
 coverImage: "ikakore_shinkai003.jpg"
 themes:
   - "深海"
+  - "海"
 topics:
   - title: ""
     images:

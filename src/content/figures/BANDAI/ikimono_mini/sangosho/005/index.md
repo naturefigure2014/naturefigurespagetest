@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "sangosho020.jpg"
 coverImage: "sangosho020.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

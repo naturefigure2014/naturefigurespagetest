@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "noj1_116.jpg"
 coverImage: "noj1_116.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

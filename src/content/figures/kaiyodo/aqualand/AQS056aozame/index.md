@@ -18,6 +18,8 @@ tags:
   - "-"
 figureTopImage: "img/AQS056aozame001.jpg"
 coverImage: "img/AQS056aozame001.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

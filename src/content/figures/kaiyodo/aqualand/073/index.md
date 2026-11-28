@@ -18,6 +18,9 @@ tags:
   - "-"
 figureTopImage: "AQ-073.jpg"
 coverImage: "AQ-073.jpg"
+themes:
+  - "海"
+  - "オセアニア"
 topics:
   - title: ""
     images:

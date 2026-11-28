@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "kaiyo1_tokuso016.jpg"
 coverImage: "kaiyo1_tokuso016.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

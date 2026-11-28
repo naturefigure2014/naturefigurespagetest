@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "enosui_hukkoku001.jpg"
 coverImage: "enosui_hukkoku001.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

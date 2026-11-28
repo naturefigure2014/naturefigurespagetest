@@ -22,6 +22,8 @@ freetag:
     value: "海洋堂のページ"
 figureTopImage: "img/kujira_blue007.jpg"
 coverImage: "img/kujira_blue007.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "anima_classic055.jpg"
 coverImage: "anima_classic055.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "amazon002.jpg"
 coverImage: "amazon002.jpg"
+themes:
+  - "湿地"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

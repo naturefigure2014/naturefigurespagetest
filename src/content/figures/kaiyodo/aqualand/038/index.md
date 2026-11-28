@@ -18,6 +18,8 @@ tags:
   - "-"
 figureTopImage: "matsumura056.jpg"
 coverImage: "matsumura056.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

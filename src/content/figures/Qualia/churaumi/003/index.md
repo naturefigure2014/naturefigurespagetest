@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "churaumi016.jpg"
 coverImage: "churaumi016.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

@@ -20,6 +20,9 @@ tags:
   - "-"
 figureTopImage: "asahiyama3_034.jpg"
 coverImage: "asahiyama3_034.jpg"
+themes:
+  - "湿地"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "寺岡邦明"
 figureTopImage: "magnet017.jpg"
 coverImage: "magnet017.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

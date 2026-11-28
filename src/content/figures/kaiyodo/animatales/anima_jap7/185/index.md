@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "ani_jap7_051.jpg"
 coverImage: "ani_jap7_051.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

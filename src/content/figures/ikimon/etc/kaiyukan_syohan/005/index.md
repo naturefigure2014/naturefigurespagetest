@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "kaiyukan_syohan016.jpg"
 coverImage: "kaiyukan_syohan016.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

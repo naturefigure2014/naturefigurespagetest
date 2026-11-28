@@ -21,6 +21,8 @@ freetag:
     value: "約10センチ"
 figureTopImage: "img/toukisei005.jpg"
 coverImage: "img/toukisei005.jpg"
+themes:
+  - "海"
 topics:
   - title: "全体"
     images:

@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "koukaku003.jpg"
 coverImage: "koukaku003.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "syutenn034.jpg"
 coverImage: "syutenn034.jpg"
+themes:
+  - "海"
+  - "オセアニア"
 topics:
   - title: ""
     images:

@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "kokuritsu_cap010.jpg"
 coverImage: "kokuritsu_cap010.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

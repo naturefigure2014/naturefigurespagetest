@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "kyodaiika016.jpg"
 coverImage: "kyodaiika016.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

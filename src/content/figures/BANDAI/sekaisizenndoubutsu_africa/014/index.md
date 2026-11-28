@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "sekaishizenn_africa328.jpg"
 coverImage: "sekaishizenn_africa328.jpg"
+themes:
+  - "湿地"
 topics:
   - title: ""
     images:

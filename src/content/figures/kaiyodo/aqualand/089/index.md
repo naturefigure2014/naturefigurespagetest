@@ -18,6 +18,8 @@ tags:
   - "-"
 figureTopImage: "akaumi.jpg"
 coverImage: "akaumi.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "chocoegg_bird028.jpg"
 coverImage: "chocoegg_bird028.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:
