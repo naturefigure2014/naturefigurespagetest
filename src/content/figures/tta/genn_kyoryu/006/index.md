@@ -6,7 +6,11 @@ titleId: tta/genn_kyoryu
 figureId: "006"
 maker: "タカラトミーアーツ 公式サイト： コチラ"
 sculptor: "-"
-species: "スピノサウルス＆マウソニア"
+speciesEntries:
+  - species: "スピノサウルス"
+    speciesGroup: "獣脚類"
+  - species: "マウソニア"
+    speciesGroup: "古代の魚類"
 price: "300円"
 releaseStart: "2011.08"
 genre:

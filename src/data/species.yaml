@@ -1422,6 +1422,7 @@ groups:
     icon: "◌"
     species:
       - "カブトガニ"
+      - "アメリカカブトガニ"
   クモ類:
     imageFigureId: kaiyodo/animatales/anima_japII/012
     icon: "●"
@@ -1780,8 +1781,6 @@ groups:
   その他古生物:
     imageFigureId: kaiyodo/dinotales/dinotales3/012
     species:
-      - "シネミス・ガメラ"
-      - "スピノサウルス＆マウソニア"
 
       - "プレウロキスチテス"
   古代の哺乳類:
@@ -1824,6 +1823,7 @@ groups:
       - "ヘミキクラスピス"
       - "オンコプリスティス"
       - "サカバンバスピス"
+      - "マウソニア"
   古代の両生類:
     imageFigureId: kaiyodo/capsule/seimeishinnka/003
     species:
@@ -1841,7 +1841,6 @@ groups:
       - "メガネウラ"
       - "ユーリプテルス"
       - "三葉虫"
-      - "アメリカカブトガニ"
       - "ハルキゲニア"
       - "プシコピゲ"
       - "エリオン"
@@ -2250,9 +2249,10 @@ groups:
       - "鶯谷駅 『入谷朝顔市』"
 
   その他爬虫類:
-    imageFigureId: ikimon/nature_of_japan/noj1/007
+    imageFigureId: kaiyodo/dinotales/dinotales2/025
     icon: "◌"
-    species: []
+    species:
+      - "ムカシトカゲ"
   その他両生類:
     imageFigureId: kaiyodo/aquatales/kyoto/001
     icon: "◌"
@@ -2286,7 +2286,7 @@ groups:
       - "マチカネワニ"
       - "メイオラニア"
       - "メガラニア"
-      - "ムカシトカゲ"
+      - "シネミス・ガメラ"
 
 
 # Taxonomy category keys define pages; group references point to the groups mapping.
