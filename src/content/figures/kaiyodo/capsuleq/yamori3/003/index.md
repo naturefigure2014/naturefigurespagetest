@@ -9,6 +9,9 @@ speciesGroup: "トカゲ類"
 maker: "海洋堂"
 figureTopImage: "yamori3_005.jpg"
 coverImage: "yamori3_005.jpg"
+themes:
+  - "砂漠"
+  - "南アジア"
 topics:
   - title: ""
     images:

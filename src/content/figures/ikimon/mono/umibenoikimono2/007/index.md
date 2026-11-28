@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "umibe2_010.jpg"
 coverImage: "umibe2_010.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

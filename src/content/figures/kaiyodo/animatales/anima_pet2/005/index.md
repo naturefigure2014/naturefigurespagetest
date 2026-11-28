@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "anima_pet2_015.jpg"
 coverImage: "anima_pet2_015.jpg"
+themes:
+  - "サバンナ"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

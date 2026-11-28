@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "midorigame016.jpg"
 coverImage: "midorigame016.jpg"
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ""
     images:

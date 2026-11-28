@@ -10,6 +10,8 @@ maker: "海洋堂"
 sculptor: "山本聖士"
 figureTopImage: "kahaku005.jpg"
 coverImage: "kahaku005.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

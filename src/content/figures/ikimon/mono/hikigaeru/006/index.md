@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "hikigaeru017.jpg"
 coverImage: "hikigaeru017.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -11,6 +11,8 @@ species: "サケ"
 speciesGroup: "サケ・マス類"
 themes:
   - "特産品"
+  - "川と湖"
+  - "日本"
 price: "300円→400円"
 releaseStart: "2012.01"
 genre:

@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "gairai010.jpg"
 coverImage: "gairai010.jpg"
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ""
     images:
