@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "松村しのぶ（よちよちパンダ）、神尾直樹（ミルク皿、哺乳瓶）"
 figureTopImage: "kopanda2_008.jpg"
 coverImage: "kopanda2_008.jpg"
+themes:
+  - "山と高原"
+  - "東アジア"
 topics:
   - title: ""
     images:

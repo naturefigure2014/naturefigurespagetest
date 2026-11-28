@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "kaeru045.jpg"
 coverImage: "kaeru045.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

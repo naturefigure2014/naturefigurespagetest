@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "syutenn036.jpg"
 coverImage: "syutenn036.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

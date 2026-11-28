@@ -22,6 +22,9 @@ freetag:
     value: "ユニオンクリエイティブのページ 、 海洋堂のページ"
 figureTopImage: "img/sofubi_panda001.jpg"
 coverImage: "img/sofubi_panda001.jpg"
+themes:
+  - "山と高原"
+  - "東アジア"
 topics:
   - title: ""
     images:

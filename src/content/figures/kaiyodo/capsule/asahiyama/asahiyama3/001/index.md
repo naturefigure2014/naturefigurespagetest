@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "asahiyama3_018.jpg"
 coverImage: "asahiyama3_018.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

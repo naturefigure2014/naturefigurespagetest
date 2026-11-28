@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "ueno007.jpg"
 coverImage: "ueno007.jpg"
+themes:
+  - "山と高原"
+  - "東アジア"
 topics:
   - title: ""
     images:

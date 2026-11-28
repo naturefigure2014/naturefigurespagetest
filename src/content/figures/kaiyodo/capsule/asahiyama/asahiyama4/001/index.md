@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "asahiyama4_006.jpg"
 coverImage: "asahiyama4_006.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:
