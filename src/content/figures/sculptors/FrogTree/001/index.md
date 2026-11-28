@@ -6,6 +6,9 @@ titleId: 'sculptors/FrogTree'
 species: 'イエアメガエル'
 figureTopImage: 'ieame002.jpg'
 coverImage: 'ieame002.jpg'
+themes:
+  - "熱帯雨林"
+  - "オセアニア"
 topics:
   - title: ''
     images:

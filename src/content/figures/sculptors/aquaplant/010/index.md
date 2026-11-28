@@ -6,6 +6,9 @@ titleId: 'sculptors/aquaplant'
 species: 'ニホンヒキガエル'
 figureTopImage: 'hikigaeru_p001.jpg'
 coverImage: 'hikigaeru_p001.jpg'
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ''
     images:

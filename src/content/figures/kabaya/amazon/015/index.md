@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "amazon006.jpg"
 coverImage: "amazon006.jpg"
+themes:
+  - "川と湖"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

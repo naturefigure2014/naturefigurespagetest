@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "nisehana016.jpg"
 coverImage: "nisehana016.jpg"
+themes:
+  - "熱帯雨林"
+  - "東南アジア"
 topics:
   - title: ""
     images:

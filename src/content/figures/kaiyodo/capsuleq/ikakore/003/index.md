@@ -9,6 +9,8 @@ speciesGroup: "イカ類"
 maker: "海洋堂"
 figureTopImage: "ikakore006.jpg"
 coverImage: "ikakore006.jpg"
+themes:
+  - "サンゴ礁"
 topics:
   - title: ""
     images:

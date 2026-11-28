@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "菅谷 中"
 figureTopImage: "WR4_016.jpg"
 coverImage: "WR4_016.jpg"
+themes:
+  - "川と湖"
+  - "東南アジア"
 topics:
   - title: ""
     images:

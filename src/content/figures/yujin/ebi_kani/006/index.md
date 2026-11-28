@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "genn_ebikani040.jpg"
 coverImage: "genn_ebikani040.jpg"
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ""
     images:

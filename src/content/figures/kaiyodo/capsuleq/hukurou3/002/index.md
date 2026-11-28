@@ -9,6 +9,9 @@ speciesGroup: "猛禽類"
 maker: "海洋堂"
 figureTopImage: "hukurou3_010.jpg"
 coverImage: "hukurou3_010.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

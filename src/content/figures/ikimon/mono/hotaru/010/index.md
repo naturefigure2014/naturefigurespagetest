@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "hotaru014.jpg"
 coverImage: "hotaru014.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

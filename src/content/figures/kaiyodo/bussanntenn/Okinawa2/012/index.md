@@ -4,6 +4,8 @@ description: ""
 contentType: figure
 themes:
   - "動物"
+  - "山と高原"
+  - "日本"
 titleId: kaiyodo/bussanntenn/Okinawa2
 figureId: "012"
 maker: "海洋堂"

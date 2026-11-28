@@ -15,6 +15,9 @@ freetag:
     value: 'レジン'
 figureTopImage: 'img/matamata010.jpg'
 coverImage: 'img/matamata010.jpg'
+themes:
+  - "川と湖"
+  - "南アメリカ"
 topics:
   - title: ''
     images:

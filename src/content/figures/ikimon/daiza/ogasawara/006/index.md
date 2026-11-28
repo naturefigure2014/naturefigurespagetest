@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "ogasawara076.jpg"
 coverImage: "ogasawara076.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

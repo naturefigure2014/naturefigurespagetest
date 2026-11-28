@@ -6,6 +6,9 @@ titleId: 'sculptors/aquaplant'
 species: 'ワニガメ'
 figureTopImage: 'wanigame_p004.jpg'
 coverImage: 'wanigame_p004.jpg'
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ''
     images:

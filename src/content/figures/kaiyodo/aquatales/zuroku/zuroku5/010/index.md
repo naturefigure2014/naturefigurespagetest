@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku5_006.jpg"
 coverImage: "zuroku5_006.jpg"
+themes:
+  - "川と湖"
+  - "東南アジア"
 topics:
   - title: ""
     images:

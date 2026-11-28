@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "sharks1_005.jpg"
 coverImage: "sharks1_005.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

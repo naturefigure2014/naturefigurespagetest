@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "taka_washi003.jpg"
 coverImage: "taka_washi003.jpg"
+themes:
+  - "寒い海"
+  - "東アジア"
 topics:
   - title: ""
     images:

@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "biwako020.jpg"
 coverImage: "biwako020.jpg"
+themes:
+  - "寒い海"
+  - "東アジア"
 topics:
   - title: ""
     images:

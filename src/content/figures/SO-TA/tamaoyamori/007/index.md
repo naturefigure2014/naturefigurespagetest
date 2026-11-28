@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "tamao013.jpg"
 coverImage: "tamao013.jpg"
+themes:
+  - "砂漠"
+  - "オセアニア"
 topics:
   - title: ""
     images:

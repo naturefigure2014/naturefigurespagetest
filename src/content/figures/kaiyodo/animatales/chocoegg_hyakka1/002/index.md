@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "hyakka1_002.jpg"
 coverImage: "hyakka1_002.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

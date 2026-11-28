@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "mizubenonakama003.jpg"
 coverImage: "mizubenonakama003.jpg"
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ""
     images:
