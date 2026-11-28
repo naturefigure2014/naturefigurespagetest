@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "anima_jap3_015.jpg"
 coverImage: "anima_jap3_015.jpg"
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ""
     images:

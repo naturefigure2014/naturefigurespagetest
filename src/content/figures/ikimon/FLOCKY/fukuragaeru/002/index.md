@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "fukuragaeru006.jpg"
 coverImage: "fukuragaeru006.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

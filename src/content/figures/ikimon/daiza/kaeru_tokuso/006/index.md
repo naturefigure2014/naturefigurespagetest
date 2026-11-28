@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "kaeru_tokuso034.jpg"
 coverImage: "kaeru_tokuso034.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

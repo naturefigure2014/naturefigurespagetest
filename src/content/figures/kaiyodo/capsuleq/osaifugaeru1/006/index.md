@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "山本聖士"
 figureTopImage: "osaifugaeru004.jpg"
 coverImage: "osaifugaeru004.jpg"
+themes:
+  - "熱帯雨林"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

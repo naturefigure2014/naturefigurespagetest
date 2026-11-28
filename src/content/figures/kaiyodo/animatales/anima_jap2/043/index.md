@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "anima_jap2_028.jpg"
 coverImage: "anima_jap2_028.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

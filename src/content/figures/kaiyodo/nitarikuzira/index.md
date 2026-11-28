@@ -24,6 +24,8 @@ resources:
     image: "img/nitarikuzira004.jpg"
     description: |
       今回はスポンジ素材の梱包材ではなくプラスチックのパッケージ。
+themes:
+  - "海"
 topics:
   - title: ""
     images:

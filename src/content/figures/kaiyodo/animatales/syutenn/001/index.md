@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "syutenn073.jpg"
 coverImage: "syutenn073.jpg"
+themes:
+  - "熱帯雨林"
+  - "日本"
 topics:
   - title: ""
     images:

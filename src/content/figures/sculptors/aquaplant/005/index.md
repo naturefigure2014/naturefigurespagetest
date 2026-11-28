@@ -6,6 +6,9 @@ titleId: 'sculptors/aquaplant'
 species: 'オオアタマガメ'
 figureTopImage: 'ooatama_p006.jpg'
 coverImage: 'ooatama_p006.jpg'
+themes:
+  - "川と湖"
+  - "東南アジア"
 topics:
   - title: ''
     images:

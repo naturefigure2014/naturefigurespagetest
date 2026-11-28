@@ -17,6 +17,8 @@ figureTopImage: "gotochi004_003.jpg"
 coverImage: "gotochi004_003.jpg"
 themes:
   - "特産品"
+  - "寒い海"
+  - "日本"
 topics:
   - title: ""
     images:

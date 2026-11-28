@@ -18,6 +18,9 @@ tags:
   - "-"
 figureTopImage: "anima_chocoq_sp004.jpg"
 coverImage: "anima_chocoq_sp004.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

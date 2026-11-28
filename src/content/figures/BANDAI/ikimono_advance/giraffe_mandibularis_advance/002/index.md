@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "giraffe_mandibularis001.jpg"
 coverImage: "giraffe_mandibularis001.jpg"
+themes:
+  - "熱帯雨林"
+  - "東南アジア"
 topics:
   - title: ""
     images:

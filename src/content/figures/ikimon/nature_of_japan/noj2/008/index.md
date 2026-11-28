@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "noj2_081.jpg"
 coverImage: "noj2_081.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

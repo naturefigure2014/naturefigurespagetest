@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "kani_adv010.jpg"
 coverImage: "kani_adv010.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

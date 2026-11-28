@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "清水ゆう子"
 figureTopImage: "ReptilesLounge001.jpg"
 coverImage: "ReptilesLounge001.jpg"
+themes:
+  - "サバンナ"
+  - "東南アジア"
 topics:
   - title: ""
     images:

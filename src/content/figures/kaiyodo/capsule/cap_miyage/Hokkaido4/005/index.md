@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "hokkaido4_015.jpg"
 coverImage: "hokkaido4_015.jpg"
+themes:
+  - "寒い海"
+  - "日本"
 topics:
   - title: ""
     images:

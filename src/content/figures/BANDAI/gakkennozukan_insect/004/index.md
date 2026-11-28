@@ -19,6 +19,9 @@ tags:
   - "-"
 figureTopImage: "gakken_konchu012.jpg"
 coverImage: "gakken_konchu012.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

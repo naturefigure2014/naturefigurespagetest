@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "umiushi035.jpg"
 coverImage: "umiushi035.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "mamehachidori008.jpg"
 coverImage: "mamehachidori008.jpg"
+themes:
+  - "熱帯雨林"
+  - "北アメリカ"
 topics:
   - title: ""
     images:

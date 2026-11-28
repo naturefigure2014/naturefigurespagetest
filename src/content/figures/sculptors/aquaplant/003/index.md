@@ -6,6 +6,8 @@ titleId: 'sculptors/aquaplant'
 species: 'アカメアマガエル'
 figureTopImage: 'akame002.jpg'
 coverImage: 'akame002.jpg'
+themes:
+  - "熱帯雨林"
 topics:
   - title: ''
     images:

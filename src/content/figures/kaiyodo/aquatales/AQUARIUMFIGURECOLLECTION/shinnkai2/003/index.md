@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "AFCshinkai2_003.jpg"
 coverImage: "AFCshinkai2_003.jpg"
+themes:
+  - "深海"
 topics:
   - title: ""
     images:

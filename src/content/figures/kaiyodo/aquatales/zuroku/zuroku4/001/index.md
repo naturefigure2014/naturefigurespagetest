@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku4_003.jpg"
 coverImage: "zuroku4_003.jpg"
+themes:
+  - "熱帯雨林"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

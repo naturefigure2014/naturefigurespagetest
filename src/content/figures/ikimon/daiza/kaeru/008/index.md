@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "kaeru068.jpg"
 coverImage: "kaeru068.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:
