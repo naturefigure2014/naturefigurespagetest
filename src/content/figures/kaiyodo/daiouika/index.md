@@ -13,6 +13,8 @@ speciesGroup: "イカ類"
 coverImage: "img/daiouika002.jpg"
 releaseStart: "2013年7月6日～10月6日"
 price: "2,500円"
+themes:
+  - "深海"
 topics:
   - title: 全体
     images:

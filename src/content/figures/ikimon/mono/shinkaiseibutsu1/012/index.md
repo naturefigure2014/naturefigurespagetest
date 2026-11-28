@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "shinkai022.jpg"
 coverImage: "shinkai022.jpg"
+themes:
+  - "深海"
 topics:
   - title: ""
     images:

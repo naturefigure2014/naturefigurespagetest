@@ -11,6 +11,8 @@ freetag:
     value: '3Dプリンタ出力品'
 figureTopImage: 'img/coelacanth001.jpg'
 coverImage: 'img/coelacanth001.jpg'
+themes:
+  - "深海"
 topics:
   - title: '塗装前'
     images:

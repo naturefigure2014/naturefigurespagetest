@@ -10,6 +10,8 @@ maker: "海洋堂"
 sculptor: "山本聖士"
 figureTopImage: "ikakore2_005.jpg"
 coverImage: "ikakore2_005.jpg"
+themes:
+  - "深海"
 topics:
   - title: ""
     images:
