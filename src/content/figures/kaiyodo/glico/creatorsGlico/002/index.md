@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "creatorsglico001.jpg"
 coverImage: "creatorsglico001.jpg"
+themes:
+  - "熱帯雨林"
+  - "東南アジア"
 topics:
   - title: ""
     images:

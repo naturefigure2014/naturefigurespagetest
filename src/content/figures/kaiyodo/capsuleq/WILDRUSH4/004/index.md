@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 figureTopImage: "WR4_013.jpg"
 coverImage: "WR4_013.jpg"
+themes:
+  - "熱帯雨林"
+  - "東南アジア"
 topics:
   - title: ""
     images:

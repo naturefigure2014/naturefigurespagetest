@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "kabaya005.jpg"
 coverImage: "kabaya005.jpg"
+themes:
+  - "熱帯雨林"
+  - "南アメリカ"
 topics:
   - title: ""
     images:
