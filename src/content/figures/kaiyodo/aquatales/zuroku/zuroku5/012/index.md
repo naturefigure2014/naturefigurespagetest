@@ -19,6 +19,9 @@ figureTopImage: "zuroku5_010.jpg"
 coverImage: "zuroku5_010.jpg"
 themes:
   - "骨格標本"
+  - "極地"
+  - "寒い海"
+  - "南極"
 topics:
   - title: ""
     images:

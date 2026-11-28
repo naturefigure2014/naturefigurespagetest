@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "penguin024.jpg"
 coverImage: "penguin024.jpg"
+themes:
+  - "寒い海"
+  - "ヨーロッパ"
 topics:
   - title: ""
     images:

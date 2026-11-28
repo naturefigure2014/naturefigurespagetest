@@ -19,6 +19,7 @@ coverImage: "rojohakubutsukan_soshoku001.jpg"
 themes:
   - "サバンナ"
   - "アフリカ"
+  - "川と湖"
 topics:
   - title: ""
     images:
