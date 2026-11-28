@@ -5,6 +5,7 @@ import FigureCardGrid from "../../components/FigureCardGrid.astro";
 import { getSortedCollection as getCollection } from "../../lib/content";
 import { resolveFigureImage } from "../../lib/figure-images";
 import { getThemeGroupOf, getThemeGroups, getThemeNodeOf } from "../../lib/themes";
+import { getSpeciesEntries, getSpeciesGroups } from "../../lib/species";
 import { siteUrl } from "../../lib/site-url";
 
 export function getStaticPaths() {
@@ -40,6 +41,57 @@ const childItems = children.map((child) => {
       : undefined
   };
 });
+
+// 「生き物」グループの末端テーマでは、フィギュアを種ごとにまとめて表示する
+const useSpeciesGrouping = groupName === "生き物" && children.length === 0;
+const speciesOrder = new Map<string, number>();
+for (const group of Object.values(getSpeciesGroups())) {
+  for (const name of group.species ?? []) {
+    if (!speciesOrder.has(name)) speciesOrder.set(name, speciesOrder.size);
+  }
+}
+const speciesMap = new Map<string, typeof figures>();
+const noSpeciesFigures: typeof figures = [];
+if (useSpeciesGrouping) {
+  for (const figure of figures) {
+    const names = [
+      ...new Set(
+        getSpeciesEntries(figure.data)
+          .map((entry) => entry.species)
+          .filter((name) => name && name !== "-")
+      )
+    ];
+    if (names.length === 0) {
+      noSpeciesFigures.push(figure);
+      continue;
+    }
+    for (const name of names) {
+      const list = speciesMap.get(name) ?? [];
+      list.push(figure);
+      speciesMap.set(name, list);
+    }
+  }
+}
+const speciesItems = [...speciesMap.entries()]
+  .map(([name, list]) => {
+    const first = list[0];
+    return {
+      name,
+      count: list.length,
+      image: first
+        ? resolveFigureImage(
+            first.id,
+            first.data.coverImage ?? first.data.topics.flatMap((topic) => topic.images)[0]
+          )
+        : undefined
+    };
+  })
+  .sort(
+    (a, b) =>
+      (speciesOrder.get(a.name) ?? Number.MAX_SAFE_INTEGER) -
+        (speciesOrder.get(b.name) ?? Number.MAX_SAFE_INTEGER) ||
+      a.name.localeCompare(b.name, "ja")
+  );
 ---
 
 <BaseLayout title={`${theme} | NATURE FIGURE`}>
@@ -73,6 +125,32 @@ const childItems = children.map((child) => {
           ))}
         </div>
       </section>
+    ) : useSpeciesGrouping ? (
+      <>
+        <section class="primates-section primates-list-section">
+          <h2>☷ {theme}の生き物</h2>
+          <p class="species-detail-count">{speciesItems.length}種・{figures.length}種類のフィギュア</p>
+          <div class="primate-list">
+            {speciesItems.map((item) => (
+              <a class="primate-list-item" href={siteUrl(`/species/species/${encodeURIComponent(item.name)}/`)}>
+                {item.image ? <img src={item.image} alt="" loading="lazy" /> : <span />}
+                <span>
+                  <strong>{item.name}</strong>
+                  <small>フィギュア {item.count}種類</small>
+                </span>
+                <span class="primate-list-arrow" aria-hidden="true">›</span>
+              </a>
+            ))}
+          </div>
+        </section>
+        {noSpeciesFigures.length > 0 && (
+          <section class="species-detail-section">
+            <h2>種が設定されていないフィギュア</h2>
+            <p class="species-detail-count">{noSpeciesFigures.length}種類のフィギュア</p>
+            <FigureCardGrid figures={noSpeciesFigures} />
+          </section>
+        )}
+      </>
     ) : (
       <section class="species-detail-section">
         <h2>{theme}のフィギュア</h2>
