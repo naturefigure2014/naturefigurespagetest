@@ -4,16 +4,17 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getSortedCollection as getCollection } from "../../lib/content";
 import { resolveFigureImage } from "../../lib/figure-images";
 import { getThemeGroups, type ThemeNode } from "../../lib/themes";
+import { getEffectiveThemes } from "../../lib/habitat";
 import { siteUrl } from "../../lib/site-url";
 
 const figures = (await getCollection("figures")).filter(
-  (item) => item.data.contentType !== "title" && item.data.themes.length > 0
+  (item) => item.data.contentType !== "title" && getEffectiveThemes(item.data).size > 0
 );
 const groupIcons = ["❖", "✧", "➤", "✦"];
 
 const figuresFor = (node: ThemeNode) =>
   figures.filter((figure) =>
-    [node.name, ...node.children].some((name) => figure.data.themes.includes(name))
+    [node.name, ...node.children].some((name) => getEffectiveThemes(figure.data).has(name))
   );
 const imageFor = (node: ThemeNode) =>
   figuresFor(node)
