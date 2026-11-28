@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "ryoserui01_001.jpg"
 coverImage: "ryoserui01_001.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

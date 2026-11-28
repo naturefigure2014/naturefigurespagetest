@@ -6,6 +6,9 @@ titleId: 'sculptors/aquaplant'
 species: 'オオサンショウウオ'
 figureTopImage: 'oosann2_002.jpg'
 coverImage: 'oosann2_002.jpg'
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ''
     images:

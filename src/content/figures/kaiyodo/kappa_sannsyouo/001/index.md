@@ -20,6 +20,9 @@ tags:
   - "-"
 figureTopImage: "kappa_sansyouo001.jpg"
 coverImage: "kappa_sansyouo001.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

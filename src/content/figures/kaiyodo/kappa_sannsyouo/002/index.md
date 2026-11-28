@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "kappa2018fukubukuro_002.jpg"
 coverImage: "kappa2018fukubukuro_002.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

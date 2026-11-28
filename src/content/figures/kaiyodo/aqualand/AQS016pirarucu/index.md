@@ -23,6 +23,9 @@ resources:
     image: "img/pirarucu009.jpg"
     description: |
       緩衝材は黒スポンジですが、ネット検索ではキラキラした緩衝材のものも確認。
+themes:
+  - "川と湖"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

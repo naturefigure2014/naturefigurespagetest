@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "seiryu_030.jpg"
 coverImage: "seiryu_030.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "seimeino017.jpg"
 coverImage: "seimeino017.jpg"
+themes:
+  - "川と湖"
+  - "東南アジア"
 topics:
   - title: ""
     images:
