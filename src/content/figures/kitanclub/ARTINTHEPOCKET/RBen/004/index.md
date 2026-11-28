@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "RBen004.jpg"
 coverImage: "RBen004.jpg"
+themes:
+  - "北アメリカ"
 topics:
   - title: ""
     images:

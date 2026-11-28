@@ -16,6 +16,7 @@ themes:
   - "よつばと"
   - "熱帯雨林"
   - "アフリカ"
+  - "北アメリカ"
 topics:
   - title: ""
     images:

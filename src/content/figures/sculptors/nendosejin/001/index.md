@@ -6,6 +6,9 @@ titleId: 'sculptors/nendosejin'
 species: 'インドサイ'
 figureTopImage: 'indosai002.jpg'
 coverImage: 'indosai002.jpg'
+themes:
+  - "湿地"
+  - "南アジア"
 topics:
   - title: ''
     images:

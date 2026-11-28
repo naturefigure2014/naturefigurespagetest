@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zoorasia006.jpg"
 coverImage: "zoorasia006.jpg"
+themes:
+  - "熱帯雨林"
+  - "南アジア"
 topics:
   - title: ""
     images:

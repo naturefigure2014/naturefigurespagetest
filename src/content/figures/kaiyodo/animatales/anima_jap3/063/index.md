@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "anima_jap3_041.jpg"
 coverImage: "anima_jap3_041.jpg"
+themes:
+  - "ヨーロッパ"
 topics:
   - title: ""
     images:

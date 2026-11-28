@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "amazon020.jpg"
 coverImage: "amazon020.jpg"
+themes:
+  - "サバンナ"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

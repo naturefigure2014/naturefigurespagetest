@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "anima_jap4_032.jpg"
 coverImage: "anima_jap4_032.jpg"
+themes:
+  - "北アメリカ"
 topics:
   - title: ""
     images:

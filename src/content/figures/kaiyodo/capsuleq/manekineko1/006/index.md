@@ -9,6 +9,9 @@ speciesGroup: "食肉類"
 maker: "海洋堂"
 figureTopImage: "manekineko1_007.jpg"
 coverImage: "manekineko1_007.jpg"
+themes:
+  - "熱帯雨林"
+  - "南アジア"
 topics:
   - title: ""
     images:

@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "田熊勝夫"
 figureTopImage: "WR4_001.jpg"
 coverImage: "WR4_001.jpg"
+themes:
+  - "熱帯雨林"
+  - "東南アジア"
 topics:
   - title: ""
     images:

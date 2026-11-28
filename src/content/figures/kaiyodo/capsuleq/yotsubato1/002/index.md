@@ -12,6 +12,8 @@ figureTopImage: "yotsubato1_004.jpg"
 coverImage: "yotsubato1_004.jpg"
 themes:
   - "よつばと"
+  - "熱帯雨林"
+  - "南アメリカ"
 topics:
   - title: ""
     images:
