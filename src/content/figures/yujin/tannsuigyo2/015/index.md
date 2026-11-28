@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "genn_tannsuigyo2_syohan036.jpg"
 coverImage: "genn_tannsuigyo2_syohan036.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

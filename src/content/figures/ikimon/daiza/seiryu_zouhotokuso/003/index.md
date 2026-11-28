@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "seiryu_zouhotokuso005.jpg"
 coverImage: "seiryu_zouhotokuso005.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

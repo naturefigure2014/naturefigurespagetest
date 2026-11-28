@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "genn_ebikani015.jpg"
 coverImage: "genn_ebikani015.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

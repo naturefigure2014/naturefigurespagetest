@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "hyakka1_008.jpg"
 coverImage: "hyakka1_008.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

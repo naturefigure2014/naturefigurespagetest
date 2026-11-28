@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "komekko2_004.jpg"
 coverImage: "komekko2_004.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

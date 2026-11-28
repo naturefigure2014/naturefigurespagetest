@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "choco10th_013.jpg"
 coverImage: "choco10th_013.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

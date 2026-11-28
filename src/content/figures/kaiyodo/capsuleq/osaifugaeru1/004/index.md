@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "松本栄一郎"
 figureTopImage: "osaifugaeru001.jpg"
 coverImage: "osaifugaeru001.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

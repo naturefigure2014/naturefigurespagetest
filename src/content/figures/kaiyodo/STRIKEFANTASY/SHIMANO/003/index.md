@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "sf_shimano002.jpg"
 coverImage: "sf_shimano002.jpg"
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ""
     images:

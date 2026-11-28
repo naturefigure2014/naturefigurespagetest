@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "onitama017.jpg"
 coverImage: "onitama017.jpg"
+themes:
+  - "砂漠"
+  - "アフリカ"
 topics:
   - title: ""
     images:

@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "seimeino003.jpg"
 coverImage: "seimeino003.jpg"
+themes:
+  - "海"
 topics:
   - title: ""
     images:

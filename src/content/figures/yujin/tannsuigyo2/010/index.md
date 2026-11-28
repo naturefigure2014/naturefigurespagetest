@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "genn_tannsuigyo2_syohan029.jpg"
 coverImage: "genn_tannsuigyo2_syohan029.jpg"
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ""
     images:

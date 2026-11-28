@@ -17,6 +17,8 @@ freetag:
     value: "2019/12"
 figureTopImage: "img/osagame010.jpg"
 coverImage: "img/osagame010.jpg"
+themes:
+  - "海"
 topics:
   - title: "全体-1"
     images:

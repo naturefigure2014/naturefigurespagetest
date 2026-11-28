@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "松本栄一郎"
 figureTopImage: "imokore4_003.jpg"
 coverImage: "imokore4_003.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

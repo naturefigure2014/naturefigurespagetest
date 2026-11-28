@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "genn_kaeru_kai_017.jpg"
 coverImage: "genn_kaeru_kai_017.jpg"
+themes:
+  - "熱帯雨林"
 topics:
   - title: ""
     images:

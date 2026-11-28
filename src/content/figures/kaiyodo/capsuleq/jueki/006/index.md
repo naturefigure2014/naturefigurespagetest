@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zyueki009.jpg"
 coverImage: "zyueki009.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

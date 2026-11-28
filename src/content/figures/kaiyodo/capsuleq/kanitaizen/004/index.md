@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "田熊勝夫"
 figureTopImage: "kani003.jpg"
 coverImage: "kani003.jpg"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:

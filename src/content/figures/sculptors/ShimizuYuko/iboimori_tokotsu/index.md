@@ -19,6 +19,8 @@ figureTopImage: "img/iboimori_tokotsu007.jpg"
 coverImage: "img/iboimori_tokotsu001.jpg"
 themes:
   - "骨格標本"
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

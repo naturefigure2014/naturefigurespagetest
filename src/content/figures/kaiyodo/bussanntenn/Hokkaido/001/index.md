@@ -4,6 +4,8 @@ description: ""
 contentType: figure
 themes:
   - "特産品"
+  - "寒い海"
+  - "日本"
 titleId: kaiyodo/bussanntenn/Hokkaido
 figureId: "001"
 maker: "海洋堂"

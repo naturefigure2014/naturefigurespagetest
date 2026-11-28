@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "yadoku1_022.jpg"
 coverImage: "yadoku1_022.jpg"
+themes:
+  - "熱帯雨林"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

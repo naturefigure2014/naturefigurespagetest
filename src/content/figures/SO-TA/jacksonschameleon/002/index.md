@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "jacksonschameleon008.jpg"
 coverImage: "jacksonschameleon008.jpg"
+themes:
+  - "山と高原"
+  - "アフリカ"
 topics:
   - title: ""
     images:

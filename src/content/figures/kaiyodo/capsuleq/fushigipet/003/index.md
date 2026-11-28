@@ -9,6 +9,9 @@ speciesGroup: "食虫類"
 maker: "海洋堂"
 figureTopImage: "fushigipet007.jpg"
 coverImage: "fushigipet007.jpg"
+themes:
+  - "サバンナ"
+  - "アフリカ"
 topics:
   - title: ""
     images:

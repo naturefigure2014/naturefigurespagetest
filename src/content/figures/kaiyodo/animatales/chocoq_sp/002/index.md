@@ -18,6 +18,9 @@ tags:
   - "-"
 figureTopImage: "anima_chocoq_sp013.jpg"
 coverImage: "anima_chocoq_sp013.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

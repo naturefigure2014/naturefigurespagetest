@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "biwako012.jpg"
 coverImage: "biwako012.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

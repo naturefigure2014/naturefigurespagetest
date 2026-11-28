@@ -6,6 +6,9 @@ titleId: 'sculptors/kanimushi'
 species: 'クレステッドゲッコー'
 figureTopImage: 'kuresu003.jpg'
 coverImage: 'kuresu003.jpg'
+themes:
+  - "熱帯雨林"
+  - "オセアニア"
 topics:
   - title: ''
     images:

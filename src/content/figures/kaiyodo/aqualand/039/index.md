@@ -18,6 +18,8 @@ tags:
   - "-"
 figureTopImage: "matsumura026.jpg"
 coverImage: "matsumura026.jpg"
+themes:
+  - "寒い海"
 topics:
   - title: ""
     images:

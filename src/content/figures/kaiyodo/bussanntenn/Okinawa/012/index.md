@@ -6,6 +6,7 @@ themes:
   - "動物"
   - "山と高原"
   - "日本"
+  - "熱帯雨林"
 titleId: kaiyodo/bussanntenn/Okinawa
 figureId: "012"
 maker: "海洋堂"

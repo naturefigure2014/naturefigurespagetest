@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "umino005.jpg"
 coverImage: "umino005.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "amazing_042.jpg"
 coverImage: "amazing_042.jpg"
+themes:
+  - "サンゴ礁"
 topics:
   - title: ""
     images:

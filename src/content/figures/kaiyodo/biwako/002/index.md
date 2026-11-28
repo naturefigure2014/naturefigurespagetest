@@ -16,6 +16,9 @@ tags:
   - "-"
 figureTopImage: "biwako008.jpg"
 coverImage: "biwako008.jpg"
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ""
     images:

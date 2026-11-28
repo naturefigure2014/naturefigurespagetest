@@ -9,6 +9,9 @@ speciesGroup: "その他の甲虫類"
 maker: "海洋堂"
 figureTopImage: "hittuki017.jpg"
 coverImage: "hittuki017.jpg"
+themes:
+  - "里地・里山"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -24,6 +24,9 @@ resources:
   package:
     image: "img/akategani009.jpg"
     description: "パッケージは前回から変更無し。"
+themes:
+  - "湿地"
+  - "日本"
 topics:
   - title: ""
     images:
