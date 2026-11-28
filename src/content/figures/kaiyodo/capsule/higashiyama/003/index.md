@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "higashiyama025.jpg"
 coverImage: "higashiyama025.jpg"
+themes:
+  - "山と高原"
+  - "中央アジア・シベリア"
 topics:
   - title: ""
     images:

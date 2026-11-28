@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "eto026.jpg"
 coverImage: "eto026.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

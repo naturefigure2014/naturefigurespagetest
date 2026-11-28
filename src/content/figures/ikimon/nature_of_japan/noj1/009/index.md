@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "noj1_138.jpg"
 coverImage: "noj1_138.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

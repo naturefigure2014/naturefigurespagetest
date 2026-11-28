@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 figureTopImage: "kopanda2_012.jpg"
 coverImage: "kopanda2_012.jpg"
+themes:
+  - "山と高原"
+  - "東アジア"
 topics:
   - title: ""
     images:

@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "hyakka1_017.jpg"
 coverImage: "hyakka1_017.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

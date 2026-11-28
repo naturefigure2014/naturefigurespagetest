@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "寺岡邦明"
 figureTopImage: "chinju1_001.jpg"
 coverImage: "chinju1_001.jpg"
+themes:
+  - "山と高原"
+  - "南アメリカ"
 topics:
   - title: ""
     images:

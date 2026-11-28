@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "poly_aqua2_003.jpg"
 coverImage: "poly_aqua2_003.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

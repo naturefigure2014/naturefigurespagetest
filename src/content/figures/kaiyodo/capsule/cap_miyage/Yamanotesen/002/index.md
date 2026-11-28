@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "yamanote1_005.jpg"
 coverImage: "yamanote1_005.jpg"
+themes:
+  - "山と高原"
+  - "東アジア"
 topics:
   - title: ""
     images:

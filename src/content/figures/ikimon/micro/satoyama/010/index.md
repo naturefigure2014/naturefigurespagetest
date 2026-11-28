@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "satoyama038.jpg"
 coverImage: "satoyama038.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

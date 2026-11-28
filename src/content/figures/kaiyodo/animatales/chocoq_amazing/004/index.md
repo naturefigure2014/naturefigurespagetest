@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "amazing_008.jpg"
 coverImage: "amazing_008.jpg"
+themes:
+  - "山と高原"
+  - "日本"
 topics:
   - title: ""
     images:

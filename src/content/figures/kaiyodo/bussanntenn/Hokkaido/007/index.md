@@ -4,6 +4,8 @@ description: ""
 contentType: figure
 themes:
   - "木工"
+  - "山と高原"
+  - "日本"
 titleId: kaiyodo/bussanntenn/Hokkaido
 figureId: "007"
 maker: "海洋堂"
