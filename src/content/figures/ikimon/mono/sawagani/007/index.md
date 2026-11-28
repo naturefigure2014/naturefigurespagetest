@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "sawagani029.jpg"
 coverImage: "sawagani029.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

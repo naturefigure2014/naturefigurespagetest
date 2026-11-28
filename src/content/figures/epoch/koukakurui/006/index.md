@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "koukaku001.jpg"
 coverImage: "koukaku001.jpg"
+themes:
+  - "深海"
 topics:
   - title: ""
     images:

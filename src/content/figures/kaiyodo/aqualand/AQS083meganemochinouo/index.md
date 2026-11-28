@@ -23,6 +23,8 @@ resources:
     image: "img/AQS083meganemochinouo008.jpg"
     description: |
       2025年復刻時のパッケージ。
+themes:
+  - "深海"
 topics:
   - title: ""
     images:

@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "oumiuma007.jpg"
 coverImage: "oumiuma007.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

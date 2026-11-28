@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "netsukeWF2017S001.jpg"
 coverImage: "netsukeWF2017S001.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

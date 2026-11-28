@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "nihonno2019_048.jpg"
 coverImage: "nihonno2019_048.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

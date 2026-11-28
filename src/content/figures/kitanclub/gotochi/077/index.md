@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "gotochi077_001.jpg"
 coverImage: "gotochi077_001.jpg"
+themes:
+  - "深海"
 topics:
   - title: ""
     images:

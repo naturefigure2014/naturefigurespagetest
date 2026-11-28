@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "nihonn_kame066.jpg"
 coverImage: "nihonn_kame066.jpg"
+themes:
+  - "川と湖"
+  - "北アメリカ"
 topics:
   - title: ""
     images:

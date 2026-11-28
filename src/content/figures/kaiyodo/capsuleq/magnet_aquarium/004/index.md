@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "木下隆志"
 figureTopImage: "magnet002.jpg"
 coverImage: "magnet002.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

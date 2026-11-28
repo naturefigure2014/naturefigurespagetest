@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "tatsunootoshigo043.jpg"
 coverImage: "tatsunootoshigo043.jpg"
+themes:
+  - "海"
+  - "日本"
 topics:
   - title: ""
     images:

@@ -10,6 +10,9 @@ maker: "海洋堂"
 sculptor: "村田明玄"
 figureTopImage: "uokore011.jpg"
 coverImage: "uokore011.jpg"
+themes:
+  - "川と湖"
+  - "日本"
 topics:
   - title: ""
     images:

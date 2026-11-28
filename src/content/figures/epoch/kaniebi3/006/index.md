@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "kaniebi3_001.jpg"
 coverImage: "kaniebi3_001.jpg"
+themes:
+  - "深海"
 topics:
   - title: ""
     images:

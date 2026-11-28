@@ -15,6 +15,9 @@ tags:
   - "-"
 figureTopImage: "upa018.jpg"
 coverImage: "upa018.jpg"
+themes:
+  - "サバンナ"
+  - "南アメリカ"
 topics:
   - title: ""
     images:
