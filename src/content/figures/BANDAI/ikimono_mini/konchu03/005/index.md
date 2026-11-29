@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "konchu03_023.jpg"
 coverImage: "konchu03_023.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

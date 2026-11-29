@@ -18,9 +18,6 @@ tags:
   - "-"
 figureTopImage: "anima_chocoq_sp001.jpg"
 coverImage: "anima_chocoq_sp001.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

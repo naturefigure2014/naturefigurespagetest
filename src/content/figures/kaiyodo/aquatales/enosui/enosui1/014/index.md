@@ -17,10 +17,6 @@ tags:
   - "-"
 figureTopImage: "enosui1_048.jpg"
 coverImage: "enosui1_048.jpg"
-themes:
-  - "極地"
-  - "寒い海"
-  - "南極"
 topics:
   - title: ""
     images:

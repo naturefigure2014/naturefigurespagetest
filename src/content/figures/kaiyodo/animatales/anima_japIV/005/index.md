@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "anima_japIV018.jpg"
 coverImage: "anima_japIV018.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

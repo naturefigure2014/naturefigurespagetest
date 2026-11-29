@@ -18,9 +18,6 @@ tags:
   - "-"
 figureTopImage: "AQ-097-2.jpg"
 coverImage: "AQ-097-2.jpg"
-themes:
-  - "川と湖"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

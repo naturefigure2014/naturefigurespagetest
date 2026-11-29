@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "penguin002.jpg"
 coverImage: "penguin002.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

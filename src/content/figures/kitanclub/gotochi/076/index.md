@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "gotochi076_003.jpg"
 coverImage: "gotochi076_003.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

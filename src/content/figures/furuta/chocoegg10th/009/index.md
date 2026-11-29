@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "choco10th_021.jpg"
 coverImage: "choco10th_021.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

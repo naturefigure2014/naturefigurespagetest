@@ -9,9 +9,6 @@ speciesGroup: "オウム・インコ類"
 maker: "海洋堂"
 figureTopImage: "birdgarden004.jpg"
 coverImage: "birdgarden004.jpg"
-themes:
-  - "熱帯雨林"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

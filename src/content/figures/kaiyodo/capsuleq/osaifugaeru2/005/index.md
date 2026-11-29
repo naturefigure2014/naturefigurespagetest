@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "田熊勝夫"
 figureTopImage: "osaflo2_027.jpg"
 coverImage: "osaflo2_027.jpg"
-themes:
-  - "熱帯雨林"
-  - "オセアニア"
 topics:
   - title: ""
     images:

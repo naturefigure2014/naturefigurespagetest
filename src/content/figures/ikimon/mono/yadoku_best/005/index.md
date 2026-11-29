@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "yadokuBEST011.jpg"
 coverImage: "yadokuBEST011.jpg"
-themes:
-  - "熱帯雨林"
 topics:
   - title: ""
     images:

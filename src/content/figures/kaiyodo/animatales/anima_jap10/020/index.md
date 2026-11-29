@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "ani_jap10_054.jpg"
 coverImage: "ani_jap10_054.jpg"
-themes:
-  - "湿地"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

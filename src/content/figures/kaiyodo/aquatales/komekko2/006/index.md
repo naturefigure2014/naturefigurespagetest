@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "komekko2_024.jpg"
 coverImage: "komekko2_024.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

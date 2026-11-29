@@ -17,10 +17,6 @@ tags:
   - "-"
 figureTopImage: "zuroku4_021.jpg"
 coverImage: "zuroku4_021.jpg"
-themes:
-  - "極地"
-  - "寒い海"
-  - "南極"
 topics:
   - title: ""
     images:

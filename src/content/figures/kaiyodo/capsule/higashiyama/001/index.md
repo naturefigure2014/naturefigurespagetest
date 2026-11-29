@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "higashiyama015.jpg"
 coverImage: "higashiyama015.jpg"
-themes:
-  - "熱帯雨林"
-  - "東南アジア"
 topics:
   - title: ""
     images:

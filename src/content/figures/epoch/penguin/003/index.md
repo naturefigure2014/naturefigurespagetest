@@ -16,10 +16,6 @@ tags:
   - "-"
 figureTopImage: "penguin010.jpg"
 coverImage: "penguin010.jpg"
-themes:
-  - "極地"
-  - "寒い海"
-  - "南極"
 topics:
   - title: ""
     images:

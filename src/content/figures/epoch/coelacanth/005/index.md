@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "coela005.jpg"
 coverImage: "coela005.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

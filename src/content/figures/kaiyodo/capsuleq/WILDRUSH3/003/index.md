@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "樹山"
 figureTopImage: "WR3_007.jpg"
 coverImage: "WR3_007.jpg"
-themes:
-  - "極地"
-  - "北極"
 topics:
   - title: ""
     images:

@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "DG017.jpg"
 coverImage: "DG017.jpg"
-themes:
-  - "川と湖"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

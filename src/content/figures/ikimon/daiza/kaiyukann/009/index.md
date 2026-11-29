@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "kaiyukan093.jpg"
 coverImage: "kaiyukan093.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

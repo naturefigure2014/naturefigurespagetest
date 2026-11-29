@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "wagatenn_3_019.jpg"
 coverImage: "wagatenn_3_019.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

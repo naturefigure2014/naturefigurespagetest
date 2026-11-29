@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "zuroku4_007.jpg"
 coverImage: "zuroku4_007.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

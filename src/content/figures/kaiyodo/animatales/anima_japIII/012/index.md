@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "anima_japIII025.jpg"
 coverImage: "anima_japIII025.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

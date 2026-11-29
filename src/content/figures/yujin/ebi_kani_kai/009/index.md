@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_ebikani_kai017.jpg"
 coverImage: "genn_ebikani_kai017.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: ""
     images:

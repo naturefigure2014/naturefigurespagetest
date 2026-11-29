@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "wagatenn_2_013.jpg"
 coverImage: "wagatenn_2_013.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

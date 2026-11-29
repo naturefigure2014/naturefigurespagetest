@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "amagaeru_kai002.jpg"
 coverImage: "amagaeru_kai002.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

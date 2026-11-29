@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "konchu01_029.jpg"
 coverImage: "konchu01_029.jpg"
-themes:
-  - "熱帯雨林"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

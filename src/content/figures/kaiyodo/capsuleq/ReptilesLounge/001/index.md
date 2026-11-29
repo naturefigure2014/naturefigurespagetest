@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "清水ゆう子"
 figureTopImage: "ReptilesLounge014.jpg"
 coverImage: "ReptilesLounge014.jpg"
-themes:
-  - "海"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

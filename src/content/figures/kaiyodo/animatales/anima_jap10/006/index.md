@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "ani_jap10_018.jpg"
 coverImage: "ani_jap10_018.jpg"
-themes:
-  - "熱帯雨林"
-  - "日本"
 topics:
   - title: ""
     images:

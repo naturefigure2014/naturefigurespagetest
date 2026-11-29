@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "shinkaigyo011.jpg"
 coverImage: "shinkaigyo011.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

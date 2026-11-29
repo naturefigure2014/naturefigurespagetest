@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_ebikani028.jpg"
 coverImage: "genn_ebikani028.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

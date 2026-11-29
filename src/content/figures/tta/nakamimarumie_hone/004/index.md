@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "nakami_hone007.jpg"
 coverImage: "nakami_hone007.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

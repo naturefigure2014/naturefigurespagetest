@@ -18,9 +18,6 @@ tags:
   - "-"
 figureTopImage: "AQS-060.jpg"
 coverImage: "AQS-060.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "ookinaoohashi001.jpg"
 coverImage: "ookinaoohashi001.jpg"
-themes:
-  - "熱帯雨林"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

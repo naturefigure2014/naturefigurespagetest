@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "amazing_002.jpg"
 coverImage: "amazing_002.jpg"
-themes:
-  - "北アメリカ"
 topics:
   - title: ""
     images:

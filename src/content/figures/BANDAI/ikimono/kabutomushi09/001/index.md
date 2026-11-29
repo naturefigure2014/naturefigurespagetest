@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "kabutomushi09_001.jpg"
 coverImage: "kabutomushi09_001.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

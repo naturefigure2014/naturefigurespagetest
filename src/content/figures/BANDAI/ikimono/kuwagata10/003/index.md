@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "kuwagata10_011.jpg"
 coverImage: "kuwagata10_011.jpg"
-themes:
-  - "熱帯雨林"
-  - "東南アジア"
 topics:
   - title: ""
     images:

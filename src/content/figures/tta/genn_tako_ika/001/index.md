@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_takoika014.jpg"
 coverImage: "genn_takoika014.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

@@ -18,9 +18,6 @@ tags:
   - "-"
 figureTopImage: "blog20200715_029.jpg"
 coverImage: "blog20200715_029.jpg"
-themes:
-  - "寒い海"
-  - "北極"
 topics:
   - title: ""
     images:

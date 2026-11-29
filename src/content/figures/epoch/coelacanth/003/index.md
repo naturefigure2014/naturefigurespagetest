@@ -16,10 +16,6 @@ tags:
   - "-"
 figureTopImage: "coela009.jpg"
 coverImage: "coela009.jpg"
-themes:
-  - "極地"
-  - "寒い海"
-  - "南極"
 topics:
   - title: ""
     images:

@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "umino003.jpg"
 coverImage: "umino003.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

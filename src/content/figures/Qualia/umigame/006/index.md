@@ -19,8 +19,6 @@ tags:
   - "-"
 figureTopImage: "umigame011.jpg"
 coverImage: "umigame011.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

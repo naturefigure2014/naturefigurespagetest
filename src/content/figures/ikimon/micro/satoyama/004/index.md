@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "satoyama017.jpg"
 coverImage: "satoyama017.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

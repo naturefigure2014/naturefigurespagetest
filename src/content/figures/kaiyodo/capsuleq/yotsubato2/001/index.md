@@ -11,8 +11,6 @@ figureTopImage: "yotsubatoshirokuro2_001.jpg"
 coverImage: "yotsubatoshirokuro2_001.jpg"
 themes:
   - "よつばと"
-  - "山と高原"
-  - "東アジア"
 topics:
   - title: ""
     images:

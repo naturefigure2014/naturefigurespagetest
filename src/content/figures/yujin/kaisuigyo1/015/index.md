@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_kaisuigyo1_016.jpg"
 coverImage: "genn_kaisuigyo1_016.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

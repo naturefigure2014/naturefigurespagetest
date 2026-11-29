@@ -6,9 +6,6 @@ titleId: 'sculptors/aquaplant'
 species: 'グリーンイグアナ'
 figureTopImage: 'iguana_p001.jpg'
 coverImage: 'iguana_p001.jpg'
-themes:
-  - "熱帯雨林"
-  - "南アメリカ"
 topics:
   - title: ''
     images:

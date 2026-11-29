@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "penguin008.jpg"
 coverImage: "penguin008.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

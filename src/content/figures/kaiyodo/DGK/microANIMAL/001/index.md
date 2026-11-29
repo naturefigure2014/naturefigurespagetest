@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "mcr1_021.jpg"
 coverImage: "mcr1_021.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

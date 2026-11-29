@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "ani_jap9_006.jpg"
 coverImage: "ani_jap9_006.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

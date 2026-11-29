@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "gairai002.jpg"
 coverImage: "gairai002.jpg"
-themes:
-  - "北アメリカ"
 topics:
   - title: ""
     images:

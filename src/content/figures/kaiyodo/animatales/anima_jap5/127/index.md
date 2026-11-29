@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "anima_jap5_019.jpg"
 coverImage: "anima_jap5_019.jpg"
-themes:
-  - "寒い海"
-  - "東アジア"
 topics:
   - title: ""
     images:

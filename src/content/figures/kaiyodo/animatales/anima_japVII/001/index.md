@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "anima_japVII007.jpg"
 coverImage: "anima_japVII007.jpg"
-themes:
-  - "熱帯雨林"
-  - "日本"
 topics:
   - title: ""
     images:

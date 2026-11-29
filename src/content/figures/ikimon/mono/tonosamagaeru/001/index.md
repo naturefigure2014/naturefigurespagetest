@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "tonosama011.jpg"
 coverImage: "tonosama011.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

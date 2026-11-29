@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "kyoto042.jpg"
 coverImage: "kyoto042.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

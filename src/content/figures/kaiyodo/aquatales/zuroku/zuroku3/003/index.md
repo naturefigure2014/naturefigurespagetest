@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "zuroku3_014.jpg"
 coverImage: "zuroku3_014.jpg"
-themes:
-  - "寒い海"
-  - "日本"
 topics:
   - title: ""
     images:

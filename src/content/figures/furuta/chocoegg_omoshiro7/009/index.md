@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "omoshiro7_014.jpg"
 coverImage: "omoshiro7_014.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "chocoegg_gold003.jpg"
 coverImage: "chocoegg_gold003.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

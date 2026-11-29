@@ -18,8 +18,6 @@ tags:
   - "-"
 figureTopImage: "img/AQS040Wzatokujira001.jpg"
 coverImage: "img/AQS040Wzatokujira001.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

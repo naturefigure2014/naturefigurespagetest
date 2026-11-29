@@ -22,9 +22,6 @@ freetag:
     value: "ユニオンクリエイティブのページ 、 海洋堂のページ"
 figureTopImage: "img/komodo006.jpg"
 coverImage: "img/komodo006.jpg"
-themes:
-  - "サバンナ"
-  - "東南アジア"
 topics:
   - title: ""
     images:

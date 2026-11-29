@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "田熊勝夫"
 figureTopImage: "osaifukame2_004.jpg"
 coverImage: "osaifukame2_004.jpg"
-themes:
-  - "川と湖"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

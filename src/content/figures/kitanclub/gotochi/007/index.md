@@ -17,7 +17,6 @@ figureTopImage: "gotochi007_001.jpg"
 coverImage: "gotochi007_001.jpg"
 themes:
   - "特産品"
-  - "海"
 topics:
   - title: ""
     images:

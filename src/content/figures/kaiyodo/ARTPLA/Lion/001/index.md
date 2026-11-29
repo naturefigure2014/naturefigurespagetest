@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "lion030.jpg"
 coverImage: "lion030.jpg"
-themes:
-  - "サバンナ"
-  - "アフリカ"
 topics:
   - title: ""
     images:

@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "reddata028.jpg"
 coverImage: "reddata028.jpg"
-themes:
-  - "川と湖"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

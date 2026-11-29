@@ -20,9 +20,6 @@ tags:
   - "-"
 figureTopImage: "zoorasia031.jpg"
 coverImage: "zoorasia031.jpg"
-themes:
-  - "熱帯雨林"
-  - "アフリカ"
 topics:
   - title: ""
     images:

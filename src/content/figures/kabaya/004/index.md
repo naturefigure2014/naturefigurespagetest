@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "kabaya002.jpg"
 coverImage: "kabaya002.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

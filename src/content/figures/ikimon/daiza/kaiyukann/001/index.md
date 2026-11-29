@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "kaiyukan096.jpg"
 coverImage: "kaiyukan096.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

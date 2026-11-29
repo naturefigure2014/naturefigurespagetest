@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "shikoku008.jpg"
 coverImage: "shikoku008.jpg"
-themes:
-  - "川と湖"
-  - "東南アジア"
 topics:
   - title: ""
     images:

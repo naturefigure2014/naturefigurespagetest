@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "hunting022.jpg"
 coverImage: "hunting022.jpg"
-themes:
-  - "北アメリカ"
 topics:
   - title: ""
     images:

@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "suichu007.jpg"
 coverImage: "suichu007.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

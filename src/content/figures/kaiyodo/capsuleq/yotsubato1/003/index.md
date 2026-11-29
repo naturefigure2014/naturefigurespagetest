@@ -12,7 +12,6 @@ figureTopImage: "yotsubato1_001.jpg"
 coverImage: "yotsubato1_001.jpg"
 themes:
   - "よつばと"
-  - "海"
 topics:
   - title: ""
     images:

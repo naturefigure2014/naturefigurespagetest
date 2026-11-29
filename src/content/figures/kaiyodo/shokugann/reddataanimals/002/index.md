@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "reddata024.jpg"
 coverImage: "reddata024.jpg"
-themes:
-  - "サバンナ"
-  - "アフリカ"
 topics:
   - title: ""
     images:

@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_ebikani_kai015.jpg"
 coverImage: "genn_ebikani_kai015.jpg"
-themes:
-  - "寒い海"
-  - "日本"
 topics:
   - title: ""
     images:

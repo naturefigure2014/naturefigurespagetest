@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "omoshiro6_017.jpg"
 coverImage: "omoshiro6_017.jpg"
-themes:
-  - "砂漠"
-  - "中央アジア・シベリア"
 topics:
   - title: ""
     images:

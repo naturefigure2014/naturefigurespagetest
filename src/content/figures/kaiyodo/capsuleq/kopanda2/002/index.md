@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ（ころりんパンダ）、神尾直樹（タイヤ）"
 figureTopImage: "kopanda2_006.jpg"
 coverImage: "kopanda2_006.jpg"
-themes:
-  - "山と高原"
-  - "東アジア"
 topics:
   - title: ""
     images:

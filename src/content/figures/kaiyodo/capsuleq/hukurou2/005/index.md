@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 figureTopImage: "hukurou2_007.jpg"
 coverImage: "hukurou2_007.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

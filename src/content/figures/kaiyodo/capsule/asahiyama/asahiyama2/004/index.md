@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "asahiyama2_005.jpg"
 coverImage: "asahiyama2_005.jpg"
-themes:
-  - "熱帯雨林"
-  - "アフリカ"
 topics:
   - title: ""
     images:

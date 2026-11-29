@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "gotochi015_001.jpg"
 coverImage: "gotochi015_001.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

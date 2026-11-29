@@ -23,9 +23,6 @@ coverImage: "img/tagame021.jpg"
 resources:
   package:
     image: "img/tagame026.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: "本体"
     images:

@@ -18,8 +18,6 @@ tags:
   - "-"
 figureTopImage: "AQL-001.jpg"
 coverImage: "AQL-001.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

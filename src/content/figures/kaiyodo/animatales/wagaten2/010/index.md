@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "wagatenn_2_021.jpg"
 coverImage: "wagatenn_2_021.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: ""
     images:

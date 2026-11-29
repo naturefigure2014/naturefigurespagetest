@@ -4,8 +4,6 @@ description: ""
 contentType: figure
 themes:
   - "動物"
-  - "寒い海"
-  - "日本"
 titleId: kaiyodo/bussanntenn/HokkaidoHuyu
 figureId: "008"
 maker: "海洋堂"

@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "takaratomy054.jpg"
 coverImage: "takaratomy054.jpg"
-themes:
-  - "寒い海"
-  - "日本"
 topics:
   - title: ""
     images:

@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "gakken_konchu009.jpg"
 coverImage: "gakken_konchu009.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

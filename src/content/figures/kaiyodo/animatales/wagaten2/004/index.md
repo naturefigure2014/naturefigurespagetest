@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "wagatenn_2_009.jpg"
 coverImage: "wagatenn_2_009.jpg"
-themes:
-  - "北アメリカ"
 topics:
   - title: ""
     images:

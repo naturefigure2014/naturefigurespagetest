@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_ebikani_kai005.jpg"
 coverImage: "genn_ebikani_kai005.jpg"
-themes:
-  - "熱帯雨林"
 topics:
   - title: ""
     images:

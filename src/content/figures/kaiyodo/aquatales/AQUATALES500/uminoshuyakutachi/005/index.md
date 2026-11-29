@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "umino021.jpg"
 coverImage: "umino021.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

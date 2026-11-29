@@ -23,9 +23,6 @@ resources:
     image: "img/AQS017silverarowana006.jpg"
     description: |
       2025年に復刻販売したときのパッケージ。
-themes:
-  - "川と湖"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

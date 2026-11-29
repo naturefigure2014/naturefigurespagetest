@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "konchu03_001.jpg"
 coverImage: "konchu03_001.jpg"
-themes:
-  - "熱帯雨林"
-  - "東南アジア"
 topics:
   - title: ""
     images:

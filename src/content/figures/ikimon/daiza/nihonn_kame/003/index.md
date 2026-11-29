@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "nihonn_kame093.jpg"
 coverImage: "nihonn_kame093.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

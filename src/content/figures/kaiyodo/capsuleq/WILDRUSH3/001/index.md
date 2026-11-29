@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "吉良かずや"
 figureTopImage: "WR3_024.jpg"
 coverImage: "WR3_024.jpg"
-themes:
-  - "極地"
-  - "北極"
 topics:
   - title: ""
     images:

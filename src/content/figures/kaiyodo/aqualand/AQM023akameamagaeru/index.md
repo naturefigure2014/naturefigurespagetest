@@ -19,8 +19,6 @@ tags:
   - "-"
 figureTopImage: "img/AQM023_001.jpg"
 coverImage: "img/AQM023_005.jpg"
-themes:
-  - "熱帯雨林"
 topics:
   - title: ""
     images:

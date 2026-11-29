@@ -21,8 +21,6 @@ coverImage: "img/AQS022osagame003.jpg"
 resources:
   package:
     image: "img/AQS022osagame011.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

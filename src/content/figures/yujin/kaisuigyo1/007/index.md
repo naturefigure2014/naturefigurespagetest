@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_kaisuigyo1_036.jpg"
 coverImage: "genn_kaisuigyo1_036.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "hachi018.jpg"
 coverImage: "hachi018.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "kokakurui01_009.jpg"
 coverImage: "kokakurui01_009.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: ""
     images:

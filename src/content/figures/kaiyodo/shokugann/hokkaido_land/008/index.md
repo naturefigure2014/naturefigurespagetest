@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "hokkaido_land064.jpg"
 coverImage: "hokkaido_land064.jpg"
-themes:
-  - "寒い海"
-  - "日本"
 topics:
   - title: ""
     images:

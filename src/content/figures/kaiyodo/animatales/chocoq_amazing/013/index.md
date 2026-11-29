@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "amazing_026.jpg"
 coverImage: "amazing_026.jpg"
-themes:
-  - "海"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

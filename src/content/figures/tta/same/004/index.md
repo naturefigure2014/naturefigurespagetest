@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "same007.jpg"
 coverImage: "same007.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

@@ -19,7 +19,6 @@ figureTopImage: "poly_aqua2_014.jpg"
 coverImage: "poly_aqua2_014.jpg"
 themes:
   - "骨格標本"
-  - "寒い海"
 topics:
   - title: ""
     images:

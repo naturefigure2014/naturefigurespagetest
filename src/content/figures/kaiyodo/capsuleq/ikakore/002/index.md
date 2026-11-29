@@ -9,9 +9,6 @@ speciesGroup: "イカ類"
 maker: "海洋堂"
 figureTopImage: "ikakore011.jpg"
 coverImage: "ikakore011.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

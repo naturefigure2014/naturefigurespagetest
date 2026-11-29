@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "lightup2_027.jpg"
 coverImage: "lightup2_027.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

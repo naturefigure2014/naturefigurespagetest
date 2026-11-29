@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "konntyu1_055.jpg"
 coverImage: "konntyu1_055.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

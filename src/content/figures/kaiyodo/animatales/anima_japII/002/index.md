@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "anima_japII005.jpg"
 coverImage: "anima_japII005.jpg"
-themes:
-  - "海"
-  - "オセアニア"
 topics:
   - title: ""
     images:

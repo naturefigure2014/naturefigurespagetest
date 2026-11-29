@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "omoshiro6_030.jpg"
 coverImage: "omoshiro6_030.jpg"
-themes:
-  - "熱帯雨林"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

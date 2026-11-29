@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "nightaqua008.jpg"
 coverImage: "nightaqua008.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

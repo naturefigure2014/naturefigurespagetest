@@ -22,9 +22,6 @@ freetag:
     value: "ユニオンクリエイティブのページ 、 海洋堂のページ"
 figureTopImage: "img/penguin003.jpg"
 coverImage: "img/penguin003.jpg"
-themes:
-  - "海"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

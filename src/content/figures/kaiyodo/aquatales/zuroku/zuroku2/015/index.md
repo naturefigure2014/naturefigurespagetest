@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "zuroku2_006.jpg"
 coverImage: "zuroku2_006.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

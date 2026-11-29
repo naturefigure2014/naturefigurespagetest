@@ -17,9 +17,6 @@ freetag:
     value: "2018/12"
 figureTopImage: "img/togeoagama008.jpg"
 coverImage: "img/togeoagama008.jpg"
-themes:
-  - "砂漠"
-  - "アフリカ"
 topics:
   - title: ""
     images:

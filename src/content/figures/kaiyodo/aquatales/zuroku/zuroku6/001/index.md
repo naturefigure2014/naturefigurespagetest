@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "zuroku6_004.jpg"
 coverImage: "zuroku6_004.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

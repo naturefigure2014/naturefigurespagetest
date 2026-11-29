@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "noj1_110.jpg"
 coverImage: "noj1_110.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

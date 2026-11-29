@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "tagame001.jpg"
 coverImage: "tagame001.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: ""
     images:

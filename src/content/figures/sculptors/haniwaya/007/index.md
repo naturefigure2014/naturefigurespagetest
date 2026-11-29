@@ -6,9 +6,6 @@ titleId: 'sculptors/haniwaya'
 species: 'アルマジロトカゲ'
 figureTopImage: 'Ouroborus002.jpg'
 coverImage: 'Ouroborus002.jpg'
-themes:
-  - "砂漠"
-  - "アフリカ"
 topics:
   - title: ''
     images:

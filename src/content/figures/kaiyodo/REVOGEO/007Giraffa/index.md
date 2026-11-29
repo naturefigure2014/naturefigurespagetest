@@ -24,9 +24,6 @@ coverImage: "img/giraffa021.jpg"
 resources:
   package:
     image: "img/giraffa023.jpg"
-themes:
-  - "熱帯雨林"
-  - "東南アジア"
 topics:
   - title: "本体"
     images:

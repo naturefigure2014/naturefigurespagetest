@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "eto018.jpg"
 coverImage: "eto018.jpg"
-themes:
-  - "熱帯雨林"
-  - "南アジア"
 topics:
   - title: ""
     images:

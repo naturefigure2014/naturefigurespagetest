@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_tannsuigyo2_kai014.jpg"
 coverImage: "genn_tannsuigyo2_kai014.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

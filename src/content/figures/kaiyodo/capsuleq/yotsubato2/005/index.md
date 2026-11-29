@@ -14,9 +14,6 @@ figureTopImage: "yotsubatoshirokuro2_007.jpg"
 coverImage: "yotsubatoshirokuro2_007.jpg"
 themes:
   - "よつばと"
-  - "熱帯雨林"
-  - "アフリカ"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

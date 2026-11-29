@@ -6,8 +6,6 @@ titleId: 'sculptors/CSModelDesign'
 species: 'メンダコ'
 figureTopImage: 'mendako_p002.jpg'
 coverImage: 'mendako_p002.jpg'
-themes:
-  - "深海"
 topics:
   - title: ''
     images:

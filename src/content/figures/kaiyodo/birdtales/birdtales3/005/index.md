@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "birdtales3_008.jpg"
 coverImage: "birdtales3_008.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

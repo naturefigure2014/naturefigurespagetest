@@ -19,9 +19,6 @@ freetag:
     value: "古田悟郎"
 figureTopImage: "img/ooatamagame013.jpg"
 coverImage: "img/ooatamagame004.jpg"
-themes:
-  - "川と湖"
-  - "東南アジア"
 topics:
   - title: "いきもにあ2018版"
     images:

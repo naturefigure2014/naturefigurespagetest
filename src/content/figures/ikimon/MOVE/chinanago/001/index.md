@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "chinanago012.jpg"
 coverImage: "chinanago012.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

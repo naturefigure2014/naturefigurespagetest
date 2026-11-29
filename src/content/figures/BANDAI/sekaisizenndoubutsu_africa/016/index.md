@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "sekaishizenn_africa332.jpg"
 coverImage: "sekaishizenn_africa332.jpg"
-themes:
-  - "熱帯雨林"
-  - "アフリカ"
 topics:
   - title: ""
     images:

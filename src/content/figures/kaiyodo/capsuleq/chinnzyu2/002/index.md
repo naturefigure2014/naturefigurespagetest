@@ -9,9 +9,6 @@ speciesGroup: "異節類"
 maker: "海洋堂"
 figureTopImage: "chinnzyu2_001.jpg"
 coverImage: "chinnzyu2_001.jpg"
-themes:
-  - "熱帯雨林"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

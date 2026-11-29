@@ -14,9 +14,6 @@ tags:
   - "-"
 figureTopImage: "hakone001.jpg"
 coverImage: "hakone001.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

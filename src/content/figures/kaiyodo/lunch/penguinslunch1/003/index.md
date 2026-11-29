@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "penguin012.jpg"
 coverImage: "penguin012.jpg"
-themes:
-  - "海"
-  - "アフリカ"
 topics:
   - title: ""
     images:

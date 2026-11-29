@@ -21,8 +21,6 @@ coverImage: "img/AQS084Wshachi001.jpg"
 resources:
   package:
     image: "img/AQS084Wshachi007.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

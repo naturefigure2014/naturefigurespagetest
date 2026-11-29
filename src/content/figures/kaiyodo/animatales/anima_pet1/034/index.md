@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "anima_pet1_074.jpg"
 coverImage: "anima_pet1_074.jpg"
-themes:
-  - "川と湖"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

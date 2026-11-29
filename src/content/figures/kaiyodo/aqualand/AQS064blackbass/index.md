@@ -21,9 +21,6 @@ coverImage: "img/blackbass003.jpg"
 resources:
   package:
     image: "img/blackbass007.jpg"
-themes:
-  - "川と湖"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

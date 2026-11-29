@@ -9,9 +9,6 @@ speciesGroup: "トカゲ類"
 maker: "海洋堂"
 figureTopImage: "yamori3_001.jpg"
 coverImage: "yamori3_001.jpg"
-themes:
-  - "熱帯雨林"
-  - "オセアニア"
 topics:
   - title: ""
     images:

@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "ani_jap8_040.jpg"
 coverImage: "ani_jap8_040.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

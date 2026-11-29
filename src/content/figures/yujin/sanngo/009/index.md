@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "sanngo029.jpg"
 coverImage: "sanngo029.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

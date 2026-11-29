@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "sabanna048.jpg"
 coverImage: "sabanna048.jpg"
-themes:
-  - "サバンナ"
-  - "アフリカ"
 topics:
   - title: ""
     images:

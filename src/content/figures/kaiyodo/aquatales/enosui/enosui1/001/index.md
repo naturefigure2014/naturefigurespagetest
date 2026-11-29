@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "enosui1_022.jpg"
 coverImage: "enosui1_022.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

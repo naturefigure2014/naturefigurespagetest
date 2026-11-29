@@ -18,9 +18,6 @@ tags:
   - "-"
 figureTopImage: "AQ-090.jpg"
 coverImage: "AQ-090.jpg"
-themes:
-  - "川と湖"
-  - "東南アジア"
 topics:
   - title: ""
     images:

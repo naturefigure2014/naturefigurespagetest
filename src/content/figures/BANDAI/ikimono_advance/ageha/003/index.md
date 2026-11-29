@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "ageha001.jpg"
 coverImage: "ageha001.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

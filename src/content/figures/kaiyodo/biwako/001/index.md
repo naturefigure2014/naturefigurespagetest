@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "biwako002.jpg"
 coverImage: "biwako002.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

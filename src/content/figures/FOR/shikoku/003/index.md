@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "shikoku001.jpg"
 coverImage: "shikoku001.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

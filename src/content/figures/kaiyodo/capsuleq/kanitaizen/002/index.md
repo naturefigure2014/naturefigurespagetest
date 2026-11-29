@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "山本聖士"
 figureTopImage: "kani007.jpg"
 coverImage: "kani007.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

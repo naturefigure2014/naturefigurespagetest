@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "菅谷 中"
 figureTopImage: "WR2_001.jpg"
 coverImage: "WR2_001.jpg"
-themes:
-  - "川と湖"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

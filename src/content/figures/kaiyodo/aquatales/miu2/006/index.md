@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "miu_2_019.jpg"
 coverImage: "miu_2_019.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

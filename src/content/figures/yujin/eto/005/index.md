@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "eto022.jpg"
 coverImage: "eto022.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

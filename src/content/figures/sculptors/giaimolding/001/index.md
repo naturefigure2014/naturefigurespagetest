@@ -6,9 +6,6 @@ titleId: 'sculptors/giaimolding'
 species: 'マレーバク'
 figureTopImage: 'giai003.jpg'
 coverImage: 'giai003.jpg'
-themes:
-  - "熱帯雨林"
-  - "東南アジア"
 topics:
   - title: ''
     images:

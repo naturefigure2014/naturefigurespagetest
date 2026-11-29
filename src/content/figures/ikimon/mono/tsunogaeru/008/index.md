@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "tsunogaeru002.jpg"
 coverImage: "tsunogaeru002.jpg"
-themes:
-  - "サバンナ"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

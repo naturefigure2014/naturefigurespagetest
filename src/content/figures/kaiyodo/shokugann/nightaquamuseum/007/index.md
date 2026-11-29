@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "nightaqua018.jpg"
 coverImage: "nightaqua018.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

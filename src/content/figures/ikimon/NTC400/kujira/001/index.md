@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "kujira001.jpg"
 coverImage: "kujira001.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

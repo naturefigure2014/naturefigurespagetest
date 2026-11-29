@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "kaiyukan095.jpg"
 coverImage: "kaiyukan095.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

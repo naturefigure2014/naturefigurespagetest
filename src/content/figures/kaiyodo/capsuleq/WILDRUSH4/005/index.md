@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "菅谷 中"
 figureTopImage: "WR4_009.jpg"
 coverImage: "WR4_009.jpg"
-themes:
-  - "サバンナ"
-  - "東南アジア"
 topics:
   - title: ""
     images:

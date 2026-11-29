@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "kaiyo1_061.jpg"
 coverImage: "kaiyo1_061.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:
