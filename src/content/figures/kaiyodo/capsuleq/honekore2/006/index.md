@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/honekore2
 figureId: "006"
-species: "イノシシ"
+species: "ニホンイノシシ"
 speciesGroup: "偶蹄類"
 maker: "海洋堂"
 sculptor: "寺岡邦明"

@@ -354,6 +354,7 @@ groups:
           - "ノウサギ"
           - "フレミッシュジャイアント"
           - "日本白色種"
+          - "ロップイヤー"
       - name: "ナキウサギ科"
         species:
           - "エゾナキウサギ"
@@ -380,7 +381,6 @@ groups:
       - name: "ヤマネ科"
         species:
           - "ヤマネ"
-          - "ロップイヤー"
   偶蹄類:
     imageFigureId: ikimon/daiza/ougon/009
     icon: "◈"

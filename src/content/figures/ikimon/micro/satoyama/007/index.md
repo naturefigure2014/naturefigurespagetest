@@ -6,7 +6,7 @@ titleId: ikimon/micro/satoyama
 figureId: "007"
 maker: "（株）いきもん"
 sculptor: "KOW 企画総指揮：佐藤純也"
-species: "シカ"
+species: "ニホンジカ"
 price: "200円"
 releaseStart: "2021.04"
 genre:

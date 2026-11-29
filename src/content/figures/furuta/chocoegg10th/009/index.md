@@ -6,7 +6,7 @@ titleId: furuta/chocoegg10th
 figureId: "009"
 maker: "フルタ"
 sculptor: "-"
-species: "イノシシ"
+species: "ニホンイノシシ"
 speciesGroup: "偶蹄類"
 price: "-"
 releaseStart: "2009.08"
