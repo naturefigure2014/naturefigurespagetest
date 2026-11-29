@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "gusoku_010.jpg"
 coverImage: "gusoku_010.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

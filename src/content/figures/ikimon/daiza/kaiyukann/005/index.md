@@ -19,10 +19,6 @@ tags:
   - "-"
 figureTopImage: "kaiyukan099.jpg"
 coverImage: "kaiyukan099.jpg"
-themes:
-  - "極地"
-  - "寒い海"
-  - "南極"
 topics:
   - title: ""
     images:

@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "kaeru062.jpg"
 coverImage: "kaeru062.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

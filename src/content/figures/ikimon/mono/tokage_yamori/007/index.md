@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "tokage_yamori052.jpg"
 coverImage: "tokage_yamori052.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

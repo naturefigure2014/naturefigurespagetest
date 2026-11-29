@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "nannkyoku045.jpg"
 coverImage: "nannkyoku045.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

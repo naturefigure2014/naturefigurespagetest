@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "ougon024.jpg"
 coverImage: "ougon024.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

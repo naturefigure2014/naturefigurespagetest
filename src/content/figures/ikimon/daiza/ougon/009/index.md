@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "ougon010.jpg"
 coverImage: "ougon010.jpg"
-themes:
-  - "サバンナ"
-  - "アフリカ"
 topics:
   - title: ""
     images:

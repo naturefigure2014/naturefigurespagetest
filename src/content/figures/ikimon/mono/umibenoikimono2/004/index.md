@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "umibe2_004.jpg"
 coverImage: "umibe2_004.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

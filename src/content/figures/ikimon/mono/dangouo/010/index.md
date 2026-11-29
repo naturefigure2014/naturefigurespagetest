@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "dangouo011.jpg"
 coverImage: "dangouo011.jpg"
-themes:
-  - "寒い海"
-  - "日本"
 topics:
   - title: ""
     images:

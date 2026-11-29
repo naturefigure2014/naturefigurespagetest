@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "hotaru013.jpg"
 coverImage: "hotaru013.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

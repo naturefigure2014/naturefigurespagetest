@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "tento045.jpg"
 coverImage: "tento045.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

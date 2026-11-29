@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "nihonn_kame_tokuso012.jpg"
 coverImage: "nihonn_kame_tokuso012.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

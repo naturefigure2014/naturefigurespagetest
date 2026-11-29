@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "kaeru_tokuso001.jpg"
 coverImage: "kaeru_tokuso001.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

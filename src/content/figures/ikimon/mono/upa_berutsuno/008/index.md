@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "upa026.jpg"
 coverImage: "upa026.jpg"
-themes:
-  - "川と湖"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

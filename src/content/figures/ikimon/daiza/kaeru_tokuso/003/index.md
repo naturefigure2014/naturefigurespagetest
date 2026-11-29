@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "kaeru_tokuso014.jpg"
 coverImage: "kaeru_tokuso014.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

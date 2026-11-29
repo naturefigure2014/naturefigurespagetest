@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "moriaogaeru036.jpg"
 coverImage: "moriaogaeru036.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

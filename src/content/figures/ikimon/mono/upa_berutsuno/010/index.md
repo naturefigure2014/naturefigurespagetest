@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "upa007.jpg"
 coverImage: "upa007.jpg"
-themes:
-  - "熱帯雨林"
 topics:
   - title: ""
     images:

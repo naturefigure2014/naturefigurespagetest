@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "ogasawara038.jpg"
 coverImage: "ogasawara038.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:
