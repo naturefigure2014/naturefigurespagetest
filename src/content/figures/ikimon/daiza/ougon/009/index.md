@@ -6,7 +6,7 @@ titleId: ikimon/daiza/ougon
 figureId: "009"
 maker: "いきもん"
 sculptor: "KOW"
-species: "アミメキリン"
+species: "キリン"
 price: "400円"
 releaseStart: "2015.12"
 genre:
