@@ -5,7 +5,7 @@ import FigureCardGrid from "../../components/FigureCardGrid.astro";
 import { getSortedCollection as getCollection } from "../../lib/content";
 import { resolveFigureImage } from "../../lib/figure-images";
 import { getThemeGroupOf, getThemeGroups, getThemeNodeOf } from "../../lib/themes";
-import { getSpeciesEntries, getSpeciesGroups } from "../../lib/species";
+import { getSpeciesEntries, getSpeciesGroups, getSpeciesTaxonomy, getSpeciesTaxonomyGroups } from "../../lib/species";
 import { getEffectiveThemes } from "../../lib/habitat";
 import { siteUrl } from "../../lib/site-url";
 
@@ -96,6 +96,29 @@ const speciesItems = [...speciesMap.entries()]
         (speciesOrder.get(b.name) ?? Number.MAX_SAFE_INTEGER) ||
       a.name.localeCompare(b.name, "ja")
   );
+
+// 種の一覧を taxonomy のカテゴリ（哺乳類・鳥類など）で区切る
+const groupsByName = getSpeciesGroups();
+const speciesCategory = new Map<string, string>();
+const categoryOrder: string[] = [];
+for (const top of Object.values(getSpeciesTaxonomy())) {
+  for (const [category, node] of Object.entries(top.categories ?? {})) {
+    if (!categoryOrder.includes(category)) categoryOrder.push(category);
+    for (const groupName of getSpeciesTaxonomyGroups(node)) {
+      for (const name of groupsByName[groupName]?.species ?? []) {
+        if (!speciesCategory.has(name)) speciesCategory.set(name, category);
+      }
+    }
+  }
+}
+const speciesSections = categoryOrder
+  .map((category) => ({
+    category,
+    items: speciesItems.filter(
+      (item) => (speciesCategory.get(item.name) ?? "その他") === category
+    )
+  }))
+  .filter((section) => section.items.length > 0);
 ---
 
 <BaseLayout title={`${theme} | NATURE FIGURE`}>
@@ -134,18 +157,23 @@ const speciesItems = [...speciesMap.entries()]
         <section class="primates-section primates-list-section">
           <h2>☷ {theme}の生き物</h2>
           <p class="species-detail-count">{speciesItems.length}種・{figures.length}種類のフィギュア</p>
-          <div class="primate-list">
-            {speciesItems.map((item) => (
-              <a class="primate-list-item" href={siteUrl(`/themes/${encodeURIComponent(theme)}/${encodeURIComponent(item.name)}/`)}>
-                {item.image ? <img src={item.image} alt="" loading="lazy" /> : <span />}
-                <span>
-                  <strong>{item.name}</strong>
-                  <small>フィギュア {item.count}種類</small>
-                </span>
-                <span class="primate-list-arrow" aria-hidden="true">›</span>
-              </a>
-            ))}
-          </div>
+          {speciesSections.map((section) => (
+            <>
+              <h3 class="theme-species-category">{section.category}</h3>
+              <div class="primate-list">
+                {section.items.map((item) => (
+                  <a class="primate-list-item" href={siteUrl(`/themes/${encodeURIComponent(theme)}/${encodeURIComponent(item.name)}/`)}>
+                    {item.image ? <img src={item.image} alt="" loading="lazy" /> : <span />}
+                    <span>
+                      <strong>{item.name}</strong>
+                      <small>フィギュア {item.count}種類</small>
+                    </span>
+                    <span class="primate-list-arrow" aria-hidden="true">›</span>
+                  </a>
+                ))}
+              </div>
+            </>
+          ))}
         </section>
         {noSpeciesFigures.length > 0 && (
           <section class="species-detail-section">
@@ -164,3 +192,11 @@ const speciesItems = [...speciesMap.entries()]
     )}
   </div>
 </BaseLayout>
+
+<style>
+  .theme-species-category {
+    margin: 1.75rem 0 0.25rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+</style>
