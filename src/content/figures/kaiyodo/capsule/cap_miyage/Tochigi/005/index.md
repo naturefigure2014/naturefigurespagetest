@@ -17,8 +17,6 @@ tags:
   - "-"
 themes:
   - "農業"
-  - "山と高原"
-  - "南アメリカ"
 figureTopImage: "tochigi007.jpg"
 coverImage: "tochigi007.jpg"
 topics:

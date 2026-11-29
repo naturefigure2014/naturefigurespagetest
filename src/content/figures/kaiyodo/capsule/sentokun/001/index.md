@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "sento023.jpg"
 coverImage: "sento023.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

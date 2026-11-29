@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "asahiyama6_008.jpg"
 coverImage: "asahiyama6_008.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

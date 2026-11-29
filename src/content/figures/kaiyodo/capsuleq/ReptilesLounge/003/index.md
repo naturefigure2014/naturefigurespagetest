@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 figureTopImage: "ReptilesLounge005.jpg"
 coverImage: "ReptilesLounge005.jpg"
-themes:
-  - "砂漠"
-  - "オセアニア"
 topics:
   - title: ""
     images:

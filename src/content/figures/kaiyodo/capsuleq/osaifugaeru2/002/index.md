@@ -10,8 +10,6 @@ maker: "海洋堂"
 sculptor: "寺岡邦明"
 figureTopImage: "osaflo2_006.jpg"
 coverImage: "osaflo2_006.jpg"
-themes:
-  - "熱帯雨林"
 topics:
   - title: ""
     images:

@@ -9,9 +9,6 @@ speciesGroup: "食肉類"
 maker: "海洋堂"
 figureTopImage: "chinnzyu2_013.jpg"
 coverImage: "chinnzyu2_013.jpg"
-themes:
-  - "砂漠"
-  - "アフリカ"
 topics:
   - title: ""
     images:

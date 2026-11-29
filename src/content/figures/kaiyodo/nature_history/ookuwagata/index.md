@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "img/ookuwagata003.jpg"
 coverImage: "img/ookuwagata003.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

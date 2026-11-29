@@ -20,9 +20,6 @@ tags:
   - "-"
 figureTopImage: "shimanto_011.jpg"
 coverImage: "shimanto_011.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

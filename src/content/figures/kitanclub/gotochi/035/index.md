@@ -17,8 +17,6 @@ figureTopImage: "gotochi035_001.jpg"
 coverImage: "gotochi035_001.jpg"
 themes:
   - "特産品"
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

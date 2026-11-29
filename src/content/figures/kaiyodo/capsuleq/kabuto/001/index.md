@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "田熊勝夫"
 figureTopImage: "kabuto001.jpg"
 coverImage: "kabuto001.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

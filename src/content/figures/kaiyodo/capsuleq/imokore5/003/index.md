@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "寺岡邦明"
 figureTopImage: "imokore5_007.jpg"
 coverImage: "imokore5_007.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "higashiyama031.jpg"
 coverImage: "higashiyama031.jpg"
-themes:
-  - "サバンナ"
-  - "アフリカ"
 topics:
   - title: ""
     images:

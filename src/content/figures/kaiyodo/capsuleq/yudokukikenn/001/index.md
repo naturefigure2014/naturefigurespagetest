@@ -9,8 +9,6 @@ speciesGroup: "カエル類"
 maker: "海洋堂"
 figureTopImage: "yudoku014.jpg"
 coverImage: "yudoku014.jpg"
-themes:
-  - "熱帯雨林"
 topics:
   - title: ""
     images:

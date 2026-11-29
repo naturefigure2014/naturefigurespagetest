@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "hokkaido4_010.jpg"
 coverImage: "hokkaido4_010.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: ""
     images:

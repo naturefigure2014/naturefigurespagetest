@@ -11,9 +11,6 @@ figureTopImage: "yotsubatoshirokuro2_003.jpg"
 coverImage: "yotsubatoshirokuro2_003.jpg"
 themes:
   - "よつばと"
-  - "極地"
-  - "寒い海"
-  - "南極"
 topics:
   - title: ""
     images:

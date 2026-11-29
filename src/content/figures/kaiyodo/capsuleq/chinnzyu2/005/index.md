@@ -9,9 +9,6 @@ speciesGroup: "食肉類"
 maker: "海洋堂"
 figureTopImage: "chinnzyu2_007.jpg"
 coverImage: "chinnzyu2_007.jpg"
-themes:
-  - "山と高原"
-  - "東アジア"
 topics:
   - title: ""
     images:

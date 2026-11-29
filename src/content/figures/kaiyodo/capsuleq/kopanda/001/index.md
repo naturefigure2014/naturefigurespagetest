@@ -9,9 +9,6 @@ speciesGroup: "食肉類"
 maker: "海洋堂"
 figureTopImage: "panda008.jpg"
 coverImage: "panda008.jpg"
-themes:
-  - "山と高原"
-  - "東アジア"
 topics:
   - title: ""
     images:

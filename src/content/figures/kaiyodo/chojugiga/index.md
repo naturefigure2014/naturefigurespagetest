@@ -24,8 +24,6 @@ resources:
     description: "フレーム切手セットのボックス。両面に鳥獣戯画の絵が印刷されています。"
 themes:
   - "その他アート"
-  - "里地・里山"
-  - "日本"
 topics:
   - title: "フィギュア本体"
     images:

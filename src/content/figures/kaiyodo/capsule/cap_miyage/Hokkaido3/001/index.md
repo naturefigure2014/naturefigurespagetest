@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "hokkaido3_009.jpg"
 coverImage: "hokkaido3_009.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

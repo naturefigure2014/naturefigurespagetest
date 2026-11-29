@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "寺岡邦明"
 figureTopImage: "osaifugaeru019.jpg"
 coverImage: "osaifugaeru019.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

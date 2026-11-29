@@ -21,9 +21,6 @@ freetag:
     value: "どうぶつのくに->ファーブル伊藤の昆虫つれづれ草->Vol.15"
 figureTopImage: "img/giraffa002.jpg"
 coverImage: "img/giraffa002.jpg"
-themes:
-  - "熱帯雨林"
-  - "東南アジア"
 topics:
   - title: ""
     images:

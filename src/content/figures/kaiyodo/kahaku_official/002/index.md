@@ -13,7 +13,6 @@ figureTopImage: "kahaku036.jpg"
 coverImage: "kahaku036.jpg"
 themes:
   - "骨格標本"
-  - "海"
 topics:
   - title: ""
     images:

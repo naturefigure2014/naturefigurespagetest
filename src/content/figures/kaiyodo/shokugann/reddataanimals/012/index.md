@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "reddata022.jpg"
 coverImage: "reddata022.jpg"
-themes:
-  - "山と高原"
-  - "東アジア"
 topics:
   - title: ""
     images:

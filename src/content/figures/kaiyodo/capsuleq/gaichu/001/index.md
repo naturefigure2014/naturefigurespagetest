@@ -9,9 +9,6 @@ speciesGroup: "ハチ・アリ類"
 maker: "海洋堂"
 figureTopImage: "gaichu010.jpg"
 coverImage: "gaichu010.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

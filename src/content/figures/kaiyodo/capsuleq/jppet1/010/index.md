@@ -9,9 +9,6 @@ speciesGroup: "カメ類"
 maker: "海洋堂"
 figureTopImage: "pet1_007.jpg"
 coverImage: "pet1_007.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "megane001.jpg"
 coverImage: "megane001.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

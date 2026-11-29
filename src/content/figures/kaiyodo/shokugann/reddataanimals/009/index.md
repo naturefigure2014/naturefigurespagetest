@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "reddata016.jpg"
 coverImage: "reddata016.jpg"
-themes:
-  - "寒い海"
-  - "北極"
 topics:
   - title: ""
     images:

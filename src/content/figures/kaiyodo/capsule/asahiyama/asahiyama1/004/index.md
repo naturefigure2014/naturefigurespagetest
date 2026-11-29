@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "asahiyama1_040.jpg"
 coverImage: "asahiyama1_040.jpg"
-themes:
-  - "熱帯雨林"
-  - "東南アジア"
 topics:
   - title: ""
     images:

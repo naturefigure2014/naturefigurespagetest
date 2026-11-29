@@ -4,8 +4,6 @@ description: ""
 contentType: figure
 themes:
   - "自然の景観"
-  - "海"
-  - "日本"
 titleId: kaiyodo/bussanntenn/HokkaidoHuyu
 figureId: "009"
 maker: "海洋堂"

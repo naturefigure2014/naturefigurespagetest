@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "菅谷中"
 figureTopImage: "chinju1_012.jpg"
 coverImage: "chinju1_012.jpg"
-themes:
-  - "湿地"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

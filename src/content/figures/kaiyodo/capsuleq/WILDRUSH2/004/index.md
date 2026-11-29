@@ -10,9 +10,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 figureTopImage: "WR2_018.jpg"
 coverImage: "WR2_018.jpg"
-themes:
-  - "熱帯雨林"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

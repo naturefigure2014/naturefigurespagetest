@@ -23,9 +23,6 @@ freetag:
     value: "ソフトビニール"
 figureTopImage: "img/nihonnzaru005.jpg"
 coverImage: "img/nihonnzaru005.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

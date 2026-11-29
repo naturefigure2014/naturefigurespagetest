@@ -4,7 +4,6 @@ description: ""
 contentType: figure
 themes:
   - "動物"
-  - "熱帯雨林"
 titleId: kaiyodo/bussanntenn/Okinawa2
 figureId: "013"
 maker: "海洋堂"

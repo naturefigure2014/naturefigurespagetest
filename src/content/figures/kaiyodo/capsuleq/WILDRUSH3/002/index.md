@@ -10,10 +10,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 figureTopImage: "WR3_002.jpg"
 coverImage: "WR3_002.jpg"
-themes:
-  - "極地"
-  - "寒い海"
-  - "北極"
 topics:
   - title: ""
     images:

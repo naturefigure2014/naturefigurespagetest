@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "nightaqua016.jpg"
 coverImage: "nightaqua016.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

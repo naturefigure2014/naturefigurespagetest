@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "hokkaido_land049.jpg"
 coverImage: "hokkaido_land049.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

@@ -9,9 +9,6 @@ speciesGroup: "カメ類"
 maker: "海洋堂"
 figureTopImage: "osaifukame014.jpg"
 coverImage: "osaifukame014.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

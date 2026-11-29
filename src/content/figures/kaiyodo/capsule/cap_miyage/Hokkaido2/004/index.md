@@ -20,10 +20,6 @@ tags:
   - "-"
 figureTopImage: "hokkaido2_028.jpg"
 coverImage: "hokkaido2_028.jpg"
-themes:
-  - "山と高原"
-  - "日本"
-  - "川と湖"
 topics:
   - title: ""
     images:

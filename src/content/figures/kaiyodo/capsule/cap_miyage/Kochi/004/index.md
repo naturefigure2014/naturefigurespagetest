@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "kochi002.jpg"
 coverImage: "kochi002.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "okinawa006.jpg"
 coverImage: "okinawa006.jpg"
-themes:
-  - "熱帯雨林"
-  - "日本"
 topics:
   - title: ""
     images:

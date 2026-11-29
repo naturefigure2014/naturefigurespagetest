@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "joshinetsu001.jpg"
 coverImage: "joshinetsu001.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

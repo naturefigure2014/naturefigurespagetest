@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "zoorasia016.jpg"
 coverImage: "zoorasia016.jpg"
-themes:
-  - "極地"
-  - "北極"
 topics:
   - title: ""
     images:
