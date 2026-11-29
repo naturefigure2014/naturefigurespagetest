@@ -1,12 +1,12 @@
 ---
-import "../../../../styles/global.css";
-import BaseLayout from "../../../../layouts/BaseLayout.astro";
-import FigureCardGrid from "../../../../components/FigureCardGrid.astro";
-import { getSortedCollection as getCollection } from "../../../../lib/content";
-import { getThemeGroupOf, getThemeGroups, getThemeNodeOf } from "../../../../lib/themes";
-import { getSpeciesEntries } from "../../../../lib/species";
-import { getEffectiveThemes } from "../../../../lib/habitat";
-import { siteUrl } from "../../../../lib/site-url";
+import "../../../styles/global.css";
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import FigureCardGrid from "../../../components/FigureCardGrid.astro";
+import { getSortedCollection as getCollection } from "../../../lib/content";
+import { getThemeGroupOf, getThemeGroups, getThemeNodeOf } from "../../../lib/themes";
+import { getSpeciesEntries } from "../../../lib/species";
+import { getEffectiveThemes } from "../../../lib/habitat";
+import { siteUrl } from "../../../lib/site-url";
 
 export async function getStaticPaths() {
   const allFigures = (await getCollection("figures")).filter(
