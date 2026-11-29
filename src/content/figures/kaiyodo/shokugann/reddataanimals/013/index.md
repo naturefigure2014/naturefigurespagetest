@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "reddata035.jpg"
 coverImage: "reddata035.jpg"
+themes:
+  - "骨格標本"
 topics:
   - title: ""
     images:
