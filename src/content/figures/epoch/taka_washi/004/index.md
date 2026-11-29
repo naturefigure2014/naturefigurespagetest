@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "taka_washi016.jpg"
 coverImage: "taka_washi016.jpg"
-themes:
-  - "熱帯雨林"
-  - "日本"
 topics:
   - title: ""
     images:

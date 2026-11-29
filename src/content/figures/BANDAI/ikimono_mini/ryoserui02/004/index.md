@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "ryoserui02_014.jpg"
 coverImage: "ryoserui02_014.jpg"
-themes:
-  - "サバンナ"
-  - "アフリカ"
 topics:
   - title: ""
     images:

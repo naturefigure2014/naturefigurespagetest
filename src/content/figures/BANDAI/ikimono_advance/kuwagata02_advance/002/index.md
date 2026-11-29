@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "kuwagata02_advance001.jpg"
 coverImage: "kuwagata02_advance001.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

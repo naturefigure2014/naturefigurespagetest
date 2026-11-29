@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "taraba001.jpg"
 coverImage: "taraba001.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "zokabuto022.jpg"
 coverImage: "zokabuto022.jpg"
-themes:
-  - "熱帯雨林"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

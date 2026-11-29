@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "ikitakaseki016.jpg"
 coverImage: "ikitakaseki016.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

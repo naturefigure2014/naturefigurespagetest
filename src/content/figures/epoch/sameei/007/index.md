@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "sameei007.jpg"
 coverImage: "sameei007.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

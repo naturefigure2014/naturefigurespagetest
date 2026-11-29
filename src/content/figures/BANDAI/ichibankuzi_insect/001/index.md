@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "ichiban_B005.jpg"
 coverImage: "ichiban_B005.jpg"
-themes:
-  - "熱帯雨林"
-  - "東南アジア"
 topics:
   - title: ""
     images:

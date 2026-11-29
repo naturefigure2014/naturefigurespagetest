@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "sauvagii007.jpg"
 coverImage: "sauvagii007.jpg"
-themes:
-  - "サバンナ"
-  - "アフリカ"
 topics:
   - title: ""
     images:

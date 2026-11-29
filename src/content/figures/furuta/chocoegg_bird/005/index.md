@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "chocoegg_bird006.jpg"
 coverImage: "chocoegg_bird006.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

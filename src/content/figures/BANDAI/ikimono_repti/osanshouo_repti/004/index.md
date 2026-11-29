@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "osanshouo036.jpg"
 coverImage: "osanshouo036.jpg"
-themes:
-  - "川と湖"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

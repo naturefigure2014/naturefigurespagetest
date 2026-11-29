@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "tobasui001.jpg"
 coverImage: "tobasui001.jpg"
-themes:
-  - "海"
-  - "オセアニア"
 topics:
   - title: ""
     images:

@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "kuzira2_005.jpg"
 coverImage: "kuzira2_005.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "kuzira2_009.jpg"
 coverImage: "kuzira2_009.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

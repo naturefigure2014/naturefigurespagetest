@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "kame01_advance001.jpg"
 coverImage: "kame01_advance001.jpg"
-themes:
-  - "川と湖"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

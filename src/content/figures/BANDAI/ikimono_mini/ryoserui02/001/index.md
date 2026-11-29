@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "ryoserui02_001.jpg"
 coverImage: "ryoserui02_001.jpg"
-themes:
-  - "熱帯雨林"
 topics:
   - title: ""
     images:

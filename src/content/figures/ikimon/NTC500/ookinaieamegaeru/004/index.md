@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "ookinaieamegaeru013.jpg"
 coverImage: "ookinaieamegaeru013.jpg"
-themes:
-  - "熱帯雨林"
-  - "オセアニア"
 topics:
   - title: ""
     images:

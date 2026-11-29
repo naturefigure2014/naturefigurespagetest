@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "kaniebi3_019.jpg"
 coverImage: "kaniebi3_019.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

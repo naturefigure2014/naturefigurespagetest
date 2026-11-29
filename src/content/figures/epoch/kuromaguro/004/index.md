@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "kuromaguro011.jpg"
 coverImage: "kuromaguro011.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

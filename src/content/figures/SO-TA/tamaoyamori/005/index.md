@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "tamao019.jpg"
 coverImage: "tamao019.jpg"
-themes:
-  - "砂漠"
-  - "アフリカ"
 topics:
   - title: ""
     images:

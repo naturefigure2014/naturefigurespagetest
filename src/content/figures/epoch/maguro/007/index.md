@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "maguro003.jpg"
 coverImage: "maguro003.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

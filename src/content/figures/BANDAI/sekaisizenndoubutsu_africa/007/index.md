@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "sekaishizenn_africa314.jpg"
 coverImage: "sekaishizenn_africa314.jpg"
-themes:
-  - "サバンナ"
-  - "アフリカ"
 topics:
   - title: ""
     images:

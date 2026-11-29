@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "coela001.jpg"
 coverImage: "coela001.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

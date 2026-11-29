@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "katsuo001.jpg"
 coverImage: "katsuo001.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

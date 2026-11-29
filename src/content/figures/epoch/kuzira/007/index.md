@@ -18,7 +18,6 @@ figureTopImage: "kuzira002.jpg"
 coverImage: "kuzira002.jpg"
 themes:
   - "骨格標本"
-  - "海"
 topics:
   - title: ""
     images:

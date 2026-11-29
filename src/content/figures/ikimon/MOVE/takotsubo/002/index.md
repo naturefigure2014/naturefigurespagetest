@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "takotsubo009.jpg"
 coverImage: "takotsubo009.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

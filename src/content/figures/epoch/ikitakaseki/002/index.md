@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "ikitakaseki009.jpg"
 coverImage: "ikitakaseki009.jpg"
-themes:
-  - "川と湖"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

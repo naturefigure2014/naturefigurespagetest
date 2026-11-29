@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "Australia005.jpg"
 coverImage: "Australia005.jpg"
-themes:
-  - "砂漠"
-  - "オセアニア"
 topics:
   - title: ""
     images:

@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "ookamakiri_shoryobatta001.jpg"
 coverImage: "ookamakiri_shoryobatta001.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

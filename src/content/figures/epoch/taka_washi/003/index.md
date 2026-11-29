@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "taka_washi013.jpg"
 coverImage: "taka_washi013.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

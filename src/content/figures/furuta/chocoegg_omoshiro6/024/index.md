@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "omoshiro6_019.jpg"
 coverImage: "omoshiro6_019.jpg"
-themes:
-  - "砂漠"
-  - "アフリカ"
 topics:
   - title: ""
     images:

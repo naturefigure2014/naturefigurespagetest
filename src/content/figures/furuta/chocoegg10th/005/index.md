@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "choco10th_019.jpg"
 coverImage: "choco10th_019.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

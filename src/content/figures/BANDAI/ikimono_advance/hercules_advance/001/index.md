@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "herculesAd002.jpg"
 coverImage: "herculesAd002.jpg"
-themes:
-  - "熱帯雨林"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

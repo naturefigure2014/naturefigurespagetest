@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "berutsuno001.jpg"
 coverImage: "berutsuno001.jpg"
-themes:
-  - "サバンナ"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

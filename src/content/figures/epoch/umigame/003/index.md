@@ -16,8 +16,6 @@ tags:
   - "-"
 figureTopImage: "umigame006.jpg"
 coverImage: "umigame006.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

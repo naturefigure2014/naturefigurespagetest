@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "kodaigyo02_008.jpg"
 coverImage: "kodaigyo02_008.jpg"
-themes:
-  - "川と湖"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

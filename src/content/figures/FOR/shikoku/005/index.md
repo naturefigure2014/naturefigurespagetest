@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "shikoku006.jpg"
 coverImage: "shikoku006.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

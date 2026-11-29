@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "tonosamabatta019.jpg"
 coverImage: "tonosamabatta019.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

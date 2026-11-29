@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "kaniebi3_027.jpg"
 coverImage: "kaniebi3_027.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

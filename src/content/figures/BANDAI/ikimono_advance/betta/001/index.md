@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "betta002.jpg"
 coverImage: "betta002.jpg"
-themes:
-  - "川と湖"
-  - "東南アジア"
 topics:
   - title: ""
     images:
