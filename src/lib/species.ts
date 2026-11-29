@@ -15,10 +15,16 @@ interface SpeciesData {
   speciesEntries?: { species: string; speciesGroup?: string }[];
 }
 
+export interface SpeciesSubdivision {
+  name: string;
+  species?: string[];
+}
+
 export interface SpeciesGroup {
   species?: string[];
   imageFigureId?: string;
   icon?: string;
+  subdivisions?: SpeciesSubdivision[];
 }
 
 export interface SpeciesTaxonomyNode {
@@ -66,6 +72,9 @@ const validateTaxonomy = ({ groups = {}, taxonomy = {} }: SpeciesConfig) => {
 };
 
 export const getSpeciesGroups = () => loadSpeciesConfig().groups ?? {};
+
+export const getSpeciesSubdivisions = (group: string): SpeciesSubdivision[] =>
+  getSpeciesGroups()[group]?.subdivisions ?? [];
 
 export const getSpeciesTaxonomy = () => loadSpeciesConfig().taxonomy ?? {};
 

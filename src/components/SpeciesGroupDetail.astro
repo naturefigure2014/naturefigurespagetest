@@ -3,7 +3,7 @@ import "../styles/global.css";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getSortedCollection as getCollection } from "../lib/content";
 import { resolveFigureImage } from "../lib/figure-images";
-import { getSpeciesEntries } from "../lib/species";
+import { getSpeciesEntries, getSpeciesSubdivisions } from "../lib/species";
 import { siteUrl } from "../lib/site-url";
 
 interface Props {
@@ -50,6 +50,31 @@ const speciesEntries = Array.from(speciesCards.values());
 const sortedSpeciesEntries = [...speciesEntries].sort((a, b) =>
   a.species.localeCompare(b.species, "ja")
 );
+// グループに区切り（subdivisions）が定義されていれば、種一覧を区切って表示する
+const subdivisions = groups.length === 1 ? getSpeciesSubdivisions(groups[0]) : [];
+const subdivisionOf = new Map<string, string>();
+for (const sub of subdivisions) {
+  for (const name of sub.species ?? []) {
+    if (!subdivisionOf.has(name)) subdivisionOf.set(name, sub.name);
+  }
+}
+const speciesSections =
+  subdivisions.length > 0
+    ? [
+        ...subdivisions.map((sub) => ({
+          name: sub.name,
+          entries: sortedSpeciesEntries.filter(
+            (entry) => subdivisionOf.get(entry.species) === sub.name
+          )
+        })),
+        {
+          name: "その他",
+          entries: sortedSpeciesEntries.filter(
+            (entry) => !subdivisionOf.has(entry.species)
+          )
+        }
+      ].filter((section) => section.entries.length > 0)
+    : [{ name: "", entries: sortedSpeciesEntries }];
 const countForSpecies = (species: string) =>
   figures.filter((figure) =>
     getSpeciesEntries(figure.data).some(
@@ -94,19 +119,32 @@ const featured = speciesEntries.slice(0, 3);
 
     <section class="primates-section primates-list-section">
       <h2>☷ {title}の種一覧</h2>
-      <div class="primate-list">
-        {sortedSpeciesEntries.map((entry) => (
-          <a class="primate-list-item" href={speciesHref(entry.species)}>
-            <img src={imageFor(entry.figure)} alt="" loading="lazy" />
-            <span>
-              <strong>{entry.species}</strong>
-              <small>フィギュア {countForSpecies(entry.species)}種</small>
-            </span>
-            <span class="primate-list-arrow" aria-hidden="true">›</span>
-          </a>
-        ))}
-      </div>
+      {speciesSections.map((section) => (
+        <>
+          {section.name && <h3 class="species-subdivision-heading">{section.name}</h3>}
+          <div class="primate-list">
+            {section.entries.map((entry) => (
+              <a class="primate-list-item" href={speciesHref(entry.species)}>
+                <img src={imageFor(entry.figure)} alt="" loading="lazy" />
+                <span>
+                  <strong>{entry.species}</strong>
+                  <small>フィギュア {countForSpecies(entry.species)}種</small>
+                </span>
+                <span class="primate-list-arrow" aria-hidden="true">›</span>
+              </a>
+            ))}
+          </div>
+        </>
+      ))}
       {figures.length === 0 && <p class="primates-empty">現在、登録されている{title}のフィギュアはありません。</p>}
     </section>
   </div>
 </BaseLayout>
+
+<style>
+  .species-subdivision-heading {
+    margin: 1.75rem 0 0.25rem;
+    font-size: 1.05rem;
+    font-weight: 700;
+  }
+</style>
