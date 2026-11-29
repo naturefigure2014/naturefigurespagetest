@@ -6,7 +6,7 @@ titleId: yujin/hunting2
 figureId: "001"
 maker: "ユージン"
 sculptor: "EXPO"
-species: "アミメキリン"
+species: "キリン"
 price: "300円"
 releaseStart: "2009.11"
 genre:

@@ -6,7 +6,7 @@ titleId: ikimon/daiza/sabanna
 figureId: "001"
 maker: "奇譚クラブ"
 sculptor: "KOW"
-species: "アミメキリン"
+species: "キリン"
 price: "300円"
 releaseStart: "2009.07"
 genre:

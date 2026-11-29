@@ -385,7 +385,6 @@ groups:
     imageFigureId: ikimon/daiza/ougon/009
     icon: "◈"
     species:
-      - "アミメキリン"
       - "アルパカ"
       - "イボイノシシ"
       - "ウシ"
@@ -467,7 +466,6 @@ groups:
           - "ニホンイノシシ"
       - name: "キリン科"
         species:
-          - "アミメキリン"
           - "オカピ"
           - "キリン"
       - name: "カバ科"
