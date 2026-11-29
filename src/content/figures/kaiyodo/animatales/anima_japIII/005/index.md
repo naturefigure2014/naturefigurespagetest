@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "anima_japIII008.jpg"
 coverImage: "anima_japIII008.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

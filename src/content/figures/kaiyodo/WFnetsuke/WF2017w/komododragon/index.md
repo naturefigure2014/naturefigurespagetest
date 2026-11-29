@@ -22,9 +22,6 @@ resources:
     image: "img/komododragon006.jpg"
     description: |
       海洋堂所属原型師オリジナル根付共通のパッケージ。
-themes:
-  - "サバンナ"
-  - "東南アジア"
 topics:
   - title: ""
     images:

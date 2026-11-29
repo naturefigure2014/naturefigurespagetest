@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "anima_japII024.jpg"
 coverImage: "anima_japII024.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

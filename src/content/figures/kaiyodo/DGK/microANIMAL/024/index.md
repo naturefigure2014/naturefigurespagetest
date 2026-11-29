@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "mcr1_037.jpg"
 coverImage: "mcr1_037.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

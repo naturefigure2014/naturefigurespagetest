@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "anima_classic053.jpg"
 coverImage: "anima_classic053.jpg"
-themes:
-  - "川と湖"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

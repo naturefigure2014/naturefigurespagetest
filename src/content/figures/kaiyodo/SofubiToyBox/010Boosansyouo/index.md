@@ -20,9 +20,6 @@ freetag:
     value: "海洋堂"
 figureTopImage: "img/oosannsyouuoB004.jpg"
 coverImage: "img/oosannsyouuoB004.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

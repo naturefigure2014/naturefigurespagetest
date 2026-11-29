@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "ani_jap9_002.jpg"
 coverImage: "ani_jap9_002.jpg"
-themes:
-  - "寒い海"
-  - "北極"
 topics:
   - title: ""
     images:

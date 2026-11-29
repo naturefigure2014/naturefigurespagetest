@@ -22,9 +22,6 @@ freetag:
     value: "ユニオンクリエイティブのページ 、 海洋堂のページ"
 figureTopImage: "img/oosansyouo001.jpg"
 coverImage: "img/oosansyouo001.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

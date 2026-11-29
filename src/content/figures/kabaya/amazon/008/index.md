@@ -16,9 +16,6 @@ tags:
   - "-"
 figureTopImage: "amazon030.jpg"
 coverImage: "amazon030.jpg"
-themes:
-  - "熱帯雨林"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

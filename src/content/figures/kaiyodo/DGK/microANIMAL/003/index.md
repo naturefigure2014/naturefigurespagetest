@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "mcr1_113.jpg"
 coverImage: "mcr1_113.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: ""
     images:

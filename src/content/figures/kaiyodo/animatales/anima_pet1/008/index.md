@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "anima_pet1_022.jpg"
 coverImage: "anima_pet1_022.jpg"
-themes:
-  - "砂漠"
-  - "南アジア"
 topics:
   - title: ""
     images:

@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "noj3_058.jpg"
 coverImage: "noj3_058.jpg"
-themes:
-  - "寒い海"
-  - "日本"
 topics:
   - title: ""
     images:
