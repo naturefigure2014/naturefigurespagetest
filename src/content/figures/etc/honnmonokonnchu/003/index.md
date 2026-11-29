@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "honnmono001.jpg"
 coverImage: "honnmono001.jpg"
+themes:
+  - "昆虫標本"
 topics:
   - title: ""
     images:

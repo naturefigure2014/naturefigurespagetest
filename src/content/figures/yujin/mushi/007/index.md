@@ -15,6 +15,8 @@ tags:
   - "-"
 figureTopImage: "yujin_mushi001.jpg"
 coverImage: "yujin_mushi001.jpg"
+themes:
+  - "昆虫標本"
 topics:
   - title: ""
     images:
