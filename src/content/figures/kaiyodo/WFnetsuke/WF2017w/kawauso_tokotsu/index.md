@@ -22,6 +22,8 @@ resources:
     image: "img/kawauso_tokotsu009.jpg"
     description: |
       海洋堂所属原型師オリジナル根付共通のパッケージ。
+themes:
+  - "骨格標本"
 topics:
   - title: ""
     images: []
