@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "wagatenn_1_starter018.jpg"
 coverImage: "wagatenn_1_starter018.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

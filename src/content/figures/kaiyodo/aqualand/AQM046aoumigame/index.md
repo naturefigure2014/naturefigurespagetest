@@ -18,8 +18,6 @@ tags:
   - "-"
 figureTopImage: "img/AQM046aoumigame016.jpg"
 coverImage: "img/AQM046aoumigame016.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

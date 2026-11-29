@@ -21,9 +21,6 @@ coverImage: "img/kaiman_013.jpg"
 resources:
   package:
     image: "img/kaiman011.jpg"
-themes:
-  - "川と湖"
-  - "南アメリカ"
 topics:
   - title: "全体"
     images:

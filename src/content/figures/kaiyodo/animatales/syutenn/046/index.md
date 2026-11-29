@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "syutenn122.jpg"
 coverImage: "syutenn122.jpg"
-themes:
-  - "寒い海"
-  - "東アジア"
 topics:
   - title: ""
     images:

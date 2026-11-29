@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "enosui2_004.jpg"
 coverImage: "enosui2_004.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

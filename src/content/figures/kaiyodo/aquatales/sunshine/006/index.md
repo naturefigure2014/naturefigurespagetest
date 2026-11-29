@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "sunshine016.jpg"
 coverImage: "sunshine016.jpg"
-themes:
-  - "寒い海"
-  - "日本"
 topics:
   - title: ""
     images:

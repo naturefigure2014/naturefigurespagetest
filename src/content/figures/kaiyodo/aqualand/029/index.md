@@ -18,8 +18,6 @@ tags:
   - "-"
 figureTopImage: "matsumura087.jpg"
 coverImage: "matsumura087.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

@@ -18,10 +18,6 @@ tags:
   - "-"
 figureTopImage: "AQ-062-2.jpg"
 coverImage: "AQ-062-2.jpg"
-themes:
-  - "極地"
-  - "寒い海"
-  - "南極"
 topics:
   - title: ""
     images:

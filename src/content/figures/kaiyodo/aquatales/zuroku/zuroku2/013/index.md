@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "zuroku2_034.jpg"
 coverImage: "zuroku2_034.jpg"
-themes:
-  - "川と湖"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

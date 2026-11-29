@@ -18,8 +18,6 @@ tags:
   - "-"
 figureTopImage: "img/AQS010shirowani001.jpg"
 coverImage: "img/AQS010shirowani001.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

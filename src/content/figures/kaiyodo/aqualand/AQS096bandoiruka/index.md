@@ -18,8 +18,6 @@ tags:
   - "-"
 figureTopImage: "img/iruka023.jpg"
 coverImage: "img/iruka023.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

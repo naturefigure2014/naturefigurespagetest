@@ -18,8 +18,6 @@ tags:
   - "-"
 figureTopImage: "img/zatokuzira007.jpg"
 coverImage: "img/zatokuzira007.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

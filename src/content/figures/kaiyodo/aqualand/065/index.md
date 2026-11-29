@@ -18,9 +18,6 @@ tags:
   - "-"
 figureTopImage: "AQ-065_1.jpg"
 coverImage: "AQ-065_1.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

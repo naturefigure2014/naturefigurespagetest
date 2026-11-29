@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "komekko2_006.jpg"
 coverImage: "komekko2_006.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "wagatenn_3_028.jpg"
 coverImage: "wagatenn_3_028.jpg"
-themes:
-  - "寒い海"
-  - "東アジア"
 topics:
   - title: ""
     images:

@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "enosui_hukkoku020.jpg"
 coverImage: "enosui_hukkoku020.jpg"
-themes:
-  - "海"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

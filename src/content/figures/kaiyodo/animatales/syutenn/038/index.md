@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "syutenn109.jpg"
 coverImage: "syutenn109.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

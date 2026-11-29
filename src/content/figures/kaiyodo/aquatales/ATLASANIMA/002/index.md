@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "atlasanima008.jpg"
 coverImage: "atlasanima008.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

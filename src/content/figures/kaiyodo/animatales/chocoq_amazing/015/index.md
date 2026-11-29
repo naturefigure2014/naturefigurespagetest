@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "amazing_030.jpg"
 coverImage: "amazing_030.jpg"
-themes:
-  - "サバンナ"
-  - "アフリカ"
 topics:
   - title: ""
     images:

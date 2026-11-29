@@ -26,8 +26,6 @@ resources:
     image: "img/toukisei004.jpg"
     description: |
       フィギュアミュージアムで購入した際のパッケージ。
-themes:
-  - "海"
 topics:
   - title: "全体"
     images:

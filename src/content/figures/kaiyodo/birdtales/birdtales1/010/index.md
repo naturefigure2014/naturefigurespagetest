@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "bird1_018.jpg"
 coverImage: "bird1_018.jpg"
-themes:
-  - "山と高原"
-  - "日本"
 topics:
   - title: ""
     images:

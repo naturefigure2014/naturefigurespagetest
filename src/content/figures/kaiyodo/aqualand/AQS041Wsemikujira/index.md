@@ -18,8 +18,6 @@ tags:
   - "-"
 figureTopImage: "img/AQS041Wsemikujira001.jpg"
 coverImage: "img/AQS041Wsemikujira001.jpg"
-themes:
-  - "寒い海"
 topics:
   - title: ""
     images:

@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "atlasanima002.jpg"
 coverImage: "atlasanima002.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

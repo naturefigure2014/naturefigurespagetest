@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "deep_sea_life021.jpg"
 coverImage: "deep_sea_life021.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

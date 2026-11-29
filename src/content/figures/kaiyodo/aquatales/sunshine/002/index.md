@@ -19,7 +19,6 @@ figureTopImage: "sunshine020.jpg"
 coverImage: "sunshine020.jpg"
 themes:
   - "ダイビング"
-  - "サンゴ礁"
 topics:
   - title: ""
     images:

@@ -19,7 +19,6 @@ figureTopImage: "zuroku3_034.jpg"
 coverImage: "zuroku3_034.jpg"
 themes:
   - "骨格標本"
-  - "海"
 topics:
   - title: ""
     images:

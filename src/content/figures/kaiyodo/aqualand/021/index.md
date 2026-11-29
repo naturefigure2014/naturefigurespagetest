@@ -18,8 +18,6 @@ tags:
   - "-"
 figureTopImage: "AQ-021.jpg"
 coverImage: "AQ-021.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

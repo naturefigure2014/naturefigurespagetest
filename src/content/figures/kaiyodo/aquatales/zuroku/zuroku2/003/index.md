@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "zuroku2_015.jpg"
 coverImage: "zuroku2_015.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

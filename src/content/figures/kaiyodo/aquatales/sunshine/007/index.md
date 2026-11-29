@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "sunshine001.jpg"
 coverImage: "sunshine001.jpg"
-themes:
-  - "サバンナ"
-  - "南アメリカ"
 topics:
   - title: ""
     images:

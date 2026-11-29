@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "syutenn125.jpg"
 coverImage: "syutenn125.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

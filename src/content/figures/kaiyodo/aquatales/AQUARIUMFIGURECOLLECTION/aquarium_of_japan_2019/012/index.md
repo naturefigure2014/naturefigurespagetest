@@ -17,8 +17,6 @@ tags:
   - "-"
 figureTopImage: "nihonno2019_027.jpg"
 coverImage: "nihonno2019_027.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

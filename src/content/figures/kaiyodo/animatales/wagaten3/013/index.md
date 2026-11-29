@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "wagatenn_3_032.jpg"
 coverImage: "wagatenn_3_032.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

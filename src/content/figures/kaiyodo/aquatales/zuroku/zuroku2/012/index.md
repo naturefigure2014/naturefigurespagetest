@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "zuroku2_032.jpg"
 coverImage: "zuroku2_032.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: ""
     images:

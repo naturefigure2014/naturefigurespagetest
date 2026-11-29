@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "birdtales2_018.jpg"
 coverImage: "birdtales2_018.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

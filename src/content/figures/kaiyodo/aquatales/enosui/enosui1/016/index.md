@@ -17,9 +17,6 @@ tags:
   - "-"
 figureTopImage: "enosui1_016.jpg"
 coverImage: "enosui1_016.jpg"
-themes:
-  - "川と湖"
-  - "東南アジア"
 topics:
   - title: ""
     images:
