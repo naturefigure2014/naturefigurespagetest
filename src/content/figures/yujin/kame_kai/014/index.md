@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_kame_kai030.jpg"
 coverImage: "genn_kame_kai030.jpg"
-themes:
-  - "海"
 topics:
   - title: ""
     images:

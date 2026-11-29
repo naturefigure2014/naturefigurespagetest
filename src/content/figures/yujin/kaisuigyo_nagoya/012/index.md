@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "kaisuigyo_nagoya014.jpg"
 coverImage: "kaisuigyo_nagoya014.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

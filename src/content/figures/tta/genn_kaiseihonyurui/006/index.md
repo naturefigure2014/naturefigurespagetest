@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "kaiseihonyurui004.jpg"
 coverImage: "kaiseihonyurui004.jpg"
-themes:
-  - "寒い海"
-  - "北極"
 topics:
   - title: ""
     images:

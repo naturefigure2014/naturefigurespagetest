@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_ebikani031.jpg"
 coverImage: "genn_ebikani031.jpg"
-themes:
-  - "熱帯雨林"
 topics:
   - title: ""
     images:

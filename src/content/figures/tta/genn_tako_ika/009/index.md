@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_takoika007.jpg"
 coverImage: "genn_takoika007.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

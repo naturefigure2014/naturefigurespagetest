@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn320.jpg"
 coverImage: "genn320.jpg"
-themes:
-  - "熱帯雨林"
-  - "東南アジア"
 topics:
   - title: ""
     images:

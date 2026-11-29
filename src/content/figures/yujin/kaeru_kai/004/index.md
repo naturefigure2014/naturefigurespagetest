@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_kaeru_kai_007.jpg"
 coverImage: "genn_kaeru_kai_007.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

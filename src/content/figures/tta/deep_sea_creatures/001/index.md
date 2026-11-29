@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "takaratomy051.jpg"
 coverImage: "takaratomy051.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

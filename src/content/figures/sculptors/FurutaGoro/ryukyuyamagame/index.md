@@ -24,9 +24,6 @@ resources:
     image: "img/ryukyuyamagame007.jpg"
     description: |
       制作は新鋭の「グリューツィラボ」。
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

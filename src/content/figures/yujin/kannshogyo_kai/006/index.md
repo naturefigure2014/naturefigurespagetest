@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "kansyo_kai015.jpg"
 coverImage: "kansyo_kai015.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: ""
     images:

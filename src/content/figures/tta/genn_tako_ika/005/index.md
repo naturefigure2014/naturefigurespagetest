@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_takoika020.jpg"
 coverImage: "genn_takoika020.jpg"
-themes:
-  - "深海"
 topics:
   - title: ""
     images:

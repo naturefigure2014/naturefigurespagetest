@@ -6,9 +6,6 @@ titleId: 'sculptors/ORDOVIS'
 species: 'オオサンショウウオ'
 figureTopImage: 'oosan002.jpg'
 coverImage: 'oosan002.jpg'
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ''
     images:

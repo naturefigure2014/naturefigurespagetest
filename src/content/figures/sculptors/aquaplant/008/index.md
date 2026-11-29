@@ -6,9 +6,6 @@ titleId: 'sculptors/aquaplant'
 species: 'アカハライモリ'
 figureTopImage: 'akahara003.jpg'
 coverImage: 'akahara003.jpg'
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ''
     images:

@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "konntyu3_023.jpg"
 coverImage: "konntyu3_023.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: ""
     images:

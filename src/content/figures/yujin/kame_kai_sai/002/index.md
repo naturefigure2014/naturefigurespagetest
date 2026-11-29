@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_kame_kai_sai016.jpg"
 coverImage: "genn_kame_kai_sai016.jpg"
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ""
     images:

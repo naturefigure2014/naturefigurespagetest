@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_kaisuigyo017.jpg"
 coverImage: "genn_kaisuigyo017.jpg"
-themes:
-  - "海"
-  - "日本"
 topics:
   - title: ""
     images:

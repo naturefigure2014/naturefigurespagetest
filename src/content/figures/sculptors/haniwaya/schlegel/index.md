@@ -15,9 +15,6 @@ freetag:
     value: 'ファレホモデルカラー（エアブラシ）'
 figureTopImage: 'img/schlegel011.jpg'
 coverImage: 'img/schlegel011.jpg'
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: '塗装したもの'
     images:

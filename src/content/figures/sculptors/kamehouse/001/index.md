@@ -6,9 +6,6 @@ titleId: 'sculptors/kamehouse'
 species: 'ニホンイシガメ'
 figureTopImage: 'ishigame_p005.jpg'
 coverImage: 'ishigame_p005.jpg'
-themes:
-  - "川と湖"
-  - "日本"
 topics:
   - title: ''
     images:

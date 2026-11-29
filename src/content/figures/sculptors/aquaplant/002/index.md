@@ -6,9 +6,6 @@ titleId: 'sculptors/aquaplant'
 species: 'ウミイグアナ'
 figureTopImage: 'umiigu002.jpg'
 coverImage: 'umiigu002.jpg'
-themes:
-  - "海"
-  - "南アメリカ"
 topics:
   - title: ''
     images:

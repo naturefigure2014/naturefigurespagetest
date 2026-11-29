@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "zetsumetsu010.jpg"
 coverImage: "zetsumetsu010.jpg"
-themes:
-  - "湿地"
-  - "日本"
 topics:
   - title: ""
     images:

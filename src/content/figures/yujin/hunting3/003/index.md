@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "animalhead011.jpg"
 coverImage: "animalhead011.jpg"
-themes:
-  - "北アメリカ"
 topics:
   - title: ""
     images:

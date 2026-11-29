@@ -11,9 +11,6 @@ freetag:
     value: '3Dプリンタ出力品'
 figureTopImage: 'img/pirarucu001.jpg'
 coverImage: 'img/pirarucu001.jpg'
-themes:
-  - "川と湖"
-  - "南アメリカ"
 topics:
   - title: '塗装前'
     images:

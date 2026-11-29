@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "kaiseihonyurui002.jpg"
 coverImage: "kaiseihonyurui002.jpg"
-themes:
-  - "海"
-  - "オセアニア"
 topics:
   - title: ""
     images:

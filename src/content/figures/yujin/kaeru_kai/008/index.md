@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_kaeru_kai_015.jpg"
 coverImage: "genn_kaeru_kai_015.jpg"
-themes:
-  - "湿地"
-  - "北アメリカ"
 topics:
   - title: ""
     images:

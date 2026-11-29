@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "gannmenn006.jpg"
 coverImage: "gannmenn006.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

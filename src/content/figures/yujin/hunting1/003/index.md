@@ -15,9 +15,6 @@ tags:
   - "-"
 figureTopImage: "hunting011.jpg"
 coverImage: "hunting011.jpg"
-themes:
-  - "里地・里山"
-  - "日本"
 topics:
   - title: ""
     images:

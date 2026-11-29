@@ -15,8 +15,6 @@ tags:
   - "-"
 figureTopImage: "genn_tobasui004.jpg"
 coverImage: "genn_tobasui004.jpg"
-themes:
-  - "サンゴ礁"
 topics:
   - title: ""
     images:
