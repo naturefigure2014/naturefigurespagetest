@@ -1782,7 +1782,6 @@ groups:
       - "カブトハナムグリ"
       - "ポリフェムスオオツノカナブン"
       - "カメノコテントウ"
-      - "メガララ・ガルーダ"
       - "プラチナコガネ"
       - "オオキバウスバカミキリ"
       - "ホシベニカミキリ"
@@ -1995,6 +1994,7 @@ groups:
       - "クロスズメバチ"
       - "キボシアシナガバチ"
       - "キアシナガバチ"
+      - "メガララ・ガルーダ"
   トンボ類:
     imageFigureId: kaiyodo/animatales/anima_jap3/088
     icon: "◈"
@@ -2352,9 +2352,7 @@ groups:
   獣脚類:
     imageFigureId: ikimon/daiza/koseibutsu/003
     species:
-      - "レドンダサウルス"
       - "グアンロン"
-      - "インロン"
       - "ビスタヒエヴェルソル"
       - "ズケンティラヌス"
       - "アクロカントサウルス"
@@ -2506,6 +2504,7 @@ groups:
       - "プロトケラトプス"
       - "シノケラトプス・ズケンゲンシス"
       - "トリケラトプス・ホリドゥス"
+      - "インロン"
   装盾類:
     imageFigureId: kaiyodo/capsule/kyoryuhaku2023/001
     species:
@@ -3069,6 +3068,7 @@ groups:
       - "メイオラニア"
       - "メガラニア"
       - "シネミス・ガメラ"
+      - "レドンダサウルス"
 
 
 # Taxonomy category keys define pages; group references point to the groups mapping.
