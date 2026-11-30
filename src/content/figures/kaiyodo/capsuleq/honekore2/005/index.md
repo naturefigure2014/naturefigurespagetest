@@ -10,6 +10,8 @@ maker: "海洋堂"
 sculptor: "田熊勝夫"
 figureTopImage: "junishi2_013.jpg"
 coverImage: "junishi2_013.jpg"
+themes:
+  - "骨格標本"
 topics:
   - title: ""
     images:

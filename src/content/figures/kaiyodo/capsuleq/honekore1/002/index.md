@@ -10,6 +10,8 @@ maker: "海洋堂"
 sculptor: "木下隆志"
 figureTopImage: "junishi1_016.jpg"
 coverImage: "junishi1_016.jpg"
+themes:
+  - "骨格標本"
 topics:
   - title: ""
     images:
