@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1
 figureId: "001"
-species: "イヌ"
+species: "紀州犬"
 speciesGroup: "食肉類"
 maker: "海洋堂"
 figureTopImage: "pet1_001.jpg"
