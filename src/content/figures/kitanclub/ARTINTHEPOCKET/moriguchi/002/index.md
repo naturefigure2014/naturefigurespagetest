@@ -6,7 +6,7 @@ titleId: kitanclub/ARTINTHEPOCKET/moriguchi
 figureId: "002"
 maker: "キタンクラブ"
 sculptor: "森口修"
-species: "ネコ"
+species: "ニホンネコ"
 speciesGroup: "食肉類"
 price: "500円"
 releaseStart: "2020.04"
