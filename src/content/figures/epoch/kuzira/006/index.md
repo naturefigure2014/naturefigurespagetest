@@ -6,7 +6,7 @@ titleId: epoch/kuzira
 figureId: "006"
 maker: "エポック社"
 sculptor: "-"
-species: "ベルーガ"
+species: "シロイルカ"
 speciesGroup: "クジラ・イルカ類"
 price: "200円"
 releaseStart: "2002.12"

@@ -6,7 +6,7 @@ titleId: furuta/chocoegg_omoshiro6
 figureId: "018"
 maker: "フルタ製菓 公式サイト： コチラ"
 sculptor: "-"
-species: "タスマニアンデビル"
+species: "タスマニアデビル"
 speciesGroup: "有袋類"
 price: "-"
 releaseStart: "2002.09"
