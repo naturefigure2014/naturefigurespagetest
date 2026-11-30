@@ -6,7 +6,7 @@ titleId: PLATZ/nabeneko
 figureId: "004"
 maker: "PLATZ"
 sculptor: "竹内しんぜん（SHINZEN造形研究所）"
-species: "ネコ"
+species: "ニホンネコ"
 speciesGroup: "食肉類"
 price: "500円"
 releaseStart: "2025.09"

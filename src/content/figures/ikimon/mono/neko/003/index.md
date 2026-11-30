@@ -6,7 +6,7 @@ titleId: ikimon/mono/neko
 figureId: "003"
 maker: "奇譚クラブ 公式サイト： MONO 、 MONO+"
 sculptor: "森口 修 企画総指揮：佐藤純也"
-species: "ネコ"
+species: "ニホンネコ"
 price: "200円"
 releaseStart: "2012.05"
 genre:

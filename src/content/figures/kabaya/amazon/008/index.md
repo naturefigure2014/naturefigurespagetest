@@ -6,7 +6,7 @@ titleId: kabaya/amazon
 figureId: "008"
 maker: "カバヤ"
 sculptor: "-"
-species: "オオオオハシ"
+species: "オニオオハシ"
 speciesGroup: "オオハシ類"
 price: "180円"
 releaseStart: "2003.05"
