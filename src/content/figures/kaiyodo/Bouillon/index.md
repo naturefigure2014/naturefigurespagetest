@@ -5,6 +5,8 @@ contentType: figure
 
 maker: "海洋堂"
 sculptor: "松村しのぶ"
+species: "ジャック・ラッセル・テリア"
+speciesGroup: "食肉類"
 price: "各3,200円"
 releaseStart: "2011.04"
 figureTopImage: "img/Bouillon004.jpg"
