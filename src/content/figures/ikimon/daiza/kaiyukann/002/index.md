@@ -14,7 +14,7 @@ genre:
 tags:
   - "-"
 figureTopImage: "kaiyukan097.jpg"
-coverImage: "kaiyukan097.jpg"
+coverImage: "kaiyukan054.jpg"
 topics:
   - title: ""
     images:
