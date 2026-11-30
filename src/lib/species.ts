@@ -15,9 +15,15 @@ interface SpeciesData {
   speciesEntries?: { species: string; speciesGroup?: string }[];
 }
 
+export interface SpeciesSubdivisionGroup {
+  name: string;
+  species?: string[];
+}
+
 export interface SpeciesSubdivision {
   name: string;
   species?: string[];
+  groups?: SpeciesSubdivisionGroup[];
 }
 
 export interface SpeciesGroup {

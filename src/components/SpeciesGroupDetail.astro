@@ -54,27 +54,52 @@ const sortedSpeciesEntries = [...speciesEntries].sort((a, b) =>
 const subdivisions = groups.length === 1 ? getSpeciesSubdivisions(groups[0]) : [];
 const subdivisionOf = new Map<string, string>();
 for (const sub of subdivisions) {
-  for (const name of sub.species ?? []) {
+  const names = [
+    ...(sub.species ?? []),
+    ...(sub.groups ?? []).flatMap((g) => g.species ?? [])
+  ];
+  for (const name of names) {
     if (!subdivisionOf.has(name)) subdivisionOf.set(name, sub.name);
   }
 }
-const speciesSections =
-  subdivisions.length > 0
-    ? [
-        ...subdivisions.map((sub) => ({
-          name: sub.name,
-          entries: sortedSpeciesEntries.filter(
-            (entry) => subdivisionOf.get(entry.species) === sub.name
-          )
-        })),
-        {
-          name: "その他",
-          entries: sortedSpeciesEntries.filter(
-            (entry) => !subdivisionOf.has(entry.species)
-          )
-        }
-      ].filter((section) => section.entries.length > 0)
-    : [{ name: "", entries: sortedSpeciesEntries }];
+// 表示用のブロック列（見出し＋種リスト）。区切りに groups があれば小見出しでさらに分ける
+type SpeciesListBlock = {
+  heading?: string;
+  subheading?: string;
+  entries: typeof sortedSpeciesEntries;
+};
+const speciesBlocks: SpeciesListBlock[] = [];
+if (subdivisions.length === 0) {
+  speciesBlocks.push({ entries: sortedSpeciesEntries });
+} else {
+  for (const sub of subdivisions) {
+    const entries = sortedSpeciesEntries.filter(
+      (entry) => subdivisionOf.get(entry.species) === sub.name
+    );
+    if (entries.length === 0) continue;
+    const groupsDef = sub.groups ?? [];
+    if (groupsDef.length === 0) {
+      speciesBlocks.push({ heading: sub.name, entries });
+      continue;
+    }
+    speciesBlocks.push({ heading: sub.name, entries: [] });
+    const grouped = new Set<string>();
+    for (const g of groupsDef) {
+      const memberSet = new Set(g.species ?? []);
+      const gEntries = entries.filter((entry) => memberSet.has(entry.species));
+      for (const e of gEntries) grouped.add(e.species);
+      if (gEntries.length > 0)
+        speciesBlocks.push({ subheading: g.name, entries: gEntries });
+    }
+    const rest = entries.filter((entry) => !grouped.has(entry.species));
+    if (rest.length > 0) speciesBlocks.push({ entries: rest });
+  }
+  const others = sortedSpeciesEntries.filter(
+    (entry) => !subdivisionOf.has(entry.species)
+  );
+  if (others.length > 0)
+    speciesBlocks.push({ heading: "その他", entries: others });
+}
 const countForSpecies = (species: string) =>
   figures.filter((figure) =>
     getSpeciesEntries(figure.data).some(
@@ -119,21 +144,24 @@ const featured = speciesEntries.slice(0, 3);
 
     <section class="primates-section primates-list-section">
       <h2>☷ {title}の種一覧</h2>
-      {speciesSections.map((section) => (
+      {speciesBlocks.map((block) => (
         <>
-          {section.name && <h3 class="species-subdivision-heading">{section.name}</h3>}
-          <div class="primate-list">
-            {section.entries.map((entry) => (
-              <a class="primate-list-item" href={speciesHref(entry.species)}>
-                <img src={imageFor(entry.figure)} alt="" loading="lazy" />
-                <span>
-                  <strong>{entry.species}</strong>
-                  <small>フィギュア {countForSpecies(entry.species)}種</small>
-                </span>
-                <span class="primate-list-arrow" aria-hidden="true">›</span>
-              </a>
-            ))}
-          </div>
+          {block.heading && <h3 class="species-subdivision-heading">{block.heading}</h3>}
+          {block.subheading && <h4 class="species-subdivision-subheading">{block.subheading}</h4>}
+          {block.entries.length > 0 && (
+            <div class="primate-list">
+              {block.entries.map((entry) => (
+                <a class="primate-list-item" href={speciesHref(entry.species)}>
+                  <img src={imageFor(entry.figure)} alt="" loading="lazy" />
+                  <span>
+                    <strong>{entry.species}</strong>
+                    <small>フィギュア {countForSpecies(entry.species)}種</small>
+                  </span>
+                  <span class="primate-list-arrow" aria-hidden="true">›</span>
+                </a>
+              ))}
+            </div>
+          )}
         </>
       ))}
       {figures.length === 0 && <p class="primates-empty">現在、登録されている{title}のフィギュアはありません。</p>}
@@ -145,6 +173,11 @@ const featured = speciesEntries.slice(0, 3);
   .species-subdivision-heading {
     margin: 1.75rem 0 0.25rem;
     font-size: 1.05rem;
+    font-weight: 700;
+  }
+  .species-subdivision-subheading {
+    margin: 1.1rem 0 0.25rem;
+    font-size: 0.95rem;
     font-weight: 700;
   }
 </style>
