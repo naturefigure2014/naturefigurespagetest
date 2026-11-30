@@ -16,6 +16,8 @@ tags:
   - "-"
 figureTopImage: "rojohakubutsukan_soshoku011.jpg"
 coverImage: "rojohakubutsukan_soshoku011.jpg"
+themes:
+  - "骨格標本"
 topics:
   - title: ""
     images:

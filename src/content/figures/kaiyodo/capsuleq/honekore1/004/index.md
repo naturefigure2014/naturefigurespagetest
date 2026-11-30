@@ -10,6 +10,8 @@ maker: "海洋堂"
 sculptor: "寺岡邦明"
 figureTopImage: "junishi1_001.jpg"
 coverImage: "junishi1_001.jpg"
+themes:
+  - "骨格標本"
 topics:
   - title: ""
     images:

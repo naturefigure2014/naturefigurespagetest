@@ -10,6 +10,8 @@ maker: "海洋堂"
 sculptor: "山本聖士"
 figureTopImage: "junishi1_007.jpg"
 coverImage: "junishi1_007.jpg"
+themes:
+  - "骨格標本"
 topics:
   - title: ""
     images:

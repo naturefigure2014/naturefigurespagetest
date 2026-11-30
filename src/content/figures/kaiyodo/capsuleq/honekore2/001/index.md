@@ -10,6 +10,8 @@ maker: "海洋堂"
 sculptor: "松本栄一郎"
 figureTopImage: "junishi2_004.jpg"
 coverImage: "junishi2_004.jpg"
+themes:
+  - "骨格標本"
 topics:
   - title: ""
     images:
