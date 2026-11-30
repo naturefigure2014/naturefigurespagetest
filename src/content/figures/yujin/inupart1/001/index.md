@@ -6,7 +6,7 @@ titleId: yujin/inupart1
 figureId: "001"
 maker: "ユージン"
 sculptor: "-"
-species: "柴"
+species: "柴犬"
 price: "200円"
 releaseStart: "-"
 genre:

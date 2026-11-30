@@ -6,7 +6,7 @@ titleId: kitanclub/ARTINTHEPOCKET/RBen
 figureId: "001"
 maker: "キタンクラブ"
 sculptor: "RBen"
-species: "シロクマ"
+species: "ホッキョクグマ"
 speciesGroup: "食肉類"
 price: "500円"
 releaseStart: "2020.09"

@@ -6,7 +6,7 @@ titleId: ikimon/nature_of_japan/noj2
 figureId: "001"
 maker: "いきもん"
 sculptor: "吉敷麻里亜"
-species: "シバイヌ"
+species: "柴犬"
 price: "500円"
 releaseStart: "2025.05"
 genre:
