@@ -31,6 +31,12 @@ freetag:
     value: "コチラ"
 coverImage: "img/chugokuocho039.jpg"
 collectionImage: "img/chugokuocho039.jpg"
+topics:
+  - title: "全8種"
+    images:
+      - "img/chugokuocho.jpg"
+    comment: |
+      キタンクラブ10周年展で撮影したもの。
 ---
 
 ### 概要
@@ -47,8 +53,3 @@ collectionImage: "img/chugokuocho039.jpg"
 台座には超極小文字で展示物に関するデータが書かれていますが、肉眼で読むのは中々難しい・・・。<br />
 付属の個別解説書を読みましょう。<br />
 
-### 全8種
-
-![全8種](img/chugokuocho.jpg)
-
-キタンクラブ10周年展で撮影したもの。
