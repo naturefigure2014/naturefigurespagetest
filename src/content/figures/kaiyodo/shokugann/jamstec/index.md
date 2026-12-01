@@ -1,12 +1,9 @@
 ---
 title: "JAMSTEC しんかい6500ストラップ"
 description: ""
-contentType: title
-titleId: kaiyodo/shokugann/jamstec
-kind: series
+contentType: figure
 maker: "海洋堂"
-figureIds:
-  - kaiyodo/shokugann/jamstec/001
+sculptor: "若島あさひ"
 executiveProducer: "-"
 seriesName: "-"
 releaseStart: "-"
@@ -22,8 +19,31 @@ freetag:
     value: "横浜研究所地球情報館売店、GODAC売店、JAMSTEC横須賀本部売店の他、各種イベント会場"
   - label: "フィギュア製作"
     value: "海洋堂"
-coverImage: "img/jamstec003.jpg"
-collectionImage: "img/jamstec003.jpg"
+figureTopImage: "001/jamstec003.jpg"
+coverImage: "001/jamstec003.jpg"
+collectionImage: "001/jamstec003.jpg"
+themes:
+  - "船舶"
+topics:
+  - title: ""
+    images:
+      - "001/jamstec003.jpg"
+      - "001/jamstec002.jpg"
+  - title: ""
+    images:
+      - "001/jamstec001.jpg"
+    comment: |
+      「しんかい6500」の文字やJAMSTECのロゴもばっちり。
+      「MIU深海生物」収録のものと比較。
+  - title: ""
+    images:
+      - "001/jamstec005.jpg"
+      - "001/jamstec006.jpg"
+  - title: ""
+    images:
+      - "001/jamstec004.jpg"
+    comment: |
+      細部が異なっています。 しんかい6500にはスクリューがありません。
 resources:
   guide:
     image: "img/shinnkai6500book.jpg"
