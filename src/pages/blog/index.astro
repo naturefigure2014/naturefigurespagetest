@@ -116,7 +116,7 @@ const categories = [...new Set(items.map((item) => item.data.category))];
 <script>
   const cards = Array.from(document.querySelectorAll<HTMLElement>(".blog-card"));
   const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>(".filter-button"));
-  const yearButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("[data-year]"));
+  const yearButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("button[data-year]"));
   const search = document.querySelector<HTMLInputElement>("#blog-search");
   const sort = document.querySelector<HTMLSelectElement>("#blog-sort");
   const list = document.querySelector<HTMLElement>("#blog-list");
