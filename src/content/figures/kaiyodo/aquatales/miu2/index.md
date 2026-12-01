@@ -19,6 +19,9 @@ figureIds:
   - kaiyodo/aquatales/miu2/011
   - kaiyodo/aquatales/miu2/012
   - kaiyodo/aquatales/miu2/013
+  - kaiyodo/aquatales/miu2/014
+  - kaiyodo/aquatales/miu2/015
+  - kaiyodo/aquatales/miu2/016
 executiveProducer: "-"
 seriesName: "アクアテイルズ"
 releaseStart: "2001.09"

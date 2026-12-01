@@ -17,6 +17,8 @@ tags:
   - "-"
 figureTopImage: "miu_2_030.jpg"
 coverImage: "miu_2_030.jpg"
+themes:
+  - "船舶"
 topics:
   - title: ""
     images:
