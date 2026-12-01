@@ -14,14 +14,33 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+const hasTweets = /twitter-tweet|(?:twitter|x)\.com\/\w+\/status\//.test(entry.body ?? "");
 ---
 <BaseLayout title={`${entry.data.title} | NATURE FIGURE`} description={entry.data.description}>
   <div class="breadcrumb"><a href={siteUrl("/blog/")}>BLOG</a> / {entry.data.title}</div>
   <p class="eyebrow">{entry.data.category.toUpperCase()}</p>
   <h1>{entry.data.title}</h1>
   {entry.data.date && <p class="meta">{entry.data.date.toLocaleDateString("ja-JP")}</p>}
-  <article class="detail">
+  <article class="detail legacy-blog-content">
     {entry.data.coverImage && <img class="hero-image" src={siteUrl(entry.data.coverImage)} alt={entry.data.title} />}
     <Content />
   </article>
+  {hasTweets && <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>}
+  <script>
+    const overlay = document.createElement("div");
+    overlay.className = "lightbox";
+    overlay.hidden = true;
+    const big = document.createElement("img");
+    overlay.append(big);
+    document.body.append(overlay);
+    overlay.addEventListener("click", () => { overlay.hidden = true; });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") overlay.hidden = true; });
+    document.querySelectorAll<HTMLImageElement>(".photo-group img").forEach((img) => {
+      img.addEventListener("click", () => {
+        big.src = img.currentSrc || img.src;
+        big.alt = img.alt;
+        overlay.hidden = false;
+      });
+    });
+  </script>
 </BaseLayout>
