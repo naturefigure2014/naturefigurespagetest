@@ -119,6 +119,13 @@ h2 { margin-top: 2.5rem; }
 .home-blog-meta { display: flex; align-items: center; gap: 8px; margin-top: 6px; color: #73857e; font-size: .72rem; }
 .home-blog-tag { padding: 2px 8px; border-radius: 999px; background: #eaf3ee; color: #2c7a55; font-weight: 700; }
 
+.legacy-blog-content { overflow-wrap: anywhere; }
+.legacy-blog-content table { width: 100%; border-collapse: collapse; }
+.legacy-blog-content td { padding: .35rem 0; vertical-align: top; }
+.legacy-blog-content img { display: inline-block; max-width: 100%; height: auto; }
+.legacy-blog-content iframe { max-width: 100%; }
+.legacy-blog-content blockquote { margin: 1rem 0; padding-left: 1rem; border-left: 3px solid #dce9e2; }
+
 @media (max-width: 720px) {
   .home-figure-grid--recent { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .home-figure-grid--recent > .home-figure-card { grid-template-columns: 35% minmax(0, 1fr); }

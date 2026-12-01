@@ -95,7 +95,7 @@ const categories = [...new Set(items.map((item) => item.data.category))];
                 </div>
                 <div class="blog-card-media">
                   {item.data.coverImage ? (
-                    <img src={item.data.coverImage} alt="" loading="lazy" />
+                    <img src={siteUrl(item.data.coverImage)} alt="" loading="lazy" />
                   ) : (
                     <div class="blog-placeholder" aria-hidden="true"><span>NATURE<br />FIGURE</span></div>
                   )}

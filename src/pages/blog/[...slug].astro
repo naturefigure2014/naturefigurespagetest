@@ -18,7 +18,7 @@ const { Content } = await render(entry);
   <h1>{entry.data.title}</h1>
   {entry.data.date && <p class="meta">{entry.data.date.toLocaleDateString("ja-JP")}</p>}
   <article class="detail">
-    {entry.data.coverImage && <img class="hero-image" src={entry.data.coverImage} alt={entry.data.title} />}
+    {entry.data.coverImage && <img class="hero-image" src={siteUrl(entry.data.coverImage)} alt={entry.data.title} />}
     <Content />
   </article>
 </BaseLayout>

@@ -402,7 +402,7 @@ const resourceSections = [
           <h2>関連するブログ</h2>
           {relatedBlogs.slice(0, 3).map((blog) => (
             <a class="related-item" href={siteUrl(`/blog/${blog.id}/`)}>
-              {blog.data.coverImage ? <img src={blog.data.coverImage} alt="" /> : <span class="related-placeholder">BLOG</span>}
+              {blog.data.coverImage ? <img src={siteUrl(blog.data.coverImage)} alt="" /> : <span class="related-placeholder">BLOG</span>}
               <span>
                 <strong>{blog.data.title}</strong>
                 <small>{blog.data.date ? formatDate(blog.data.date) : ""}</small>

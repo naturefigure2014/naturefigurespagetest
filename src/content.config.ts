@@ -111,7 +111,8 @@ const blog = defineCollection({
     relatedTitles: z.array(z.string()).default([]),
     relatedFigures: z.array(z.string()).default([]),
     relatedWorks: z.array(z.string()).default([]),
-    coverImage: z.string().optional()
+    coverImage: z.string().optional(),
+    legacyPath: z.string().optional()
   })
 });
 
