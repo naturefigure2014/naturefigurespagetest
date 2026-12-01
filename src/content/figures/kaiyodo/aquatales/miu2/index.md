@@ -19,6 +19,9 @@ figureIds:
   - kaiyodo/aquatales/miu2/011
   - kaiyodo/aquatales/miu2/012
   - kaiyodo/aquatales/miu2/013
+  - kaiyodo/aquatales/miu2/014
+  - kaiyodo/aquatales/miu2/015
+  - kaiyodo/aquatales/miu2/016
 executiveProducer: "-"
 seriesName: "アクアテイルズ"
 releaseStart: "2001.09"
@@ -41,6 +44,21 @@ resources:
     image: "img/shinnkaitannsahukuhukuro1.jpg"
     description: |
       上記書籍の通販で入手できた蓄光版セット。 折り目無しの解説書９枚も入っています。 最初の「AQUATALES」である点に注目。
+topics:
+  - title: "ボトルキャップ道"
+    images:
+      - "img/miu_2_054.jpg"
+      - "img/miu2_062.jpg"
+    comment: |
+      シーラカンス蓄光版が付属した「ボトルキャップ道」。ブリスターパッケージ入り。
+  - title: "蓄光版パッケージ"
+    images:
+      - "img/miu2_060.jpg"
+      - "img/miu2_061.jpg"
+    comment: |
+      上記書籍の通販で入手できた蓄光版セット。
+      折り目無しの解説書9枚も入っています。
+      最初の「AQUATALES」である点に注目。
 ---
 
 ### 概要
