@@ -1,15 +1,13 @@
 ---
 title: "ネイチャーテクニカラー ダイオウグソクムシ"
 description: ""
-contentType: title
-titleId: ikimon/big/giantisopod
-kind: series
+contentType: figure
 maker: "奇譚クラブ"
-figureIds: []
 seriesName: "-"
 releaseStart: "2014.12"
 price: "9,800円"
-species: "-"
+species: "ダイオウグソクムシ"
+speciesGroup: "ダンゴムシ・ワラジムシ類"
 genre:
   - "-"
 tags:
@@ -21,6 +19,7 @@ freetag:
     value: "コチラ"
   - label: "関連"
     value: "ダイオウグソクムシとオオグソクムシ 、 深海生物２"
+figureTopImage: "img/daiougusoku011.jpg"
 coverImage: "img/daiougusoku011.jpg"
 collectionImage: "img/daiougusoku011.jpg"
 ---

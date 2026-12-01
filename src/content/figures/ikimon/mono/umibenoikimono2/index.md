@@ -1,5 +1,5 @@
 ---
-title: "index"
+title: "ネイチャーテクニカラー MONO PLUS うみべのいきもの2"
 description: ""
 contentType: title
 titleId: ikimon/mono/umibenoikimono2
