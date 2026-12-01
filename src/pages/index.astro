@@ -99,7 +99,7 @@ const recentPosts = (await getCollection("blog"))
     </div>
     <div class="home-blog-grid">
       {recentPosts.map((post) => (
-        <a class="home-blog-card" href={siteUrl(`/blog/${post.id}/`)}>
+        <a class="home-blog-card" href={siteUrl(`/blog/${normalizeId(post.id)}/`)}>
           {post.data.coverImage ? (
             <img src={siteUrl(post.data.coverImage)} alt="" loading="lazy" />
           ) : (
