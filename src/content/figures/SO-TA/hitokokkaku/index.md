@@ -5,7 +5,8 @@ contentType: title
 titleId: SO-TA/hitokokkaku
 kind: series
 maker: "SO-TA"
-figureIds: []
+figureIds:
+  - SO-TA/hitokokkaku/001
 seriesName: "-"
 releaseStart: "2022.01"
 price: "500円"

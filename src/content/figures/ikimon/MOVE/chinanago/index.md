@@ -1,5 +1,5 @@
 ---
-title: "index"
+title: "チンアナゴニョキニョキ"
 description: ""
 contentType: title
 titleId: ikimon/MOVE/chinanago

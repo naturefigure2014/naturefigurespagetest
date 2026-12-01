@@ -20,6 +20,8 @@ freetag:
     value: "コチラ"
 figureTopImage: "img/miniAshura001.jpg"
 coverImage: "img/miniAshura001.jpg"
+themes:
+  - "仏像"
 topics:
   - title: ""
     images:
