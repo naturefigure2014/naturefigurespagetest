@@ -21,6 +21,8 @@ freetag:
 figureTopImage: "img/jamstec003.jpg"
 coverImage: "img/jamstec003.jpg"
 collectionImage: "img/jamstec003.jpg"
+themes:
+  - "船舶"
 resources:
   guide:
     image: "img/shinnkai6500book.jpg"
