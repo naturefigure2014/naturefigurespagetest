@@ -1,12 +1,8 @@
 ---
 title: "JAMSTEC しんかい6500ストラップ"
 description: ""
-contentType: title
-titleId: kaiyodo/shokugann/jamstec
-kind: series
+contentType: figure
 maker: "海洋堂"
-figureIds:
-  - kaiyodo/shokugann/jamstec/001
 executiveProducer: "-"
 seriesName: "-"
 releaseStart: "-"
@@ -22,6 +18,7 @@ freetag:
     value: "横浜研究所地球情報館売店、GODAC売店、JAMSTEC横須賀本部売店の他、各種イベント会場"
   - label: "フィギュア製作"
     value: "海洋堂"
+figureTopImage: "img/jamstec003.jpg"
 coverImage: "img/jamstec003.jpg"
 collectionImage: "img/jamstec003.jpg"
 resources:
