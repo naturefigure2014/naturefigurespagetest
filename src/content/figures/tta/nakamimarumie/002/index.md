@@ -6,7 +6,7 @@ titleId: tta/nakamimarumie
 figureId: "002"
 maker: "ユージン・タカラトミー"
 sculptor: "-"
-species: "肉牛"
+species: "ウシ"
 price: "200円"
 releaseStart: "2006.06"
 genre:

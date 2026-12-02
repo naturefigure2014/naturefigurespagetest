@@ -6,7 +6,7 @@ titleId: SO-TA/rojohakubutsukan_soshoku
 figureId: "002"
 maker: "スタジオソータ"
 sculptor: "-"
-species: "ゾウ"
+species: "アジアゾウ"
 speciesGroup: "ゾウ類"
 price: "660円（ボックス）/500円（ガチャ）"
 releaseStart: "2024.05"

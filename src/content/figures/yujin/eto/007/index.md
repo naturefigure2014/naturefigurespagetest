@@ -6,7 +6,7 @@ titleId: yujin/eto
 figureId: "007"
 maker: "ユージン"
 sculptor: "-"
-species: "イエウマ"
+species: "ウマ"
 price: "百園 監修：奥山秀輝 協力：宮島町立宮島水族館"
 releaseStart: "2003.01"
 genre:
