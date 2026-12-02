@@ -6,6 +6,7 @@ import { getSortedCollection as getCollection } from "../../lib/content";
 import { resolveFigureImage } from "../../lib/figure-images";
 import { siteUrl } from "../../lib/site-url";
 const items = await getCollection("works");
+const normalizeContentId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 const figures = await getCollection("figures");
 const legacyFigureIds = [
   "works/legacy-single/tyrano_tosoukit",
@@ -16,7 +17,7 @@ const legacyFigureIds = [
   "works/legacy-single/tyrano",
 ];
 const legacyFigures = legacyFigureIds.flatMap((id) => {
-  const figure = figures.find((item) => item.id === id);
+  const figure = figures.find((item) => normalizeContentId(item.id) === id);
   return figure ? [figure] : [];
 });
 ---
@@ -33,7 +34,7 @@ const legacyFigures = legacyFigureIds.flatMap((id) => {
 
     <div class="grid">
       {items.map((item) => (
-        <Card href={siteUrl(`/works/${item.id}/`)} label={item.data.type.toUpperCase()} title={item.data.title} description={item.data.description} image={item.data.images[0]} />
+        <Card href={siteUrl(`/works/${normalizeContentId(item.id)}/`)} label={item.data.type.toUpperCase()} title={item.data.title} description={item.data.description} image={item.data.images[0]} />
       ))}
     </div>
     <section>
