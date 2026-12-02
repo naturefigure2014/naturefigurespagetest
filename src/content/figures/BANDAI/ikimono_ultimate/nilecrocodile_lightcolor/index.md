@@ -5,7 +5,7 @@ contentType: figure
 maker: "バンダイ"
 sculptor: "-"
 seriesName: "-"
-species: "-"
+species: "ナイルワニ"
 price: "22,000円"
 releaseStart: "2025.05"
 genre:

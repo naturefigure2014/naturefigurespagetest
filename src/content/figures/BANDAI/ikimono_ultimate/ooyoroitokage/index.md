@@ -5,7 +5,7 @@ contentType: figure
 maker: "バンダイ"
 sculptor: "-"
 seriesName: "-"
-species: "-"
+species: "オオヨロイトカゲ"
 price: "19,800円"
 releaseStart: "2025.11"
 genre:
