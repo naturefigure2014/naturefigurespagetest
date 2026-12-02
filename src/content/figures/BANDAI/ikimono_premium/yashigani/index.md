@@ -5,7 +5,7 @@ contentType: figure
 maker: "バンダイ"
 sculptor: "-"
 seriesName: "-"
-species: "-"
+species: "ヤシガニ"
 price: "7,700円"
 releaseStart: "2023.10"
 genre:
