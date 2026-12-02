@@ -6,8 +6,8 @@ titleId: BANDAI/ichibankuzi_insect
 figureId: "002"
 maker: "BANDAI SPIRITS"
 sculptor: "-"
-species: "-"
-speciesGroup: "-"
+species: "クマゼミ"
+speciesGroup: "セミ類"
 price: "680円"
 releaseStart: "2020.07"
 genre:
