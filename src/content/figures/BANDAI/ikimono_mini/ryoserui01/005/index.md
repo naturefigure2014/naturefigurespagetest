@@ -6,7 +6,7 @@ titleId: BANDAI/ikimono_mini/ryoserui01
 figureId: "005"
 maker: "バンダイ"
 sculptor: "-"
-species: "オキナワイシカワガエル"
+species: "イシカワガエル"
 speciesGroup: "カエル類"
 price: "500円"
 releaseStart: "2024.05"
