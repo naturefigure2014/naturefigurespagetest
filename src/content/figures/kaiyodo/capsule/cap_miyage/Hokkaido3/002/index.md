@@ -7,7 +7,7 @@ figureId: "002"
 maker: "海洋堂"
 sculptor: "山本聖士"
 executiveProducer: "-"
-species: "サラブレッド"
+species: "ウマ"
 speciesGroup: "奇蹄類"
 themes:
   - "その他スポーツ"

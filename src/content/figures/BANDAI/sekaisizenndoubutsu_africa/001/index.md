@@ -6,7 +6,7 @@ titleId: BANDAI/sekaisizenndoubutsu_africa
 figureId: "001"
 maker: "バンダイ"
 sculptor: "-"
-species: "ゾウ"
+species: "アフリカゾウ"
 price: "-"
 releaseStart: "-"
 genre:

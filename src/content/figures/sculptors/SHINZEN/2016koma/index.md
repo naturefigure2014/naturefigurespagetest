@@ -5,7 +5,7 @@ titleId: "sculptors/SHINZEN"
 contentType: figure
 sculptor: "竹内しんぜん"
 seriesName: "-"
-species: "トラ"
+species: "ベンガルトラ"
 price: "-"
 releaseStart: "-"
 genre:
