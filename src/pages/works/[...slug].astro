@@ -6,7 +6,7 @@ import { siteUrl } from "../../lib/site-url";
 
 export async function getStaticPaths() {
   const entries = await getCollection("works");
-  return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+  return entries.map((entry) => ({ params: { slug: entry.id.replace(/\/index(?:\.md)?$/, "") }, props: { entry } }));
 }
 
 const { entry } = Astro.props;

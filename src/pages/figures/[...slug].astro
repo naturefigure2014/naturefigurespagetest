@@ -385,7 +385,7 @@ const resourceSections = [
         <section class="sidebar-card related-card">
           <h2>関連する作品（WORKS）</h2>
           {relatedWorks.slice(0, 3).map((work) => (
-            <a class="related-item" href={siteUrl(`/works/${work.id}/`)}>
+            <a class="related-item" href={siteUrl(`/works/${normalizeContentId(work.id)}/`)}>
               {work.data.images[0] ? <img src={work.data.images[0]} alt="" /> : <span class="related-placeholder">WORKS</span>}
               <span>
                 <strong>{work.data.title}</strong>
@@ -417,7 +417,7 @@ const resourceSections = [
         <section class="work-callout">
           <strong>このフィギュアを塗装しました</strong>
           <p>自分で制作した作品はこちら</p>
-          <a href={siteUrl(`/works/${relatedWorks[0].id}/`)}>→　塗装作品を見る</a>
+          <a href={siteUrl(`/works/${normalizeContentId(relatedWorks[0].id)}/`)}>→　塗装作品を見る</a>
         </section>
       )}
 
