@@ -26,6 +26,12 @@ resources:
     image: "img/yamoriEXbook2.jpg"
   displayPop:
     image: "img/yamoriEX028.jpg"
+topics:
+  - title: ""
+    images:
+      - "006/yamoriEX027.jpg"
+    comment: |
+      これまでの4作でレオパの色は毎回違います。 今回3色加わり、合計9色。
 ---
 
 ### 概要

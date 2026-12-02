@@ -5,7 +5,7 @@ contentType: figure
 maker: "バンダイ"
 sculptor: "-"
 seriesName: "-"
-species: "-"
+species: "パンサーカメレオン"
 price: "9,900円"
 releaseStart: "2024.12"
 genre:
