@@ -38,8 +38,6 @@ tags:
 freetag:
   - label: "2001年発売。一箱250円、ブラインドパッケージ仕様。発売元"
     value: "バンダイ"
-  - label: "動物フィギュア2～3体と写真家"
-    value: "岩合光安昭氏の写真カード付き。こちらの写真カードは背景としても使うことが出来ます。クオリティは同時期の他社のシリーズに比べると甘い部分もありますが、ヌーやサイ、オカピあたりの出来は気に入っています。"
 coverImage: "img/sekaishizenn_africa301.jpg"
 collectionImage: "img/sekaishizenn_africa301.jpg"
 resources:

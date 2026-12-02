@@ -11,6 +11,8 @@ figureIds:
   - BANDAI/ichibankuzi_insect2/003
   - BANDAI/ichibankuzi_insect2/004
   - BANDAI/ichibankuzi_insect2/005
+  - BANDAI/ichibankuzi_insect2/006
+  - BANDAI/ichibankuzi_insect2/007
 seriesName: "-"
 releaseStart: "2021.07"
 price: "680円"
@@ -26,6 +28,12 @@ freetag:
     value: "コチラ"
 coverImage: "img/konchu2_039.jpg"
 collectionImage: "img/konchu2_039.jpg"
+topics:
+  - title: "戦績"
+    images:
+      - "img/konchu2_040.jpg"
+    comment: |
+      残り13回でフィギュア６個（ラストワン含む）という、フィギュアオタク的にはうれしい残り方のところで大人買い。
 ---
 
 ### 概要

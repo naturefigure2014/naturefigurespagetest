@@ -1,12 +1,12 @@
 ---
-title: "F賞 タオル"
+title: "E賞 アゲハチョウ幼虫（臭角） コードフィギュア"
 description: ""
 contentType: figure
 titleId: BANDAI/ichibankuzi_insect2
 figureId: "003"
 maker: "BANDAI SPIRITS"
 sculptor: "-"
-species: "-"
+species: "アゲハチョウ"
 speciesGroup: "-"
 price: "680円"
 releaseStart: "2021.07"
@@ -14,20 +14,17 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "konchu2_030.jpg"
-coverImage: "konchu2_030.jpg"
+figureTopImage: "konchu2_009.jpg"
+coverImage: "konchu2_009.jpg"
 topics:
   - title: ""
     images:
-      - "konchu2_030.jpg"
+      - "konchu2_009.jpg"
+      - "konchu2_010.jpg"
+  - title: ""
+    images:
+      - "konchu2_011.jpg"
+      - "konchu2_012.jpg"
     comment: |
-      今回のタオル柄はバリエーションに富んでいます。 あんまりこのサイズのタオルたくさんあっても困るんですけどね。
-  - title: ""
-    images:
-      - "konchu2_031.jpg"
-      - "konchu2_032.jpg"
-  - title: ""
-    images:
-      - "konchu2_034.jpg"
-      - "konchu2_033.jpg"
+      イモムシもコードをつかみます。 原型は前作のものを流用しているようです（ツノが追加されている）。 コチラは鮮やかな塗装が施されており、E賞では一番出来がよいかも。
 ---

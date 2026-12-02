@@ -10,9 +10,6 @@ figureIds:
   - BANDAI/ichibankuzi_insect/002
   - BANDAI/ichibankuzi_insect/003
   - BANDAI/ichibankuzi_insect/004
-  - BANDAI/ichibankuzi_insect/005
-  - BANDAI/ichibankuzi_insect/006
-  - BANDAI/ichibankuzi_insect/007
 seriesName: "-"
 releaseStart: "2020.07"
 price: "680円"
@@ -28,6 +25,24 @@ freetag:
     value: "コチラ"
 coverImage: "img/ichiban_B005.jpg"
 collectionImage: "img/ichiban_B005.jpg"
+topics:
+  - title: "先着特典"
+    images:
+      - "img/ichiban_omake.jpg"
+    comment: |
+      各店先着20枚。３回買うごとに１枚もらえました。 ラインナップはタマムシ、コガネイナゴ、モンシロチョウ、キアゲハ幼虫、ショウジョウトンボ、アブラゼミ。 し、渋い・・・。
+  - title: "貼付け表"
+    images:
+      - "img/ichiban004.jpg"
+    comment: |
+      一番くじの特徴として、現在の賞の排出具合が分かります。ここからアソートも分かりますね。
+  - title: "戦績"
+    images:
+      - "img/ichiban003.jpg"
+      - "img/ichiban001.jpg"
+      - "img/ichiban002.jpg"
+    comment: |
+      １０回で上位賞が出ず、やめようかと思いました。 値下げしている店で泣きの５回を実施してようやくB賞。 テンパって２枚目のトノサマバッタのタオルを選んでいる点に注目。
 ---
 
 【概要】<br />

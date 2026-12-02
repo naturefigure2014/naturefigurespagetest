@@ -1,0 +1,299 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html dir="ltr" xmlns="http://www.w3.org/1999/xhtml">
+
+<!-- #BeginTemplate "../../master.dwt" -->
+
+<head>
+
+<!--スマホ対応↓-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes"/>
+<!--スマホ対応↑-->
+
+<meta content="ja" http-equiv="Content-Language" />
+<!-- #BeginEditable "doctitle" -->
+<title>アクアテイルズﾘﾍﾟｲﾝﾄ</title>
+<!-- #EndEditable -->
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+<link href="../../style.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+</style>
+</head>
+
+<body>
+<div id="container">
+<div id="header">動物フィギュアを中心に紹介するページ。</div>
+<div id="masthead">
+</div>
+<div id="top_nav">
+	<ul>
+		<li><a href="../../index.html">HOME</a></li>
+		<li><a href="../../masterarts/index.html">素晴らしき逸品たち</a></li>
+		<li><a href="../../production.html">塗装・改造</a></li>
+		<li><a href="../../blog/index.html">ブログ</a></li>
+	<li><a href="../../Twitter/index.html">Twitter</a></li>
+	</ul>
+</div>
+
+	<div id="left_col">
+		<ul>
+			<li>
+			<a href="../../kaiyodo_animal/index.html">
+			<img alt="海洋堂ミニチュア生き物1" class="left_col_pic" src="../../img/navi/navi_kaiyodo_nature1.png" /></a></li>
+			<li>
+			<a href="../../kaiyodo_animal/index2.html">
+			<img alt="海洋堂ミニチュア生き物2" class="left_col_pic" src="../../img/navi/navi_kaiyodo_nature2.png" /></a></li>
+			<li>
+			<a href="../../kaiyodo_dino/index.html">
+			<img alt="海洋堂ミニチュア古代生物" class="left_col_pic" src="../../img/navi/navi_kaiyodo_nature3.png" /></a></li>
+			<li>
+			<a href="../../kaiyodo_Kit_Prepaint/index.html">
+			<img alt="海洋堂ガレージキット・完成品" class="left_col_pic" src="../../img/navi/navi_kaiyodo_GK_Prepaint.png" /></a></li>
+			<li>
+			<a href="../../kaiyodo_culture/index.html">
+			<img alt="海洋堂カルチャーモノ" class="left_col_pic" src="../../img/navi/navi_kaiyodo_calture.png" /></a></li>
+			<li>
+			<a href="../../ntc/index.html">
+			<img alt="いきもん" class="left_col_pic" src="../../img/navi/navi_ikimon.png" /></a></li>
+			<li>
+			<a href="../../yujin/index.html">
+			<img alt="ユージン" class="left_col_pic" src="../../img/navi/navi_yujin.png" /></a></li>
+			<li>
+			<a href="../../BANDAI/index.html">
+			<img alt="バンダイ" class="left_col_pic" src="../../img/navi/navi_BANDAI.png" /></a></li>
+			<li>
+			<a href="../../etc/index.html">
+			<img alt="その他メーカ" class="left_col_pic" src="../../img/navi/navi_etc.png" /></a></li>
+			<li>
+			<a href="../../nonmaker/index.html">
+			<img alt="ガレージキット" class="left_col_pic" src="../../img/navi/navi_GK_etc.png" /></a></li>
+		</ul>
+	</div>
+	<div id="page_content">
+	
+		<!-- #BeginEditable "content" -->
+	
+	<div id="collection_page">
+		<div id="collection_page_head">
+		<h4>【塗装】アクアテイルズ　リペイント（～2019/5）</h4>
+			<p>
+			海洋堂の水生生物ミニチュアをリペイント。水族館ガチャだけでなく、海洋堂のほかのブランドのものも共通台座に乗せることで、「なんちゃってアクアテイルズ」にしてしまいます。<br />
+			最近の海洋堂ガチャはラインナップに過去作の流用が多いので、それなら自分でも作れるんじゃね？と始めてみました。<br />
+			関連：<a href="../animatales_repaint">日本の動物リペイント</a>、<a href="../wildrush_repaint">世界の動物リペイント</a><br />
+			</p>
+		</div>
+		<div id="collection_page_main">
+		
+			<table style="width: 100%">
+<!--
+<tr>
+<th colspan="2">&nbsp;</th></tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">&nbsp;</td>
+</tr>
+
+
+<tr>
+<th colspan="2">&nbsp;</th></tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">&nbsp;</td>
+</tr>
+-->
+<tr>
+<th colspan="2" id="season1">第1弾</th></tr>
+<tr>
+<td colspan="2"><a href="img/hozukiika013.jpg">
+<img height="283" src="img/hozukiika013_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika013.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">
+海洋堂の水棲生物達をリペイントし、ネームプレートつき共通台座で仕上げてみました。「とりあえず6種」と考えていたので、「第1弾」としています。アクアテイルズらしく台座を青色にして見ましたが、偶然にも海洋堂の企業カラーと同じではないですか。もはや水棲生物にこだわらなくてもいいかなぁと思っています。</td>
+</tr>
+
+<tr>
+<th colspan="2" id="hozuki">ダイオウホウズキイカとマッコウクジラ</th></tr>
+<tr>
+<td><a href="img/hozukiika009.jpg">
+<img height="283" src="img/hozukiika009_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika009.jpg" --></a></td>
+<td><a href="img/hozukiika010.jpg">
+<img height="283" src="img/hozukiika010_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika010.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/hozukiika011.jpg">
+<img height="283" src="img/hozukiika011_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika011.jpg" --></a></td>
+<td><a href="img/hozukiika001.jpg">
+<img height="283" src="img/hozukiika001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika001.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2019/05　オリジナル：<a href="../../aqua/AQUARIUMFIGURECOLLECTION/shinnkai">深海生物(2016)</a>、<a href="../../aqua/miu2">深海生物フィギュアコレクション２</a><br />
+「第1弾」最後の一枠は豪華に。18年前の「深海生物フィギュアコレクション」のオマージュ。</td>
+</tr>
+<tr>
+<td><a href="img/hozukiika005.jpg">
+<img height="283" src="img/hozukiika005_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika005.jpg" --></a></td>
+<td><a href="img/hozukiika007.jpg">
+<img height="283" src="img/hozukiika007_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika007.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/hozukiika008.jpg">
+<img height="283" src="img/hozukiika008_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika008.jpg" --></a></td>
+<td><a href="img/hozukiika006.jpg">
+<img height="283" src="img/hozukiika006_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika006.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/hozukiika012.jpg">
+<img height="283" src="img/hozukiika012_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika012.jpg" --></a></td>
+<td><a href="img/hozukiika002.jpg">
+<img height="283" src="img/hozukiika002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika002.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">
+海洋堂といきもん、2社から立体化されて一躍有名になったダイオウホウズキイカ。<br />
+塗装の見本を探す際、普通に赤色に塗っても面白味がないなぁと思っており、改めて「深海展2017」の図録を開いてみるとなかなか攻めたカラーリングを発見。<br />
+以前の<a href="../dinotales_repaint/index.html#saizensen2">ナショジオカラーのケツァルコアトルス</a>と同じく、勝手に公式フィギュア化。</td>
+</tr>
+<tr>
+<td><a href="img/hozukiika003.jpg">
+<img height="283" src="img/hozukiika003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika003.jpg" --></a></td>
+<td><a href="img/hozukiika004.jpg">
+<img height="283" src="img/hozukiika004_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/hozukiika004.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">
+オリジナルからダイオウイカをそぎ落としまし、イカがいた部分はパテで修正。オリジナル版は原型が素晴らしいのに、サイズ感と当時の量産技術のせいでちょっと物足りないところがあったんですよね（大サイズ版は<a href="../../masterarts/matsumura/img/makko.jpg">コチラ</a>）。<br />
+今回の組み合わせではマッコウクジラを15メートルとすると、ダイオウホウズキイカは約20メートル。実際より5メートルほど大きいですが、それくらいのサイズも「いたかもしれないらしい」ので、まぁOK。</td>
+</tr>
+<tr>
+<th colspan="2" id="mannta">オニイトマキエイ</th></tr>
+<tr>
+<td><a href="img/manta004.jpg">
+<img height="283" src="img/manta004_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/manta004.jpg" --></a></td>
+<td><a href="img/manta001.jpg">
+<img height="283" src="img/manta001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/manta001.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/manta002.jpg">
+<img height="283" src="img/manta002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/manta002.jpg" --></a></td>
+<td><a href="img/manta003.jpg">
+<img height="283" src="img/manta003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/manta003.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2019/05　オリジナル：<a href="../../anima/anima_jap3">日本の動物３</a><br />
+こちらも原型は素晴らしいのに、分割線がもったいないフィギュアを改修。グラデーションを出したかったのですが、やや絵画的な表現になってしまいましたね。</td>
+</tr>
+<tr>
+<th colspan="2" id="kaiman_kai">メガネカイマン（ベース追加）</th></tr>
+<tr>
+<td><a href="img/kaiman_kai002.jpg">
+<img height="283" src="img/kaiman_kai002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/kaiman_kai002.jpg" --></a></td>
+<td><a href="img/kaiman_kai003.jpg">
+<img height="283" src="img/kaiman_kai003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/kaiman_kai003.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/kaiman_kai004.jpg">
+<img height="283" src="img/kaiman_kai004_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/kaiman_kai004.jpg" --></a></td>
+<td><a href="img/kaiman_kai001.jpg">
+<img height="283" src="img/kaiman_kai001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/kaiman_kai001.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2019/05　オリジナル：<a href="../../kaiyodo_Capsule/CapQ/WILDRUSH2">ワイルドラッシュ２</a><br />
+こちらは以前、塗装教室で塗装したものをそのまま使用。100均でUVレジンを見つけたので試しに使ってみました。アマゾン川をイメージしているのに、かなり透き通った美しい水のようになってしまったので、裏を塗ったりちょっとやすったりしてにごった感じを出そうとしています。</td>
+</tr>
+
+
+<tr>
+<th colspan="2" id="zato">ザトウクジラ</th></tr>
+<tr>
+<td><a href="img/zatou001.jpg">
+<img height="283" src="img/zatou001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/zatou001.jpg" --></a></td>
+<td><a href="img/zatou002.jpg">
+<img height="283" src="img/zatou002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/zatou002.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/zatou003.jpg">
+<img height="283" src="img/zatou003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/zatou003.jpg" --></a></td>
+<td><a href="img/nitari005.jpg">
+<img height="283" src="img/nitari005_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/nitari005.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2019/05　オリジナル：<a href="../../anima/anima_jap6">日本の動物6</a><br />
+もともとリペイントまで終わっていましたが、<a href="../../masterarts/matsumura/img/matsumura018.jpg">これ</a>のように支柱を付けてあげたいと思っていました。やはり松村モデルのクジラは美しい。<br />
+なんちゃってアクアテイルズは今のところ全3種。シリーズとしては6種は欲しいですね。<br />
+</td>
+</tr>
+<tr>
+<th colspan="2" id="nitari">ニタリクジラ（水中表現）</th></tr>
+<tr>
+<td><a href="img/nitari002.jpg">
+<img height="283" src="img/nitari002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/nitari002.jpg" --></a></td>
+<td><a href="img/nitari004.jpg">
+<img height="283" src="img/nitari004_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/nitari004.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/nitari003.jpg">
+<img height="283" src="img/nitari003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/nitari003.jpg" --></a></td>
+<td><a href="img/nitari001.jpg">
+<img height="283" src="img/nitari001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/nitari001.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2019/05　オリジナル：<a href="../../anima/anima_jap3">日本の動物３</a><br />
+海洋堂のニタリクジラフィギュアは、<a href="../../anima/anima_jap3">日本の動物３</a>、<a href="../../kaiyodo_Kit_Prepaint/nitarikuzira">砂浜美術館モデル</a>、<a href="../../kaiyodo_Capsule/cap_miyage/index.html#kochi">フィギュアみやげ</a>（これら３つは同一原型）、<a href="../../anima/anima_japIV">カプセルQ</a>で2タイプとかなり多く作られています。普通にリペイントしても面白味がない（砂浜美術館モデルは分割なしで非常に美しい）ので、かねてから挑戦したかった水中表現に挑戦。海上から水中に降り注ぐ日光を浴びる様子を再現してみました。まだまだ修行が足りませんね。<br />
+</td>
+</tr>
+<tr>
+<th colspan="2" id="indian">ウツボ（インディアンモレイ）</th></tr>
+<tr>
+<td><a href="img/utsubo001.jpg">
+<img height="283" src="img/utsubo001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/utsubo001.jpg" --></a></td>
+<td><a href="img/utsubo002.jpg">
+<img height="283" src="img/utsubo002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/utsubo002.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/utsubo003.jpg">
+<img height="283" src="img/utsubo003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/utsubo003.jpg" --></a></td>
+<td><a href="img/utsubo004.jpg">
+<img height="283" src="img/utsubo004_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/utsubo004.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/utsubo005.jpg">
+<img height="283" src="img/utsubo005_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/utsubo005.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2019/05　オリジナル：<a href="../../aqua/enosui/hukkoku">新江ノ島水族館立体生物図録【復刻版】</a><br />
+流通名は「インディアンモレイ」。<br />
+この柄が量産品ではあまり見かけなかったので作ってみました。見よ、これこそ人力タンポ印刷。<br />
+筆でひたすらちまちま塗っています。なかなかよくできました。</td>
+</tr>
+
+</table>
+
+
+		</div>
+		</div>
+		<!-- #EndEditable -->
+		</div>
+
+<div id="footer">
+	Copyright (C) 2014 ネイチャーフィギュアのページ All rights reserved.</div>
+</div>
+</body>
+
+<!-- #EndTemplate -->
+
+</html>

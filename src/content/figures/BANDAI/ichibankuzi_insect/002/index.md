@@ -1,12 +1,12 @@
 ---
-title: "E賞 デスクトップフィギュア（セミの抜け殻）"
+title: "E賞 デスクトップフィギュア（アブラゼミ幼虫）"
 description: ""
 contentType: figure
 titleId: BANDAI/ichibankuzi_insect
 figureId: "002"
 maker: "BANDAI SPIRITS"
 sculptor: "-"
-species: "-"
+species: "アブラゼミ"
 speciesGroup: "-"
 price: "680円"
 releaseStart: "2020.07"

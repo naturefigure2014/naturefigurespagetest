@@ -1,0 +1,457 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html dir="ltr" xmlns="http://www.w3.org/1999/xhtml">
+
+<!-- #BeginTemplate "../../master.dwt" -->
+
+<head>
+
+<!--スマホ対応↓-->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes"/>
+<!--スマホ対応↑-->
+
+<meta content="ja" http-equiv="Content-Language" />
+<!-- #BeginEditable "doctitle" -->
+<title>アニマテイルズﾘﾍﾟｲﾝﾄ</title>
+<!-- #EndEditable -->
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type" />
+<link href="../../style.css" rel="stylesheet" type="text/css" />
+<style type="text/css">
+</style>
+</head>
+
+<body>
+<div id="container">
+<div id="header">動物フィギュアを中心に紹介するページ。</div>
+<div id="masthead">
+</div>
+<div id="top_nav">
+	<ul>
+		<li><a href="../../index.html">HOME</a></li>
+		<li><a href="../../masterarts/index.html">素晴らしき逸品たち</a></li>
+		<li><a href="../../production.html">塗装・改造</a></li>
+		<li><a href="../../blog/index.html">ブログ</a></li>
+	<li><a href="../../Twitter/index.html">Twitter</a></li>
+	</ul>
+</div>
+
+	<div id="left_col">
+		<ul>
+			<li>
+			<a href="../../kaiyodo_animal/index.html">
+			<img alt="海洋堂ミニチュア生き物1" class="left_col_pic" src="../../img/navi/navi_kaiyodo_nature1.png" /></a></li>
+			<li>
+			<a href="../../kaiyodo_animal/index2.html">
+			<img alt="海洋堂ミニチュア生き物2" class="left_col_pic" src="../../img/navi/navi_kaiyodo_nature2.png" /></a></li>
+			<li>
+			<a href="../../kaiyodo_dino/index.html">
+			<img alt="海洋堂ミニチュア古代生物" class="left_col_pic" src="../../img/navi/navi_kaiyodo_nature3.png" /></a></li>
+			<li>
+			<a href="../../kaiyodo_Kit_Prepaint/index.html">
+			<img alt="海洋堂ガレージキット・完成品" class="left_col_pic" src="../../img/navi/navi_kaiyodo_GK_Prepaint.png" /></a></li>
+			<li>
+			<a href="../../kaiyodo_culture/index.html">
+			<img alt="海洋堂カルチャーモノ" class="left_col_pic" src="../../img/navi/navi_kaiyodo_calture.png" /></a></li>
+			<li>
+			<a href="../../ntc/index.html">
+			<img alt="いきもん" class="left_col_pic" src="../../img/navi/navi_ikimon.png" /></a></li>
+			<li>
+			<a href="../../yujin/index.html">
+			<img alt="ユージン" class="left_col_pic" src="../../img/navi/navi_yujin.png" /></a></li>
+			<li>
+			<a href="../../BANDAI/index.html">
+			<img alt="バンダイ" class="left_col_pic" src="../../img/navi/navi_BANDAI.png" /></a></li>
+			<li>
+			<a href="../../etc/index.html">
+			<img alt="その他メーカ" class="left_col_pic" src="../../img/navi/navi_etc.png" /></a></li>
+			<li>
+			<a href="../../nonmaker/index.html">
+			<img alt="ガレージキット" class="left_col_pic" src="../../img/navi/navi_GK_etc.png" /></a></li>
+		</ul>
+	</div>
+	<div id="page_content">
+	
+		<!-- #BeginEditable "content" -->
+	
+	<div id="collection_page">
+		<div id="collection_page_head">
+		<h4>【塗装】日本の動物　リペイント</h4>
+			<p>
+			日本の動物シリーズをリペイント。製品版には原型に無い分割線、色見本と大きく違う塗装が気になるので、改善を目指しています。基本的に塗装はアクリラガッシュで統一しています。随時更新。<br />
+			</p>
+		</div>
+		<div id="collection_page_main">
+		
+			<table style="width: 100%">
+						<!--<tr>
+<th colspan="2">&nbsp;</th></tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">&nbsp;</td>
+</tr>-->
+<tr>
+<th colspan="2">ニタリクジラ（水中表現）</th></tr>
+<tr>
+<td><a href="../aquatales_repaint/img/nitari002.jpg">
+<img height="283" src="../aquatales_repaint/img/nitari002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/nitari002.jpg" --></a></td>
+<td><a href="../aquatales_repaint/img/nitari004.jpg">
+<img height="283" src="../aquatales_repaint/img/nitari004_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/aquatales_repaint/img/nitari004.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2019/05　オリジナル：<a href="../../anima/anima_jap3">日本の動物３</a><br />
+詳細は<a href="../aquatales_repaint/index.html#nitari">コチラ</a></td>
+</tr>
+<tr>
+<th colspan="2" id="kuina">ヤンバルクイナ（日本の動物3）</th></tr>
+<tr>
+<td><a href="img/kuina002.jpg">
+<img height="283" src="img/kuina002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/kuina002.jpg" --></a></td>
+<td><a href="img/kuina003.jpg">
+<img height="283" src="img/kuina003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/kuina003.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/kuina004.jpg">
+<img height="283" src="img/kuina004_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/kuina004.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/12　オリジナル：<a href="../../anima/anima_jap3">日本の動物３</a><br />
+細かい模様や羽のグラデーションなど、いろいろと盛り込んだ一作。満足のいく仕上がりです。<br />
+					<a href="../../anima/anima_jap3/img/anima_jap3_084.jpg">
+					<img height="138" src="../../anima/anima_jap3/img/anima_jap3_084_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap3/img/anima_jap3_084.jpg" --></a></td>
+</tr>
+<tr>
+<th colspan="2">エゾモモンガ（日本の動物6）</th></tr>
+<tr>
+<td><a href="img/momonga002.jpg">
+<img height="283" src="img/momonga002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/momonga002.jpg" --></a></td>
+<td><a href="img/momonga001.jpg">
+<img height="283" src="img/momonga001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/momonga001.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/momonga003.jpg">
+<img height="283" src="img/momonga003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/momonga003.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/12　オリジナル：<a href="../../anima/anima_jap6">日本の動物6</a><br />
+とりあえず分割線を埋めたかったのです。毛モノの塗装はこれからも課題ですね。<br />
+<a href="../../anima/anima_jap6/img/anima_jap6013.jpg">
+					<img height="138" src="../../anima/anima_jap6/img/anima_jap6013_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap6/img/anima_jap6013.jpg" --></a></td>
+</tr>
+<tr>
+<th colspan="2">エゾナキウサギ（日本の動物5）</th></tr>
+<tr>
+<td><a href="img/nakiusagi001.jpg">
+<img height="283" src="img/nakiusagi001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/nakiusagi001.jpg" --></a></td>
+<td><a href="img/nakiusagi002.jpg">
+<img height="283" src="img/nakiusagi002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/nakiusagi002.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/nakiusagi003.jpg">
+<img height="283" src="img/nakiusagi003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/nakiusagi003.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/11　オリジナル：<a href="../../anima/anima_jap5">日本の動物5</a><br />
+うーん・・・、思ったのと違う・・・。<br />
+					<a href="../../anima/anima_jap5/img/anima_jap5_009.jpg">
+					<img height="138" src="../../anima/anima_jap5/img/anima_jap5_009_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap5/img/anima_jap5_009.jpg" --></a></td>
+</tr>
+						<tr>
+<th colspan="2" id="kurakake">クラカケアザラシ（日本の動物1）</th></tr>
+<tr>
+<td><a href="img/kurakake001.jpg">
+<img height="283" src="img/kurakake001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/kurakake001.jpg" --></a></td>
+<td><a href="img/kurakake002.jpg">
+<img height="283" src="img/kurakake002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/kurakake002.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/kurakake003.jpg">
+<img height="283" src="img/kurakake003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/kurakake003.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/11　オリジナル：<a href="../../anima/anima_jap1">日本の動物１</a><br />
+初期の日本の動物はかみ合わせの悪さでえらいことになっているので、分割を処理してあげると見栄えがかなり良くなります。<br />
+					<a href="../../anima/anima_jap1/img/anima_jap1_049.jpg">
+					<img height="138" src="../../anima/anima_jap1/img/anima_jap1_049_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap1/img/anima_jap1_049.jpg" --></a><br />
+	</td>
+</tr>
+
+						<tr>
+<th colspan="2">ハタネズミ（日本の動物４）</th></tr>
+<tr>
+<td><a href="img/hatanezumi003.jpg">
+<img height="283" src="img/hatanezumi003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/hatanezumi003.jpg" --></a></td>
+<td><a href="img/hatanezumi002.jpg">
+<img height="283" src="img/hatanezumi002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/hatanezumi002.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/hatanezumi001.jpg">
+<img height="283" src="img/hatanezumi001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/hatanezumi001.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/10　オリジナル：<a href="../../anima/anima_jap4">日本の動物４</a><br />
+ハムスター感が・・・。<br />
+<a href="../../anima/anima_jap4/img/anima_jap4_017.jpg">
+					<img height="138" src="../../anima/anima_jap4/img/anima_jap4_017_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap4/img/anima_jap4_017.jpg" --></a></td>
+</tr>
+						<tr>
+<th colspan="2" id="megamausu">メガマウス（日本の動物４）</th></tr>
+<tr>
+<td><a href="img/mega001.jpg">
+<img height="283" src="img/mega001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/mega001.jpg" --></a></td>
+<td><a href="img/mega002.jpg">
+<img height="283" src="img/mega002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/mega002.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/mega003.jpg">
+<img height="283" src="img/mega003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/mega003.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/10 オリジナル：<a href="../../anima/anima_jap4">日本の動物４</a><br />
+単色だとつまらないので、何色か塗り重ねてみました。口内もちょっとこだわりました。<br />
+					<a href="../../anima/anima_jap4/img/anima_jap4_030.jpg">
+					<img height="138" src="../../anima/anima_jap4/img/anima_jap4_030_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap4/img/anima_jap4_030.jpg" --></a></td>
+</tr>
+						<tr>
+<th colspan="2" id="moriao">モリアオガエル（日本の動物４）</th></tr>
+<tr>
+<td><a href="img/moriao002.jpg">
+<img height="283" src="img/moriao002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/moriao002.jpg" --></a></td>
+<td><a href="img/moriao003.jpg">
+<img height="283" src="img/moriao003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/moriao003.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/moriao001.jpg">
+<img height="283" src="img/moriao001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/moriao001.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/09 オリジナル：<a href="../../anima/anima_jap4">日本の動物４</a><br />
+黄緑が明るすぎたかな・・・。斑点を塗るのは非常に楽しい。<br />
+					<a href="../../anima/anima_jap4/img/anima_jap4_013.jpg">
+					<img height="138" src="../../anima/anima_jap4/img/anima_jap4_013_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap4/img/anima_jap4_013.jpg" --></a><br />
+					</td>
+</tr>
+
+<tr>
+<th colspan="2" id="zenigata">ゼニガタアザラシ（日本の動物４）</th></tr>
+<tr>
+<td><a href="img/zenigata004.jpg">
+<img height="283" src="img/zenigata004_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/zenigata004.jpg" --></a></td>
+<td><a href="img/zenigata001.jpg">
+<img height="283" src="img/zenigata001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/zenigata001.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/zenigata002.jpg">
+<img height="283" src="img/zenigata002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/zenigata002.jpg" --></a></td>
+<td><a href="img/zenigata003.jpg">
+<img height="283" src="img/zenigata003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/zenigata003.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/09　オリジナル：<a href="../../anima/anima_jap4">日本の動物４</a><br />
+分割が気になりすぎた製品版を改修。塗装は色見本を手本にせず、適当にそれらしい画像をネットで探して参考にしました。<br />
+					<a href="../../anima/anima_jap4/img/anima_jap4_045.jpg">
+					<img height="138" src="../../anima/anima_jap4/img/anima_jap4_045_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap4/img/anima_jap4_045.jpg" --></a></td>
+			<tr>
+<th colspan="2" id="semikuzira">セミクジラ（日本の動物３）</th></tr>
+<tr>
+<td><a href="img/anima_re006.jpg">
+<img height="283" src="img/anima_re006_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re006.jpg" --></a></td>
+<td><a href="img/anima_re005.jpg">
+<img height="283" src="img/anima_re005_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re005.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/anima_re007.jpg">
+<img height="283" src="img/anima_re007_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re007.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/09　オリジナル：<a href="../../anima/anima_jap3">日本の動物３</a><br />
+2度目のクジラも分割線処理をとにかく頑張りました。お腹の白はなかなか画像がみつからなったので適当です。<br />
+					<a href="../../anima/anima_jap3/img/anima_jap3_056.jpg">
+					<img height="138" src="../../anima/anima_jap3/img/anima_jap3_056_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap3/img/anima_jap3_056.jpg" --></a></td>
+</tr>
+			<tr>
+<th colspan="2" id="ezorisu">エゾリス（日本の動物５）</th></tr>
+<tr>
+<td><a href="img/anima_re002.jpg">
+<img height="283" src="img/anima_re002_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re002.jpg" --></a></td>
+<td><a href="img/anima_re001.jpg">
+<img height="283" src="img/anima_re001_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re001.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/anima_re004.jpg">
+<img height="283" src="img/anima_re004_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re004.jpg" --></a></td>
+<td><a href="img/anima_re003.jpg">
+<img height="283" src="img/anima_re003_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re003.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/09　オリジナル：<a href="../../anima/anima_jap5">日本の動物5</a><br />
+グラデーションもなく、塗りわけだけでいける！と思ったのですが、分割線処理に手こずりました。あらかじめ真っ黒に塗ったあとに茶色を乗せる作戦に出ました。<br />
+					<a href="../../anima/anima_jap5/img/anima_jap5_021.jpg">
+					<img height="138" src="../../anima/anima_jap5/img/anima_jap5_021_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap5/img/anima_jap5_021.jpg" --></a></td>
+</tr>
+
+			<tr>
+<th colspan="2" id="todo">トド（日本の動物３）</th></tr>
+<tr>
+<td><a href="img/anima_re021.jpg">
+<img height="283" src="img/anima_re021_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re021.jpg" --></a></td>
+<td><a href="img/anima_re022.jpg">
+<img height="283" src="img/anima_re022_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re022.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/anima_re024.jpg">
+<img height="283" src="img/anima_re024_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re024.jpg" --></a></td>
+<td><a href="img/anima_re023.jpg">
+<img height="283" src="img/anima_re023_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re023.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/09　オリジナル：<a href="../../anima/anima_jap3">日本の動物３</a><br />
+ヒレにかけて黒くなるグラデーションが出したかったのですが、何度やってもうまく行きませんでした。トドっぽくなかったのでヒゲを追加。<br />
+					<a href="../../anima/anima_jap3/img/anima_jap3_012.jpg">
+					<img height="138" src="../../anima/anima_jap3/img/anima_jap3_012_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap3/img/anima_jap3_012.jpg" --></a></td>
+</tr>
+<tr>
+<th colspan="2" id="rurikakesu">ルリカケス（日本の動物３）</th></tr>
+<tr>
+<td><a href="img/anima_re025.jpg">
+<img height="283" src="img/anima_re025_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re025.jpg" --></a></td>
+<td><a href="img/anima_re026.jpg">
+<img height="283" src="img/anima_re026_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re026.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/anima_re027.jpg">
+<img height="283" src="img/anima_re027_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re027.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/08　オリジナル：<a href="../../anima/anima_jap3">日本の動物３</a><br />
+製品版は色見本より紫色が強めでした。<br />
+					<a href="../../anima/anima_jap3/img/anima_jap3_017.jpg">
+					<img height="138" src="../../anima/anima_jap3/img/anima_jap3_017_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap3/img/anima_jap3_017.jpg" --></a></td>
+</tr>
+<tr>
+<th colspan="2" id="ryukyu">リュウキュウヤマガメ（日本の動物２）</th></tr>
+<tr>
+<td><a href="img/anima_re014.jpg">
+<img height="283" src="img/anima_re014_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re014.jpg" --></a></td>
+<td><a href="img/anima_re015.jpg">
+<img height="283" src="img/anima_re015_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re015.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/anima_re016.jpg">
+<img height="283" src="img/anima_re016_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re016.jpg" --></a></td>
+<td><a href="img/anima_re017.jpg">
+<img height="283" src="img/anima_re017_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re017.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/08　オリジナル：<a href="../../anima/anima_jap2">日本の動物2</a><br />
+色見本と、<a href="../../masterarts/matsumura">ネイチャーテイルズ</a>を見本にしました。<br />
+<a href="../../anima/anima_jap2/img/anima_jap2_011.jpg">
+					<img height="138" src="../../anima/anima_jap2/img/anima_jap2_011_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap2/img/anima_jap2_011.jpg" --></a></td>
+</tr>
+<tr>
+<th colspan="2" id="eto">エトピリカ（日本の動物１（クラシック））</th></tr>
+<tr>
+<td><a href="img/anima_re019.jpg">
+<img height="283" src="img/anima_re019_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re019.jpg" --></a></td>
+<td><a href="img/anima_re018.jpg">
+<img height="283" src="img/anima_re018_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re018.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/anima_re020.jpg">
+<img height="283" src="img/anima_re020_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re020.jpg" --></a></td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/08　オリジナル：<a href="../../anima/anima_jap1">日本の動物１</a><br />
+分割線がないだけでかなり見栄えが良くなりますね。尾が土台パーツの一部になっているのですが、クラシック版はこれが塗り忘れられていることに気付きました。<br />
+					<a href="../../anima/anima_jap1/img/anima_jap1_041.jpg">
+					<img height="138" src="../../anima/anima_jap1/img/anima_jap1_041_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap1/img/anima_jap1_041.jpg" --></a></td>
+</tr>
+<tr>
+<th colspan="2" id="kusagame">クサガメ（日本の動物１（クラシック））</th></tr>
+<tr>
+<td><a href="img/anima_re010.jpg">
+<img height="283" src="img/anima_re010_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re010.jpg" --></a></td>
+<td><a href="img/anima_re011.jpg">
+<img height="283" src="img/anima_re011_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re011.jpg" --></a></td>
+</tr>
+<tr>
+<td><a href="img/anima_re012.jpg">
+<img height="283" src="img/anima_re012_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re012.jpg" --></a></td>
+<td><a href="img/anima_re013.jpg">
+<img height="283" src="img/anima_re013_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re013.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/08　オリジナル：<a href="../../anima/anima_jap1">日本の動物１</a><br />
+カメは分割線の処理をほとんどしなくていいので楽です。パーティングラインをちょっと削った程度。<br />
+クラシックのものを動物１の色見本を参考に塗りました。<br />
+					<a href="../../anima/anima_jap1/img/anima_jap1_006.jpg">
+					<img height="138" src="../../anima/anima_jap1/img/anima_jap1_006_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap1/img/anima_jap1_006.jpg" --></a></td>
+</tr>
+<tr>
+<th colspan="2">ザトウクジラ（日本の動物６）</th></tr>
+<tr>
+<td><a href="img/anima_re028.jpg">
+<img height="283" src="img/anima_re028_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re028.jpg" --></a></td>
+<td><a href="img/anima_re029.jpg">
+<img height="283" src="img/anima_re029_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re029.jpg" --></a></td>
+</tr>
+
+<tr>
+<td><a href="img/anima_re030.jpg">
+<img height="283" src="img/anima_re030_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re030.jpg" --></a></td>
+<td><a href="img/anima_re031.jpg">
+<img height="283" src="img/anima_re031_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re031.jpg" --></a></td>
+</tr>
+
+<tr>
+<td class="comment" colspan="2">作業完了：2018/08　オリジナル：<a href="../../anima/anima_jap6">日本の動物6</a><br />
+スキマだらけの腹をきれいにしました。製品版は美しいラインが分割線で台無しでしたね。<br />
+<a href="../../anima/anima_jap6/img/anima_jap6037.jpg">
+					<img height="138" src="../../anima/anima_jap6/img/anima_jap6037_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap6/img/anima_jap6037.jpg" --></a></td>
+</tr>
+			<tr>
+<th colspan="2" id="oosan">オオサンショウウオ（日本の動物１）</th></tr>
+<tr>
+<td><a href="img/anima_re008.jpg">
+<img height="283" src="img/anima_re008_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re008.jpg" --></a></td>
+<td><a href="img/anima_re009.jpg">
+<img height="283" src="img/anima_re009_small.jpg" width="378" /><!-- Documents/My Web Sites/mysite2/production/animatales_repaint/img/anima_re009.jpg" --></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">作業完了：2018/08　オリジナル：<a href="../../anima/anima_jap1">日本の動物１</a><br />
+尻尾の分割線を処理して塗装。色見本だと指先も塗られてるんだけど、爪ってあったか・・・？<br />
+					<a href="../../anima/anima_jap1/img/anima_jap1_025.jpg">
+					<img height="138" src="../../anima/anima_jap1/img/anima_jap1_025_small.jpg" width="185" /><!-- Documents/My Web Sites/mysite2/anima/anima_jap1/img/anima_jap1_025.jpg" --></a></td>
+</tr>
+
+			</table>
+
+
+		</div>
+		</div>
+		<!-- #EndEditable -->
+		</div>
+
+<div id="footer">
+	Copyright (C) 2014 ネイチャーフィギュアのページ All rights reserved.</div>
+</div>
+</body>
+
+<!-- #EndTemplate -->
+
+</html>

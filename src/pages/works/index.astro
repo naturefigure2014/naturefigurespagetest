@@ -3,8 +3,22 @@ import "../../styles/global.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Card from "../../components/Card.astro";
 import { getSortedCollection as getCollection } from "../../lib/content";
+import { resolveFigureImage } from "../../lib/figure-images";
 import { siteUrl } from "../../lib/site-url";
 const items = await getCollection("works");
+const figures = await getCollection("figures");
+const legacyFigureIds = [
+  "works/legacy-single/tyrano_tosoukit",
+  "works/legacy-single/hikigaeru",
+  "works/legacy-single/ishidai",
+  "works/legacy-single/monhana",
+  "works/legacy-single/ooatamagame",
+  "works/legacy-single/tyrano",
+];
+const legacyFigures = legacyFigureIds.flatMap((id) => {
+  const figure = figures.find((item) => item.id === id);
+  return figure ? [figure] : [];
+});
 ---
 <BaseLayout title="WORKS | NATURE FIGURE">
   <div class="species-page">
@@ -22,5 +36,19 @@ const items = await getCollection("works");
         <Card href={siteUrl(`/works/${item.id}/`)} label={item.data.type.toUpperCase()} title={item.data.title} description={item.data.description} image={item.data.images[0]} />
       ))}
     </div>
+    <section>
+      <h2>旧サイトから移植した作品</h2>
+      <div class="grid">
+        {legacyFigures.map((item) => (
+          <Card
+            href={siteUrl(`/figures/${item.id}/`)}
+            label="FIGURE"
+            title={item.data.title}
+            description={item.data.species === "-" ? "" : item.data.species}
+            image={resolveFigureImage(item.id, item.data.coverImage ?? item.data.topics.flatMap((topic) => topic.images)[0])}
+          />
+        ))}
+      </div>
+    </section>
   </div>
 </BaseLayout>
