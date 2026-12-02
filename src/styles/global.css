@@ -735,22 +735,6 @@ body.lightbox-open { overflow: hidden; }
 }
 
 /* BLOG */
-.blog-hero {
-  min-height: 300px;
-  display: flex;
-  align-items: center;
-  padding: 56px max(20px, calc((100% - 1120px) / 2));
-  margin: -48px -20px 42px;
-  color: #fff;
-  background:
-    linear-gradient(90deg, rgba(11, 35, 27, .86), rgba(11, 35, 27, .35)),
-    radial-gradient(circle at 72% 35%, rgba(96, 151, 95, .8), transparent 28%),
-    linear-gradient(135deg, #244e38 0%, #173426 55%, #10251d 100%);
-}
-.blog-hero .eyebrow { color: #d9efe2; margin: 0 0 10px; }
-.blog-hero h1 { font-size: clamp(2.1rem, 5vw, 3.6rem); margin: 0; letter-spacing: .02em; }
-.blog-hero p:not(.eyebrow) { max-width: 650px; margin: 18px 0 0; color: rgba(255,255,255,.86); }
-
 .blog-layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 34px; align-items: start; }
 .blog-sidebar { position: sticky; top: 92px; }
 .search-box { display: flex; align-items: center; gap: 8px; border: 1px solid #d8ded9; background: #fff; border-radius: 8px; padding: 0 12px; }
@@ -813,7 +797,6 @@ body.lightbox-open { overflow: hidden; }
   .species-detail-card { display: grid; grid-template-columns: 108px minmax(0, 1fr); }
   .species-detail-media { width: 108px; }
   .species-detail-media > img { width: 100%; height: auto; aspect-ratio: 4 / 3; }
-  .blog-hero { min-height: 260px; margin: -30px -16px 28px; padding: 42px max(16px, calc((100% - 1120px) / 2)); }
   .blog-layout { grid-template-columns: 1fr; gap: 18px; }
   .blog-sidebar { position: static; }
   .filter-section { margin-top: 14px; padding-bottom: 10px; border-bottom: 0; }
@@ -863,6 +846,4 @@ body.lightbox-open { overflow: hidden; }
   .species-detail-card .species-detail-year { font-size: .55rem; }
   .species-detail-card b { right: 8px; top: auto; bottom: 8px; }
   .desktop-only { display: none; }
-  .blog-hero h1 { font-size: 2rem; }
-  .blog-hero { min-height: 220px; }
 }

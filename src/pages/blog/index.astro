@@ -21,15 +21,18 @@ const categories = [...new Set(items.map((item) => item.data.category))];
 ---
 
 <BaseLayout title="BLOG | NATURE FIGURE" description="フィギュアと生きものをめぐる記録。">
-  <section class="blog-hero">
-    <div>
-      <p class="eyebrow">BLOG</p>
-      <h1>フィギュアと生きものを<br class="desktop-only" />めぐる記録</h1>
-      <p>展示会やイベント、コレクション、フィギュアについての記録を紹介します。</p>
-    </div>
-  </section>
+  <div class="species-page">
+    <div class="breadcrumb"><a href={siteUrl("/")}>ホーム</a> / ブログ</div>
 
-  <div class="blog-layout">
+    <section class="species-hero">
+      <div class="species-hero-copy">
+        <h1>ブログ</h1>
+        <p>展示会やイベント、コレクション、フィギュアについての記録を紹介します。</p>
+      </div>
+      <div class="species-hero-art" aria-hidden="true">✎</div>
+    </section>
+
+    <div class="blog-layout">
     <aside class="blog-sidebar" aria-label="ブログの絞り込み">
       <label class="search-box">
         <span aria-hidden="true">⌕</span>
@@ -110,6 +113,7 @@ const categories = [...new Set(items.map((item) => item.data.category))];
 
       <p id="blog-empty" class="blog-empty" hidden>条件に一致する記事はありません。</p>
     </section>
+    </div>
   </div>
 </BaseLayout>
 
