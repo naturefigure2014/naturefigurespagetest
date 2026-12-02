@@ -6,7 +6,7 @@ titleId: kabaya/amazon
 figureId: "009"
 maker: "カバヤ"
 sculptor: "-"
-species: "アカコンゴウインコ"
+species: "コンゴウインコ"
 speciesGroup: "オウム・インコ類"
 price: "180円"
 releaseStart: "2003.05"

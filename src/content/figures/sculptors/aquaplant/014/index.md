@@ -3,6 +3,8 @@ title: 'ニホンアマガエル 根付ストラップ（大）'
 description: ''
 contentType: 'figure'
 titleId: 'sculptors/aquaplant'
+seriesName: 'アクアプラント'
+sculptor: '守亜'
 species: ''
 topics:
   - title: ''
