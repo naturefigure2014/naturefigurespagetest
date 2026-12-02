@@ -6,8 +6,13 @@ titleId: BANDAI/ichibankuzi_insect2
 figureId: "002"
 maker: "BANDAI SPIRITS"
 sculptor: "-"
-species: "-"
-speciesGroup: "-"
+speciesEntries:
+  - species: "カブトムシ"
+    speciesGroup: "カブトムシ・クワガタ類"
+  - species: "ナミアゲハ"
+    speciesGroup: "チョウ・ガ類"
+  - species: "オウゴンオニクワガタ"
+    speciesGroup: "カブトムシ・クワガタ類"
 price: "680円"
 releaseStart: "2021.07"
 genre:

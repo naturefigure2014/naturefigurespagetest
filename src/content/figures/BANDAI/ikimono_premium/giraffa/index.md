@@ -5,7 +5,7 @@ contentType: figure
 maker: "バンダイ"
 sculptor: "-"
 seriesName: "-"
-species: "-"
+species: "ギラファノコギリクワガタ"
 price: "7,700円"
 releaseStart: "2024.02"
 genre:

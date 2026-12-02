@@ -6,8 +6,8 @@ titleId: BANDAI/ichibankuzi_insect2
 figureId: "005"
 maker: "BANDAI SPIRITS"
 sculptor: "-"
-species: "-"
-speciesGroup: "-"
+species: "ニセハナマオウカマキリ"
+speciesGroup: "カマキリ・ナナフシ類"
 price: "680円"
 releaseStart: "2021.07"
 genre:

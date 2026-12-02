@@ -5,7 +5,7 @@ contentType: figure
 maker: "バンダイ"
 sculptor: "-"
 seriesName: "-"
-species: "-"
+species: "リーフィーシードラゴン"
 price: "4,950円"
 releaseStart: "2022.10"
 genre:

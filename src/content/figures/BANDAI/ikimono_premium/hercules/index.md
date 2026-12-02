@@ -5,7 +5,7 @@ contentType: figure
 maker: "バンダイ"
 sculptor: "-"
 seriesName: "-"
-species: "-"
+species: "ヘラクレスオオカブト"
 price: "7,700円"
 releaseStart: "2023.07"
 genre:

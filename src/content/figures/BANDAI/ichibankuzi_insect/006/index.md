@@ -6,8 +6,15 @@ titleId: BANDAI/ichibankuzi_insect
 figureId: "006"
 maker: "BANDAI SPIRITS"
 sculptor: "-"
-species: "-"
-speciesGroup: "-"
+speciesEntries:
+  - species: "ヘラクレスオオカブト"
+    speciesGroup: "カブトムシ・クワガタ類"
+  - species: "ギラファノコギリクワガタ"
+    speciesGroup: "カブトムシ・クワガタ類"
+  - species: "ゴライアスオオツノハナムグリ"
+    speciesGroup: "その他の甲虫類"
+  - species: "ジャイアント・ウェタ"
+    speciesGroup: "バッタ・コオロギ類"
 price: "680円"
 releaseStart: "2020.07"
 genre:
