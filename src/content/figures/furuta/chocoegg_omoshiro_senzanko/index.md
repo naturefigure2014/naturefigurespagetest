@@ -1,21 +1,33 @@
 ---
 title: "フルタ チョコエッグ おもしろ動物編 センザンコウ"
 description: ""
-contentType: title
-titleId: furuta/chocoegg_omoshiro_senzanko
-kind: series
+contentType: figure
 maker: "-"
-figureIds:
-  - furuta/chocoegg_omoshiro_senzanko/001
 seriesName: "-"
 releaseStart: "-"
 price: "-"
-species: "-"
+species: "センザンコウ"
+speciesGroup: "その他哺乳類"
 genre:
   - "-"
 tags:
   - "-"
 coverImage: "img/senzanko001.jpg"
+figureTopImage: "img/senzanko001.jpg"
+topics:
+  - title: ""
+    images:
+      - "001/senzanko002.jpg"
+      - "001/senzanko003.jpg"
+    comment: |
+      てっきり塗装なしかと思ったのですが、頭部と手足は塗装されていますね。 ウロコにはスミ入れがされています。
+  - title: ""
+    images:
+      - "001/senzanko004.jpg"
+      - "001/senzanko005.jpg"
+  - title: ""
+    images:
+      - "001/senzanko006.jpg"
 collectionImage: "img/senzanko001.jpg"
 resources:
   package:

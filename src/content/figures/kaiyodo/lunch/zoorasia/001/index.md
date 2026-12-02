@@ -7,8 +7,11 @@ figureId: "001"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "松村しのぶ"
-species: "アカカンガルー"
-speciesGroup: "有袋類"
+speciesEntries:
+  - species: "アカカンガルー"
+    speciesGroup: "有袋類"
+  - species: "セスジキノボリカンガルー"
+    speciesGroup: "有袋類"
 price: "２２０円"
 releaseStart: "2004.03"
 genre:
