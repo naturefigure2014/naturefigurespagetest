@@ -6,7 +6,11 @@ titleId: ikimon/daiza/kaiyo1_tokuso
 figureId: "007"
 maker: "いきもん"
 sculptor: "KOW"
-species: "カクレクマノミ"
+speciesEntries:
+  - species: "カクレクマノミ"
+    speciesGroup: "クマノミ・スズメダイ類"
+  - species: "ルリスズメダイ"
+    speciesGroup: "クマノミ・スズメダイ類"
 price: "500円"
 releaseStart: "2024.04"
 genre:

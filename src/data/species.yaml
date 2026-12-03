@@ -1588,6 +1588,7 @@ groups:
       - "コリドラス・コンコロール"
       - "コリドラス・トリリネアートゥズ"
       - "コリドラス"
+      - "ペリカンアンコウ"
     subdivisions:
       - name: "ウナギ科"
         species:
@@ -1619,6 +1620,7 @@ groups:
       - name: "フクロウナギ科"
         species:
           - "フクロウナギ"
+          - "ペリカンアンコウ"
       - name: "ナマズ科"
         species:
           - "イワトコナマズ"
@@ -1684,13 +1686,11 @@ groups:
       - "ミヤコタナゴ"
       - "ハス"
       - "ウケクチウグイ"
-      - "人面魚"
     subdivisions:
       - name: "コイ"
         species:
           - "コイ"
           - "錦鯉"
-          - "人面魚"
       - name: "フナ"
         species:
           - "ギンブナ"
@@ -1768,6 +1768,8 @@ groups:
       - "ロイヤルグラマ"
       - "タイ"
       - "ミノカサゴ"
+      - "ドラド"
+      - "ホンソメワケベラ"
     subdivisions:
       - name: "スズキ科"
         species:
@@ -1796,6 +1798,7 @@ groups:
         species:
           - "コブダイ"
           - "メガネモチノウオ"
+          - "ホンソメワケベラ"
       - name: "ハギ科"
         species:
           - "キイロハギ"
@@ -1812,6 +1815,7 @@ groups:
       - name: "シイラ科"
         species:
           - "シイラ"
+          - "ドラド"
       - name: "シロギス科"
         species:
           - "シロギス"
@@ -3550,6 +3554,7 @@ groups:
       - "アコヤガイ"
       - "ハマグリ"
       - "マガキ"
+      - "シラナミガイ"
   クリオネ類:
     imageFigureId: kaiyodo/shokugann/hokkaido_land/006
     icon: "✧"

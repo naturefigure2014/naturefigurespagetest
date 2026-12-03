@@ -1,4 +1,5 @@
 ---
+collectionStatus: "notOwned"
 title: "オオサンショウウオ 卵と幼生(色彩変異)"
 description: ""
 contentType: figure

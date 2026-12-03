@@ -6,7 +6,11 @@ titleId: yujin/kaisuigyo1
 figureId: "016"
 maker: "ユージン"
 sculptor: "-"
-species: "ニセゴイシウツボ＆ホンソメワケベラ"
+speciesEntries:
+  - species: "ニセゴイシウツボ"
+    speciesGroup: "ウナギ・ナマズ類"
+  - species: "ホンソメワケベラ"
+    speciesGroup: "スズキ目の魚類"
 price: "100円"
 releaseStart: "2004.09"
 genre:
