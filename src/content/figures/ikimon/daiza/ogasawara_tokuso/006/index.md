@@ -6,7 +6,11 @@ titleId: ikimon/daiza/ogasawara_tokuso
 figureId: "006"
 maker: "いきもん"
 sculptor: "KOW、木村和未"
-species: "ユウゼン"
+speciesEntries:
+  - species: "ユウゼン"
+    speciesGroup: "チョウチョウウオ・キンチャクダイ類"
+  - species: "シラナミガイ"
+    speciesGroup: "二枚貝類"
 price: "500円"
 releaseStart: "2025.07"
 genre:

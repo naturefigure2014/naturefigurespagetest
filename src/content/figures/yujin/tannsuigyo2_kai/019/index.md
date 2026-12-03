@@ -6,7 +6,7 @@ titleId: yujin/tannsuigyo2_kai
 figureId: "019"
 maker: "ユージン"
 sculptor: "KOW"
-species: "人面魚"
+species: "錦鯉"
 price: "100円"
 releaseStart: "2005.10"
 genre:

@@ -6,7 +6,11 @@ titleId: ikimon/daiza/kaiyo1
 figureId: "008"
 maker: "奇譚クラブ"
 sculptor: "KOW 企画総指揮：佐藤純也"
-species: "カクレクマノミ"
+speciesEntries:
+  - species: "カクレクマノミ"
+    speciesGroup: "クマノミ・スズメダイ類"
+  - species: "ルリスズメダイ"
+    speciesGroup: "クマノミ・スズメダイ類"
 price: "300円"
 releaseStart: "2008.12"
 genre:

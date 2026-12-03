@@ -1,4 +1,5 @@
 ---
+collectionStatus: "notOwned"
 title: "オオサンショウウオ 卵と幼生(通常色)"
 description: ""
 contentType: figure

@@ -1,4 +1,5 @@
 ---
+collectionStatus: "notOwned"
 title: "オオサンショウウオ (交雑種)"
 description: ""
 contentType: figure

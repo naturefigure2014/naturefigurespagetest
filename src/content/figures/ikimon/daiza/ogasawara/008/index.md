@@ -6,7 +6,11 @@ titleId: ikimon/daiza/ogasawara
 figureId: "008"
 maker: "奇譚クラブ"
 sculptor: "KOW"
-species: "ユウゼン"
+speciesEntries:
+  - species: "ユウゼン"
+    speciesGroup: "チョウチョウウオ・キンチャクダイ類"
+  - species: "シラナミガイ"
+    speciesGroup: "二枚貝類"
 price: "400円"
 releaseStart: "2013.06"
 genre:
