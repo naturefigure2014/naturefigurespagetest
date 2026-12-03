@@ -1,9 +1,8 @@
 ---
 import "../../styles/global.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import Card from "../../components/Card.astro";
+import FigureCardGrid from "../../components/FigureCardGrid.astro";
 import { getSortedCollection as getCollection } from "../../lib/content";
-import { resolveFigureImage } from "../../lib/figure-images";
 import { selectWorksFigures } from "../../lib/works-figures.mjs";
 import { isWork } from "../../lib/works";
 import { siteUrl } from "../../lib/site-url";
@@ -26,26 +25,23 @@ const worksFigures = selectWorksFigures(listing.data.titleIds, figures);
       </div>
     </section>
 
-    <div class="grid">
+    <div class="species-detail-grid">
       {items.map((item) => (
-        <Card href={siteUrl(`/works/${normalizeContentId(item.id)}/`)} label={item.data.type.toUpperCase()} title={item.data.title} description={item.data.description} image={item.data.images[0]} />
+        <a class="species-detail-card" href={siteUrl(`/works/${normalizeContentId(item.id)}/`)}>
+          <span class="species-detail-media">
+            {item.data.images[0] && <img src={item.data.images[0]} alt="" loading="lazy" />}
+          </span>
+          <div>
+            <strong>{item.data.title}</strong>
+            {item.data.description && <small>{item.data.description}</small>}
+            <b aria-hidden="true">›</b>
+          </div>
+        </a>
       ))}
     </div>
     <section>
       <h2>作品一覧</h2>
-      <div class="grid">
-        {worksFigures.map((item) => (
-          <Card
-            href={siteUrl(`/figures/${normalizeContentId(item.id)}/`)}
-            label={item.data.contentType.toUpperCase()}
-            title={item.data.title}
-            description={item.data.description || (item.data.species === "-" ? "" : item.data.species)}
-            image={[item.data.coverImage, item.data.collectionImage, ...item.data.topics.flatMap((topic) => topic.images)]
-              .map((ref) => resolveFigureImage(item.id, ref))
-              .find((image) => image !== undefined)}
-          />
-        ))}
-      </div>
+      <FigureCardGrid figures={worksFigures} />
     </section>
   </div>
 </BaseLayout>
