@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO PLUS 深海生物 ボールチェーン＆マグネット2"
+title: "深海生物 ボールチェーン＆マグネット2"
 description: ""
 contentType: title
 titleId: ikimon/mono/shinkaiseibutsu2
@@ -16,7 +16,7 @@ figureIds:
   - ikimon/mono/shinkaiseibutsu2/008
   - ikimon/mono/shinkaiseibutsu2/009
   - ikimon/mono/shinkaiseibutsu2/010
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2017.07"
 price: "400円 公式ページ： コチラ"
 species: "-"
