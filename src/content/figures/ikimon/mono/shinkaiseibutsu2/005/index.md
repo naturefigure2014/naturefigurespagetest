@@ -20,4 +20,9 @@ topics:
     images:
       - "shinkai2_004.jpg"
       - "shinkai2_005.jpg"
+  - title: ""
+    images:
+      - "shinkai2_006.jpg"
+    comment: |
+      原型制作：KOW 今回は真っ赤なカラーリング。編集長のツイートにはもう一色いましたが、そちらはお蔵入り？
 ---

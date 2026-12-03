@@ -16,11 +16,6 @@ figureIds:
   - ikimon/mono/shinkaiseibutsu2/008
   - ikimon/mono/shinkaiseibutsu2/009
   - ikimon/mono/shinkaiseibutsu2/010
-  - ikimon/mono/shinkaiseibutsu2/011
-  - ikimon/mono/shinkaiseibutsu2/012
-  - ikimon/mono/shinkaiseibutsu2/013
-  - ikimon/mono/shinkaiseibutsu2/014
-  - ikimon/mono/shinkaiseibutsu2/015
 seriesName: "-"
 releaseStart: "2017.07"
 price: "400円 公式ページ： コチラ"

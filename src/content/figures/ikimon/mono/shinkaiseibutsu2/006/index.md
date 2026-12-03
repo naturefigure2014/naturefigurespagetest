@@ -20,4 +20,9 @@ topics:
     images:
       - "shinkai2_015.jpg"
       - "shinkai2_016.jpg"
+  - title: ""
+    images:
+      - "shinkai2_017.jpg"
+    comment: |
+      原型制作：田辺高憲 2枚の殻が透明な固体。いつか本物を見てみたいですね。
 ---
