@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: furuta/chocoegg_omoshiro6
 figureId: "021"
-maker: "フルタ製菓 公式サイト： コチラ"
+maker: "フルタ"
 sculptor: "-"
 species: "ヴェローファシカ"
 speciesGroup: "その他の動物"

@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: furuta/dinomodels
 kind: series
-maker: "-"
+maker: "フルタ"
 figureIds:
   - furuta/dinomodels/001
   - furuta/dinomodels/002

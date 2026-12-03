@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: furuta/chocoegg_uchu
 figureId: "016"
-maker: "フルタ 公式サイト： コチラ"
+maker: "フルタ"
 sculptor: "-"
 species: "-"
 speciesGroup: "-"

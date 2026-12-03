@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: furuta/dinomodels
 figureId: "003"
-maker: "-"
+maker: "フルタ"
 sculptor: "荒木一成 販売：フルタ"
 species: "ステゴサウルス"
 speciesGroup: "装盾類"

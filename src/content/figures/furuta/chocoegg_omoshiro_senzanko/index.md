@@ -2,7 +2,7 @@
 title: "フルタ チョコエッグ おもしろ動物編 センザンコウ"
 description: ""
 contentType: figure
-maker: "-"
+maker: "フルタ"
 seriesName: "-"
 releaseStart: "-"
 price: "-"
