@@ -1900,7 +1900,7 @@ groups:
       - "バショウカジキ"
       - "メカジキ"
   バス類:
-    imageFigureId: kaiyodo/animatales/anima_pet5/018
+    imageFigureId: kaiyodo/biwako/002
     icon: "●"
     species:
       - "オオクチバス"
