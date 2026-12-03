@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: SO-TA/suichusaikyo
 figureId: "004"
-maker: "-"
+maker: "SO-TA"
 sculptor: "-"
 species: "アノマロカリス"
 speciesGroup: "古代の節足動物"

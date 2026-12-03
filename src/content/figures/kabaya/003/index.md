@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kabaya
 figureId: "003"
-maker: "-"
+maker: "カバヤ"
 sculptor: "-"
 species: "オオクワガタ"
 speciesGroup: "カブトムシ・クワガタ類"

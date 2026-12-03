@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: SO-TA/hercules
 kind: series
-maker: "SO-TA 監修：河野博史（ヘラクレスオオカブトブリーダー）"
+maker: "SO-TA"
 figureIds:
   - SO-TA/hercules/001
   - SO-TA/hercules/002

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: SO-TA/suichusaikyo
 figureId: "001"
-maker: "-"
+maker: "SO-TA"
 sculptor: "-"
 species: "メガロドン"
 speciesGroup: "古代の魚類"

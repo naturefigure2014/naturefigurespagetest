@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: SO-TA/suichusaikyo
 figureId: "002"
-maker: "-"
+maker: "SO-TA"
 sculptor: "-"
 species: "ダンクルオステウス"
 speciesGroup: "古代の魚類"
