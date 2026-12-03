@@ -42,7 +42,7 @@ const legacyFigures = legacyFigureIds.flatMap((id) => {
       <div class="grid">
         {legacyFigures.map((item) => (
           <Card
-            href={siteUrl(`/figures/${item.id}/`)}
+            href={siteUrl(`/figures/${normalizeContentId(item.id)}/`)}
             label="FIGURE"
             title={item.data.title}
             description={item.data.species === "-" ? "" : item.data.species}
