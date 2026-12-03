@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: furuta/chocoegg_omoshiro6
 figureId: "006"
-maker: "フルタ製菓 公式サイト： コチラ"
+maker: "フルタ"
 sculptor: "-"
 species: "タランチュラ"
 speciesGroup: "クモ類"

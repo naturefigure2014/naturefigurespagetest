@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: SO-TA/suichusaikyo
 figureId: "003"
-maker: "-"
+maker: "SO-TA"
 sculptor: "-"
 species: "シャチ"
 speciesGroup: "クジラ・イルカ類"

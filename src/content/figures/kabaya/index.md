@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: kabaya
 kind: series
-maker: "-"
+maker: "カバヤ"
 figureIds:
   - kabaya/001
   - kabaya/002

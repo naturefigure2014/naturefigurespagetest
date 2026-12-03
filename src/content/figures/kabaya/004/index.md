@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kabaya
 figureId: "004"
-maker: "-"
+maker: "カバヤ"
 sculptor: "-"
 species: "シジュウカラ"
 speciesGroup: "小鳥・身近な鳥"

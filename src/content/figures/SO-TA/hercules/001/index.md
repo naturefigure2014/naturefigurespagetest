@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: SO-TA/hercules
 figureId: "001"
-maker: "SO-TA 監修：河野博史（ヘラクレスオオカブトブリーダー）"
+maker: "SO-TA"
 sculptor: "-"
 species: "ヘラクレスオオカブト"
 speciesGroup: "カブトムシ・クワガタ類"

@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: furuta/chocoegg_uchu
 kind: series
-maker: "フルタ 公式サイト： コチラ"
+maker: "フルタ"
 figureIds:
   - furuta/chocoegg_uchu/001
   - furuta/chocoegg_uchu/002

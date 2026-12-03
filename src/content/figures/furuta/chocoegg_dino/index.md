@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: furuta/chocoegg_dino
 kind: series
-maker: "フルタ 原型/解説：荒木一成"
+maker: "フルタ"
 figureIds:
   - furuta/chocoegg_dino/001
   - furuta/chocoegg_dino/002

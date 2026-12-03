@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: furuta/chocoegg_dino
 figureId: "006"
-maker: "フルタ 原型/解説：荒木一成"
+maker: "フルタ"
 sculptor: "-"
 species: "トリケラトプス"
 speciesGroup: "角竜類"

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: furuta/chocoegg_dino
 figureId: "011"
-maker: "フルタ 原型/解説：荒木一成"
+maker: "フルタ"
 sculptor: "-"
 species: "プテラノドン"
 speciesGroup: "翼竜類"

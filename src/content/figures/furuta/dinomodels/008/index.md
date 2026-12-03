@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: furuta/dinomodels
 figureId: "008"
-maker: "-"
+maker: "フルタ"
 sculptor: "荒木一成 販売：フルタ"
 species: "パラサウロロフス"
 speciesGroup: "鳥脚類"

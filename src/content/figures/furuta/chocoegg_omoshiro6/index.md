@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: furuta/chocoegg_omoshiro6
 kind: series
-maker: "フルタ製菓 公式サイト： コチラ"
+maker: "フルタ"
 figureIds:
   - furuta/chocoegg_omoshiro6/001
   - furuta/chocoegg_omoshiro6/002

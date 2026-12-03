@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: SO-TA/suichusaikyo
 kind: series
-maker: "-"
+maker: "SO-TA"
 figureIds:
   - SO-TA/suichusaikyo/001
   - SO-TA/suichusaikyo/002
