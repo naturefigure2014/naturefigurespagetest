@@ -13,6 +13,7 @@ figureIds:
   - kaiyodo/capsule/inochidama/005
   - kaiyodo/capsule/inochidama/006
   - kaiyodo/capsule/inochidama/007
+  - kaiyodo/capsule/inochidama/008
 executiveProducer: "-"
 seriesName: "-"
 releaseStart: "2025.08"
