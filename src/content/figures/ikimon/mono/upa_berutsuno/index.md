@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/upa_berutsuno
 kind: series
-maker: "いきもん 公式ページ："
+maker: "いきもん"
 figureIds:
   - ikimon/mono/upa_berutsuno/001
   - ikimon/mono/upa_berutsuno/002

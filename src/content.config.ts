@@ -94,13 +94,16 @@ const seriesCardBadge = z.object({
 
 const works = defineCollection({
   type: "content",
-  schema: z.object({
-    ...common,
-    type: z.enum(["painting", "custom", "diorama", "modification"]),
-    originalFigure: z.string().optional(),
-    workDate: z.coerce.date().optional(),
-    images: z.array(z.string()).default([])
-  })
+  schema: z.union([
+    z.object({
+      ...common,
+      type: z.enum(["painting", "custom", "diorama", "modification"]),
+      originalFigure: z.string().optional(),
+      workDate: z.coerce.date().optional(),
+      images: z.array(z.string()).default([])
+    }),
+    z.object({ titleIds: z.array(z.string().min(1)) })
+  ])
 });
 
 const blog = defineCollection({

@@ -40,6 +40,21 @@ lineupGroups:
 `--continuation hokkaido.html --continuation tohoku.html` のように繰り返し指定します。
 指定しない場合は従来どおり同じフォルダのHTMLを自動検出します。
 
+## WORKSに掲載するページ
+
+`src/content/works/index.md` に、`src/content/figures` 内の
+titleまたはfigureのIDを表示順に記載します。例えば：
+
+```yaml
+titleIds:
+  - BANDAI/sekaisizenndoubutsu_africa
+  - works/hikigaeru
+```
+
+カードのタイトルと画像はリンク先から取得します。
+存在しないパスや重複したパスはエラーになります。
+既存の `works` コレクションのカードは引き続き表示されます。
+
 ## クリエイター一覧
 
 各クリエイターの `href` からフィギュアのフォルダを特定し、

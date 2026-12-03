@@ -4,6 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { render } from "astro:content";
 import { getSortedCollection as getCollection } from "../../lib/content";
 import { resolveFigureImage } from "../../lib/figure-images";
+import { isWork } from "../../lib/works";
 import { formatFigureId } from "../../lib/figure-id";
 import { makerBadgeClass, makerNames } from "../../lib/maker";
 import { siteUrl } from "../../lib/site-url";
@@ -34,7 +35,7 @@ const title = figures.find(
     return linkedByTitleId || linkedByFigureIds;
   }
 );
-const works = await getCollection("works");
+const works = (await getCollection("works")).filter(isWork);
 const blogs = await getCollection("blog");
 
 const normalizedTitleId = title

@@ -2,10 +2,11 @@
 import "../../styles/global.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection, render } from "astro:content";
+import { isWork } from "../../lib/works";
 import { siteUrl } from "../../lib/site-url";
 
 export async function getStaticPaths() {
-  const entries = await getCollection("works");
+  const entries = (await getCollection("works")).filter(isWork);
   return entries.map((entry) => ({ params: { slug: entry.id.replace(/\/index(?:\.md)?$/, "") }, props: { entry } }));
 }
 

@@ -4,22 +4,16 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import Card from "../../components/Card.astro";
 import { getSortedCollection as getCollection } from "../../lib/content";
 import { resolveFigureImage } from "../../lib/figure-images";
+import { selectWorksFigures } from "../../lib/works-figures.mjs";
+import { isWork } from "../../lib/works";
 import { siteUrl } from "../../lib/site-url";
-const items = await getCollection("works");
+const entries = await getCollection("works");
+const listing = entries.find((entry) => entry.id === "index.md" || entry.id === "index");
+if (!listing || !("titleIds" in listing.data)) throw new Error("Missing WORKS index titleIds");
+const items = entries.filter(isWork);
 const normalizeContentId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 const figures = await getCollection("figures");
-const legacyFigureIds = [
-  "works/legacy-single/tyrano_tosoukit",
-  "works/legacy-single/hikigaeru",
-  "works/legacy-single/ishidai",
-  "works/legacy-single/monhana",
-  "works/legacy-single/ooatamagame",
-  "works/legacy-single/tyrano",
-];
-const legacyFigures = legacyFigureIds.flatMap((id) => {
-  const figure = figures.find((item) => normalizeContentId(item.id) === id);
-  return figure ? [figure] : [];
-});
+const worksFigures = selectWorksFigures(listing.data.titleIds, figures);
 ---
 <BaseLayout title="WORKS | NATURE FIGURE">
   <div class="species-page">
@@ -38,15 +32,17 @@ const legacyFigures = legacyFigureIds.flatMap((id) => {
       ))}
     </div>
     <section>
-      <h2>旧サイトから移植した作品</h2>
+      <h2>作品一覧</h2>
       <div class="grid">
-        {legacyFigures.map((item) => (
+        {worksFigures.map((item) => (
           <Card
             href={siteUrl(`/figures/${normalizeContentId(item.id)}/`)}
-            label="FIGURE"
+            label={item.data.contentType.toUpperCase()}
             title={item.data.title}
-            description={item.data.species === "-" ? "" : item.data.species}
-            image={resolveFigureImage(item.id, item.data.coverImage ?? item.data.topics.flatMap((topic) => topic.images)[0])}
+            description={item.data.description || (item.data.species === "-" ? "" : item.data.species)}
+            image={[item.data.coverImage, item.data.collectionImage, ...item.data.topics.flatMap((topic) => topic.images)]
+              .map((ref) => resolveFigureImage(item.id, ref))
+              .find((image) => image !== undefined)}
           />
         ))}
       </div>
