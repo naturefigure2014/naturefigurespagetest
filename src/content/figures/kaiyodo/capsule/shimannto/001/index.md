@@ -31,4 +31,6 @@ topics:
     images:
       - "shimanto_colorVer001.jpg"
       - "shimanto_colorVer002.jpg"
+    comment: |
+      一番最初に色々とさぐりながら塗った思い出の一品。フルカラーだと2匹いるのもよくわかりますね。
 ---

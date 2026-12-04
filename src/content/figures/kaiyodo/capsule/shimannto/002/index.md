@@ -32,4 +32,12 @@ topics:
     images:
       - "shimanto_colorVer003.jpg"
       - "shimanto_colorVer004.jpg"
+    comment: |
+      クチバシはオーソドックスな河童のイメージで。 スッポンと河童の色が被ってしまったので、河童は赤とかにするとよかったかも。
+  - title: ""
+    images:
+      - "kappa007.jpg"
+  - title: ""
+    images:
+      - "kappa008.jpg"
 ---

@@ -146,11 +146,11 @@ titleIds:
   - works/hakkutsumeijin
   - works/senzankou
   - works/gavial
-  - works/shimantonetsuke/001
-  - works/shimantonetsuke/002
-  - works/shimantonetsuke/003
-  - works/shimantonetsuke/004
-  - works/shimantonetsuke
+  - kaiyodo/capsule/shimannto/001
+  - kaiyodo/capsule/shimannto/002
+  - kaiyodo/capsule/shimannto/003
+  - kaiyodo/capsule/shimannto/006
+  - kaiyodo/capsule/shimannto
   - works/shinkai_daiza/001
   - works/shinkai_daiza/002
   - works/shinkai_daiza/003

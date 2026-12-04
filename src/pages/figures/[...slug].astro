@@ -21,6 +21,7 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+const hasBody = Boolean(entry.body?.trim());
 const normalizeContentId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 const figures = await getCollection("figures");
 const title = figures.find(
@@ -189,15 +190,17 @@ const resourceSections = [
         </div>
       )}
 
-      <section class="review-card">
-        <div class="review-body">
-          <Content />
-        </div>
-      </section>
+      {hasBody && (
+        <section class="review-card">
+          <div class="review-body">
+            <Content />
+          </div>
+        </section>
+      )}
 
       {entry.data.topics.map((topic, topicIndex) => (
         <section class:list={["topic-card", { featured: topicIndex === 0 }]}>
-          <div class="topic-card-header">
+          <div class:list={["topic-card-header", { "title-empty": !topic.title.trim() }]}>
             <span class="topic-marker">{topicIndex + 1}</span>
             <h2>{topic.title}</h2>
           </div>

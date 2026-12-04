@@ -38,8 +38,17 @@ topics:
     images:
       - "shimanto_017.jpg"
     comment: |
-      以下は塗装したもの。
-  - title: ""
+  - title: "塗装したもの"
     images:
       - "oosannsyouo_shimannto006.jpg"
+  - title: ""
+    images:
+      - "oosannsyouo_shimannto003.jpg"
+      - "oosannsyouo_shimannto002.jpg"
+  - title: ""
+    images:
+      - "oosannsyouo_shimannto001.jpg"
+      - "oosannsyouo_shimannto004.jpg"
+    comment: |
+      首に巻いた縄やカッパの足の組み方など、塗ってみるとよくわかります。オオサンショウウオのみツヤ出し。
 ---

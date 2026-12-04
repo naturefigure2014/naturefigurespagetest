@@ -28,9 +28,17 @@ resources:
   guide:
     image: "img/shimannto.jpg"
   displayPop:
-    image: "img/shimanto_021.jpg"
+    images:
+      - "img/shimanto_021.jpg"
+      - "img/shimanto_022.jpg"
     description: |
       名古屋高島屋での海洋堂展・フィギュアミュージアム黒壁では3タイプ(6種)で販売。 熱田イオンでの海洋堂展では「四万十根付」として4タイプ(8種)で販売。
+topics:
+  - title: 塗装してみた
+    images:
+      - "img/oosannsyouo_shimannto005.jpg"
+    comment: |
+      制作：2016(サワガニ)、2017/09(ヤイロチョウ、河童)、2018/02/17(河童とオオサンショウウオ)<br /やっぱりフルカラー版も欲しいですよね。単色では気付かなかったこともあっておもしろかったです。みなさんも自分だけの四万十根付を作ってみてはいかがでしょうか。
 ---
 
 ### 概要
