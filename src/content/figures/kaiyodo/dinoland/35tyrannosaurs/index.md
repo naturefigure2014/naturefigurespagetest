@@ -21,32 +21,30 @@ figureTopImage: "img/35tyranno017.jpg"
 coverImage: "img/35tyranno017.jpg"
 topics:
   - title: "組み立てたもの"
-    images: []
-  - title: ""
     images:
       - "img/35tyranno017.jpg"
       - "img/35tyranno016.jpg"
     comment: |
       塗装完了：2021/10 ワンフェス2021秋に合わせて、海洋堂スペースファクトリーなんこくのオンラインショップで販売が始まった「復刻版」を組み立てたもの。 土台は旧キットから拝借。
-  - title: "パッケージ"
+  - title: ""
     images:
       - "img/35tyranno014.jpg"
       - "img/35tyranno015.jpg"
       - "img/35tyranno018.jpg"
-  - title: "製作記"
+  - title: "パッケージ"
     images:
       - "img/35tyranno019.jpg"
-  - title: ""
+  - title: "製作記"
     images:
       - "img/35tyranno020.jpg"
       - "img/35tyranno021.jpg"
     comment: |
       いつものごとく、脚と尻尾はレジン充填。胴体も内側をレジンでコーティングしてあります。 2足歩行キットの注意点として、バカ正直に断面に沿って足をくっつけると接地ができない点が挙げられます。 片足だけ先にくっつけて、もう片方は接地に気をつけながらパテを盛ると良いでしょう。 ただし、接地したからといって自立するとは限らない。 ツチノコを踏ませたら自立できた。
-  - title: "旧キット版"
+  - title: ""
     images:
       - "img/35tyranno022.jpg"
       - "img/35tyranno023.jpg"
-  - title: ""
+  - title: "旧キット版"
     images:
       - "img/35tyranno006.jpg"
       - "img/35tyranno007.jpg"
@@ -81,10 +79,10 @@ topics:
       - "img/35tyranno005.jpg"
     comment: |
       金属製の台座が付属。
-  - title: "作例"
+  - title: ""
     images:
       - "img/35tyrannobook.jpg"
-  - title: ""
+  - title: "作例"
     images:
       - "img/go_out122.jpg"
       - "img/matsumura075.jpg"

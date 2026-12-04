@@ -30,7 +30,7 @@ topics:
       - "jintai1_039.jpg"
     comment: |
       頭蓋骨がパカッと開けられる、カラフルなシークレット。
-      ■ 完全版
+      完全版
       未入手
   - title: ""
     images:

@@ -17,12 +17,11 @@ tags:
 figureTopImage: "jintai1_045.jpg"
 coverImage: "jintai1_045.jpg"
 topics:
-  - title: ""
+  - title: "完全版"
     images:
       - "jintai1_045.jpg"
     comment: |
       初版A、初版B未入手
-      ■ 完全版
       カラフルに塗り分けられ、見所の多い一品。
   - title: ""
     images:
