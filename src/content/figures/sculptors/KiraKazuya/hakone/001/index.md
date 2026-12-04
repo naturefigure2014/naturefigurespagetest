@@ -3,7 +3,7 @@ title: "ハコネサンショウウオ(A type)"
 description: ""
 contentType: figure
 titleId: sculptors/KiraKazuya/hakone
-maker: "海洋堂高知"
+maker: "海洋堂高知・四万十ファクトリー"
 sculptor: "吉良かずや"
 species: "ハコネサンショウウオ"
 price: "3,000円"

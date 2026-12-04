@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: FOR/lightupfigure
 kind: series
-maker: "フォーコーポレーション"
+maker: "フォー・コーポレーション"
 figureIds:
   - FOR/lightupfigure/001
 seriesName: "-"
