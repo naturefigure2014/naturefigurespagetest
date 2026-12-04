@@ -17,12 +17,11 @@ tags:
 figureTopImage: "jintai2_028.jpg"
 coverImage: "jintai2_028.jpg"
 topics:
-  - title: ""
+  - title: "初版A/B"
     images:
       - "jintai2_028.jpg"
       - "jintai2_006.jpg"
     comment: |
-      ■ 初版A/B
       原型制作：鈴木貴雄 前回は眼球周辺に絞った解剖模型でしたが、今回はスコープをさらに広げています。
   - title: ""
     images:

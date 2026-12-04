@@ -42,16 +42,12 @@ topics:
       - "img/Raymond015.jpg"
     comment: |
       全身が美しく残っている貴重な標本。 科博において、特に見どころのある展示の一つだと思います。
-  - title: ""
+  - title: "ひみつ１：超パーフェクトな全身化石！"
     images:
       - "img/Raymond001.jpg"
-    comment: |
-      ■ひみつ１：超パーフェクトな全身化石！
-  - title: ""
+  - title: "ひみつ2：右半身しかないびっくり化石！"
     images:
       - "img/Raymond002.jpg"
-    comment: |
-      ■ひみつ2：右半身しかないびっくり化石！
   - title: ""
     images:
       - "img/Raymond003.jpg"

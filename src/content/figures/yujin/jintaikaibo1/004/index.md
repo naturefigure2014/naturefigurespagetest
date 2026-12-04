@@ -17,18 +17,16 @@ tags:
 figureTopImage: "jintai1_008.jpg"
 coverImage: "jintai1_008.jpg"
 topics:
-  - title: ""
+  - title: "初版A/B"
     images:
       - "jintai1_008.jpg"
       - "jintai1_042.jpg"
     comment: |
-      ■ 初版A/B
       心臓のモデル。 心室を開けると弁膜（逆流を防ぐ弁）を見ることが出来ます。 Bカラーは支柱も透明。
-  - title: ""
+  - title: "完全版"
     images:
       - "jintai1_006.jpg"
       - "jintai1_007.jpg"
     comment: |
-      ■ 完全版
       未入手
 ---
