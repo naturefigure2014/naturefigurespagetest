@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: epoch/kyoryuhead
 kind: series
-maker: "エポック社 公式サイト： コチラ"
+maker: "エポック社"
 figureIds:
   - epoch/kyoryuhead/001
   - epoch/kyoryuhead/002

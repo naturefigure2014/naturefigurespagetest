@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/oumiuma
 figureId: "001"
-maker: "いきもん 公式サイト： コチラ"
+maker: "いきもん"
 sculptor: "KOW 企画総指揮：佐藤純也"
 species: ""
 price: "400円"

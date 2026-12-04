@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: tta/konnchugannmenn
 kind: series
-maker: "タカラトミーアーツ 公式サイト： コチラ"
+maker: "タカラトミーアーツ"
 figureIds:
   - tta/konnchugannmenn/001
   - tta/konnchugannmenn/002

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: tta/genn_kyoryu
 figureId: "006"
-maker: "タカラトミーアーツ 公式サイト： コチラ"
+maker: "タカラトミーアーツ"
 sculptor: "-"
 speciesEntries:
   - species: "スピノサウルス"

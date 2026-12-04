@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/hotaru
 figureId: "001"
-maker: "キタンクラブ 公式サイト： コチラ"
+maker: "キタンクラブ"
 sculptor: "クラフト・キリコ 企画総指揮：佐藤純也"
 species: "ゲンジボタル"
 price: "200円"

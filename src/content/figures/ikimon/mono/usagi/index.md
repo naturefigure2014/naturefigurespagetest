@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/usagi
 kind: series
-maker: "奇譚クラブ 公式サイト： コチラ"
+maker: "奇譚クラブ"
 figureIds:
   - ikimon/mono/usagi/001
   - ikimon/mono/usagi/002

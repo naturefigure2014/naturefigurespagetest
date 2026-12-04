@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kaiyodo/capsule/GiantDinosaurs
 figureId: "001"
-maker: "ニュートラルコーポレーション 造型企画制作：海洋堂高知 監修：福井県立恐竜博物館"
+maker: "ニュートラルコーポレーション"
 sculptor: "吉良かずや"
 executiveProducer: "-"
 species: "パタゴティタン"

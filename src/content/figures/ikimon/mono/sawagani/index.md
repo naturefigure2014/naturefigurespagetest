@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/sawagani
 kind: series
-maker: "奇譚クラブ 公式サイト： コチラ"
+maker: "奇譚クラブ"
 figureIds:
   - ikimon/mono/sawagani/001
   - ikimon/mono/sawagani/002

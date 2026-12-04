@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/micro/satoyama
 figureId: "002"
-maker: "（株）いきもん"
+maker: "いきもん"
 sculptor: "KOW 企画総指揮：佐藤純也"
 species: "キツネ"
 price: "200円"

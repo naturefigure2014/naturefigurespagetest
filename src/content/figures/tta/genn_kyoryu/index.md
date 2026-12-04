@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: tta/genn_kyoryu
 kind: series
-maker: "タカラトミーアーツ 公式サイト： コチラ"
+maker: "タカラトミーアーツ"
 figureIds:
   - tta/genn_kyoryu/001
   - tta/genn_kyoryu/002

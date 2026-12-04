@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/moriaogaeru
 kind: series
-maker: "奇譚クラブ 公式サイト： コチラ"
+maker: "奇譚クラブ"
 figureIds:
   - ikimon/mono/moriaogaeru/001
   - ikimon/mono/moriaogaeru/002
