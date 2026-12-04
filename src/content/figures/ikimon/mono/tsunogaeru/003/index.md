@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/tsunogaeru
 figureId: "003"
-maker: "奇譚クラブ 企画総指揮：佐藤純也"
+maker: "奇譚クラブ"
 sculptor: "-"
 species: "ベルツノガエル"
 price: "200円"

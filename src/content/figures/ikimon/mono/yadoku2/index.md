@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/yadoku2
 kind: series
-maker: "奇譚クラブ 公式サイト： コチラ"
+maker: "奇譚クラブ"
 figureIds:
   - ikimon/mono/yadoku2/001
   - ikimon/mono/yadoku2/002

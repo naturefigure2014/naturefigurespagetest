@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/sawagani
 figureId: "008"
-maker: "奇譚クラブ 公式サイト： コチラ"
+maker: "奇譚クラブ"
 sculptor: "岡村悠紀 企画総指揮：佐藤純也"
 species: ""
 price: "200円"

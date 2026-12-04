@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/oumiuma
 kind: series
-maker: "いきもん 公式サイト： コチラ"
+maker: "いきもん"
 figureIds:
   - ikimon/mono/oumiuma/001
   - ikimon/mono/oumiuma/002

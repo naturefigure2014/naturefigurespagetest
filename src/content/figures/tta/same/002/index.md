@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: tta/same
 figureId: "002"
-maker: "タカラトミーアーツ 公式ページ： コチラ"
+maker: "タカラトミーアーツ"
 sculptor: "-"
 species: ""
 price: "200円"

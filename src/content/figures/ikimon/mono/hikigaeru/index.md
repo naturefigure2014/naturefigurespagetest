@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/hikigaeru
 kind: series
-maker: "いきもん 公式ページ： コチラ"
+maker: "いきもん"
 figureIds:
   - ikimon/mono/hikigaeru/001
   - ikimon/mono/hikigaeru/002

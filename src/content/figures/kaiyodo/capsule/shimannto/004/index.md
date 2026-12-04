@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kaiyodo/capsule/shimannto
 figureId: "004"
-maker: "ホビー館四万十（奇想天外）価格：300円"
+maker: "ホビー館四万十"
 sculptor: "-"
 executiveProducer: "-"
 species: "カッパ"

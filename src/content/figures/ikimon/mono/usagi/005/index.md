@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/usagi
 figureId: "005"
-maker: "奇譚クラブ 公式サイト： コチラ"
+maker: "奇譚クラブ"
 sculptor: "菱山 聡 企画総指揮：佐藤純也 取材協力：うさぎのしっぽ"
 species: "ネザーランドドワーフ"
 price: "200円"

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/hikigaeru
 figureId: "009"
-maker: "いきもん 公式ページ： コチラ"
+maker: "いきもん"
 sculptor: "KOW 企画総指揮：佐藤純也"
 species: "アズマヒキガエル"
 price: "300円"

@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: kaiyodo/capsule/GiantDinosaurs
 kind: series
-maker: "ニュートラルコーポレーション 造型企画制作：海洋堂高知 監修：福井県立恐竜博物館"
+maker: "ニュートラルコーポレーション"
 figureIds:
   - kaiyodo/capsule/GiantDinosaurs/001
   - kaiyodo/capsule/GiantDinosaurs/002

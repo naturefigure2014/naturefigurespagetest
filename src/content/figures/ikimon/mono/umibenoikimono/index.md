@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/umibenoikimono
 kind: series
-maker: "いきもん 公式ページ： コチラ"
+maker: "いきもん"
 figureIds:
   - ikimon/mono/umibenoikimono/001
   - ikimon/mono/umibenoikimono/002

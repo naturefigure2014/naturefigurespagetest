@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: tta/genn_kyoryu
 figureId: "008"
-maker: "タカラトミーアーツ 公式サイト： コチラ"
+maker: "タカラトミーアーツ"
 sculptor: "-"
 species: ""
 price: "300円"

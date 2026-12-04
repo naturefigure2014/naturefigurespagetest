@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: tta/genn_kyoryu_2012
 figureId: "004"
-maker: "タカラトミーアーツ 監修者：富田京一"
+maker: "タカラトミーアーツ"
 sculptor: "-"
 species: "ステゴサウルス・ステノプス"
 price: "３００円"
