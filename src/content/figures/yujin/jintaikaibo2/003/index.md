@@ -40,6 +40,6 @@ topics:
       - "jintai2_030.jpg"
     comment: |
       眼球も手抜きなし。
-      ■ 完全版
+      完全版
       未入手
 ---

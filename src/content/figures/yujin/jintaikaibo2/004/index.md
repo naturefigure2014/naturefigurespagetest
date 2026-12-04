@@ -27,9 +27,10 @@ topics:
     images:
       - "jintai2_034.jpg"
       - "jintai2_035.jpg"
-  - title: "完全版"
+  - title: ""
     images:
       - "jintai2_037.jpg"
     comment: |
+      完全版
       未入手
 ---

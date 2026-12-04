@@ -23,10 +23,11 @@ topics:
       - "jintai1_042.jpg"
     comment: |
       心臓のモデル。 心室を開けると弁膜（逆流を防ぐ弁）を見ることが出来ます。 Bカラーは支柱も透明。
-  - title: "完全版"
+  - title: ""
     images:
       - "jintai1_006.jpg"
       - "jintai1_007.jpg"
     comment: |
+      完全版
       未入手
 ---

@@ -42,23 +42,22 @@ topics:
       - "img/Raymond015.jpg"
     comment: |
       全身が美しく残っている貴重な標本。 科博において、特に見どころのある展示の一つだと思います。
-  - title: "ひみつ１：超パーフェクトな全身化石！"
+  - title: ""
     images:
       - "img/Raymond001.jpg"
-  - title: "ひみつ2：右半身しかないびっくり化石！"
+  - title: "ひみつ１：超パーフェクトな全身化石！"
     images:
       - "img/Raymond002.jpg"
-  - title: ""
+  - title: "ひみつ2：右半身しかないびっくり化石！"
     images:
       - "img/Raymond003.jpg"
       - "img/Raymond004.jpg"
-    comment: |
-      付属冊子では、「頭骨」、「前あし」、「骨盤」、「背中・肋骨」にフォーカスした解説が記載してありました。
-  - title: ""
+  - title: "ひみつ３：トリケラトプスの学説を変えた大発見化石！"
     images:
       - "img/Raymond018.jpg"
       - "img/Raymond021.jpg"
     comment: |
+      付属冊子では、「頭骨」、「前あし」、「骨盤」、「背中・肋骨」にフォーカスした解説が記載してありました。
       展示物をそっくりそのままミニチュアにしているのではなく、発掘キットとして成り立つよう、角などは実際よりも太めに造形されています。
   - title: ""
     images:

@@ -27,8 +27,7 @@ topics:
       - "jintai2_012.jpg"
     comment: |
       原型制作：松石 翠 歯の生え代わりがわかる模型となっています。
-      ■ 完全版
-  - title: ""
+  - title: "完全版"
     images:
       - "jintai2_048.jpg"
       - "jintai2_049.jpg"

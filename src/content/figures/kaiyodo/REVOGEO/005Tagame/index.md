@@ -52,10 +52,10 @@ topics:
       - "img/tagame019.jpg"
     comment: |
       呼吸管はスライド機構で出し入れできます。 呼吸菅から取り入れた空気は、翅と背中の間の気門から取り入れるそうです。 祖先は陸生だったため、呼吸システムは陸生昆虫と大きく異なるわけではないのですね。
-  - title: "ギンヤンマヤゴ"
+  - title: ""
     images:
       - "img/tagame023.jpg"
-  - title: ""
+  - title: "ギンヤンマヤゴ"
     images:
       - "img/tagame010.jpg"
       - "img/tagame011.jpg"
@@ -69,30 +69,30 @@ topics:
       - "img/tagame015.jpg"
     comment: |
       触角は激細。 柔らかい素材のため意外と破損しづらい。
-  - title: "捕食シーン"
+  - title: ""
     images:
       - "img/tagame016.jpg"
       - "img/tagame017.jpg"
-  - title: "マグネットベース"
+  - title: "捕食シーン"
     images:
       - "img/tagame021.jpg"
       - "img/tagame022.jpg"
-  - title: ""
+  - title: "マグネットベース"
     images:
       - "img/tagame024.jpg"
       - "img/tagame025.jpg"
     comment: |
       新規実装のマグネットベース。 磁石が高騰していというのに・・・。
-  - title: "パッケージ"
+  - title: ""
     images:
       - "img/tagame026.jpg"
-  - title: "発売前の展示"
+  - title: "パッケージ"
     images:
       - "img/tagame028.jpg"
       - "img/tagame029.jpg"
       - "img/tagame030.jpg"
       - "img/tagame031.jpg"
-  - title: ""
+  - title: "発売前の展示"
     images:
       - "img/tagame032.jpg"
     comment: |
@@ -102,10 +102,10 @@ topics:
       - "img/blog20190728_015.jpg"
     comment: |
       ワンフェス2019夏では「第4弾はギラファ」と言っていましたが、忘れましょう。
-  - title: "日本の昆虫"
+  - title: ""
     images:
       - "img/blog20200209_106.jpg"
-  - title: ""
+  - title: "日本の昆虫"
     images:
       - "img/tagame027.jpg"
     comment: |
