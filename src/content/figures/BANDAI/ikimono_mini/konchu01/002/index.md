@@ -6,7 +6,7 @@ titleId: BANDAI/ikimono_mini/konchu01
 figureId: "002"
 maker: "バンダイ"
 sculptor: "-"
-species: "ヤマトカブトムシ"
+species: "カブトムシ"
 price: "400円"
 releaseStart: "2022.08"
 genre:

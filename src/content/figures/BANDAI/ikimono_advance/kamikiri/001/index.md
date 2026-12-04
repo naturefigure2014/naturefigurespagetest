@@ -14,7 +14,7 @@ genre:
 tags:
   - "-"
 figureTopImage: "kamikiri028.jpg"
-coverImage: "kamikiri028.jpg"
+coverImage: "kamikiri002.jpg"
 topics:
   - title: ""
     images:
