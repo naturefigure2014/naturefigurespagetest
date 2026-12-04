@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: FOR/lightupfigure2
 figureId: "001"
-maker: "フォーコーポレーション"
+maker: "フォー・コーポレーション"
 sculptor: "-"
 species: "カブトガニ"
 speciesGroup: "その他節足動物"

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: FOR/lightupfigure2
 figureId: "008"
-maker: "フォーコーポレーション"
+maker: "フォー・コーポレーション"
 sculptor: "-"
 species: "ノコギリエイ"
 speciesGroup: "サメ・エイ類"

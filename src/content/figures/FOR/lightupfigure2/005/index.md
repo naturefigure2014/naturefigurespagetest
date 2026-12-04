@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: FOR/lightupfigure2
 figureId: "005"
-maker: "フォーコーポレーション"
+maker: "フォー・コーポレーション"
 sculptor: "-"
 species: "ハコフグ"
 speciesGroup: "フグ・カワハギ類"

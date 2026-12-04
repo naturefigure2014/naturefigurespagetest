@@ -2,7 +2,7 @@
 title: "四万十ファクトリー サーバルキャット"
 description: ""
 contentType: figure
-maker: "海洋堂・高知四万十ファクトリー"
+maker: "海洋堂高知・四万十ファクトリー"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
 seriesName: "-"
