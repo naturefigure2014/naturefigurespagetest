@@ -17,12 +17,11 @@ tags:
 figureTopImage: "jintai2_022.jpg"
 coverImage: "jintai2_022.jpg"
 topics:
-  - title: ""
+  - title: "初版A/B"
     images:
       - "jintai2_022.jpg"
       - "jintai2_005.jpg"
     comment: |
-      ■ 初版A/B
       原型制作：木本 諒 両腕を外せるほか、表面の筋肉をはがすことも出来ます。
   - title: ""
     images:

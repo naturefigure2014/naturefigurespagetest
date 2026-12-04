@@ -17,12 +17,10 @@ tags:
 figureTopImage: "jintai1_028.jpg"
 coverImage: "jintai1_028.jpg"
 topics:
-  - title: ""
+  - title: "初版"
     images:
       - "jintai1_028.jpg"
       - "jintai1_029.jpg"
-    comment: |
-      ■ 初版
   - title: ""
     images:
       - "jintai1_030.jpg"

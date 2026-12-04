@@ -17,12 +17,11 @@ tags:
 figureTopImage: "jintai1_026.jpg"
 coverImage: "jintai1_026.jpg"
 topics:
-  - title: ""
+  - title: "初版"
     images:
       - "jintai1_026.jpg"
       - "jintai1_027.jpg"
     comment: |
-      ■ 初版
       血管の塗装は省略。
       ■ 完全版
       未入手

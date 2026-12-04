@@ -24,10 +24,8 @@ resources:
   package:
     image: "img/kurooari028.jpg"
 topics:
-  - title: ""
+  - title: "本体"
     images: []
-    comment: |
-      ■本体
   - title: ""
     images:
       - "img/kurooari001.jpg"
@@ -63,11 +61,11 @@ topics:
       - "img/kurooari025.jpg"
     comment: |
       ●2体入り
-  - title: ""
+  - title: "付属品"
     images:
       - "img/kurooari011.jpg"
     comment: |
-      ■付属品 本作では卵が標準付属。 さらに、直営店では幼虫も付属しました。 これは直営店で買わざるをえませんね。
+      本作では卵が標準付属。 さらに、直営店では幼虫も付属しました。 これは直営店で買わざるをえませんね。
   - title: ""
     images:
       - "img/kurooari012.jpg"
@@ -93,11 +91,9 @@ topics:
       - "img/kurooari020.jpg"
     comment: |
       いつものアーム・スタンドのほか、フィギュアをがっちり掴むハンドのようなパーツが初めて付属。 胴体の穴はいつもより小さいため、スタンドとの接続のための専用のジョイントパーツが付いています。 標本みたいに飾りたいときは必須。
-  - title: ""
+  - title: "パッケージ"
     images:
       - "img/kurooari028.jpg"
-    comment: |
-      ■パッケージ
   - title: ""
     images:
       - "img/kurooari021.jpg"

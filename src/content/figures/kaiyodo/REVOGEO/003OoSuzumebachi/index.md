@@ -89,26 +89,20 @@ topics:
       - "img/suzumebachi011.jpg"
     comment: |
       発表されてから発売されるまで、さまざまなイベントで展示されました。振り返ってみましょう。 ■WF2019冬
-  - title: ""
+  - title: "WF2019夏"
     images:
       - "img/blog20190210_021.jpg"
-    comment: |
-      ■WF2019夏
-  - title: ""
+  - title: "いきもにあ2019"
     images:
       - "img/blog20190728_012.jpg"
       - "img/blog20190728_013.jpg"
       - "img/blog20190728_014.jpg"
       - "img/blog20190728_118.jpg"
-    comment: |
-      ■いきもにあ2019
-  - title: ""
+  - title: "WF2020冬"
     images:
       - "img/20191201_017.jpg"
       - "img/20191201_051.jpg"
       - "img/20191201_018.jpg"
-    comment: |
-      ■WF2020冬
   - title: ""
     images:
       - "img/blog20200209_105.jpg"
