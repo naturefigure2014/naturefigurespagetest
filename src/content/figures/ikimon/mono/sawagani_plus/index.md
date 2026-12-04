@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/sawagani_plus
 kind: series
-maker: "いきもん 公式サイト： コチラ"
+maker: "いきもん"
 figureIds:
   - ikimon/mono/sawagani_plus/001
   - ikimon/mono/sawagani_plus/002

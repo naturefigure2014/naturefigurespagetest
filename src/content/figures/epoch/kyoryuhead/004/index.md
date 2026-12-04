@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: epoch/kyoryuhead
 figureId: "004"
-maker: "エポック社 公式サイト： コチラ"
+maker: "エポック社"
 sculptor: "判治靖郎"
 species: "トリケラトプス"
 speciesGroup: "角竜類"

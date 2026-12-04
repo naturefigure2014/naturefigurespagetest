@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/etc/kaiyukan_syohan
 kind: series
-maker: "株式会社藤二誠 企画：奇譚クラブ"
+maker: "株式会社藤二誠"
 figureIds:
   - ikimon/etc/kaiyukan_syohan/001
   - ikimon/etc/kaiyukan_syohan/002

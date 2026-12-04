@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/dangouo
 figureId: "007"
-maker: "奇譚クラブ 公式サイト： コチラ"
+maker: "奇譚クラブ"
 sculptor: "KOW 企画総指揮：佐藤純也"
 species: "ダンゴウオ"
 price: "200円"

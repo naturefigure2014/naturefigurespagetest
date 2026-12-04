@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: tta/Chokyodaiika
 figureId: "002"
-maker: "タカラトミーアーツ 公式サイト： コチラ"
+maker: "タカラトミーアーツ"
 sculptor: "-"
 species: "ダイオウイカ"
 price: "300円"

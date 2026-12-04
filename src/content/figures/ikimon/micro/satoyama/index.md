@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/micro/satoyama
 kind: series
-maker: "（株）いきもん"
+maker: "いきもん"
 figureIds:
   - ikimon/micro/satoyama/001
   - ikimon/micro/satoyama/002

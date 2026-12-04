@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/yadoku2
 figureId: "002"
-maker: "奇譚クラブ 公式サイト： コチラ"
+maker: "奇譚クラブ"
 sculptor: "KOW 企画総指揮：佐藤純也"
 species: "ハイユウヤドクガエル"
 price: "300円"
