@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: kaiyodo/capsule/shimannto
 kind: series
-maker: "ホビー館四万十"
+maker: "海洋堂高知"
 figureIds:
   - kaiyodo/capsule/shimannto/001
   - kaiyodo/capsule/shimannto/002

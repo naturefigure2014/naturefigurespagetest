@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kaiyodo/capsule/shimannto
 figureId: "003"
-maker: "ホビー館四万十"
+maker: "海洋堂高知"
 sculptor: "-"
 executiveProducer: "-"
 species: "ヤイロチョウ"
