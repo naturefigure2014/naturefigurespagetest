@@ -10,7 +10,7 @@ figureIds:
   - ikimon/MOVE/chinanago/002
   - ikimon/MOVE/chinanago/003
   - ikimon/MOVE/chinanago/004
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMOVE"
 releaseStart: "2019.07"
 price: "300円"
 species: "-"

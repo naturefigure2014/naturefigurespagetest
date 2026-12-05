@@ -1,5 +1,5 @@
 ---
-title: "いきもん ネイチャーテクニカラー MICRO 里山のいきもの"
+title: "里山のいきもの"
 description: ""
 contentType: title
 titleId: ikimon/micro/satoyama
@@ -16,7 +16,7 @@ figureIds:
   - ikimon/micro/satoyama/008
   - ikimon/micro/satoyama/009
   - ikimon/micro/satoyama/010
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMICRO"
 releaseStart: "2021.04"
 price: "200円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー Nature of Japan（ネイチャー オブ ジャパン）日本のいきもの02"
+title: "Nature of Japan（ネイチャー オブ ジャパン）日本のいきもの02"
 description: ""
 contentType: title
 titleId: ikimon/nature_of_japan/noj2
@@ -16,7 +16,7 @@ figureIds:
   - ikimon/nature_of_japan/noj2/008
   - ikimon/nature_of_japan/noj2/009
   - ikimon/nature_of_japan/noj2/010
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2025.05"
 price: "500円"
 species: "-"
