@@ -6,12 +6,11 @@ titleId: kaiyodo/dinotales/dinotales_2002_seismosaurus
 kind: series
 maker: "海洋堂"
 figureIds:
-  - kaiyodo/dinotales/dinotales_2002_seismosaurus/001
-  - kaiyodo/dinotales/dinotales_2002_seismosaurus/002
+  - kaiyodo/dinotales/dinotales_2002_ampm/002
+  - kaiyodo/dinotales/dinotales_2002/001
   - kaiyodo/dinotales/dinotales_2002_seismosaurus/003
   - kaiyodo/dinotales/dinotales_2002_seismosaurus/004
   - kaiyodo/dinotales/dinotales_2002_seismosaurus/005
-  - kaiyodo/dinotales/dinotales_2002_seismosaurus/006
 executiveProducer: "-"
 seriesName: "ダイノテイルズ"
 releaseStart: "-"
@@ -24,6 +23,13 @@ tags:
   - "-"
 coverImage: "img/dino2002_013.jpg"
 collectionImage: "img/dino2002_013.jpg"
+topics:
+  - title: "1/15スケールフィギュア（松村さん）"
+    images:
+      - "img/seisumo001.jpg"
+      - "img/seisumo002.jpg"
+    comment: |
+      関連フィギュアとして、こちらは会場に展示された松村さんによる大型フィギュア。 世界最大の恐竜博2002の図録には、このフィギュアの制作に関する記事が掲載されています。 現在はフィギュアミュージアム黒壁に展示されています（2020.11現在）。
 ---
 
 原型製作：山本聖士<br />

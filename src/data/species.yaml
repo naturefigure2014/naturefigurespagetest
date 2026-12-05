@@ -2788,6 +2788,10 @@ groups:
     imageFigureId: kaiyodo/aquatales/miu2/001
     icon: "◌"
     species:
+      - "ディノニクス"
+      - "ギガノトサウルス"
+      - "オオサイチョウ"
+      - "ウンピョウ"
       - "モンハナシャコ"
       - "かっぱ 河童"
       - "やいろちょう 八色鳥"

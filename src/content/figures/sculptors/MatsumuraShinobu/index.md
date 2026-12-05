@@ -1,0 +1,144 @@
+---
+title: "松村しのぶさんの作品"
+description: "松村しのぶさんが手がけた現生動物、恐竜・古代生物などのフィギュアを紹介します。"
+contentType: title
+titleId: sculptors/MatsumuraShinobu
+kind: collection
+sculptor: "松村しのぶ"
+figureIds:
+  - sculptors/MatsumuraShinobu/afrikazou1
+  - sculptors/MatsumuraShinobu/afrikazou2
+  - sculptors/MatsumuraShinobu/unpyou
+  - sculptors/MatsumuraShinobu/shirokuma
+  - sculptors/MatsumuraShinobu/lion-hyena
+  - sculptors/MatsumuraShinobu/neko-dragon
+  - sculptors/MatsumuraShinobu/iboinoshishi
+  - sculptors/MatsumuraShinobu/kurosai
+  - sculptors/MatsumuraShinobu/indosai
+  - sculptors/MatsumuraShinobu/gerenuk
+  - sculptors/MatsumuraShinobu/senzankou
+  - sculptors/MatsumuraShinobu/ooarikui
+  - sculptors/MatsumuraShinobu/kawauso
+  - sculptors/MatsumuraShinobu/orangutan
+  - sculptors/MatsumuraShinobu/chimpanzei
+  - sculptors/MatsumuraShinobu/kamonohashi
+  - sculptors/MatsumuraShinobu/makkoukujira-daiouika
+  - sculptors/MatsumuraShinobu/kongouinko
+  - sculptors/MatsumuraShinobu/oosaicho
+  - sculptors/MatsumuraShinobu/kiwi
+  - sculptors/MatsumuraShinobu/hohojiro
+  - sculptors/MatsumuraShinobu/ryukyu-yamagame
+  - sculptors/MatsumuraShinobu/semaruhakogame
+  - sculptors/MatsumuraShinobu/jackson-chameleon
+  - sculptors/MatsumuraShinobu/oo-suzumebachi
+  - sculptors/MatsumuraShinobu/tyrannosaurus1
+  - sculptors/MatsumuraShinobu/tyrannosaurus2
+  - sculptors/MatsumuraShinobu/tyrannosaurus3
+  - sculptors/MatsumuraShinobu/tyrannosaurus4
+  - sculptors/MatsumuraShinobu/tyrannosaurus5
+  - sculptors/MatsumuraShinobu/tyrannosaurus6
+  - sculptors/MatsumuraShinobu/allosaurus
+  - sculptors/MatsumuraShinobu/giganotosaurus
+  - sculptors/MatsumuraShinobu/carnotaurus
+  - sculptors/MatsumuraShinobu/coelophysis
+  - sculptors/MatsumuraShinobu/shisocho
+  - sculptors/MatsumuraShinobu/deinonychus
+  - sculptors/MatsumuraShinobu/velociraptor
+  - sculptors/MatsumuraShinobu/barosaurus-allosaurus
+  - sculptors/MatsumuraShinobu/brachiosaurus
+  - sculptors/MatsumuraShinobu/apatosaurus
+  - sculptors/MatsumuraShinobu/amargasaurus
+  - sculptors/MatsumuraShinobu/diplodocus
+  - sculptors/MatsumuraShinobu/seismosaurus
+  - sculptors/MatsumuraShinobu/camarasaurus
+  - sculptors/MatsumuraShinobu/triceratops1
+  - sculptors/MatsumuraShinobu/triceratops2
+  - sculptors/MatsumuraShinobu/chasmosaurus
+  - sculptors/MatsumuraShinobu/maiasaura
+  - sculptors/MatsumuraShinobu/pteranodon
+  - sculptors/MatsumuraShinobu/rhamphorhynchus
+  - sculptors/MatsumuraShinobu/elasmosaurus
+  - sculptors/MatsumuraShinobu/smilodon
+  - sculptors/MatsumuraShinobu/megatherium
+  - sculptors/MatsumuraShinobu/pteraspis
+  - sculptors/MatsumuraShinobu/lystrosaurus
+  - sculptors/MatsumuraShinobu/meiolania
+  - sculptors/MatsumuraShinobu/red-dragon
+  - sculptors/MatsumuraShinobu/ryuso
+  - sculptors/MatsumuraShinobu/kappa
+  - sculptors/MatsumuraShinobu/evangelion-unit-01
+coverImage: "afrikazou2/matsumura016.jpg"
+collectionImage: "afrikazou2/matsumura016.jpg"
+lineupGroups:
+  - title: "現生動物編"
+    figureIds:
+      - sculptors/MatsumuraShinobu/afrikazou1
+      - sculptors/MatsumuraShinobu/afrikazou2
+      - sculptors/MatsumuraShinobu/unpyou
+      - sculptors/MatsumuraShinobu/shirokuma
+      - sculptors/MatsumuraShinobu/lion-hyena
+      - sculptors/MatsumuraShinobu/neko-dragon
+      - sculptors/MatsumuraShinobu/iboinoshishi
+      - sculptors/MatsumuraShinobu/kurosai
+      - sculptors/MatsumuraShinobu/indosai
+      - sculptors/MatsumuraShinobu/gerenuk
+      - sculptors/MatsumuraShinobu/senzankou
+      - sculptors/MatsumuraShinobu/ooarikui
+      - sculptors/MatsumuraShinobu/kawauso
+      - sculptors/MatsumuraShinobu/orangutan
+      - sculptors/MatsumuraShinobu/chimpanzei
+      - sculptors/MatsumuraShinobu/kamonohashi
+      - sculptors/MatsumuraShinobu/makkoukujira-daiouika
+      - sculptors/MatsumuraShinobu/kongouinko
+      - sculptors/MatsumuraShinobu/oosaicho
+      - sculptors/MatsumuraShinobu/kiwi
+      - sculptors/MatsumuraShinobu/hohojiro
+      - sculptors/MatsumuraShinobu/ryukyu-yamagame
+      - sculptors/MatsumuraShinobu/semaruhakogame
+      - sculptors/MatsumuraShinobu/jackson-chameleon
+      - sculptors/MatsumuraShinobu/oo-suzumebachi
+  - title: "恐竜・古代生物・その他編"
+    figureIds:
+      - sculptors/MatsumuraShinobu/tyrannosaurus1
+      - sculptors/MatsumuraShinobu/tyrannosaurus2
+      - sculptors/MatsumuraShinobu/tyrannosaurus3
+      - sculptors/MatsumuraShinobu/tyrannosaurus4
+      - sculptors/MatsumuraShinobu/tyrannosaurus5
+      - sculptors/MatsumuraShinobu/tyrannosaurus6
+      - sculptors/MatsumuraShinobu/allosaurus
+      - sculptors/MatsumuraShinobu/giganotosaurus
+      - sculptors/MatsumuraShinobu/carnotaurus
+      - sculptors/MatsumuraShinobu/coelophysis
+      - sculptors/MatsumuraShinobu/shisocho
+      - sculptors/MatsumuraShinobu/deinonychus
+      - sculptors/MatsumuraShinobu/velociraptor
+      - sculptors/MatsumuraShinobu/barosaurus-allosaurus
+      - sculptors/MatsumuraShinobu/brachiosaurus
+      - sculptors/MatsumuraShinobu/apatosaurus
+      - sculptors/MatsumuraShinobu/amargasaurus
+      - sculptors/MatsumuraShinobu/diplodocus
+      - sculptors/MatsumuraShinobu/seismosaurus
+      - sculptors/MatsumuraShinobu/camarasaurus
+      - sculptors/MatsumuraShinobu/triceratops1
+      - sculptors/MatsumuraShinobu/triceratops2
+      - sculptors/MatsumuraShinobu/chasmosaurus
+      - sculptors/MatsumuraShinobu/maiasaura
+      - sculptors/MatsumuraShinobu/pteranodon
+      - sculptors/MatsumuraShinobu/rhamphorhynchus
+      - sculptors/MatsumuraShinobu/elasmosaurus
+      - sculptors/MatsumuraShinobu/smilodon
+      - sculptors/MatsumuraShinobu/megatherium
+      - sculptors/MatsumuraShinobu/pteraspis
+      - sculptors/MatsumuraShinobu/lystrosaurus
+      - sculptors/MatsumuraShinobu/meiolania
+      - sculptors/MatsumuraShinobu/red-dragon
+      - sculptors/MatsumuraShinobu/ryuso
+      - sculptors/MatsumuraShinobu/kappa
+      - sculptors/MatsumuraShinobu/evangelion-unit-01
+---
+
+既存の「龍と鬼の頭骨」作品:
+
+- [龍の頭骨](./ryutooni/001/)
+- [鬼の頭骨](./ryutooni/002/)
+- [コレクションページ](./ryutooni/)

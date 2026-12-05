@@ -1,0 +1,23 @@
+---
+title: "？"
+description: ""
+contentType: figure
+maker: "-"
+sculptor: "松村しのぶ"
+species: "-"
+speciesGroup: "-"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "matsumura029.jpg"
+coverImage: "matsumura029.jpg"
+topics:
+  - title: ""
+    images:
+      - "matsumura029.jpg"
+    comment: |
+      カワウソ・・・？なんでしょうか。 発見 ： ホビーロビー門真(2016, 10)
+---

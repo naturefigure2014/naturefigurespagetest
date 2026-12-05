@@ -1,0 +1,24 @@
+---
+title: "ブラキオサウルス"
+description: ""
+contentType: figure
+maker: "-"
+sculptor: "松村しのぶ"
+species: "ブラキオサウルス"
+speciesGroup: "竜脚類"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "matsumura033.jpg"
+coverImage: "matsumura033.jpg"
+topics:
+  - title: ""
+    images:
+      - "matsumura033.jpg"
+      - "matsumura090.jpg"
+    comment: |
+      シリーズ ： DINOLAND スケール ： 1/20 販売形態 ： ソフビキット・ソフビ完成品 発見 ： 海洋堂フィギュアワールド(2015, 名古屋) 発見 ： ホビー館四万十(2019, 7) 掲載 ： HJ1990年5月号
+---

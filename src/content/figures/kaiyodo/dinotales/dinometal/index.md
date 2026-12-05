@@ -13,15 +13,6 @@ executiveProducer: "-"
 seriesName: "ダイノテイルズ"
 releaseStart: "2003.02"
 price: "???"
-speciesEntries:
-  - species: "ティラノサウルス"
-    speciesGroup: "獣脚類"
-  - species: "アロサウルス"
-    speciesGroup: "獣脚類"
-  - species: "イグアノドン"
-    speciesGroup: "その他古生物"
-  - species: "ブラキオサウルス"
-    speciesGroup: "竜脚類"
 genre:
   - "-"
 tags:
@@ -31,8 +22,8 @@ freetag:
     value: "味覚糖"
   - label: "造形企画制作"
     value: "海洋堂"
-coverImage: "img/dinometal009.jpg"
-collectionImage: "img/dinometal009.jpg"
+coverImage: "001/dinometal001.jpg"
+collectionImage: "001/dinometal001.jpg"
 ---
 
 販売開始時期：2003年2月　価格???　販売元：味覚糖　造形企画制作：海洋堂<br />

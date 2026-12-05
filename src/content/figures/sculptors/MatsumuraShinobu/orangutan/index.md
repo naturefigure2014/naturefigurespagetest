@@ -1,0 +1,23 @@
+---
+title: "オラウータン"
+description: ""
+contentType: figure
+maker: "-"
+sculptor: "松村しのぶ"
+species: "オランウータン"
+speciesGroup: "霊長類"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "orangutan001.jpg"
+coverImage: "orangutan001.jpg"
+topics:
+  - title: ""
+    images:
+      - "orangutan001.jpg"
+    comment: |
+      シリーズ ： ホビージャパン連載用 発見 ： 海洋堂フィギュアワールド(2015, 名古屋)、フィギュアミュージアム黒壁(2021) 掲載 ： HJ1990年11月
+---

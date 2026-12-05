@@ -1,0 +1,23 @@
+---
+title: "センザンコウ"
+description: ""
+contentType: figure
+maker: "-"
+sculptor: "松村しのぶ"
+species: "センザンコウ"
+speciesGroup: "その他哺乳類"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "matsumura020.jpg"
+coverImage: "matsumura020.jpg"
+topics:
+  - title: ""
+    images:
+      - "matsumura020.jpg"
+    comment: |
+      シリーズ ： ホビージャパン連載用 発見 ： フィギュアミュージアム黒壁(2016, 2) 掲載 ： チョコエッグ百科2 サバンナに住むウロコを持つ哺乳類。これは防御体勢。
+---

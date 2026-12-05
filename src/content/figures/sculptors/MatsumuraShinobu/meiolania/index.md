@@ -1,0 +1,23 @@
+---
+title: "メイオラニア"
+description: ""
+contentType: figure
+maker: "-"
+sculptor: "松村しのぶ"
+species: "メイオラニア"
+speciesGroup: "古生物/古代の爬虫類"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "matsumura063.jpg"
+coverImage: "matsumura063.jpg"
+topics:
+  - title: ""
+    images:
+      - "matsumura063.jpg"
+    comment: |
+      シリーズ ： ホビージャパン連載用 発見 ： ホビー館四万十(2019, 7) 掲載 ： HJ1994年4月号
+---

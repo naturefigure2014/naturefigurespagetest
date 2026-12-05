@@ -1,0 +1,23 @@
+---
+title: "河童"
+description: ""
+contentType: figure
+maker: "-"
+sculptor: "松村しのぶ"
+species: "-"
+speciesGroup: "-"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "kappa.jpg"
+coverImage: "kappa.jpg"
+topics:
+  - title: ""
+    images:
+      - "kappa.jpg"
+    comment: |
+      販売形態 ： レジンキャストキット 発見 ： フィギュアミュージアム黒壁(2017, 3)
+---

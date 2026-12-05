@@ -24,8 +24,8 @@ genre:
   - "-"
 tags:
   - "-"
-coverImage: "img/dino1_sp007.jpg"
-collectionImage: "img/dino1_sp007.jpg"
+coverImage: "003/dino2shitaziki1.jpg"
+collectionImage: "004/dino1_sp008.jpg"
 ---
 
 こちらでは一般販売されていない、ちょっとレアな品をご紹介。

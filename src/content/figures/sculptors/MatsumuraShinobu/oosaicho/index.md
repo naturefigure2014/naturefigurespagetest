@@ -1,0 +1,22 @@
+---
+title: "オオサイチョウ"
+description: ""
+contentType: figure
+maker: "-"
+sculptor: "松村しのぶ"
+species: "オオサイチョウ"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "oosaicho.jpg"
+coverImage: "oosaicho.jpg"
+topics:
+  - title: ""
+    images:
+      - "oosaicho.jpg"
+    comment: |
+      発見 ： フィギュアinチバ(2017,08) 掲載 ： HJ1990年2月号 本当は壁にかけて展示するのが正しい。
+---
