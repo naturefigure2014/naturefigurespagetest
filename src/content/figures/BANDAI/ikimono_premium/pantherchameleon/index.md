@@ -1,10 +1,10 @@
 ---
-title: "いきもの大図鑑プレミアム パンサーカメレオン（アンビローブ・グリーン）"
+seriesName: "いきもの大図鑑プレミアム"
+title: "パンサーカメレオン（アンビローブ・グリーン）"
 description: ""
 contentType: figure
 maker: "バンダイ"
 sculptor: "守亜"
-seriesName: "-"
 species: "パンサーカメレオン"
 price: "9,900円"
 releaseStart: "2024.12"

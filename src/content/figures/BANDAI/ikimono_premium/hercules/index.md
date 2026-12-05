@@ -1,10 +1,10 @@
 ---
-title: "いきもの大図鑑プレミアム ヘラクレスオオカブト"
+seriesName: "いきもの大図鑑プレミアム"
+title: "ヘラクレスオオカブト"
 description: ""
 contentType: figure
 maker: "バンダイ"
 sculptor: "-"
-seriesName: "-"
 species: "ヘラクレスオオカブト"
 price: "7,700円"
 releaseStart: "2023.07"

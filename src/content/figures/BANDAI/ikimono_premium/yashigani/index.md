@@ -1,10 +1,10 @@
 ---
-title: "いきもの大図鑑プレミアム ヤシガニ"
+seriesName: "いきもの大図鑑プレミアム"
+title: "ヤシガニ"
 description: ""
 contentType: figure
 maker: "バンダイ"
 sculptor: "-"
-seriesName: "-"
 species: "ヤシガニ"
 price: "7,700円"
 releaseStart: "2023.10"

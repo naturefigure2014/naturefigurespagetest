@@ -6,7 +6,7 @@ kind: collection
 sculptor: "松村しのぶ"
 lineupLayout: large
 figureIds:
-  - kaiyodo/MegaSofubiAdvance/MSA-007AfricanElephant
+  - sculptors/MatsumuraShinobu/afrikazou1
   - sculptors/MatsumuraShinobu/afrikazou2
   - sculptors/MatsumuraShinobu/unpyou
   - sculptors/MatsumuraShinobu/shirokuma
@@ -74,7 +74,7 @@ lineupImages:
 lineupGroups:
   - title: "現生動物編"
     figureIds:
-      - kaiyodo/MegaSofubiAdvance/MSA-007AfricanElephant
+      - sculptors/MatsumuraShinobu/afrikazou1
       - sculptors/MatsumuraShinobu/afrikazou2
       - sculptors/MatsumuraShinobu/unpyou
       - sculptors/MatsumuraShinobu/shirokuma

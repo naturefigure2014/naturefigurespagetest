@@ -1,10 +1,10 @@
 ---
-title: "いきもの大図鑑アルティメット オオヨロイトカゲ"
+seriesName: "いきもの大図鑑アルティメット"
+title: "オオヨロイトカゲ"
 description: ""
 contentType: figure
 maker: "バンダイ"
-sculptor: "-"
-seriesName: "-"
+sculptor: "渡邊慧"
 species: "オオヨロイトカゲ"
 price: "19,800円"
 releaseStart: "2025.11"
@@ -17,8 +17,8 @@ freetag:
     value: "株式会社JMC"
   - label: "可動構造モデル作成"
     value: "細川 満彦"
-  - label: "スキャンデータ補正、修正、ロの内部造形"
-    value: "渡邊慧"
+  - label: "スキャンデータ補正"
+    value: "渡邊慧(南のアルパカ)"
   - label: "彩色"
     value: "田中寛晃（C.S.Model Design）"
   - label: "公式サイト"
@@ -31,45 +31,36 @@ resources:
     description: |
       「アルティメット」特有の、フタが外せる仕様のパッケージ。
 topics:
-  - title: ""
-    images:
-      - "img/ooyoroitokage001.jpg"
-      - "img/ooyoroitokage009.jpg"
-      - "img/ooyoroitokage017.jpg"
-      - "img/black_dummy.png"
-      - "img/black_dummy.png"
-  - title: ""
+  - title: "全体-1"
     images:
       - "img/ooyoroitokage001.jpg"
     comment: |
       南アフリカに生息するトカゲ。 こんな生き物が野生にいるのかと、今回も驚かされました。
-  - title: ""
+  - title: "塗装"
     images:
       - "img/ooyoroitokage006.jpg"
     comment: |
       塗装はかなり良いですね。 トゲの先端に行くほど明るくなるグラデーション、造形を際立たせる墨入れ、エッジを強調するドライブラシ、様々な手法が駆使されています。
-  - title: ""
+  - title: "全体-2"
     images:
       - "img/ooyoroitokage003.jpg"
       - "img/ooyoroitokage005.jpg"
       - "img/ooyoroitokage002.jpg"
       - "img/ooyoroitokage007.jpg"
-    comment: |
-      可動フィギュアとしても一級品の出来栄え。 可動部位が増えると、自重により関節が意図しない角度に動いてしまうことが多いのですが、本作はしっかり姿勢保持ができます。
-  - title: ""
-    images:
       - "img/ooyoroitokage004.jpg"
     comment: |
-      そして、ここからが「アルティメット」な可動構造。 一見、何気ない身体をくねらせた姿勢ですが、開発チームの並々ならぬコダワリが詰められています。 ガシャポンブログによると、軸をスライドさせる機構を導入しているそうです。
+      可動フィギュアとしても一級品の出来栄え。 可動部位が増えると、自重により関節が意図しない角度に動いてしまうことが多いのですが、本作はしっかり姿勢保持ができます。
   - title: ""
     images:
       - "img/ooyoroitokage015.jpg"
       - "img/ooyoroitokage014.jpg"
     comment: |
-      これらのギミックにより、パーツが脱落することもなく、安心して自由にポージングさせることができます。 ただし、トゲトゲが痛すぎるのが唯一の難点と言えましょう。
+      そして、ここからが「アルティメット」な可動構造。 一見、何気ない身体をくねらせた姿勢ですが、開発チームの並々ならぬコダワリが詰められています。 ガシャポンブログによると、軸をスライドさせる機構を導入しているそうです。
   - title: ""
     images:
       - "img/ooyoroitokage008.jpg"
+    comment: |
+      これらのギミックにより、パーツが脱落することもなく、安心して自由にポージングさせることができます。 ただし、トゲトゲが痛すぎるのが唯一の難点と言えましょう。
   - title: "眼球"
     images:
       - "img/ooyoroitokage009.jpg"
@@ -99,8 +90,7 @@ topics:
 販売開始：2025年11月　販売元：バンダイ　価格：19,800円<br />
 標本スキャン：株式会社JMC<br />
 可動構造モデル作成：細川 満彦<br />
-スキャンデータ補正、修正、ロの内部造形：渡邊慧
-(南のアルパカ)<br />
+スキャンデータ補正、修正、ロの内部造形：渡邊慧(南のアルパカ)<br />
 彩色：田中寛晃（C.S.Model Design）<br />
 公式サイト：<a href="https://gashapon.jp/dangomushi/special/ult_lizard01/" target="_blank">コチラ</a><br />
 「いきもの大図鑑」の最上位シリーズ「アルティメット」の第2弾。<br />

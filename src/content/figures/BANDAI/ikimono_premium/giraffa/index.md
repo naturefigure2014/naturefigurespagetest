@@ -1,10 +1,10 @@
 ---
-title: "いきもの大図鑑プレミアム ギラファノコギリクワガタ"
+seriesName: "いきもの大図鑑プレミアム"
+title: "ギラファノコギリクワガタ"
 description: ""
 contentType: figure
 maker: "バンダイ"
 sculptor: "-"
-seriesName: "-"
 species: "ギラファノコギリクワガタ"
 price: "7,700円"
 releaseStart: "2024.02"
