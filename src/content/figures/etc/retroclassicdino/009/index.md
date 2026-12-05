@@ -18,12 +18,11 @@ tags:
 figureTopImage: "retrodino003.jpg"
 coverImage: "retrodino003.jpg"
 topics:
-  - title: ""
+  - title: "Aカラー"
     images:
       - "retrodino003.jpg"
       - "retrodino004.jpg"
     comment: |
-      ●Aカラー
-      ●Bカラー 未入手
+      Bカラー 未入手
       後肢の第一指の間違った復元により、かつては樹上生活を送る恐竜と考えられていたようです。
 ---
