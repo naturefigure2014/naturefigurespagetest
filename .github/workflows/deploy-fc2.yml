@@ -60,7 +60,7 @@ jobs:
   build:
     if: ${{ github.event_name == 'push' || (!inputs.connection_test_only && inputs.artifact_run_id == '') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     steps:
       - name: Checkout
         uses: actions/checkout@v4
