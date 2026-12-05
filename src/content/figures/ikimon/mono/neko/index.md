@@ -1,5 +1,5 @@
 ---
-title: "奇譚クラブ ネイチャーテクニカラーMONO ネコ マグネット×ストラップ いきもん ネイチャーテクニカラーMONO+ ネコ ボールチェーンマスコット"
+title: "ネコ マグネット×ストラップ ネコ ボールチェーンマスコット"
 description: ""
 contentType: title
 titleId: ikimon/mono/neko
@@ -17,7 +17,9 @@ figureIds:
   - ikimon/mono/neko/009
   - ikimon/mono/neko/010
   - ikimon/mono/neko/011
-seriesName: "-"
+seriesName:
+  - "ネイチャーテクニカラーMONO"
+  - "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2012.05"
 price: "200円"
 species: "-"

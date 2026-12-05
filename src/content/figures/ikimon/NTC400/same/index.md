@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー400 サメ"
+title: "サメ"
 description: ""
 contentType: title
 titleId: ikimon/NTC400/same
@@ -12,7 +12,7 @@ figureIds:
   - ikimon/NTC400/same/004
   - ikimon/NTC400/same/005
   - ikimon/NTC400/same/006
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー400"
 releaseStart: "2022.03"
 price: "400円"
 species: "-"

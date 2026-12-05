@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO 川内村のモリアオガエル マグネット×ストラップ"
+title: "川内村のモリアオガエル マグネット×ストラップ"
 description: ""
 contentType: title
 titleId: ikimon/mono/moriaogaeru
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/mono/moriaogaeru/006
   - ikimon/mono/moriaogaeru/007
   - ikimon/mono/moriaogaeru/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2013.04"
 price: "300円"
 species: "-"

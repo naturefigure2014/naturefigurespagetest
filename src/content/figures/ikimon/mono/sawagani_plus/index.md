@@ -1,5 +1,5 @@
 ---
-title: "いきもん ネイチャーテクニカラーMONO PLUS サワガニ フィギュアマスコット"
+title: "サワガニ フィギュアマスコット"
 description: ""
 contentType: title
 titleId: ikimon/mono/sawagani_plus
@@ -13,7 +13,7 @@ figureIds:
   - ikimon/mono/sawagani_plus/005
   - ikimon/mono/sawagani_plus/006
   - ikimon/mono/sawagani_plus/007
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2023.08"
 price: "400円"
 species: "-"

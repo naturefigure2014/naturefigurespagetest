@@ -1,5 +1,5 @@
 ---
-title: "奇譚クラブ ネイチャーテクニカラーMONO ダンゴウオ マグネット×ストラップ"
+title: "ダンゴウオ マグネット×ストラップ"
 description: ""
 contentType: title
 titleId: ikimon/mono/dangouo
@@ -18,7 +18,7 @@ figureIds:
   - ikimon/mono/dangouo/010
   - ikimon/mono/dangouo/011
   - ikimon/mono/dangouo/012
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2012.08"
 price: "200円"
 species: "-"

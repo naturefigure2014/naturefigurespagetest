@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO PLUS トノサマガエルとシュレーゲルアオガエルとアマガエル ボールチェーン＆マグネット"
+title: "トノサマガエルとシュレーゲルアオガエルとアマガエル ボールチェーン＆マグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/tonosamagaeru
@@ -15,7 +15,7 @@ figureIds:
   - ikimon/mono/tonosamagaeru/007
   - ikimon/mono/tonosamagaeru/008
   - ikimon/mono/tonosamagaeru/009
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2017.08"
 price: "300円"
 species: "-"

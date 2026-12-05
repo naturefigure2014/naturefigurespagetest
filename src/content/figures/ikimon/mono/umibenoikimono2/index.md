@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー MONO PLUS うみべのいきもの2"
+title: "うみべのいきもの2"
 description: ""
 contentType: title
 titleId: ikimon/mono/umibenoikimono2
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/mono/umibenoikimono2/006
   - ikimon/mono/umibenoikimono2/007
   - ikimon/mono/umibenoikimono2/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2019.10"
 price: "300円"
 species: "-"

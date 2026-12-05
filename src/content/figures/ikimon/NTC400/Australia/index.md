@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー400 オーストラリア"
+title: "オーストラリア"
 description: ""
 contentType: title
 titleId: ikimon/NTC400/Australia
@@ -11,7 +11,7 @@ figureIds:
   - ikimon/NTC400/Australia/003
   - ikimon/NTC400/Australia/004
   - ikimon/NTC400/Australia/005
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー400"
 releaseStart: "2022.06"
 price: "400円"
 species: "-"

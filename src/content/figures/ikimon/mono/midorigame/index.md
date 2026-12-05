@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO ミドリガメ マグネット＆ストラップ"
+title: "ミドリガメ マグネット＆ストラップ"
 description: ""
 contentType: title
 titleId: ikimon/mono/midorigame
@@ -10,7 +10,7 @@ figureIds:
   - ikimon/mono/midorigame/002
   - ikimon/mono/midorigame/003
   - ikimon/mono/midorigame/004
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2010.11"
 price: "300円"
 species: "-"

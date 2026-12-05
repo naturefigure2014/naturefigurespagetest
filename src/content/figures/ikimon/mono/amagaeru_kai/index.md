@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO アマガエル・改 マグネット×ストラップ"
+title: "アマガエル・改 マグネット×ストラップ"
 description: ""
 contentType: title
 titleId: ikimon/mono/amagaeru_kai
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/mono/amagaeru_kai/006
   - ikimon/mono/amagaeru_kai/007
   - ikimon/mono/amagaeru_kai/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2011.02"
 price: "200円 監修：豊平両生類爬虫類研究所"
 species: "-"

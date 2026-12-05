@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO フジツボ マグネット×ストラップ×バッジ いきもん ネイチャーテクニカラーMONO+ フジツボ マグネット&ボールチェーン"
+title: "フジツボ マグネット×ストラップ×バッジ フジツボ マグネット&ボールチェーン"
 description: ""
 contentType: title
 titleId: ikimon/mono/fujitsubo
@@ -20,7 +20,9 @@ figureIds:
   - ikimon/mono/fujitsubo/012
   - ikimon/mono/fujitsubo/013
   - ikimon/mono/fujitsubo/014
-seriesName: "-"
+seriesName:
+  - "ネイチャーテクニカラーMONO"
+  - "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2012.02"
 price: "200円"
 species: "-"

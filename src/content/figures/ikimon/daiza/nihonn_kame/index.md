@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 日本のカメ"
+title: "日本のカメ"
 description: ""
 contentType: title
 titleId: ikimon/daiza/nihonn_kame
@@ -16,7 +16,7 @@ figureIds:
   - ikimon/daiza/nihonn_kame/008
   - ikimon/daiza/nihonn_kame/009
   - ikimon/daiza/nihonn_kame/010
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2010.05"
 price: "300円"
 species: "-"

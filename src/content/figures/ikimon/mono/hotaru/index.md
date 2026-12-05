@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO ホタル RAINBOW LEDライトストラップ"
+title: "ホタル RAINBOW LEDライトストラップ"
 description: ""
 contentType: title
 titleId: ikimon/mono/hotaru
@@ -20,7 +20,7 @@ figureIds:
   - ikimon/mono/hotaru/012
   - ikimon/mono/hotaru/013
   - ikimon/mono/hotaru/014
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2010.06"
 price: "200円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 日本のカエル 特装版"
+title: "日本のカエル 特装版"
 description: ""
 contentType: title
 titleId: ikimon/daiza/kaeru_tokuso
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/daiza/kaeru_tokuso/006
   - ikimon/daiza/kaeru_tokuso/007
   - ikimon/daiza/kaeru_tokuso/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2024.06"
 price: "500円"
 species: "-"

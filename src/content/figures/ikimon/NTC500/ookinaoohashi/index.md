@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 大きなオオハシ"
+title: "大きなオオハシ"
 description: ""
 contentType: title
 titleId: ikimon/NTC500/ookinaoohashi
@@ -10,7 +10,7 @@ figureIds:
   - ikimon/NTC500/ookinaoohashi/002
   - ikimon/NTC500/ookinaoohashi/003
   - ikimon/NTC500/ookinaoohashi/004
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2024.10"
 price: "500円"
 species: "-"

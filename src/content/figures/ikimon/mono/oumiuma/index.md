@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO PLUS オオウミウマ フィギュアマグネット"
+title: "オオウミウマ フィギュアマグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/oumiuma
@@ -16,7 +16,7 @@ figureIds:
   - ikimon/mono/oumiuma/008
   - ikimon/mono/oumiuma/009
   - ikimon/mono/oumiuma/010
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2024.05"
 price: "400円"
 species: "-"

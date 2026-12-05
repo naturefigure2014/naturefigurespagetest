@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO ウミウシ マグネット×ストラップ いきもん ネイチャーテクニカラーMONO+ ウミウシ フィギュアマグネット"
+title: "ウミウシ マグネット×ストラップ ウミウシ フィギュアマグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/umiushi
@@ -17,7 +17,9 @@ figureIds:
   - ikimon/mono/umiushi/009
   - ikimon/mono/umiushi/010
   - ikimon/mono/umiushi/011
-seriesName: "-"
+seriesName:
+  - "ネイチャーテクニカラーMONO"
+  - "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2011.11"
 price: "200円"
 species: "-"

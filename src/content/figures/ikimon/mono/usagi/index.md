@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO ウサギ マグネット×ストラップ"
+title: "ウサギ マグネット×ストラップ"
 description: ""
 contentType: title
 titleId: ikimon/mono/usagi
@@ -22,7 +22,7 @@ figureIds:
   - ikimon/mono/usagi/014
   - ikimon/mono/usagi/015
   - ikimon/mono/usagi/016
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2011.05"
 price: "200円"
 species: "-"

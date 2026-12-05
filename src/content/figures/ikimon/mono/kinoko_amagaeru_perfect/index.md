@@ -1,12 +1,12 @@
 ---
-title: "ネイチャーテクニカラーMONO PLUS キノコとアマガエル PERFECT COLOUR"
+title: "キノコとアマガエル PERFECT COLOUR"
 description: ""
 contentType: title
 titleId: ikimon/mono/kinoko_amagaeru_perfect
 kind: series
 maker: "いきもん"
 figureIds: []
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2016.03"
 price: "540円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "奇譚クラブ ネイチャーテクニカラー 日本のうみがめ"
+title: "日本のうみがめ"
 description: ""
 contentType: title
 titleId: ikimon/daiza/umigame
@@ -11,7 +11,7 @@ figureIds:
   - ikimon/daiza/umigame/003
   - ikimon/daiza/umigame/004
   - ikimon/daiza/umigame/005
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2010.11"
 price: "400円"
 species: "-"

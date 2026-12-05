@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO PLUS ダイオウグソクムシとオオグソクムシ ボールチェーン＆フィギュアマスコット"
+title: "ダイオウグソクムシとオオグソクムシ ボールチェーン＆フィギュアマスコット"
 description: ""
 contentType: title
 titleId: ikimon/mono/gusoku
@@ -11,7 +11,7 @@ figureIds:
   - ikimon/mono/gusoku/003
   - ikimon/mono/gusoku/004
   - ikimon/mono/gusoku/005
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2015.06"
 price: "400円"
 species: "-"

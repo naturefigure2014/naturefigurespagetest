@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO サワガニ マグネット＆ストラップ"
+title: "サワガニ マグネット＆ストラップ"
 description: ""
 contentType: title
 titleId: ikimon/mono/sawagani
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/mono/sawagani/006
   - ikimon/mono/sawagani/007
   - ikimon/mono/sawagani/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2011.07"
 price: "200円"
 species: "-"

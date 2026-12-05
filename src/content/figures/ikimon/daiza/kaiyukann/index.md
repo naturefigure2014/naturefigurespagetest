@@ -1,5 +1,5 @@
 ---
-title: "奇譚クラブ ネイチャーテクニカラー 海遊館ミュージアム"
+title: "海遊館ミュージアム"
 description: ""
 contentType: title
 titleId: ikimon/daiza/kaiyukann
@@ -20,7 +20,7 @@ figureIds:
   - ikimon/daiza/kaiyukann/012
   - ikimon/daiza/kaiyukann/013
   - ikimon/daiza/kaiyukann/014
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2009.08"
 price: "300円"
 species: "-"

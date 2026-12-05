@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー サバンナ"
+title: "サバンナ"
 description: ""
 contentType: title
 titleId: ikimon/daiza/sabanna
@@ -16,7 +16,7 @@ figureIds:
   - ikimon/daiza/sabanna/008
   - ikimon/daiza/sabanna/009
   - ikimon/daiza/sabanna/010
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2009.07"
 price: "300円"
 species: "-"

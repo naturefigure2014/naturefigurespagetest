@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 海洋1 特装版"
+title: "海洋1 特装版"
 description: ""
 contentType: title
 titleId: ikimon/daiza/kaiyo1_tokuso
@@ -13,7 +13,7 @@ figureIds:
   - ikimon/daiza/kaiyo1_tokuso/005
   - ikimon/daiza/kaiyo1_tokuso/006
   - ikimon/daiza/kaiyo1_tokuso/007
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2024.04"
 price: "500円"
 species: "-"
