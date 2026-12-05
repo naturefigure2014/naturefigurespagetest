@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 古生物"
+title: "古生物"
 description: ""
 contentType: title
 titleId: ikimon/daiza/koseibutsu
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/daiza/koseibutsu/006
   - ikimon/daiza/koseibutsu/007
   - ikimon/daiza/koseibutsu/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2025.06"
 price: "500円"
 species: "-"

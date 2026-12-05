@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO トカゲ・ヤモリ マグネット×ストラップ / フィギュアマスコット"
+title: "トカゲ・ヤモリ マグネット×ストラップ / フィギュアマスコット"
 description: ""
 contentType: title
 titleId: ikimon/mono/tokage_yamori
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/mono/tokage_yamori/006
   - ikimon/mono/tokage_yamori/007
   - ikimon/mono/tokage_yamori/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2010.06"
 price: "200円"
 species: "-"

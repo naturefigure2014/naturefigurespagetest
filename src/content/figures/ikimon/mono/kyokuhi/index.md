@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO PLUS 棘皮動物の裸殻 マグネット＆ボールチェーン"
+title: "棘皮動物の裸殻 マグネット＆ボールチェーン"
 description: ""
 contentType: title
 titleId: ikimon/mono/kyokuhi
@@ -15,7 +15,7 @@ figureIds:
   - ikimon/mono/kyokuhi/007
   - ikimon/mono/kyokuhi/008
   - ikimon/mono/kyokuhi/009
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2018.07"
 price: "400円"
 species: "-"

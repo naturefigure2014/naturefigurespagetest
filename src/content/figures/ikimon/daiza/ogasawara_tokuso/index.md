@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 小笠原 特装版"
+title: "小笠原 特装版"
 description: ""
 contentType: title
 titleId: ikimon/daiza/ogasawara_tokuso
@@ -13,7 +13,7 @@ figureIds:
   - ikimon/daiza/ogasawara_tokuso/005
   - ikimon/daiza/ogasawara_tokuso/006
   - ikimon/daiza/ogasawara_tokuso/007
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2025.07"
 price: "500円"
 species: "-"

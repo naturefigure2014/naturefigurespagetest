@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 日本のカエル"
+title: "日本のカエル"
 description: ""
 contentType: title
 titleId: ikimon/daiza/kaeru
@@ -15,7 +15,7 @@ figureIds:
   - ikimon/daiza/kaeru/007
   - ikimon/daiza/kaeru/008
   - ikimon/daiza/kaeru/009
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2009.02"
 price: "300円"
 species: "-"

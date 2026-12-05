@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO ヤドクガエル The BEST"
+title: "ヤドクガエル The BEST"
 description: ""
 contentType: title
 titleId: ikimon/mono/yadoku_best
@@ -15,7 +15,7 @@ figureIds:
   - ikimon/mono/yadoku_best/007
   - ikimon/mono/yadoku_best/008
   - ikimon/mono/yadoku_best/009
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2020.01"
 price: "300円"
 species: "-"

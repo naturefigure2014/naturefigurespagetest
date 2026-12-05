@@ -1,5 +1,5 @@
 ---
-title: "いきもん ネイチャーテクニカラー クラゲ LEDライトコレクション"
+title: "クラゲ LEDライトコレクション"
 description: ""
 contentType: title
 titleId: ikimon/NTC500/kurageLED
@@ -10,7 +10,7 @@ figureIds:
   - ikimon/NTC500/kurageLED/002
   - ikimon/NTC500/kurageLED/003
   - ikimon/NTC500/kurageLED/004
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2022.05"
 price: "-"
 species: "-"

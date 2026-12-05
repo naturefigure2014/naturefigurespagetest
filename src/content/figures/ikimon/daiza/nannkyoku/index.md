@@ -1,5 +1,5 @@
 ---
-title: "/いきもん ネイチャーテクニカラー 南極"
+title: "南極"
 description: ""
 contentType: title
 titleId: ikimon/daiza/nannkyoku
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/daiza/nannkyoku/006
   - ikimon/daiza/nannkyoku/007
   - ikimon/daiza/nannkyoku/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2014.08"
 price: "400円"
 species: "-"

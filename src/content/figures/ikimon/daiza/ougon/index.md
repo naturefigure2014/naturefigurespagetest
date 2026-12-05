@@ -1,5 +1,5 @@
 ---
-title: "奇譚クラブ ネイチャーテクニカラー 海洋I / サバンナ 黄金版"
+title: "海洋I / サバンナ 黄金版"
 description: ""
 contentType: title
 titleId: ikimon/daiza/ougon
@@ -22,7 +22,7 @@ figureIds:
   - ikimon/daiza/ougon/014
   - ikimon/daiza/ougon/015
   - ikimon/daiza/ougon/016
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2015.12"
 price: "400円"
 species: "-"

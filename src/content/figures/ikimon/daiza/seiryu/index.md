@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 日本の清流"
+title: "日本の清流"
 description: ""
 contentType: title
 titleId: ikimon/daiza/seiryu
@@ -16,7 +16,7 @@ figureIds:
   - ikimon/daiza/seiryu/008
   - ikimon/daiza/seiryu/009
   - ikimon/daiza/seiryu/010
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2011.08"
 price: "300円"
 species: "-"

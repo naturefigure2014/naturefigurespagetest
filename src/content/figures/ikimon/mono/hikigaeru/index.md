@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO PLUS ヒキガエルとアマガエル ボールチェーン＆マグネット"
+title: "ヒキガエルとアマガエル ボールチェーン＆マグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/hikigaeru
@@ -16,7 +16,7 @@ figureIds:
   - ikimon/mono/hikigaeru/008
   - ikimon/mono/hikigaeru/009
   - ikimon/mono/hikigaeru/010
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2017.06"
 price: "300円"
 species: "-"

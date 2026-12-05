@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO PLUS キノコとアマガエル 新色 ボールチェーン＆フィギュアマスコット"
+title: "キノコとアマガエル 新色 ボールチェーン＆フィギュアマスコット"
 description: ""
 contentType: title
 titleId: ikimon/mono/kinoko_amagaeru_newcolour
@@ -10,7 +10,7 @@ figureIds:
   - ikimon/mono/kinoko_amagaeru_newcolour/002
   - ikimon/mono/kinoko_amagaeru_newcolour/003
   - ikimon/mono/kinoko_amagaeru_newcolour/004
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2016.07"
 price: "400円"
 species: "-"

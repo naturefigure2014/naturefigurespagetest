@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 日本の清流 特装版"
+title: "日本の清流 特装版"
 description: ""
 contentType: title
 titleId: ikimon/daiza/seiryu_tokuso
@@ -12,7 +12,7 @@ figureIds:
   - ikimon/daiza/seiryu_tokuso/004
   - ikimon/daiza/seiryu_tokuso/005
   - ikimon/daiza/seiryu_tokuso/006
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2016.01"
 price: "400円"
 species: "-"

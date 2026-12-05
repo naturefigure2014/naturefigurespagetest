@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO ヤドクガエル マグネット＆ストラップ2"
+title: "ヤドクガエル マグネット＆ストラップ2"
 description: ""
 contentType: title
 titleId: ikimon/mono/yadoku2
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/mono/yadoku2/006
   - ikimon/mono/yadoku2/007
   - ikimon/mono/yadoku2/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2013.02"
 price: "300円"
 species: "-"

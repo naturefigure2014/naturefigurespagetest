@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 海洋I"
+title: "海洋I"
 description: ""
 contentType: title
 titleId: ikimon/daiza/kaiyo1
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/daiza/kaiyo1/006
   - ikimon/daiza/kaiyo1/007
   - ikimon/daiza/kaiyo1/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2008.12"
 price: "300円"
 species: "-"

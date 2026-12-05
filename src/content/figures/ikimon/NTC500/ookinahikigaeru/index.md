@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 大きなヒキガエル"
+title: "大きなヒキガエル"
 description: ""
 contentType: title
 titleId: ikimon/NTC500/ookinahikigaeru
@@ -10,7 +10,7 @@ figureIds:
   - ikimon/NTC500/ookinahikigaeru/002
   - ikimon/NTC500/ookinahikigaeru/003
   - ikimon/NTC500/ookinahikigaeru/004
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2023.07"
 price: "500円"
 species: "-"

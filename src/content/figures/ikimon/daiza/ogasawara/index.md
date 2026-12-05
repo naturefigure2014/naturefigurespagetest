@@ -1,5 +1,5 @@
 ---
-title: "/いきもん ネイチャーテクニカラー 小笠原"
+title: "小笠原"
 description: ""
 contentType: title
 titleId: ikimon/daiza/ogasawara
@@ -15,7 +15,7 @@ figureIds:
   - ikimon/daiza/ogasawara/007
   - ikimon/daiza/ogasawara/008
   - ikimon/daiza/ogasawara/009
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2013.06"
 price: "400円"
 species: "-"

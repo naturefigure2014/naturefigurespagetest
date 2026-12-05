@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO ツノガエル ミニポーチ"
+title: "ツノガエル ミニポーチ"
 description: ""
 contentType: title
 titleId: ikimon/mono/tsunogaeru
@@ -14,7 +14,7 @@ figureIds:
   - ikimon/mono/tsunogaeru/006
   - ikimon/mono/tsunogaeru/007
   - ikimon/mono/tsunogaeru/008
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2013.12"
 price: "200円"
 species: "-"

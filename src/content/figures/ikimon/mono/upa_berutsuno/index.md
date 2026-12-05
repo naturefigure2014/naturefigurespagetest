@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO PLUS ウーパールーパーとベルツノガエルとアカメアマガエルとマルメタピオカガエル ボールチェーン＆マグネット"
+title: "ウーパールーパーとベルツノガエルとアカメアマガエルとマルメタピオカガエル ボールチェーン＆マグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/upa_berutsuno
@@ -18,7 +18,7 @@ figureIds:
   - ikimon/mono/upa_berutsuno/010
   - ikimon/mono/upa_berutsuno/011
   - ikimon/mono/upa_berutsuno/012
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2018.01"
 price: "400円"
 species: "-"

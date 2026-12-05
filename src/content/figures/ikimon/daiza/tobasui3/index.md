@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 鳥羽水族館立体コレクション3 -人魚の海・コーラルリーフダイビング-"
+title: "鳥羽水族館立体コレクション3 -人魚の海・コーラルリーフダイビング-"
 description: ""
 contentType: title
 titleId: ikimon/daiza/tobasui3
@@ -15,7 +15,7 @@ figureIds:
   - ikimon/daiza/tobasui3/007
   - ikimon/daiza/tobasui3/008
   - ikimon/daiza/tobasui3/009
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2012.04"
 price: "300円"
 species: "-"

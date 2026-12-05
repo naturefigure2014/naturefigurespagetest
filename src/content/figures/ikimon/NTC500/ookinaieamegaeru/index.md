@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー 大きなイエアメガエル"
+title: "大きなイエアメガエル"
 description: ""
 contentType: title
 titleId: ikimon/NTC500/ookinaieamegaeru
@@ -11,7 +11,7 @@ figureIds:
   - ikimon/NTC500/ookinaieamegaeru/003
   - ikimon/NTC500/ookinaieamegaeru/004
   - ikimon/NTC500/ookinaieamegaeru/005
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2025.03"
 price: "500円"
 species: "-"

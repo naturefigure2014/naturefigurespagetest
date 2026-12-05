@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラー400 クジラとイルカ"
+title: "クジラとイルカ"
 description: ""
 contentType: title
 titleId: ikimon/NTC400/kujira
@@ -12,7 +12,7 @@ figureIds:
   - ikimon/NTC400/kujira/004
   - ikimon/NTC400/kujira/005
   - ikimon/NTC400/kujira/006
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー400"
 releaseStart: "2022.05"
 price: "400円"
 species: "-"

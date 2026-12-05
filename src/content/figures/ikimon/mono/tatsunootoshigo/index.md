@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO タツノオトシゴ マグネット×ストラップ"
+title: "タツノオトシゴ マグネット×ストラップ"
 description: ""
 contentType: title
 titleId: ikimon/mono/tatsunootoshigo
@@ -18,7 +18,7 @@ figureIds:
   - ikimon/mono/tatsunootoshigo/010
   - ikimon/mono/tatsunootoshigo/011
   - ikimon/mono/tatsunootoshigo/012
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2011.12"
 price: "200円"
 species: "-"

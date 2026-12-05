@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーFLOCKY 土まみれのフクラガエル"
+title: "土まみれのフクラガエル"
 description: ""
 contentType: title
 titleId: ikimon/FLOCKY/fukuragaeru
@@ -10,7 +10,7 @@ figureIds:
   - ikimon/FLOCKY/fukuragaeru/002
   - ikimon/FLOCKY/fukuragaeru/003
   - ikimon/FLOCKY/fukuragaeru/004
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーFLOCKY"
 releaseStart: "2024.12"
 price: "500円"
 species: "-"

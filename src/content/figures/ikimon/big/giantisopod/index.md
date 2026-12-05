@@ -1,9 +1,9 @@
 ---
-title: "ネイチャーテクニカラー ダイオウグソクムシ"
+title: "ダイオウグソクムシ"
 description: ""
 contentType: figure
 maker: "奇譚クラブ"
-seriesName: "-"
+seriesName: "ネイチャーテクニカラー"
 releaseStart: "2014.12"
 price: "9,800円"
 species: "ダイオウグソクムシ"

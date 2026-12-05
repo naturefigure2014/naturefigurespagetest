@@ -1,5 +1,5 @@
 ---
-title: "ネイチャーテクニカラーMONO PLUS イモリとオオサンショウウオ ボールチェーン＆マグネット"
+title: "イモリとオオサンショウウオ ボールチェーン＆マグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/imori_oosannsyouuo
@@ -11,7 +11,7 @@ figureIds:
   - ikimon/mono/imori_oosannsyouuo/003
   - ikimon/mono/imori_oosannsyouuo/004
   - ikimon/mono/imori_oosannsyouuo/005
-seriesName: "-"
+seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2015.12"
 price: "300円"
 species: "-"
