@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kaiyodo/capsule/shimannto
 figureId: "001"
-maker: "ホビー館四万十（奇想天外）価格：300円"
+maker: "海洋堂高知"
 sculptor: "-"
 executiveProducer: "-"
 species: "サワガニ"
