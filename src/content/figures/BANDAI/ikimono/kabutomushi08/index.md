@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑かぶとむし08"
+title: "かぶとむし08"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono/kabutomushi08
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono/kabutomushi08/003
   - BANDAI/ikimono/kabutomushi08/004
   - BANDAI/ikimono/kabutomushi08/005
-seriesName: "-"
+seriesName: "いきもの大図鑑"
 releaseStart: "2025.02"
 price: "500円"
 species: "-"

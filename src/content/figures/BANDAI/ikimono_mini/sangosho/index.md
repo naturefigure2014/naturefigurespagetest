@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑ミニコレクション サンゴ礁に住む生き物"
+title: "サンゴ礁に住む生き物"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_mini/sangosho
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_mini/sangosho/003
   - BANDAI/ikimono_mini/sangosho/004
   - BANDAI/ikimono_mini/sangosho/005
-seriesName: "-"
+seriesName: "いきもの大図鑑ミニコレクション"
 releaseStart: "2025.08"
 price: "500円"
 species: "-"

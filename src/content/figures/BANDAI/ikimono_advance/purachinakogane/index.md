@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス プラチナコガネとニジイロクワガタ"
+title: "プラチナコガネとニジイロクワガタ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/purachinakogane
@@ -12,7 +12,7 @@ figureIds:
   - BANDAI/ikimono_advance/purachinakogane/004
   - BANDAI/ikimono_advance/purachinakogane/005
   - BANDAI/ikimono_advance/purachinakogane/006
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2024.08"
 price: "1,500円"
 species: "-"

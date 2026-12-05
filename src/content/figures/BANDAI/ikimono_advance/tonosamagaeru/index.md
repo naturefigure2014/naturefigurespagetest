@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス トノサマガエル"
+title: "トノサマガエル"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/tonosamagaeru
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_advance/tonosamagaeru/003
   - BANDAI/ikimono_advance/tonosamagaeru/004
   - BANDAI/ikimono_advance/tonosamagaeru/005
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2024.01"
 price: "1,500円"
 species: "-"

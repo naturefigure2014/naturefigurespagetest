@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑レプティ オオサンショウウオとメキシコサラマンダー"
+title: "オオサンショウウオとメキシコサラマンダー"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_repti/osanshouo_repti
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_repti/osanshouo_repti/003
   - BANDAI/ikimono_repti/osanshouo_repti/004
   - BANDAI/ikimono_repti/osanshouo_repti/005
-seriesName: "-"
+seriesName: "いきもの大図鑑レプティ"
 releaseStart: "2023.05"
 price: "500円"
 species: "-"

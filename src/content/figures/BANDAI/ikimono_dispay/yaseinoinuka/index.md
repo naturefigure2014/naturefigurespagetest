@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑ディスプレイモデルコレクション 野生のイヌ科動物"
+title: "野生のイヌ科動物"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_dispay/yaseinoinuka
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_dispay/yaseinoinuka/002
   - BANDAI/ikimono_dispay/yaseinoinuka/003
   - BANDAI/ikimono_dispay/yaseinoinuka/004
-seriesName: "-"
+seriesName: "いきもの大図鑑ディスプレイモデルコレクション"
 releaseStart: "2024.10"
 price: "1,000円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス アマガエル"
+title: "アマガエル"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/amagaeru
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_advance/amagaeru/003
   - BANDAI/ikimono_advance/amagaeru/004
   - BANDAI/ikimono_advance/amagaeru/005
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2023.06"
 price: "1,000円"
 species: "-"

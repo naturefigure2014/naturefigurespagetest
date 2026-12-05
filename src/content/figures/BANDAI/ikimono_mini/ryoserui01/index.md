@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑ミニコレクション 両生類01"
+title: "両生類01"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_mini/ryoserui01
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_mini/ryoserui01/003
   - BANDAI/ikimono_mini/ryoserui01/004
   - BANDAI/ikimono_mini/ryoserui01/005
-seriesName: "-"
+seriesName: "いきもの大図鑑ミニコレクション"
 releaseStart: "2024.05"
 price: "500円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス カメ01"
+title: "カメ01"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/kame01_advance
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_advance/kame01_advance/002
   - BANDAI/ikimono_advance/kame01_advance/003
   - BANDAI/ikimono_advance/kame01_advance/004
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2024.08"
 price: "1,500円"
 species: "-"

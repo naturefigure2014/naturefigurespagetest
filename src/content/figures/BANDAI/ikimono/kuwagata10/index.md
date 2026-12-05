@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑 くわがた10"
+title: "くわがた10"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono/kuwagata10
@@ -13,7 +13,7 @@ figureIds:
   - BANDAI/ikimono/kuwagata10/005
   - BANDAI/ikimono/kuwagata10/006
   - BANDAI/ikimono/kuwagata10/007
-seriesName: "-"
+seriesName: "いきもの大図鑑"
 releaseStart: "2025.06"
 price: "500円/650円（カプセル/オンライン）"
 species: "-"

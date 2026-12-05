@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス スズメバチ02"
+title: "スズメバチ02"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/suzumebachi02_advance
@@ -9,7 +9,7 @@ figureIds:
   - BANDAI/ikimono_advance/suzumebachi02_advance/001
   - BANDAI/ikimono_advance/suzumebachi02_advance/002
   - BANDAI/ikimono_advance/suzumebachi02_advance/003
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2024.06"
 price: "1,500円"
 species: "-"

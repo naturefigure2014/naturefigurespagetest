@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス ダンゴムシ"
+title: "ダンゴムシ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/dangomushi_advance
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_advance/dangomushi_advance/003
   - BANDAI/ikimono_advance/dangomushi_advance/004
   - BANDAI/ikimono_advance/dangomushi_advance/005
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2025.12"
 price: "1,500円/1,800円（カプセル/オンライン）"
 species: "-"

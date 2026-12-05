@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス ベルツノガエル"
+title: "ベルツノガエル"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/berutsuno
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_advance/berutsuno/002
   - BANDAI/ikimono_advance/berutsuno/003
   - BANDAI/ikimono_advance/berutsuno/004
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2022.11"
 price: "1,500円"
 species: "-"

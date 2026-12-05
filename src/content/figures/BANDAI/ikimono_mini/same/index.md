@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑ミニコレクション サメ"
+title: "サメ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_mini/same
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_mini/same/002
   - BANDAI/ikimono_mini/same/003
   - BANDAI/ikimono_mini/same/004
-seriesName: "-"
+seriesName: "いきもの大図鑑ミニコレクション"
 releaseStart: "2023.04"
 price: "500円"
 species: "-"

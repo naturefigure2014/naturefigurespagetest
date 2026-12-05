@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑ミニコレクション クジラ"
+title: "クジラ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_mini/kujira
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_mini/kujira/002
   - BANDAI/ikimono_mini/kujira/003
   - BANDAI/ikimono_mini/kujira/004
-seriesName: "-"
+seriesName: "いきもの大図鑑ミニコレクション"
 releaseStart: "2023.07"
 price: "500円"
 species: "-"

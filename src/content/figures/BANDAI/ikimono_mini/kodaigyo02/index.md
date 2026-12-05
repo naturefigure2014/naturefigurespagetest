@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑ミニコレクション 古代魚02"
+title: "古代魚02"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_mini/kodaigyo02
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_mini/kodaigyo02/003
   - BANDAI/ikimono_mini/kodaigyo02/004
   - BANDAI/ikimono_mini/kodaigyo02/005
-seriesName: "-"
+seriesName: "いきもの大図鑑ミニコレクション"
 releaseStart: "2023.10"
 price: "500円"
 species: "-"

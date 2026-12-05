@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス コーカサスオオカブト"
+title: "コーカサスオオカブト"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/caucasus
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_advance/caucasus/003
   - BANDAI/ikimono_advance/caucasus/004
   - BANDAI/ikimono_advance/caucasus/005
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2025.04"
 price: "1,500円/1,800円（カプセル/オンライン）"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑ミニコレクション カメ01"
+title: "カメ01"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_mini/kame01
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_mini/kame01/003
   - BANDAI/ikimono_mini/kame01/004
   - BANDAI/ikimono_mini/kame01/005
-seriesName: "-"
+seriesName: "いきもの大図鑑ミニコレクション"
 releaseStart: "2024.11"
 price: "500円"
 species: "-"

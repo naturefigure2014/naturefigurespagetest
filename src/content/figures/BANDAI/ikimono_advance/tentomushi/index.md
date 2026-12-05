@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス テントウムシ"
+title: "テントウムシ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/tentomushi
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_advance/tentomushi/003
   - BANDAI/ikimono_advance/tentomushi/004
   - BANDAI/ikimono_advance/tentomushi/005
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2023.04"
 price: "1,000円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑 かぶとむし09"
+title: "かぶとむし09"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono/kabutomushi09
@@ -13,7 +13,7 @@ figureIds:
   - BANDAI/ikimono/kabutomushi09/005
   - BANDAI/ikimono/kabutomushi09/006
   - BANDAI/ikimono/kabutomushi09/007
-seriesName: "-"
+seriesName: "いきもの大図鑑"
 releaseStart: "2025.08"
 price: "500円/650円（カプセル/オンライン）"
 species: "-"

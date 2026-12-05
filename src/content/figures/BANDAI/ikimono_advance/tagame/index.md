@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス 水生昆虫 タガメ"
+title: "水生昆虫 タガメ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/tagame
@@ -9,7 +9,7 @@ figureIds:
   - BANDAI/ikimono_advance/tagame/001
   - BANDAI/ikimono_advance/tagame/002
   - BANDAI/ikimono_advance/tagame/003
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2024.10"
 price: "1,500円（カプセル版）/1,800円（ガシャポンオンライン版）"
 species: "-"

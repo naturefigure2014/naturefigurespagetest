@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑 くわがた09"
+title: "くわがた09"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono/kuwagata09
@@ -12,7 +12,7 @@ figureIds:
   - BANDAI/ikimono/kuwagata09/004
   - BANDAI/ikimono/kuwagata09/005
   - BANDAI/ikimono/kuwagata09/006
-seriesName: "-"
+seriesName: "いきもの大図鑑"
 releaseStart: "2024.12"
 price: "500円"
 species: "-"

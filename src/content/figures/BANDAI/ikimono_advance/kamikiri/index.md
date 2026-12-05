@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス カミキリムシ"
+title: "カミキリムシ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/kamikiri
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_advance/kamikiri/002
   - BANDAI/ikimono_advance/kamikiri/003
   - BANDAI/ikimono_advance/kamikiri/004
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2024.01"
 price: "1,000円"
 species: "-"
