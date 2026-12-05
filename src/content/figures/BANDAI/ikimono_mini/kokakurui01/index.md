@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑ミニコレクション 甲殻類01"
+title: "甲殻類01"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_mini/kokakurui01
@@ -13,7 +13,7 @@ figureIds:
   - BANDAI/ikimono_mini/kokakurui01/005
   - BANDAI/ikimono_mini/kokakurui01/006
   - BANDAI/ikimono_mini/kokakurui01/007
-seriesName: "-"
+seriesName: "いきもの大図鑑ミニコレクション"
 releaseStart: "2024.04"
 price: "500円"
 species: "-"

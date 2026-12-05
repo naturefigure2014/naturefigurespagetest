@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑ミニコレクション 昆虫01"
+title: "昆虫01"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_mini/konchu01
@@ -12,7 +12,7 @@ figureIds:
   - BANDAI/ikimono_mini/konchu01/004
   - BANDAI/ikimono_mini/konchu01/005
   - BANDAI/ikimono_mini/konchu01/006
-seriesName: "-"
+seriesName: "いきもの大図鑑ミニコレクション"
 releaseStart: "2022.08"
 price: "400円"
 species: "-"

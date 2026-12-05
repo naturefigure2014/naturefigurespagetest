@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス カニ"
+title: "カニ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/kani_advance
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_advance/kani_advance/002
   - BANDAI/ikimono_advance/kani_advance/003
   - BANDAI/ikimono_advance/kani_advance/004
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2022.11"
 price: "1,000円"
 species: "-"

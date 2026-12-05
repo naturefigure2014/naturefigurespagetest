@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑 くわがた11"
+title: "くわがた11"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono/kuwagata11
@@ -12,7 +12,7 @@ figureIds:
   - BANDAI/ikimono/kuwagata11/004
   - BANDAI/ikimono/kuwagata11/005
   - BANDAI/ikimono/kuwagata11/006
-seriesName: "-"
+seriesName: "いきもの大図鑑"
 releaseStart: "2026.01"
 price: "500円/650円（カプセル/オンライン）"
 species: "-"

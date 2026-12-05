@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス オオカマキリとショウリョウバッタ"
+title: "オオカマキリとショウリョウバッタ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/ookamakiri_shoryobatta
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_advance/ookamakiri_shoryobatta/002
   - BANDAI/ikimono_advance/ookamakiri_shoryobatta/003
   - BANDAI/ikimono_advance/ookamakiri_shoryobatta/004
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2025.04"
 price: "1,500円/1,800円（カプセル/オンライン）"
 species: "-"

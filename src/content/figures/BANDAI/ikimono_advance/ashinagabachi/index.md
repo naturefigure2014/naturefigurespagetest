@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス アシナガバチ"
+title: "アシナガバチ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/ashinagabachi
@@ -9,7 +9,7 @@ figureIds:
   - BANDAI/ikimono_advance/ashinagabachi/001
   - BANDAI/ikimono_advance/ashinagabachi/002
   - BANDAI/ikimono_advance/ashinagabachi/003
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2026.01"
 price: "1,500円/1,800円（カプセル/オンライン）"
 species: "-"

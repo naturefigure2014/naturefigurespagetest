@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス ゾウカブトとヘラクレスオオカブト"
+title: "ゾウカブトとヘラクレスオオカブト"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/zokabuto
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_advance/zokabuto/002
   - BANDAI/ikimono_advance/zokabuto/003
   - BANDAI/ikimono_advance/zokabuto/004
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2024.08"
 price: "1,500円/1,800円（カプセル/オンライン）"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑ディスプレイモデルコレクション 恐竜03"
+title: "恐竜03"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_dispay/kyoryu03
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_dispay/kyoryu03/003
   - BANDAI/ikimono_dispay/kyoryu03/004
   - BANDAI/ikimono_dispay/kyoryu03/005
-seriesName: "-"
+seriesName: "いきもの大図鑑ディスプレイモデルコレクション"
 releaseStart: "2025.01"
 price: "1,000円"
 species: "-"

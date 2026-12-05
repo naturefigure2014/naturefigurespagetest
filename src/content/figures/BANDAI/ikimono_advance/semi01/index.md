@@ -1,12 +1,12 @@
 ---
-title: "いきもの大図鑑アドバンス セミ01"
+title: "セミ01"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/semi01
 kind: series
 maker: "バンダイ"
 figureIds: []
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2024.12"
 price: "1,500円"
 species: "-"

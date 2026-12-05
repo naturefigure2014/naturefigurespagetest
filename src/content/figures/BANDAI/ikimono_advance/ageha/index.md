@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス アゲハチョウ"
+title: "アゲハチョウ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/ageha
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_advance/ageha/003
   - BANDAI/ikimono_advance/ageha/004
   - BANDAI/ikimono_advance/ageha/005
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2024.09"
 price: "1,500円（カプセル版）/1,800円（ガシャポンオンライン版）"
 species: "-"

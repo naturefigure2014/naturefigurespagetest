@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス ギラファノコギリクワガタとマンディブラリスフタマタクワガタ"
+title: "ギラファノコギリクワガタとマンディブラリスフタマタクワガタ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/giraffe_mandibularis_advance
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_advance/giraffe_mandibularis_advance/002
   - BANDAI/ikimono_advance/giraffe_mandibularis_advance/003
   - BANDAI/ikimono_advance/giraffe_mandibularis_advance/004
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2025.02"
 price: "1,500円/1,800円（カプセル/オンライン）"
 species: "-"

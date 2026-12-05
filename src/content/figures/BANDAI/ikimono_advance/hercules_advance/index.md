@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス ヘラクレスオオカブト"
+title: "ヘラクレスオオカブト"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/hercules_advance
@@ -9,7 +9,7 @@ figureIds:
   - BANDAI/ikimono_advance/hercules_advance/001
   - BANDAI/ikimono_advance/hercules_advance/002
   - BANDAI/ikimono_advance/hercules_advance/003
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2023.11"
 price: "1,500円（カプセル）、1,700円（オンライン）"
 species: "-"

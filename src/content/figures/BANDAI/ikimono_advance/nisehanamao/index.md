@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス ニセハナマオウカマキリ"
+title: "ニセハナマオウカマキリ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/nisehanamao
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_advance/nisehanamao/002
   - BANDAI/ikimono_advance/nisehanamao/003
   - BANDAI/ikimono_advance/nisehanamao/004
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2023.01"
 price: "1,500円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス ニジイロクワガタ"
+title: "ニジイロクワガタ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/niziirokuwagata
@@ -10,7 +10,7 @@ figureIds:
   - BANDAI/ikimono_advance/niziirokuwagata/002
   - BANDAI/ikimono_advance/niziirokuwagata/003
   - BANDAI/ikimono_advance/niziirokuwagata/004
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2023.07"
 price: "1,500円"
 species: "-"

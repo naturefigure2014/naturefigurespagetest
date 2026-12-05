@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス オオキバウスバカミキリとハンミョウ"
+title: "オオキバウスバカミキリとハンミョウ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/ookibausubakamikiri_hanmyo
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_advance/ookibausubakamikiri_hanmyo/003
   - BANDAI/ikimono_advance/ookibausubakamikiri_hanmyo/004
   - BANDAI/ikimono_advance/ookibausubakamikiri_hanmyo/005
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2025.05"
 price: "1,500円/1,800円（カプセル/オンライン）"
 species: "-"

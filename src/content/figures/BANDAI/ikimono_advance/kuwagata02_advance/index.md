@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス クワガタ02"
+title: "クワガタ02"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/kuwagata02_advance
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_advance/kuwagata02_advance/003
   - BANDAI/ikimono_advance/kuwagata02_advance/004
   - BANDAI/ikimono_advance/kuwagata02_advance/005
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2025.10"
 price: "1,500円/1,800円（カプセル/オンライン）"
 species: "-"

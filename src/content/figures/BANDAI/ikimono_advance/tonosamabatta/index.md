@@ -1,5 +1,5 @@
 ---
-title: "いきもの大図鑑アドバンス トノサマバッタ"
+title: "トノサマバッタ"
 description: ""
 contentType: title
 titleId: BANDAI/ikimono_advance/tonosamabatta
@@ -11,7 +11,7 @@ figureIds:
   - BANDAI/ikimono_advance/tonosamabatta/003
   - BANDAI/ikimono_advance/tonosamabatta/004
   - BANDAI/ikimono_advance/tonosamabatta/005
-seriesName: "-"
+seriesName: "いきもの大図鑑アドバンス"
 releaseStart: "2023.05"
 price: "1,000円"
 species: "-"
