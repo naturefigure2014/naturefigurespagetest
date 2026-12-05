@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: tta/genn_kaiseihonyurui
 figureId: "008"
-maker: "タカラトミーアーツ 公式サイト： コチラ"
+maker: "タカラトミーアーツ"
 sculptor: "EXPO"
 species: "スナメリ"
 price: "300円"

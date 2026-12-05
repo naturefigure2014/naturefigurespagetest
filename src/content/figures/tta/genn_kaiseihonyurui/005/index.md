@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: tta/genn_kaiseihonyurui
 figureId: "005"
-maker: "タカラトミーアーツ 公式サイト： コチラ"
+maker: "タカラトミーアーツ"
 sculptor: "EXPO"
 species: "ジュゴン"
 price: "300円"

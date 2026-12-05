@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/sawagani_plus
 figureId: "006"
-maker: "いきもん 公式サイト： コチラ"
+maker: "いきもん"
 sculptor: "岡村悠紀"
 executiveProducer: "佐藤純也"
 species: "サワガニ"

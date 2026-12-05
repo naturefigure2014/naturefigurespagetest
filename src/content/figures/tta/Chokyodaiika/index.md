@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: tta/Chokyodaiika
 kind: series
-maker: "タカラトミーアーツ 公式サイト： コチラ"
+maker: "タカラトミーアーツ"
 figureIds:
   - tta/Chokyodaiika/001
   - tta/Chokyodaiika/002

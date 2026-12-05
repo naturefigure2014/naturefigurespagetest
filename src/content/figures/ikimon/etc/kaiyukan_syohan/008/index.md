@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/etc/kaiyukan_syohan
 figureId: "008"
-maker: "株式会社藤二誠 企画：奇譚クラブ"
+maker: "株式会社藤二誠"
 sculptor: "KOW"
 species: "タカアシガニ"
 price: "200円"

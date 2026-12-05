@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: etc/seimeinokodou
 kind: series
-maker: "システムサービス株式会社 鳥羽水族館監修"
+maker: "システムサービス株式会社"
 figureIds:
   - etc/seimeinokodou/001
   - etc/seimeinokodou/002

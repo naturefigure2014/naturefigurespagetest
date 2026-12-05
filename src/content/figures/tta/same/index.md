@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: tta/same
 kind: series
-maker: "タカラトミーアーツ 公式ページ： コチラ"
+maker: "タカラトミーアーツ"
 figureIds:
   - tta/same/001
   - tta/same/002

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/midorigame
 figureId: "003"
-maker: "奇譚クラブ 公式サイト： コチラ"
+maker: "奇譚クラブ"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
 species: "ミシシッピアカミミガメ"

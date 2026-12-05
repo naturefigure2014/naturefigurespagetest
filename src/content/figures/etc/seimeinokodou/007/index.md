@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: etc/seimeinokodou
 figureId: "007"
-maker: "システムサービス株式会社 鳥羽水族館監修"
+maker: "システムサービス株式会社"
 sculptor: "-"
 species: "アメリカカブトガニ"
 speciesGroup: "その他節足動物"

@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/temp
 kind: series
-maker: "いきもん 公式サイト： コチラ"
+maker: "いきもん"
 figureIds: []
 seriesName: "-"
 releaseStart: "2020.01"

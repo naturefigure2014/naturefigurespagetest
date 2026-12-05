@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/dangouo
 kind: series
-maker: "奇譚クラブ 公式サイト： コチラ"
+maker: "奇譚クラブ"
 figureIds:
   - ikimon/mono/dangouo/001
   - ikimon/mono/dangouo/002

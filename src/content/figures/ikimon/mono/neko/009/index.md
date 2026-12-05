@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/neko
 figureId: "009"
-maker: "奇譚クラブ 公式サイト： MONO 、 MONO+"
+maker: "奇譚クラブ"
 sculptor: "森口 修"
 executiveProducer: "佐藤純也"
 species: "-"

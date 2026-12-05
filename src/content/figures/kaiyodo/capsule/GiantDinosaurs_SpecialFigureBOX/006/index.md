@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kaiyodo/capsule/GiantDinosaurs_SpecialFigureBOX
 figureId: "006"
-maker: "ニュートラルコーポレーション 造型企画制作：海洋堂高知"
+maker: "ニュートラルコーポレーション"
 sculptor: "菅谷 中"
 executiveProducer: "-"
 species: "ティラノサウルス"

@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/gusoku
 kind: series
-maker: "いきもん 公式サイト： コチラ"
+maker: "いきもん"
 figureIds:
   - ikimon/mono/gusoku/001
   - ikimon/mono/gusoku/002

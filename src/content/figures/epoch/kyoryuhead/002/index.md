@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: epoch/kyoryuhead
 figureId: "002"
-maker: "エポック社 公式サイト： コチラ"
+maker: "エポック社"
 sculptor: "判治靖郎"
 species: "スピノサウルス"
 speciesGroup: "獣脚類"

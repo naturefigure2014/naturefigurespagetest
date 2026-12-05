@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/yadoku1
 figureId: "002"
-maker: "奇譚クラブ、いきもん 公式サイト： コチラ"
+maker: "奇譚クラブ、いきもん"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
 species: "リマニーヤドクガエル"

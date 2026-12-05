@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: tta/kurobedamu
 kind: series
-maker: "タカラトミーアーツ 監修：関西電力 監修協力（施工者）：安藤ハザマ"
+maker: "タカラトミーアーツ"
 figureIds:
   - tta/kurobedamu/001
   - tta/kurobedamu/002

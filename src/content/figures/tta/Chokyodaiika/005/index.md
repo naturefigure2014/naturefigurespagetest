@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: tta/Chokyodaiika
 figureId: "005"
-maker: "タカラトミーアーツ 公式サイト： コチラ"
+maker: "タカラトミーアーツ"
 sculptor: "-"
 species: "マッコウクジラ"
 price: "300円"

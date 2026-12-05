@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: tta/genn_kaiseihonyurui
 figureId: "002"
-maker: "タカラトミーアーツ 公式サイト： コチラ"
+maker: "タカラトミーアーツ"
 sculptor: "EXPO"
 species: "イッカク"
 price: "300円"

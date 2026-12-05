@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/hotaru
 kind: series
-maker: "キタンクラブ 公式サイト： コチラ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/mono/hotaru/001
   - ikimon/mono/hotaru/002

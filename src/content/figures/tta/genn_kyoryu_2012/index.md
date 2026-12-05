@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: tta/genn_kyoryu_2012
 kind: series
-maker: "タカラトミーアーツ 監修者：富田京一"
+maker: "タカラトミーアーツ"
 figureIds:
   - tta/genn_kyoryu_2012/001
   - tta/genn_kyoryu_2012/002

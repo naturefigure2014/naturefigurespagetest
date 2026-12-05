@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/hotaru
 figureId: "014"
-maker: "キタンクラブ 公式サイト： コチラ"
+maker: "キタンクラブ"
 sculptor: "クラフト・キリコ"
 executiveProducer: "佐藤純也"
 species: "ヘイケボタル"

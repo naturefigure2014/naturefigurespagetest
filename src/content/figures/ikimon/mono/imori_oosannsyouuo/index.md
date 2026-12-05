@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/imori_oosannsyouuo
 kind: series
-maker: "いきもん 公式サイト： コチラ"
+maker: "いきもん"
 figureIds:
   - ikimon/mono/imori_oosannsyouuo/001
   - ikimon/mono/imori_oosannsyouuo/002

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/tokage_yamori
 figureId: "008"
-maker: "奇譚クラブ 公式サイト： ﾏｸﾞｽﾄ 、 ﾌｨｷﾞｭｱ"
+maker: "奇譚クラブ"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
 species: "ニホンカナヘビ"

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/hikigaeru
 figureId: "007"
-maker: "いきもん 公式ページ： コチラ"
+maker: "いきもん"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
 species: "アズマヒキガエル"

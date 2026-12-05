@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: tta/same
 figureId: "005"
-maker: "タカラトミーアーツ 公式ページ： コチラ"
+maker: "タカラトミーアーツ"
 sculptor: "-"
 species: "ダルマザメ"
 price: "200円"

@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/yadoku_best
 kind: series
-maker: "いきもん 公式サイト： コチラ"
+maker: "いきもん"
 figureIds:
   - ikimon/mono/yadoku_best/001
   - ikimon/mono/yadoku_best/002

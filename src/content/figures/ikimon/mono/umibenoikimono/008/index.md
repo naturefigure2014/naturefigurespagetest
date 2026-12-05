@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/umibenoikimono
 figureId: "008"
-maker: "いきもん 公式ページ： コチラ"
+maker: "いきもん"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
 species: "イソバナ"

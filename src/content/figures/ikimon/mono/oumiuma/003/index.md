@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/oumiuma
 figureId: "003"
-maker: "いきもん 公式サイト： コチラ"
+maker: "いきもん"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
 species: "オオウミウマ"
