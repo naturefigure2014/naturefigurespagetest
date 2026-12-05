@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "006"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/35"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "マンボウ"
 speciesGroup: "フグ・カワハギ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1001.jpg"
 coverImage: "zuroku1001.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/35"
 topics:
   - title: ""
     images:

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku2
 figureId: "002"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/5"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "テッポウウオ"
 speciesGroup: "スズキ目の魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku2_013.jpg"
 coverImage: "zuroku2_013.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/5"
 topics:
   - title: ""
     images:

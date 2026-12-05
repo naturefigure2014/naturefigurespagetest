@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku5
 figureId: "001"
 maker: "海洋堂"
-sculptor: "菅谷 中 スケール：1/5"
+sculptor: "菅谷 中"
 executiveProducer: "松村しのぶ"
 species: "アオリイカ"
 speciesGroup: "イカ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku5_016.jpg"
 coverImage: "zuroku5_016.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/5"
 topics:
   - title: ""
     images:

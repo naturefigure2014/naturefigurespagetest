@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/sunshine
 figureId: "006"
 maker: "海洋堂"
-sculptor: "菅谷 中 スケール：×2"
+sculptor: "菅谷 中"
 executiveProducer: "-"
 species: "ハダカカメガイ"
 speciesGroup: "クリオネ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "sunshine016.jpg"
 coverImage: "sunshine016.jpg"
+freetag:
+  - label: "スケール"
+    value: "×2"
 topics:
   - title: ""
     images:

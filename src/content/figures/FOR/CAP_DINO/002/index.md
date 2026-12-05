@@ -5,7 +5,7 @@ contentType: figure
 titleId: FOR/CAP_DINO
 figureId: "002"
 maker: "フォー・コーポレーション"
-sculptor: "三浦二郎（COUNT"
+sculptor: "三浦二郎"
 species: "プレシオサウルス"
 speciesGroup: "古代の海生爬虫類"
 price: "500円"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku4
 figureId: "006"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/3"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "アツモリウオ"
 speciesGroup: "カジカ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku4_011.jpg"
 coverImage: "zuroku4_011.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/3"
 topics:
   - title: ""
     images:

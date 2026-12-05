@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku3
 figureId: "009"
 maker: "海洋堂"
-sculptor: "田熊勝夫 スケール：1/10"
+sculptor: "田熊勝夫"
 executiveProducer: "松村しのぶ"
 species: "ブタバナガメ"
 speciesGroup: "カメ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku3_026.jpg"
 coverImage: "zuroku3_026.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/10"
 topics:
   - title: ""
     images:

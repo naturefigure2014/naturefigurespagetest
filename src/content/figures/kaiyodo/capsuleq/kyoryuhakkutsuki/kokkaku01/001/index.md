@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/kokkaku01
 figureId: "001"
 maker: "海洋堂"
-sculptor: "山本聖士 造形監修：松村しのぶ"
+sculptor: "山本聖士"
 executiveProducer: "-"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
@@ -19,6 +19,9 @@ figureTopImage: "kokkaku015.jpg"
 coverImage: "kokkaku015.jpg"
 themes:
   - "化石"
+freetag:
+  - label: "造形監修"
+    value: "松村しのぶ"
 topics:
   - title: ""
     images:

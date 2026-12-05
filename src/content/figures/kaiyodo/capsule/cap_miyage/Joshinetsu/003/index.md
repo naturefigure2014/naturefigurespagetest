@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Joshinetsu
 figureId: "003"
 maker: "海洋堂"
-sculptor: "大津敦哉（原型監修：松村しのぶ）"
+sculptor: "大津敦哉"
 executiveProducer: "-"
 species: "ニホンザル"
 speciesGroup: "霊長類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "joshinetsu001.jpg"
 coverImage: "joshinetsu001.jpg"
+freetag:
+  - label: "原型監修"
+    value: "松村しのぶ"
 topics:
   - title: ""
     images:

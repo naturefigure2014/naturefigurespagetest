@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku6
 figureId: "004"
 maker: "海洋堂"
-sculptor: "寺岡邦明 スケール：1/6"
+sculptor: "寺岡邦明"
 executiveProducer: "松村しのぶ"
 species: "セダカヤッコ"
 speciesGroup: "チョウチョウウオ・キンチャクダイ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku6_020.jpg"
 coverImage: "zuroku6_020.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/6"
 topics:
   - title: ""
     images:

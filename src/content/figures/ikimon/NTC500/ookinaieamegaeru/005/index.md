@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/NTC500/ookinaieamegaeru
 figureId: "005"
 maker: "いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "イエアメガエル"
 price: "500円"
 releaseStart: "2025.03"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/deep_sea_life
 figureId: "002"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/25"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "シーラカンス"
 speciesGroup: "古代魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "deep_sea_life009.jpg"
 coverImage: "deep_sea_life009.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/25"
 topics:
   - title: ""
     images:

@@ -5,7 +5,7 @@ contentType: figure
 titleId: FOR/CAP_DINO
 figureId: "004"
 maker: "フォー・コーポレーション"
-sculptor: "三浦二郎（COUNT"
+sculptor: "三浦二郎"
 species: "トリケラトプス"
 speciesGroup: "角竜類"
 price: "500円"

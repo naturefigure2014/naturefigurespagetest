@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kannshogyo_kai
 figureId: "010"
 maker: "ユージン"
-sculptor: "KOW 公式サイト： コチラ"
+sculptor: "KOW"
 species: "ヤナギデメキン"
 price: "-"
 releaseStart: "2007.07"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/sunshine
 figureId: "007"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/3"
+sculptor: "松村しのぶ"
 executiveProducer: "-"
 species: "ベルツノガエル"
 speciesGroup: "カエル類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "sunshine001.jpg"
 coverImage: "sunshine001.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/3"
 topics:
   - title: ""
     images:

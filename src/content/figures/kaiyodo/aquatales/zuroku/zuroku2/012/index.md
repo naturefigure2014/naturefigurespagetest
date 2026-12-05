@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku2
 figureId: "012"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/1.5"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "タガメ"
 speciesGroup: "カメムシ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku2_032.jpg"
 coverImage: "zuroku2_032.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/1.5"
 topics:
   - title: ""
     images:

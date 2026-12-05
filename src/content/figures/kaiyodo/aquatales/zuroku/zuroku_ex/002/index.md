@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku_ex
 figureId: "002"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/6"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "オワンクラゲ"
 speciesGroup: "クラゲ・イソギンチャク類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku_ex003.jpg"
 coverImage: "zuroku_ex003.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/6"
 topics:
   - title: ""
     images:

@@ -5,7 +5,7 @@ contentType: figure
 titleId: furuta/dinomodels
 figureId: "004"
 maker: "フルタ"
-sculptor: "荒木一成 販売：フルタ"
+sculptor: "荒木一成"
 species: "ブラキオサウルス"
 speciesGroup: "竜脚類"
 price: "145円"

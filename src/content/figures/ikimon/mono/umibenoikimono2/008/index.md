@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/umibenoikimono2
 figureId: "008"
 maker: "いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "イソバナ"
 price: "300円"
 releaseStart: "2019.10"

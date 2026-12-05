@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku6
 figureId: "012"
 maker: "海洋堂"
-sculptor: "田熊勝夫 スケール：1/25"
+sculptor: "田熊勝夫"
 executiveProducer: "松村しのぶ"
 species: "カリフォルニアアシカ"
 speciesGroup: "食肉類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku6_024.jpg"
 coverImage: "zuroku6_024.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/25"
 topics:
   - title: ""
     images:

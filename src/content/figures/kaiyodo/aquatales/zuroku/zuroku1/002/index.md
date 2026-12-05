@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "002"
 maker: "海洋堂"
-sculptor: "田熊勝夫 スケール：1/5"
+sculptor: "田熊勝夫"
 executiveProducer: "松村しのぶ"
 species: "モンガラカワハギ"
 speciesGroup: "フグ・カワハギ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1033.jpg"
 coverImage: "zuroku1033.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/5"
 topics:
   - title: ""
     images:

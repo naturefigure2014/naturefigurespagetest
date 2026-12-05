@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/sunshine
 figureId: "005"
 maker: "海洋堂"
-sculptor: "山本聖士 スケール：1/14"
+sculptor: "山本聖士"
 executiveProducer: "-"
 species: "コブシメ"
 speciesGroup: "イカ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "sunshine008.jpg"
 coverImage: "sunshine008.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/14"
 topics:
   - title: ""
     images:

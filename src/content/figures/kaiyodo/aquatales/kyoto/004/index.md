@@ -6,7 +6,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/kyoto
 figureId: "004"
 maker: "海洋堂"
-sculptor: "山本聖士 スケール：1/1"
+sculptor: "山本聖士"
 executiveProducer: "-"
 species: "オオサンショウウオ"
 speciesGroup: "イモリ・サンショウウオ類"
@@ -18,6 +18,9 @@ tags:
   - "-"
 figureTopImage: "kyoto042.jpg"
 coverImage: "kyoto042.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/1"
 topics:
   - title: ""
     images:

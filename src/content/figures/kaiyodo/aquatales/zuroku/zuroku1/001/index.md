@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "001"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/25"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "メガネモチノウオ"
 speciesGroup: "スズキ目の魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1031.jpg"
 coverImage: "zuroku1031.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/25"
 topics:
   - title: ""
     images:

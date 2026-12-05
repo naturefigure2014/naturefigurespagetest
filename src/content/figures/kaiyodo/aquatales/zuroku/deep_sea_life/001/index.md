@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/deep_sea_life
 figureId: "001"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/3"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "デメニギス"
 speciesGroup: "深海魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "deep_sea_life007.jpg"
 coverImage: "deep_sea_life007.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/3"
 topics:
   - title: ""
     images:

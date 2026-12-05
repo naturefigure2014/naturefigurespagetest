@@ -3,7 +3,7 @@ title: "いきもの大図鑑アルティメット ナイルワニ（ライト�
 description: ""
 contentType: figure
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "竹内しんぜん"
 seriesName: "-"
 species: "ナイルワニ"
 price: "22,000円"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "005"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/10"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "ハナヒゲウツボ"
 speciesGroup: "ウナギ・ナマズ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1039.jpg"
 coverImage: "zuroku1039.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/10"
 topics:
   - title: ""
     images:

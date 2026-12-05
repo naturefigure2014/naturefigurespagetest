@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/kyoto
 figureId: "008"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/7"
+sculptor: "松本栄一郎"
 executiveProducer: "-"
 species: "アカアマダイ"
 speciesGroup: "スズキ目の魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "kyoto013.jpg"
 coverImage: "kyoto013.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/7"
 topics:
   - title: ""
     images:

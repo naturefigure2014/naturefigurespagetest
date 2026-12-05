@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/sunshine
 figureId: "010"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/25"
+sculptor: "松村しのぶ"
 executiveProducer: "-"
 species: "オタリア"
 speciesGroup: "食肉類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "sunshine018.jpg"
 coverImage: "sunshine018.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/25"
 topics:
   - title: ""
     images:

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 maker: "海洋堂"
 figureId: "015A"
-sculptor: "吉良かずや 造形アドバイス・デザイン監修：松村しのぶ"
+sculptor: "吉良かずや"
 executiveProducer: "-"
 seriesName: "ソフビトイボックス"
 species: "ツチノコ"
@@ -24,6 +24,8 @@ freetag:
     value: "ユニオンクリエイティブのページ 、 海洋堂のページ"
   - label: "カラバリ"
     value: "015B アルビノ 、 015C"
+  - label: "造形アドバイス・デザイン監修"
+    value: "松村しのぶ"
 figureTopImage: "img/tuchinoko003.jpg"
 coverImage: "img/tuchinoko003.jpg"
 topics:

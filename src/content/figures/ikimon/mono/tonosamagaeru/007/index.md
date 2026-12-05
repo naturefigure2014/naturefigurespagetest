@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/tonosamagaeru
 figureId: "007"
 maker: "いきもん 公式ページ： コチラ"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "トノサマガエル"
 price: "300円"
 releaseStart: "2017.08"

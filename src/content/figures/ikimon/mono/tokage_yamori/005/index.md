@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/tokage_yamori
 figureId: "005"
 maker: "奇譚クラブ 公式サイト： ﾏｸﾞｽﾄ 、 ﾌｨｷﾞｭｱ"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "アオカナヘビ"
 price: "200円"
 releaseStart: "2010.06"

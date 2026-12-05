@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/nihonnokyoryu
 figureId: "005"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "古田悟郎"
 executiveProducer: "-"
 species: "マチカネワニ"
 speciesGroup: "古生物/古代の爬虫類"

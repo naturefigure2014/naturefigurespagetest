@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku2
 figureId: "003"
 maker: "海洋堂"
-sculptor: "田熊勝夫 スケール：1/1"
+sculptor: "田熊勝夫"
 executiveProducer: "松村しのぶ"
 species: "メダカ"
 speciesGroup: "その他魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku2_015.jpg"
 coverImage: "zuroku2_015.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/1"
 topics:
   - title: ""
     images:

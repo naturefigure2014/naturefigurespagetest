@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "013"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/60"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "バンドウイルカ"
 speciesGroup: "-"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1018.jpg"
 coverImage: "zuroku1018.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/60"
 topics:
   - title: ""
     images:

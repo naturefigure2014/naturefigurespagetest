@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/NTC400/same
 figureId: "002"
 maker: "いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "ジンベエザメ"
 price: "400円"
 releaseStart: "2022.03"

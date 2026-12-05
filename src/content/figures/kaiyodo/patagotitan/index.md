@@ -3,7 +3,7 @@ title: "海洋堂高知 ポリストーン製塗装済完成品 パタゴティ�
 description: ""
 contentType: figure
 maker: "海洋堂"
-sculptor: "吉良かずや 監修：福井県立恐竜博物館"
+sculptor: "吉良かずや"
 executiveProducer: "-"
 seriesName: "-"
 species: "パタゴティタン・マヨルム"
@@ -15,6 +15,8 @@ genre:
 tags:
   - "-"
 freetag:
+  - label: "監修"
+    value: "福井県立恐竜博物館"
   - label: "監修"
     value: "福井県立恐竜博物館"
 figureTopImage: "img/patagotitan015.jpg"

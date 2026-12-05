@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "009"
 maker: "海洋堂"
-sculptor: "田熊勝夫 スケール：1/20"
+sculptor: "田熊勝夫"
 executiveProducer: "松村しのぶ"
 species: "レッドテールキャットフィッシュ"
 speciesGroup: "ウナギ・ナマズ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1007.jpg"
 coverImage: "zuroku1007.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/20"
 topics:
   - title: ""
     images:

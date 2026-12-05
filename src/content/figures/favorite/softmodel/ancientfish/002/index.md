@@ -5,7 +5,7 @@ contentType: figure
 titleId: favorite/softmodel/ancientfish
 figureId: "002"
 maker: "-"
-sculptor: "守亜和由紀 公式サイト"
+sculptor: "守亜和由紀"
 species: "-"
 speciesGroup: "-"
 price: "-"

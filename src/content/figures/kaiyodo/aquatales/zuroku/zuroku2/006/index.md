@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku2
 figureId: "006"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/10"
+sculptor: "松村しのぶ"
 executiveProducer: "松村しのぶ"
 species: "コバンザメ"
 speciesGroup: "スズキ目の魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku2_021.jpg"
 coverImage: "zuroku2_021.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/10"
 topics:
   - title: ""
     images:

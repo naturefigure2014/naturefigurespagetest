@@ -5,7 +5,7 @@ contentType: figure
 titleId: FOR/CAP_DINO
 figureId: "003"
 maker: "フォー・コーポレーション"
-sculptor: "三浦二郎（COUNT"
+sculptor: "三浦二郎"
 species: "ヴェロキラプトル"
 speciesGroup: "獣脚類"
 price: "500円"

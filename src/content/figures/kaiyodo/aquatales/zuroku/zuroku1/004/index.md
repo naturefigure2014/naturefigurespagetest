@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "004"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/2"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "スミレナガハナダイ"
 speciesGroup: "スズキ目の魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1037.jpg"
 coverImage: "zuroku1037.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/2"
 topics:
   - title: ""
     images:

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku5
 figureId: "012"
 maker: "海洋堂"
-sculptor: "山本聖士 スケール：1/10"
+sculptor: "山本聖士"
 executiveProducer: "松村しのぶ"
 species: "フンボルトペンギン"
 speciesGroup: "ペンギン類"
@@ -19,6 +19,9 @@ figureTopImage: "zuroku5_010.jpg"
 coverImage: "zuroku5_010.jpg"
 themes:
   - "骨格標本"
+freetag:
+  - label: "スケール"
+    value: "1/10"
 topics:
   - title: ""
     images:

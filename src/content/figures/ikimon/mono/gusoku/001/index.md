@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/gusoku
 figureId: "001"
 maker: "いきもん 公式サイト： コチラ"
-sculptor: "田辺高憲 企画総指揮：佐藤純也"
+sculptor: "田辺高憲"
+executiveProducer: "佐藤純也"
 species: "ダイオウグソクムシ"
 price: "400円"
 releaseStart: "2015.06"

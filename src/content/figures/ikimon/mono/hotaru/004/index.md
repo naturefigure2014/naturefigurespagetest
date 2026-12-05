@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/hotaru
 figureId: "004"
 maker: "キタンクラブ 公式サイト： コチラ"
-sculptor: "クラフト・キリコ 企画総指揮：佐藤純也"
+sculptor: "クラフト・キリコ"
+executiveProducer: "佐藤純也"
 species: ""
 price: "200円"
 releaseStart: "2010.06"

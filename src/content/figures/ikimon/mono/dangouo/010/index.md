@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/dangouo
 figureId: "010"
 maker: "奇譚クラブ 公式サイト： コチラ"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "ダンゴウオ"
 price: "200円"
 releaseStart: "2012.08"

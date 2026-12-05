@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/NTC500/kurageLED
 figureId: "004"
 maker: "-"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "ブラックシーネットル"
 price: "-"
 releaseStart: "2022.05"

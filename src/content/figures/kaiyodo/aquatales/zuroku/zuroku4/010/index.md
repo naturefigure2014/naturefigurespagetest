@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku4
 figureId: "010"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/10"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "アメリカンロブスター"
 speciesGroup: "ヤドカリ・ロブスター類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku4_019.jpg"
 coverImage: "zuroku4_019.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/10"
 topics:
   - title: ""
     images:

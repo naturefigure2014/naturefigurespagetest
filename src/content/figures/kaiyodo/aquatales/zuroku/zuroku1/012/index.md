@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "012"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/7"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "カノコイセエビ"
 speciesGroup: "ヤドカリ・ロブスター類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1014.jpg"
 coverImage: "zuroku1014.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/7"
 topics:
   - title: ""
     images:

@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/daiza/umigame
 figureId: "005"
 maker: "日本ウミガメ協議会"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "アオウミガメ"
 price: "400円"
 releaseStart: "2010.11"

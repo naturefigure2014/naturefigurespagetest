@@ -5,7 +5,7 @@ contentType: figure
 titleId: furuta/dinomodels
 figureId: "006"
 maker: "フルタ"
-sculptor: "荒木一成 販売：フルタ"
+sculptor: "荒木一成"
 species: "トリケラトプス"
 speciesGroup: "角竜類"
 price: "145円"

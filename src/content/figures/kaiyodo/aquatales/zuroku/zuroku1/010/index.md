@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "010"
 maker: "海洋堂"
-sculptor: "山本聖士 スケール：1/40"
+sculptor: "山本聖士"
 executiveProducer: "松村しのぶ"
 species: "ピラルクー"
 speciesGroup: "古代魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1009.jpg"
 coverImage: "zuroku1009.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/40"
 topics:
   - title: ""
     images:

@@ -3,7 +3,7 @@ title: "ティラノサウルス(ブラウンカラー)"
 description: ""
 contentType: figure
 maker: "海洋堂"
-sculptor: "松村しのぶ 公式サイト： コチラ"
+sculptor: "松村しのぶ"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 price: "3,480円"

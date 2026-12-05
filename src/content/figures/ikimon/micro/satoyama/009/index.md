@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/micro/satoyama
 figureId: "009"
 maker: "（株）いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "ツキノワグマ"
 price: "200円"
 releaseStart: "2021.04"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/kyoto
 figureId: "005"
 maker: "海洋堂"
-sculptor: "菅谷 中 スケール：1/2"
+sculptor: "菅谷 中"
 executiveProducer: "-"
 species: "ナゴヤダルマガエル"
 speciesGroup: "カエル類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "kyoto022.jpg"
 coverImage: "kyoto022.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/2"
 topics:
   - title: ""
     images:

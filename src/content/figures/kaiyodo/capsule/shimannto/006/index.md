@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/shimannto
 figureId: "006"
 maker: "ホビー館四万十（奇想天外）価格：300円"
-sculptor: "-"
+sculptor: "松村しのぶ"
 executiveProducer: "-"
 speciesEntries:
   - species: "カッパ"

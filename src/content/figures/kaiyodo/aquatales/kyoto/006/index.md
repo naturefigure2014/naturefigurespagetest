@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/kyoto
 figureId: "006"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/2"
+sculptor: "松村しのぶ"
 executiveProducer: "-"
 species: "オヤニラミ"
 speciesGroup: "スズキ目の魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "kyoto016.jpg"
 coverImage: "kyoto016.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/2"
 topics:
   - title: ""
     images:

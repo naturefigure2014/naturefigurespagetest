@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku3
 figureId: "005"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/7"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "トラウツボ"
 speciesGroup: "ウナギ・ナマズ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku3_003.jpg"
 coverImage: "zuroku3_003.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/7"
 topics:
   - title: ""
     images:

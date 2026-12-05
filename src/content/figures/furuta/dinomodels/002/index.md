@@ -5,7 +5,7 @@ contentType: figure
 titleId: furuta/dinomodels
 figureId: "002"
 maker: "フルタ"
-sculptor: "荒木一成 販売：フルタ"
+sculptor: "荒木一成"
 species: "パキケファロサウルス"
 speciesGroup: "堅頭竜類"
 price: "145円"

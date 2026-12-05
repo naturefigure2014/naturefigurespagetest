@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku3
 figureId: "008"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/20"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "オーストラリアオオガニ"
 speciesGroup: "カニ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku3_024.jpg"
 coverImage: "zuroku3_024.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/20"
 topics:
   - title: ""
     images:

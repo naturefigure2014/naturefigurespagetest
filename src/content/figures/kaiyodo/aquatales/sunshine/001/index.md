@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/sunshine
 figureId: "001"
 maker: "海洋堂"
-sculptor: "菅谷 中 スケール：1/29"
+sculptor: "菅谷 中"
 executiveProducer: "-"
 species: ""
 speciesGroup: "ウナギ・ナマズ類"
@@ -19,5 +19,8 @@ figureTopImage: ""
 coverImage: ""
 themes:
   - "ダイビング"
+freetag:
+  - label: "スケール"
+    value: "1/29"
 topics: []
 ---

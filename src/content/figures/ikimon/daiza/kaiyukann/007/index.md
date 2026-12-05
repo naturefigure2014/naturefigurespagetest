@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/daiza/kaiyukann
 figureId: "007"
 maker: "海遊館"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "ジンベエザメ"
 price: "300円"
 releaseStart: "2009.08"

@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/midorigame
 figureId: "002"
 maker: "奇譚クラブ 公式サイト： コチラ"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "ミシシッピアカミミガメ"
 price: "300円"
 releaseStart: "2010.11"

@@ -8,7 +8,7 @@ speciesGroup: "古生物/古代の爬虫類"
 contentType: figure
 maker: "海洋堂"
 price: "1800円"
-sculptor: "山崎　繁　価格：1800円"
+sculptor: "山崎　繁"
 coverImage: "img/dimetoro_p002.jpg"
 topics:
   - title: ??

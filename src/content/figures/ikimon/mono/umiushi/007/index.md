@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/umiushi
 figureId: "007"
 maker: "奇譚クラブ"
-sculptor: "クラフト・キリコ 企画総指揮：佐藤純也"
+sculptor: "クラフト・キリコ"
+executiveProducer: "佐藤純也"
 species: "ソライロイボウミウシ"
 price: "200円"
 releaseStart: "2011.11"

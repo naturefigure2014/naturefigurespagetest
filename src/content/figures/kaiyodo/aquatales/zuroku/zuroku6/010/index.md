@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku6
 figureId: "010"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/10"
+sculptor: "松村しのぶ"
 executiveProducer: "松村しのぶ"
 species: "グリーンイグアナ"
 speciesGroup: "トカゲ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku6_018.jpg"
 coverImage: "zuroku6_018.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/10"
 topics:
   - title: ""
     images:
