@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/sunshine
 figureId: "004"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/20"
+sculptor: "松村しのぶ"
 executiveProducer: "-"
 species: "コブダイ"
 speciesGroup: "スズキ目の魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "sunshine010.jpg"
 coverImage: "sunshine010.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/20"
 topics:
   - title: ""
     images:

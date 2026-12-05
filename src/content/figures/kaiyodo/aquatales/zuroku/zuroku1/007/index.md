@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "007"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/7"
+sculptor: "松村しのぶ"
 executiveProducer: "松村しのぶ"
 species: "シロワニ"
 speciesGroup: "サメ・エイ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1003.jpg"
 coverImage: "zuroku1003.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/7"
 topics:
   - title: ""
     images:

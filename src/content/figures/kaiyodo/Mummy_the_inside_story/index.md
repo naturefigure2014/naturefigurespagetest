@@ -3,7 +3,7 @@ title: "大英博物館公式販売モデル バーチャルマミー Mummy : th
 description: ""
 contentType: figure
 maker: "海洋堂"
-sculptor: "寺岡邦明 公式サイト： コチラ"
+sculptor: "寺岡邦明"
 executiveProducer: "-"
 seriesName: "-"
 themes:

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku6
 figureId: "003"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/4"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "ヤマメ"
 speciesGroup: "サケ・マス類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku6_010.jpg"
 coverImage: "zuroku6_010.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/4"
 topics:
   - title: ""
     images:

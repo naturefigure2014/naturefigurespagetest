@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku6
 figureId: "001"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/1"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "チンアナゴ"
 speciesGroup: "ウナギ・ナマズ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku6_004.jpg"
 coverImage: "zuroku6_004.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/1"
 topics:
   - title: ""
     images:

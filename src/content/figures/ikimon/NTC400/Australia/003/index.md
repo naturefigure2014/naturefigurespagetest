@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/NTC400/Australia
 figureId: "003"
 maker: "いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "ヒメウォンバット"
 price: "400円"
 releaseStart: "2022.06"

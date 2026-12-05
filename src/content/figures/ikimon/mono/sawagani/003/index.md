@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/sawagani
 figureId: "003"
 maker: "奇譚クラブ"
-sculptor: "岡村悠紀 企画総指揮：佐藤純也"
+sculptor: "岡村悠紀"
+executiveProducer: "佐藤純也"
 species: "サワガニ"
 price: "200円"
 releaseStart: "2011.07"

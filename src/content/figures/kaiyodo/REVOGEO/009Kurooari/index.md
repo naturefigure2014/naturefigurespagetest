@@ -24,11 +24,7 @@ resources:
   package:
     image: "img/kurooari028.jpg"
 topics:
-  - title: ""
-    images: []
-    comment: |
-      ■本体
-  - title: ""
+  - title: "本体"
     images:
       - "img/kurooari001.jpg"
       - "img/kurooari002.jpg"
@@ -49,45 +45,36 @@ topics:
   - title: ""
     images:
       - "img/kurooari027.jpg"
-    comment: |
-      ●ディテールチェック 実物に対する拡大率は、これまでのリボジオの中で最も高い。 そんなわけで、肉眼では見られないクロオオアリの身体をフィギュアでチェックしていこう。
-  - title: ""
+  - title: "ディテールチェック"
     images:
       - "img/kurooari007.jpg"
       - "img/kurooari024.jpg"
     comment: |
+      実物に対する拡大率は、これまでのリボジオの中で最も高い。 そんなわけで、肉眼では見られないクロオオアリの身体をフィギュアでチェックしていこう。
       複眼のツブツブが細かく造型されているほか、口ひげ？のような部位もあります。
   - title: ""
     images:
       - "img/kurooari026.jpg"
       - "img/kurooari025.jpg"
-    comment: |
-      ●2体入り
-  - title: ""
+  - title: "2体入り"
     images:
       - "img/kurooari011.jpg"
-    comment: |
-      ■付属品 本作では卵が標準付属。 さらに、直営店では幼虫も付属しました。 これは直営店で買わざるをえませんね。
-  - title: ""
+  - title: "付属品"
     images:
       - "img/kurooari012.jpg"
     comment: |
-      ●卵
-  - title: ""
+      本作では卵が標準付属。 さらに、直営店では幼虫も付属しました。 これは直営店で買わざるをえませんね。
+  - title: "卵"
     images:
       - "img/kurooari015.jpg"
       - "img/kurooari016.jpg"
-    comment: |
-      ●幼虫
-  - title: ""
+  - title: "幼虫"
     images:
       - "img/kurooari017.jpg"
       - "img/kurooari018.jpg"
       - "img/kurooari013.jpg"
       - "img/kurooari014.jpg"
-    comment: |
-      ●アーム・スタンド・ジョイント
-  - title: ""
+  - title: "アーム・スタンド・ジョイント"
     images:
       - "img/kurooari019.jpg"
       - "img/kurooari020.jpg"
@@ -96,9 +83,7 @@ topics:
   - title: ""
     images:
       - "img/kurooari028.jpg"
-    comment: |
-      ■パッケージ
-  - title: ""
+  - title: "パッケージ"
     images:
       - "img/kurooari021.jpg"
       - "img/kurooari022.jpg"

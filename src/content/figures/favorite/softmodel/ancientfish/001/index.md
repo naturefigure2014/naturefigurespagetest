@@ -5,7 +5,7 @@ contentType: figure
 titleId: favorite/softmodel/ancientfish
 figureId: "001"
 maker: "-"
-sculptor: "守亜和由紀 公式サイト"
+sculptor: "守亜和由紀"
 species: "シーラカンス"
 speciesGroup: "古代魚類"
 price: "-"

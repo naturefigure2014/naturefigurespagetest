@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/sawagani_plus
 figureId: "004"
 maker: "いきもん"
-sculptor: "岡村悠紀 企画総指揮：佐藤純也"
+sculptor: "岡村悠紀"
+executiveProducer: "佐藤純也"
 species: "サワガニ"
 price: "400円"
 releaseStart: "2023.08"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku4
 figureId: "012"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/85"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "シロイルカ"
 speciesGroup: "クジラ・イルカ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku4_023.jpg"
 coverImage: "zuroku4_023.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/85"
 topics:
   - title: ""
     images:

@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/NTC500/ookinahikigaeru
 figureId: "002"
 maker: "いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "アズマヒキガエル"
 price: "500円"
 releaseStart: "2023.07"

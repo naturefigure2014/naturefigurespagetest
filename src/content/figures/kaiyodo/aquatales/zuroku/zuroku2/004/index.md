@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku2
 figureId: "004"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/7"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "タテジマキンチャクダイ"
 speciesGroup: "チョウチョウウオ・キンチャクダイ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku2_017.jpg"
 coverImage: "zuroku2_017.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/7"
 topics:
   - title: ""
     images:

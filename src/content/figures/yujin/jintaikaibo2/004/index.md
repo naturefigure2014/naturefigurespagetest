@@ -17,12 +17,11 @@ tags:
 figureTopImage: "jintai2_036.jpg"
 coverImage: "jintai2_036.jpg"
 topics:
-  - title: ""
+  - title: "初版A/B"
     images:
       - "jintai2_036.jpg"
       - "jintai2_007.jpg"
     comment: |
-      ■ 初版A/B
       原型制作：小野哲也 胃の中が分かる分割になっています。
   - title: ""
     images:
@@ -32,6 +31,6 @@ topics:
     images:
       - "jintai2_037.jpg"
     comment: |
-      ■ 完全版
+      完全版
       未入手
 ---

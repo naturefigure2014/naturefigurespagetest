@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/deep_sea_life
 figureId: "005"
 maker: "海洋堂"
-sculptor: "寺岡邦明 スケール：1/2"
+sculptor: "寺岡邦明"
 executiveProducer: "松村しのぶ"
 species: "ウロコフネタマガイ"
 speciesGroup: "巻貝類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "deep_sea_life015.jpg"
 coverImage: "deep_sea_life015.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/2"
 topics:
   - title: ""
     images:

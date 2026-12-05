@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/NTC400/kujira
 figureId: "004"
 maker: "いきもん"
-sculptor: "KOW 原型制作協力：真鯱 企画総指揮：佐藤純也"
+sculptor: "KOW 原型制作協力：真鯱"
+executiveProducer: "佐藤純也"
 species: "バンドウイルカ"
 price: "400円"
 releaseStart: "2022.05"

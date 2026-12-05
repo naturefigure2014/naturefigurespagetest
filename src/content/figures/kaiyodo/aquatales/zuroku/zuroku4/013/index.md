@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku4
 figureId: "013"
 maker: "海洋堂"
-sculptor: "寺岡邦明 スケール：×15"
+sculptor: "寺岡邦明"
 executiveProducer: "松村しのぶ"
 species: "ミジンコ"
 speciesGroup: "-"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku4_025.jpg"
 coverImage: "zuroku4_025.jpg"
+freetag:
+  - label: "スケール"
+    value: "×15"
 topics:
   - title: ""
     images:

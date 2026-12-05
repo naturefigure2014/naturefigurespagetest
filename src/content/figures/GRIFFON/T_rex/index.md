@@ -3,7 +3,7 @@ title: "MASTER FOSSIL ライフモデルシリーズ ティラノサウルス"
 description: ""
 contentType: figure
 maker: "グリフォン"
-sculptor: "真島欽一（工房金竜） 監修：伊藤恵夫 公式ページ： コチラ"
+sculptor: "真島欽一（工房金竜）"
 seriesName: "-"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
@@ -18,6 +18,8 @@ freetag:
     value: "伊藤恵夫"
   - label: "公式ページ"
     value: "コチラ"
+  - label: "監修"
+    value: "伊藤恵夫"
 figureTopImage: "img/tyranno001.jpg"
 coverImage: "img/tyranno001.jpg"
 topics:

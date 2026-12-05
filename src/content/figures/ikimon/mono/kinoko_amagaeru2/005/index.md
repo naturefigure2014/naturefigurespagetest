@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/kinoko_amagaeru2
 figureId: "005"
 maker: "いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "ニホンアマガエル"
 price: "400円"
 releaseStart: "2016.10"

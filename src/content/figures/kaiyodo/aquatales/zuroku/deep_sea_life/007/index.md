@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/deep_sea_life
 figureId: "007"
 maker: "海洋堂"
-sculptor: "山本聖士 スケール：1/10"
+sculptor: "山本聖士"
 executiveProducer: "松村しのぶ"
 species: "ダイオウイカ"
 speciesGroup: "イカ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "deep_sea_life021.jpg"
 coverImage: "deep_sea_life021.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/10"
 topics:
   - title: ""
     images:

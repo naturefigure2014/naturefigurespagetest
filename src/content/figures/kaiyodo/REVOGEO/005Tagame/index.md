@@ -55,9 +55,7 @@ topics:
   - title: ""
     images:
       - "img/tagame023.jpg"
-    comment: |
-      ■ギンヤンマヤゴ
-  - title: ""
+  - title: "ギンヤンマヤゴ"
     images:
       - "img/tagame010.jpg"
       - "img/tagame011.jpg"
@@ -75,15 +73,11 @@ topics:
     images:
       - "img/tagame016.jpg"
       - "img/tagame017.jpg"
-    comment: |
-      ■捕食シーン
-  - title: ""
+  - title: "捕食シーン"
     images:
       - "img/tagame021.jpg"
       - "img/tagame022.jpg"
-    comment: |
-      ■マグネットベース
-  - title: ""
+  - title: "マグネットベース"
     images:
       - "img/tagame024.jpg"
       - "img/tagame025.jpg"
@@ -92,17 +86,13 @@ topics:
   - title: ""
     images:
       - "img/tagame026.jpg"
-    comment: |
-      ■パッケージ
-  - title: ""
+  - title: "パッケージ"
     images:
       - "img/tagame028.jpg"
       - "img/tagame029.jpg"
       - "img/tagame030.jpg"
       - "img/tagame031.jpg"
-    comment: |
-      ■発売前の展示
-  - title: ""
+  - title: "発売前の展示"
     images:
       - "img/tagame032.jpg"
     comment: |
@@ -115,9 +105,7 @@ topics:
   - title: ""
     images:
       - "img/blog20200209_106.jpg"
-    comment: |
-      ■日本の昆虫
-  - title: ""
+  - title: "日本の昆虫"
     images:
       - "img/tagame027.jpg"
     comment: |

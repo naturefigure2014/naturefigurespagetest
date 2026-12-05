@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku5
 figureId: "010"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/11"
+sculptor: "松村しのぶ"
 executiveProducer: "松村しのぶ"
 species: "コツメカワウソ"
 speciesGroup: "食肉類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku5_006.jpg"
 coverImage: "zuroku5_006.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/11"
 topics:
   - title: ""
     images:

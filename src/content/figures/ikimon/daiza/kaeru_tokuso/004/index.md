@@ -6,7 +6,7 @@ titleId: ikimon/daiza/kaeru_tokuso
 figureId: "004"
 maker: "いきもん"
 sculptor: "KOW"
-species: "オキナワイシカワガエル"
+species: "イシカワガエル"
 price: "500円"
 releaseStart: "2024.06"
 genre:

@@ -10,7 +10,6 @@ figureIds:
   - SO-TA/sauvagii/002
   - SO-TA/sauvagii/003
   - SO-TA/sauvagii/004
-  - SO-TA/sauvagii/005
 seriesName: "-"
 releaseStart: "2022.06"
 price: "500円"
@@ -26,6 +25,12 @@ freetag:
     value: "//t.co/Fvu3vL86Uu pic.twitter.com/csRZhAwSlM"
   - label: "どうぞ宜しくお願いします！ #SOーTA https"
     value: "//t.co/Fvu3vL86Uu pic.twitter.com/rhn6zdJinN"
+topics:
+  - title: ""
+    images:
+      - "005/sauvagii017.jpg"
+    comment: |
+      今後も仲間が増えていくことでしょう。
 coverImage: "img/sauvagii018.jpg"
 collectionImage: "img/sauvagii018.jpg"
 resources:

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "008"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/3"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "オオウミウマ"
 speciesGroup: "タツノオトシゴ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1005.jpg"
 coverImage: "zuroku1005.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/3"
 topics:
   - title: ""
     images:

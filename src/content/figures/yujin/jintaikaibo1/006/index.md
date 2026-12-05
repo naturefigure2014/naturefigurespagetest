@@ -17,14 +17,13 @@ tags:
 figureTopImage: "jintai1_021.jpg"
 coverImage: "jintai1_021.jpg"
 topics:
-  - title: ""
+  - title: "初版B"
     images:
       - "jintai1_021.jpg"
       - "jintai1_022.jpg"
     comment: |
-      ■ 初版A
+      初版A
       未入手
-      ■ 初版B
   - title: ""
     images:
       - "jintai1_023.jpg"
@@ -33,6 +32,6 @@ topics:
     images:
       - "jintai1_025.jpg"
     comment: |
-      ■ 完全版
+      完全版
       未入手
 ---

@@ -6,7 +6,8 @@ date: 2026-11-22
 titleId: ikimon/MOVE/takotsubo
 figureId: "002"
 maker: "いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "マダコ"
 price: "500円"
 releaseStart: "2026.08"

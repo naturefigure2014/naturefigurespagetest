@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku3
 figureId: "006"
 maker: "海洋堂"
-sculptor: "菅谷 中 スケール：1/5"
+sculptor: "菅谷 中"
 executiveProducer: "松村しのぶ"
 species: "ハナミノカサゴ"
 speciesGroup: "スズキ目の魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku3_018.jpg"
 coverImage: "zuroku3_018.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/5"
 topics:
   - title: ""
     images:

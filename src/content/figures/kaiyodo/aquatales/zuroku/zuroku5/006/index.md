@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku5
 figureId: "006"
 maker: "海洋堂"
-sculptor: "田熊勝夫 スケール：1/7"
+sculptor: "田熊勝夫"
 executiveProducer: "松村しのぶ"
 species: "センネンダイ"
 speciesGroup: "スズキ目の魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku5_024.jpg"
 coverImage: "zuroku5_024.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/7"
 topics:
   - title: ""
     images:

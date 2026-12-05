@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku4
 figureId: "011"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/15"
+sculptor: "松村しのぶ"
 executiveProducer: "松村しのぶ"
 species: "オウサマペンギン"
 speciesGroup: "ペンギン類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku4_021.jpg"
 coverImage: "zuroku4_021.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/15"
 topics:
   - title: ""
     images:

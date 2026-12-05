@@ -3,7 +3,7 @@ title: "MASTER FOSSIL ヴェロキラプトル"
 description: ""
 contentType: figure
 maker: "グリフォン"
-sculptor: "山崎 繁 監修：伊藤恵夫 公式ページ： コチラ"
+sculptor: "山崎 繁"
 seriesName: "-"
 species: "ヴェロキラプトル"
 speciesGroup: "獣脚類"
@@ -18,6 +18,8 @@ freetag:
     value: "伊藤恵夫"
   - label: "公式ページ"
     value: "コチラ"
+  - label: "監修"
+    value: "伊藤恵夫"
 figureTopImage: "img/verociraptor001.jpg"
 coverImage: "img/verociraptor001.jpg"
 topics:

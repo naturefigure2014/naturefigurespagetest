@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/sunshine
 figureId: "009"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/15"
+sculptor: "松村しのぶ"
 executiveProducer: "-"
 species: "ケープペンギン"
 speciesGroup: "ペンギン類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "sunshine012.jpg"
 coverImage: "sunshine012.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/15"
 topics:
   - title: ""
     images:

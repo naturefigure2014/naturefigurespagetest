@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku3
 figureId: "013"
 maker: "海洋堂"
-sculptor: "山本聖士 スケール：1/300"
+sculptor: "山本聖士"
 executiveProducer: "松村しのぶ"
 species: "シロナガスクジラ"
 speciesGroup: "-"
@@ -19,6 +19,9 @@ figureTopImage: "zuroku3_034.jpg"
 coverImage: "zuroku3_034.jpg"
 themes:
   - "骨格標本"
+freetag:
+  - label: "スケール"
+    value: "1/300"
 topics:
   - title: ""
     images:

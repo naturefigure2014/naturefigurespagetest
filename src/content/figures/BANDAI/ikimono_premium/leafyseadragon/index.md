@@ -3,7 +3,7 @@ title: "いきもの大図鑑プレミアム リーフィーシードラゴン"
 description: ""
 contentType: figure
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 seriesName: "-"
 species: "リーフィーシードラゴン"
 price: "4,950円"

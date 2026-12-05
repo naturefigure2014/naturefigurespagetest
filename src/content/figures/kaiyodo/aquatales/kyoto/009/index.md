@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/kyoto
 figureId: "009"
 maker: "海洋堂"
-sculptor: "田熊勝夫 スケール：1.5倍サイズ"
+sculptor: "田熊勝夫"
 executiveProducer: "-"
 species: "ゲンゴロウ"
 speciesGroup: "その他の甲虫類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "kyoto027.jpg"
 coverImage: "kyoto027.jpg"
+freetag:
+  - label: "スケール"
+    value: "1.5倍サイズ"
 topics:
   - title: ""
     images:

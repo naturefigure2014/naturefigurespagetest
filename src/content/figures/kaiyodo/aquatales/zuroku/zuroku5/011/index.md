@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku5
 figureId: "011"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/50"
+sculptor: "松村しのぶ"
 executiveProducer: "松村しのぶ"
 species: "アメリカマナティー"
 speciesGroup: "海牛類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku5_008.jpg"
 coverImage: "zuroku5_008.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/50"
 topics:
   - title: ""
     images:

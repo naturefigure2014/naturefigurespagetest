@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/daiza/nihonn_kame
 figureId: "007"
 maker: "奇譚クラブ"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "セマルハコガメ"
 price: "300円"
 releaseStart: "2010.05"

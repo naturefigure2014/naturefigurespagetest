@@ -3,7 +3,7 @@ title: "いきもの大図鑑プレミアム パンサーカメレオン（ア�
 description: ""
 contentType: figure
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 seriesName: "-"
 species: "パンサーカメレオン"
 price: "9,900円"

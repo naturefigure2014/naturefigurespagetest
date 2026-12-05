@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/deep_sea_life
 figureId: "006"
 maker: "海洋堂"
-sculptor: "田熊勝夫 スケール：1/8"
+sculptor: "田熊勝夫"
 executiveProducer: "松村しのぶ"
 species: "ダイオウグソクムシ"
 speciesGroup: "ダンゴムシ・ワラジムシ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "deep_sea_life025.jpg"
 coverImage: "deep_sea_life025.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/8"
 topics:
   - title: ""
     images:

@@ -20,11 +20,7 @@ freetag:
 figureTopImage: "img/35tyranno017.jpg"
 coverImage: "img/35tyranno017.jpg"
 topics:
-  - title: ""
-    images: []
-    comment: |
-      ■組み立てたもの
-  - title: ""
+  - title: "組み立てたもの"
     images:
       - "img/35tyranno017.jpg"
       - "img/35tyranno016.jpg"
@@ -35,14 +31,10 @@ topics:
       - "img/35tyranno014.jpg"
       - "img/35tyranno015.jpg"
       - "img/35tyranno018.jpg"
-    comment: |
-      ■パッケージ
-  - title: ""
+  - title: "パッケージ"
     images:
       - "img/35tyranno019.jpg"
-    comment: |
-      ■製作記
-  - title: ""
+  - title: "製作記"
     images:
       - "img/35tyranno020.jpg"
       - "img/35tyranno021.jpg"
@@ -52,9 +44,7 @@ topics:
     images:
       - "img/35tyranno022.jpg"
       - "img/35tyranno023.jpg"
-    comment: |
-      ■旧キット版
-  - title: ""
+  - title: "旧キット版"
     images:
       - "img/35tyranno006.jpg"
       - "img/35tyranno007.jpg"
@@ -92,9 +82,7 @@ topics:
   - title: ""
     images:
       - "img/35tyrannobook.jpg"
-    comment: |
-      ■作例
-  - title: ""
+  - title: "作例"
     images:
       - "img/go_out122.jpg"
       - "img/matsumura075.jpg"

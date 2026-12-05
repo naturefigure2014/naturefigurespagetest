@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/kyoryuhaku2016
 figureId: "001"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "SINZEN"
 executiveProducer: "-"
 species: "スピノサウルス"
 speciesGroup: "獣脚類"

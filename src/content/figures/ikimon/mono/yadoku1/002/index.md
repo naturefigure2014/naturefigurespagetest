@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/yadoku1
 figureId: "002"
 maker: "奇譚クラブ、いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "リマニーヤドクガエル"
 price: "300円"
 releaseStart: "2011.01"

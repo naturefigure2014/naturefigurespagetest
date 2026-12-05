@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/daiza/kaiyukann
 figureId: "005"
 maker: "海遊館"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 speciesEntries:
   - species: "オウサマペンギン"
     speciesGroup: "ペンギン類"

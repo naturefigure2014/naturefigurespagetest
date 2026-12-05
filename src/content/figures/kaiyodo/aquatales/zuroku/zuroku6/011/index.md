@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku6
 figureId: "011"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/15"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "マゼランペンギン"
 speciesGroup: "ペンギン類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku6_006.jpg"
 coverImage: "zuroku6_006.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/15"
 topics:
   - title: ""
     images:

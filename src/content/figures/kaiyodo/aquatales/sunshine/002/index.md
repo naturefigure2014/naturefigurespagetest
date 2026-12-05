@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/sunshine
 figureId: "002"
 maker: "海洋堂"
-sculptor: "菅谷 中 スケール：1/29"
+sculptor: "菅谷 中"
 executiveProducer: "-"
 species: "ドクウツボ"
 speciesGroup: "ウナギ・ナマズ類"
@@ -19,6 +19,9 @@ figureTopImage: "sunshine020.jpg"
 coverImage: "sunshine020.jpg"
 themes:
   - "ダイビング"
+freetag:
+  - label: "スケール"
+    value: "1/29"
 topics:
   - title: ""
     images:

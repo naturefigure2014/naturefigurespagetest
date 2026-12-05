@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/neko
 figureId: "009"
 maker: "奇譚クラブ"
-sculptor: "森口 修 企画総指揮：佐藤純也"
+sculptor: "森口 修"
+executiveProducer: "佐藤純也"
 species: "-"
 price: "200円"
 releaseStart: "2012.05"

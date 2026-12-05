@@ -1,11 +1,12 @@
 ---
+collectionStatus: "notOwned"
 title: "マダラヤドクガエル(グリーン)"
 description: ""
 contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku4
 figureId: "002"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/1"
+sculptor: "松村しのぶ"
 executiveProducer: "松村しのぶ"
 species: "マダラヤドクガエル"
 speciesGroup: "カエル類"
@@ -17,6 +18,9 @@ tags:
   - "-"
 figureTopImage: "zuroku4_033.jpg"
 coverImage: "zuroku4_033.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/1"
 topics:
   - title: ""
     images:

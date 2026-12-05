@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku4
 figureId: "007"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/5"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "コンゴウフグ"
 speciesGroup: "フグ・カワハギ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku4_013.jpg"
 coverImage: "zuroku4_013.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/5"
 topics:
   - title: ""
     images:

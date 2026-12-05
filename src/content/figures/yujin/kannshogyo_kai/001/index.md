@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kannshogyo_kai
 figureId: "001"
 maker: "ユージン"
-sculptor: "KOW 公式サイト： コチラ"
+sculptor: "KOW"
 species: "スイホウガン"
 price: "-"
 releaseStart: "2007.07"

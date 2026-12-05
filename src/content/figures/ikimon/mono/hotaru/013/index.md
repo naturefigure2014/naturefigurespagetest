@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/hotaru
 figureId: "013"
 maker: "キタンクラブ"
-sculptor: "クラフト・キリコ 企画総指揮：佐藤純也"
+sculptor: "クラフト・キリコ"
+executiveProducer: "佐藤純也"
 species: "ヘイケボタル"
 price: "200円"
 releaseStart: "2010.06"

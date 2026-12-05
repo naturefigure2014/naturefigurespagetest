@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/kyoto
 figureId: "007"
 maker: "海洋堂"
-sculptor: "菅谷 中 スケール：1/12"
+sculptor: "菅谷 中"
 executiveProducer: "-"
 species: "ハモ"
 speciesGroup: "ウナギ・ナマズ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "kyoto019.jpg"
 coverImage: "kyoto019.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/12"
 topics:
   - title: ""
     images:

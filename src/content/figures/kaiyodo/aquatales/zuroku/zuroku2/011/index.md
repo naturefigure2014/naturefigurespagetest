@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku2
 figureId: "011"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/7"
+sculptor: "松村しのぶ"
 executiveProducer: "松村しのぶ"
 species: "アサヒガニ"
 speciesGroup: "カニ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku2_030.jpg"
 coverImage: "zuroku2_030.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/7"
 topics:
   - title: ""
     images:

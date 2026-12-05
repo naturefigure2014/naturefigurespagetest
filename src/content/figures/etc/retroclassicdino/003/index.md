@@ -18,14 +18,11 @@ tags:
 figureTopImage: "retrodino039.jpg"
 coverImage: "retrodino039.jpg"
 topics:
-  - title: ""
+  - title: "Aカラー"
     images:
       - "retrodino039.jpg"
       - "retrodino029.jpg"
-    comment: |
-      ●Aカラー
-      ●Bカラー
-  - title: ""
+  - title: "Bカラー"
     images:
       - "retrodino010.jpg"
       - "retrodino011.jpg"

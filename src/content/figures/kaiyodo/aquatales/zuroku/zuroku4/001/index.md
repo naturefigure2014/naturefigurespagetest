@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku4
 figureId: "001"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/1"
+sculptor: "松村しのぶ"
 executiveProducer: "松村しのぶ"
 species: "マダラヤドクガエル"
 speciesGroup: "カエル類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku4_003.jpg"
 coverImage: "zuroku4_003.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/1"
 topics:
   - title: ""
     images:

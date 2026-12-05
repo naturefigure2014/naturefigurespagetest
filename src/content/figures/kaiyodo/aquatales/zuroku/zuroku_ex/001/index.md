@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku_ex
 figureId: "001"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/6"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: ""
 speciesGroup: "その他の動物"
@@ -17,5 +17,8 @@ tags:
   - "-"
 figureTopImage: ""
 coverImage: ""
+freetag:
+  - label: "スケール"
+    value: "1/6"
 topics: []
 ---

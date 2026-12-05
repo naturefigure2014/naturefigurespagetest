@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku2
 figureId: "009"
 maker: "海洋堂"
-sculptor: "山本聖士 スケール：1/6"
+sculptor: "山本聖士"
 executiveProducer: "松村しのぶ"
 species: "ブルージェリーフィッシュ"
 speciesGroup: "クラゲ・イソギンチャク類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku2_027.jpg"
 coverImage: "zuroku2_027.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/6"
 topics:
   - title: ""
     images:

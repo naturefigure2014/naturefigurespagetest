@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku6
 figureId: "005"
 maker: "海洋堂"
-sculptor: "寺岡邦明 スケール：1/25"
+sculptor: "寺岡邦明"
 executiveProducer: "松村しのぶ"
 species: "ヒラマサ"
 speciesGroup: "アジ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku6_022.jpg"
 coverImage: "zuroku6_022.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/25"
 topics:
   - title: ""
     images:

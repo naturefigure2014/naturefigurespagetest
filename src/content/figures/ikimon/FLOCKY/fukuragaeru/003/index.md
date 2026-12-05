@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/FLOCKY/fukuragaeru
 figureId: "003"
 maker: "いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "アメフクラガエル"
 price: "500円"
 releaseStart: "2024.12"

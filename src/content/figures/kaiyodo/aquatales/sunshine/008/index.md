@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/sunshine
 figureId: "008"
 maker: "海洋堂"
-sculptor: "松村しのぶ スケール：1/3"
+sculptor: "松村しのぶ"
 executiveProducer: "-"
 species: ""
 speciesGroup: "カエル類"
@@ -17,5 +17,8 @@ tags:
   - "-"
 figureTopImage: ""
 coverImage: ""
+freetag:
+  - label: "スケール"
+    value: "1/3"
 topics: []
 ---

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku2
 figureId: "014"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/15"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "イワトビペンギン"
 speciesGroup: "-"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku2_036.jpg"
 coverImage: "zuroku2_036.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/15"
 topics:
   - title: ""
     images:

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku4
 figureId: "009"
 maker: "海洋堂"
-sculptor: "木下隆志 スケール：1/10"
+sculptor: "木下隆志"
 executiveProducer: "松村しのぶ"
 species: "ノコギリエイ"
 speciesGroup: "サメ・エイ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku4_017.jpg"
 coverImage: "zuroku4_017.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/10"
 topics:
   - title: ""
     images:

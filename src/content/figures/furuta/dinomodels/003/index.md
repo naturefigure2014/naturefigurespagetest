@@ -5,7 +5,7 @@ contentType: figure
 titleId: furuta/dinomodels
 figureId: "003"
 maker: "フルタ"
-sculptor: "荒木一成 販売：フルタ"
+sculptor: "荒木一成"
 species: "ステゴサウルス"
 speciesGroup: "装盾類"
 price: "145円"

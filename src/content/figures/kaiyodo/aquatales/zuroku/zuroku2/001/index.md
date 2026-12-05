@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku2
 figureId: "001"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/6"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "ピラニア・ナッテリィ"
 speciesGroup: "熱帯魚類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku2_011.jpg"
 coverImage: "zuroku2_011.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/6"
 topics:
   - title: ""
     images:

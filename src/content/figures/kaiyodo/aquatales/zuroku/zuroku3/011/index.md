@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku3
 figureId: "011"
 maker: "海洋堂"
-sculptor: "田熊勝夫 スケール：1/24"
+sculptor: "田熊勝夫"
 executiveProducer: "松村しのぶ"
 species: "ゴマフアザラシ"
 speciesGroup: "食肉類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku3_030.jpg"
 coverImage: "zuroku3_030.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/24"
 topics:
   - title: ""
     images:

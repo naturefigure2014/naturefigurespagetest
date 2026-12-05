@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku5
 figureId: "008"
 maker: "海洋堂"
-sculptor: "松本栄一郎 スケール：1/5"
+sculptor: "松本栄一郎"
 executiveProducer: "松村しのぶ"
 species: "タイワンガザミ"
 speciesGroup: "カニ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku5_002.jpg"
 coverImage: "zuroku5_002.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/5"
 topics:
   - title: ""
     images:

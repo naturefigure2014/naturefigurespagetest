@@ -6,7 +6,7 @@ titleId: works/animatales_repaint
 kind: series
 maker: "-"
 figureIds:
-  - works/animatales_repaint/001
+  - works/aquatales_repaint/006
   - works/animatales_repaint/002
   - works/animatales_repaint/003
   - works/animatales_repaint/004

@@ -166,7 +166,7 @@ const resourceSections = [
 
       {entry.data.topics.map((topic, topicIndex) => (
         <section class="title-section title-topic-section">
-          <div class="title-section-header">
+          <div class:list={["title-section-header", { "title-empty": !topic.title.trim() }]}>
             <span class="topic-marker"></span>
             <h2>{topic.title}</h2>
           </div>

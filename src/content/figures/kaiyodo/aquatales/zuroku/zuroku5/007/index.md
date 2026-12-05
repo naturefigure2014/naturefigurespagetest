@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku5
 figureId: "007"
 maker: "海洋堂"
-sculptor: "山本聖士 スケール：1/2"
+sculptor: "山本聖士"
 executiveProducer: "松村しのぶ"
 species: "シマキンチャクフグ"
 speciesGroup: "フグ・カワハギ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku5_028.jpg"
 coverImage: "zuroku5_028.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/2"
 topics:
   - title: ""
     images:

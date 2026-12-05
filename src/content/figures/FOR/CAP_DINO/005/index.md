@@ -5,7 +5,7 @@ contentType: figure
 titleId: FOR/CAP_DINO
 figureId: "005"
 maker: "フォー・コーポレーション"
-sculptor: "三浦二郎（COUNT"
+sculptor: "三浦二郎"
 species: "-"
 speciesGroup: "-"
 price: "500円"

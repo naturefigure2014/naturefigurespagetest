@@ -332,6 +332,14 @@ body:has(.detail-style) { background: #f8faf8; }
 .figure-layout.detail-style .topic-card-header h2::before,
 .figure-layout.detail-style .related-card > h2::before,
 .title-layout.detail-style .title-section-header h2::before { content: ""; display: inline-block; width: 4px; height: 1.15em; flex: 0 0 4px; background: #2c7a55; }
+.figure-layout.detail-style .topic-card-header.title-empty,
+.title-layout.detail-style .title-section-header.title-empty { border-bottom-color: transparent; background: transparent; }
+.figure-layout.detail-style .topic-card-header.title-empty h2,
+.title-layout.detail-style .title-section-header.title-empty h2 { background: transparent; }
+.figure-layout.detail-style .topic-card-header.title-empty h2::before,
+.title-layout.detail-style .title-section-header.title-empty h2::before { display: none; }
+.topic-card-header.title-empty .topic-marker,
+.title-section-header.title-empty .topic-marker { visibility: hidden; }
 .figure-layout.detail-style .related-card > h2 { padding: 4px 8px; background: #fff; }
 .figure-layout.detail-style .related-card > h2 { display: flex; align-items: center; gap: 10px; }
 .detail-style .review-body h2,

@@ -23,9 +23,10 @@ topics:
       - "shimanto_009.jpg"
       - "shimanto_010.jpg"
     comment: |
-      以下は塗装したもの。
-  - title: ""
+  - title: "塗装したもの"
     images:
       - "shimanto_colorVer005.jpg"
       - "shimanto_colorVer006.jpg"
+    comment: |
+      止まり木と脚がうまく塗り分けられました。やはりこの鳥はカラーでないと。
 ---

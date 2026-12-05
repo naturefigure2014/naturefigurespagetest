@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku2
 figureId: "010"
 maker: "海洋堂"
-sculptor: "山本聖士 スケール：1/10"
+sculptor: "山本聖士"
 executiveProducer: "松村しのぶ"
 species: "オウムガイ"
 speciesGroup: "オウムガイ類"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku2_029.jpg"
 coverImage: "zuroku2_029.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/10"
 topics:
   - title: ""
     images:

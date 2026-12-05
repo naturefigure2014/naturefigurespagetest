@@ -5,7 +5,8 @@ contentType: figure
 titleId: ikimon/mono/amagaeru_kai
 figureId: "002"
 maker: "奇譚クラブ、いきもん"
-sculptor: "KOW 企画総指揮：佐藤純也"
+sculptor: "KOW"
+executiveProducer: "佐藤純也"
 species: "ニホンアマガエル"
 price: "200円 監修：豊平両生類爬虫類研究所"
 releaseStart: "2011.02"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 figureId: "014"
 maker: "海洋堂"
-sculptor: "田熊勝夫 スケール：1/55"
+sculptor: "田熊勝夫"
 executiveProducer: "松村しのぶ"
 species: "セイウチ"
 speciesGroup: "-"
@@ -17,6 +17,9 @@ tags:
   - "-"
 figureTopImage: "zuroku1020.jpg"
 coverImage: "zuroku1020.jpg"
+freetag:
+  - label: "スケール"
+    value: "1/55"
 topics:
   - title: ""
     images:

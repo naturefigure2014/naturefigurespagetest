@@ -4,10 +4,10 @@ description: ""
 contentType: figure
 titleId: FOR/lightupfigure
 figureId: "001"
-maker: "フォーコーポレーション"
+maker: "フォー・コーポレーション"
 sculptor: "-"
 species: "ゴウギョウ"
-speciesGroup: "その他魚類"
+speciesGroup: "スズキ目の魚類"
 price: "-"
 releaseStart: "-"
 genre:
