@@ -100,12 +100,18 @@ const resourceSections = [
                 <h2>{title}</h2>
               </div>
             )}
-            <div class="lineup-grid">
+            <div class:list={["lineup-grid", { "lineup-grid-large": entry.data.lineupLayout === "large" }]}>
               {sectionFigures.map((figure) => {
-                const image = resolveFigureImage(
-                  figure.id,
-                  figure.data.coverImage ?? figure.data.topics.flatMap((topic) => topic.images)[0]
-                );
+                const imageOverride = entry.data.lineupImages[normalizeContentId(figure.id)];
+                const image = imageOverride !== undefined
+                  ? resolveFigureImage(entry.id, imageOverride)
+                  : resolveFigureImage(
+                      figure.id,
+                      figure.data.coverImage ?? figure.data.topics.flatMap((topic) => topic.images)[0]
+                    );
+                if (imageOverride !== undefined && !image) {
+                  throw new Error(`Lineup image "${imageOverride}" for "${figure.id}" in "${entry.id}" could not be resolved`);
+                }
                 return (
                   <a class="lineup-item" href={siteUrl(`/figures/${figure.id.replace(/\/index(?:\.md)?$/, "")}/`)}>
                     {image ? <img src={image} alt={figure.data.title} loading="lazy" /> : <span class="lineup-placeholder">{formatFigureId(figure.data.figureId)}</span>}

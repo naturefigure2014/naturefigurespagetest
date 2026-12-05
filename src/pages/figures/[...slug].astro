@@ -8,6 +8,7 @@ import { isWork } from "../../lib/works";
 import { formatFigureId } from "../../lib/figure-id";
 import { makerBadgeClass, makerNames } from "../../lib/maker";
 import { siteUrl } from "../../lib/site-url";
+import { isTitleForFigure } from "../../lib/figure-title.mjs";
 
 export async function getStaticPaths() {
   const entries = await getCollection("figures");
@@ -24,18 +25,7 @@ const { Content } = await render(entry);
 const hasBody = Boolean(entry.body?.trim());
 const normalizeContentId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 const figures = await getCollection("figures");
-const title = figures.find(
-  (item) => {
-    if (item.data.contentType !== "title") return false;
-    const entryId = normalizeContentId(entry.id);
-    const linkedByTitleId =
-      normalizeContentId(item.id) === normalizeContentId(entry.data.titleId ?? "");
-    const linkedByFigureIds = item.data.figureIds.some(
-      (figureId) => normalizeContentId(figureId) === entryId
-    );
-    return linkedByTitleId || linkedByFigureIds;
-  }
-);
+const title = figures.find((item) => isTitleForFigure(item, entry));
 const works = (await getCollection("works")).filter(isWork);
 const blogs = await getCollection("blog");
 

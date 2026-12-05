@@ -107,6 +107,8 @@ titleIds:
   - works/dinotales_repaint/015
   - sculptors/CSModelDesign/012
   - sculptors/CSModelDesign/011
+  - kaiyodo/dinoland/mamemodel/mame_daspletosaurus
+  - kaiyodo/dinoland/mamemodel/mame_anchiceratops
   - works/dinotales_repaint/016
   - works/dinotales_repaint/017
   - works/dinotales_repaint/018

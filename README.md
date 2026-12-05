@@ -22,11 +22,17 @@ title: "ダイオウイカ 精密ポリストーンフィギュア"
 `lineupHeading` で変更でき、空文字にすると非表示になります。
 原型師ページでは未指定の場合も非表示です。グループの `title` を省略または
 空文字にした場合も、そのグループの見出しは表示されません。
+カードを大きく表示したい場合は `lineupLayout: large` を指定します。
+この場合はPCで3列、幅800px以下で2列になります。未指定の場合はそれぞれ5列、4列です。
+特定のカード画像を変更する場合は `lineupImages` にフィギュアIDと画像を指定します。
+画像のパスはこのタイトルの `index.md` からの相対パスです。リンク先や元のフィギュアの画像は変わりません。
 
 ```yaml
 figureIds:
   - maker/series/001
   - maker/series/002
+lineupImages:
+  maker/series/001: "img/card.jpg"
 lineupGroups:
   - title: "北海道"
     figureIds:

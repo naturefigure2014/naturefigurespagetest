@@ -1,12 +1,12 @@
 ---
-title: "松村しのぶさんの作品"
-description: "松村しのぶさんが手がけた現生動物、恐竜・古代生物などのフィギュアを紹介します。"
+title: "松村しのぶ 展示作品"
 contentType: title
 titleId: sculptors/MatsumuraShinobu
 kind: collection
 sculptor: "松村しのぶ"
+lineupLayout: large
 figureIds:
-  - sculptors/MatsumuraShinobu/afrikazou1
+  - kaiyodo/MegaSofubiAdvance/MSA-007AfricanElephant
   - sculptors/MatsumuraShinobu/afrikazou2
   - sculptors/MatsumuraShinobu/unpyou
   - sculptors/MatsumuraShinobu/shirokuma
@@ -69,10 +69,12 @@ figureIds:
   - sculptors/MatsumuraShinobu/evangelion-unit-01
 coverImage: "afrikazou2/matsumura016.jpg"
 collectionImage: "afrikazou2/matsumura016.jpg"
+lineupImages:
+  kaiyodo/MegaSofubiAdvance/MSA-007AfricanElephant: "afrikazou1/go_out119.jpg"
 lineupGroups:
   - title: "現生動物編"
     figureIds:
-      - sculptors/MatsumuraShinobu/afrikazou1
+      - kaiyodo/MegaSofubiAdvance/MSA-007AfricanElephant
       - sculptors/MatsumuraShinobu/afrikazou2
       - sculptors/MatsumuraShinobu/unpyou
       - sculptors/MatsumuraShinobu/shirokuma
@@ -136,9 +138,7 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/kappa
       - sculptors/MatsumuraShinobu/evangelion-unit-01
 ---
-
-既存の「龍と鬼の頭骨」作品:
-
-- [龍の頭骨](./ryutooni/001/)
-- [鬼の頭骨](./ryutooni/002/)
-- [コレクションページ](./ryutooni/)
+日本の動物シリーズの生みの親、松村しのぶさん。卓越した技術力はもちろんのこと、生物への深い知識と理解、愛情が氏の作品を他のものとは一線を画したものとしています。<br>
+多くはHobby Japanに1989年から2002年まで連載されていた「真・世界動物誌」や「新・世界動物誌 Wild Rush」掲載用に製作したものや、それをキットにしたものです。
+ガレージキットは塗装によってまったく違った印象を受けます。そこで、同じキットでも塗装が違うものはすべて載せていきます。
+松村さんのものは特にたくさん存在するので、現生動物と恐竜・古代生物にページを分けて掲載してあります。また、どこで見つけたか、どの本に掲載されているかも出来るだけ載せました。

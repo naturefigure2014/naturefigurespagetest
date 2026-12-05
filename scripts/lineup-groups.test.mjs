@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { groupLineup, orderLineupByFigureIds } from "../src/lib/lineup-groups.mjs";
+import { isTitleForFigure } from "../src/lib/figure-title.mjs";
 
 const lineup = [{ id: "series/001" }, { id: "series/002/index.md" }, { id: "series/003" }];
 
@@ -38,4 +39,15 @@ test("rejects missing, duplicate, and ungrouped figures", () => {
   assert.throws(() => groupLineup(lineup, [{ title: "北", figureIds: ["series/999"] }]), /missing figure/);
   assert.throws(() => groupLineup(lineup, [{ title: "北", figureIds: ["series/001", "series/001/index"] }]), /multiple lineup groups/);
   assert.throws(() => groupLineup(lineup, [{ title: "北", figureIds: ["series/001"] }]), /missing from lineup groups/);
+});
+
+test("creator listings do not become the parent of external figures", () => {
+  const title = {
+    id: "sculptors/example/index.md",
+    data: { contentType: "title", figureIds: ["maker/figure", "sculptors/example/local"] }
+  };
+  assert.equal(isTitleForFigure(title, { id: "maker/figure/index", data: {} }), false);
+  assert.equal(isTitleForFigure(title, { id: "sculptors/example/local", data: {} }), true);
+  assert.equal(isTitleForFigure(title, { id: "maker/figure", data: { titleId: "sculptors/example" } }), true);
+  assert.equal(isTitleForFigure({ ...title, id: "maker/title" }, { id: "maker/figure", data: {} }), true);
 });

@@ -5,6 +5,7 @@ import { getSortedCollection as getCollection } from "../lib/content";
 import { resolveFigureImage } from "../lib/figure-images";
 import { makerBadgeClass, makerNames } from "../lib/maker";
 import { siteUrl } from "../lib/site-url";
+import { isTitleForFigure } from "../lib/figure-title.mjs";
 
 type Figure = CollectionEntry<"figures">;
 interface Props {
@@ -18,14 +19,7 @@ const allFigures = allEntries.filter((item) => item.data.contentType !== "title"
 const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 const figureHref = (figure: Figure) => siteUrl(`/figures/${normalizeId(figure.id)}/`);
 const titleForFigure = (figure: Figure) =>
-  allEntries.find(
-    (entry) =>
-      entry.data.contentType === "title" &&
-      (
-        normalizeId(entry.id) === normalizeId(figure.data.titleId ?? "") ||
-        entry.data.figureIds.some((figureId) => normalizeId(figureId) === normalizeId(figure.id))
-      )
-  );
+  allEntries.find((entry) => isTitleForFigure(entry, figure));
 const imageForFigure = (figure: Figure) =>
   [figure.data.coverImage, ...figure.data.topics.flatMap((topic) => topic.images)]
     .map((ref) => resolveFigureImage(figure.id, ref))
