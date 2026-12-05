@@ -1,5 +1,6 @@
 ---
-title: "ホビー館・かっぱ館オリジナル 河童と山椒魚"
+titleEyebrow: "ホビー館・かっぱ館オリジナル"
+title: "河童と山椒魚"
 description: ""
 contentType: title
 titleId: kaiyodo/kappa_sannsyouo
