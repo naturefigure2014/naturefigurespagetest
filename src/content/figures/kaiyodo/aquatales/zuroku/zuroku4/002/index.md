@@ -1,4 +1,5 @@
 ---
+collectionStatus: "notOwned"
 title: "マダラヤドクガエル(グリーン)"
 description: ""
 contentType: figure
