@@ -69,7 +69,7 @@ titleIds:
   - works/kaiyodo_miniature/018
   - sculptors/aquaplant/005
   - works/dinotales_repaint/010
-  - works/Serval
+  - kaiyodo/nature_history/ServalCat
   - sculptors/inoka/001
   - kaiyodo/rokappa
   - sculptors/aquaplant/004
@@ -94,36 +94,28 @@ titleIds:
   - works/aquatales_repaint/004
   - works/aquatales_repaint/005
   - works/aquatales_repaint/006
-  - works/animatales_repaint/001
   - works/animatales_repaint
   - works/aquatales_repaint/007
   - works/fuchizori
-  - works/hakone
   - sculptors/TURTLEBREAK/002
   - works/dinotales_repaint/012
   - works/wildrush_repaint/001
   - works/wildrush_repaint
   - works/dinotales_repaint/013
   - works/PAINTTRY03
-  - works/meganekaiman
   - works/dinotales_repaint/014
   - works/dinotales_repaint/015
   - sculptors/CSModelDesign/012
   - sculptors/CSModelDesign/011
-  - works/dinoland_mamemodel/001
-  - works/dinoland_mamemodel/002
-  - works/dinoland_mamemodel/003
-  - works/dinoland_mamemodel
   - works/dinotales_repaint/016
   - works/dinotales_repaint/017
   - works/dinotales_repaint/018
   - works/tyrano2019
-  - works/ooyoroitokage
+  - sculptors/kanimushi/025
   - works/dinotales_repaint/019
   - works/animatales_repaint/002
   - works/animatales_repaint/003
-  - works/glyptodon
-  - works/raptor
+  - sculptors/PineVillage/001
   - works/animatales_repaint/004
   - works/animatales_repaint/005
   - works/animatales_repaint/006
@@ -144,7 +136,7 @@ titleIds:
   - sculptors/kamehouse/001
   - sculptors/SkinkHaunt/001
   - works/hakkutsumeijin
-  - works/senzankou
+  - sculptors/kanimushi/027
   - works/gavial
   - kaiyodo/capsule/shimannto/001
   - kaiyodo/capsule/shimannto/002
