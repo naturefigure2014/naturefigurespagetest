@@ -18,12 +18,11 @@ tags:
 figureTopImage: "retrodino016.jpg"
 coverImage: "retrodino016.jpg"
 topics:
-  - title: ""
+  - title: "シリーズ2"
     images:
       - "retrodino016.jpg"
       - "retrodino015.jpg"
     comment: |
-      ●シリーズ1 未入手
-      ●シリーズ2
+      シリーズ1 未入手
       「水晶宮」はロンドンで開かれた第１回万博の開場のこと。 親指のスパイクが鼻先につけられた復元。恐竜学の原点を立体化。
 ---

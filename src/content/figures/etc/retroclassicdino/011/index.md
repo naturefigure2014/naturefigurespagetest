@@ -18,12 +18,11 @@ tags:
 figureTopImage: "retrodino037.jpg"
 coverImage: "retrodino037.jpg"
 topics:
-  - title: ""
+  - title: "Aカラー"
     images:
       - "retrodino037.jpg"
       - "retrodino038.jpg"
     comment: |
-      ●Aカラー
-      ●Bカラー 未入手
+      Bカラー 未入手
       古さを感じません。めちゃくちゃかっこいいです。
 ---

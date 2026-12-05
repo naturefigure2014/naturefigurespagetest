@@ -18,12 +18,11 @@ tags:
 figureTopImage: "retrodino030.jpg"
 coverImage: "retrodino030.jpg"
 topics:
-  - title: ""
+  - title: "Bカラー"
     images:
       - "retrodino030.jpg"
       - "retrodino031.jpg"
     comment: |
-      ●Aカラー 未入手
-      ●Bカラー
+      Aカラー 未入手
       ゴジラ復元のティラノサウルス。 2体分の骨が混ざったため、尻尾の長さが長めに復元されたようです。
 ---

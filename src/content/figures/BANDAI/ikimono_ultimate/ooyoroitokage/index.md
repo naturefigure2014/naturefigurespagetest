@@ -70,19 +70,13 @@ topics:
   - title: ""
     images:
       - "img/ooyoroitokage008.jpg"
-    comment: |
-      ●眼球
-  - title: ""
+  - title: "眼球"
     images:
       - "img/ooyoroitokage009.jpg"
-    comment: |
-      ●口内
-  - title: ""
+  - title: "口内"
     images:
       - "img/ooyoroitokage010.jpg"
-    comment: |
-      ●ウロコ
-  - title: ""
+  - title: "ウロコ"
     images:
       - "img/ooyoroitokage011.jpg"
     comment: |
@@ -90,14 +84,10 @@ topics:
   - title: ""
     images:
       - "img/ooyoroitokage020.jpg"
-    comment: |
-      ●脚
-  - title: ""
+  - title: "脚"
     images:
       - "img/ooyoroitokage012.jpg"
-    comment: |
-      ●尻尾
-  - title: ""
+  - title: "尻尾"
     images:
       - "img/ooyoroitokage013.jpg"
     comment: |

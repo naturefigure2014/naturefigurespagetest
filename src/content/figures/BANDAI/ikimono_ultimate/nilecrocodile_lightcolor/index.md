@@ -76,10 +76,10 @@ topics:
       - "img/nilecrocodile_lightcolor011.jpg"
     comment: |
       パーツ同士が干渉しないように、工夫された形状になっています。
-  - title: ""
+  - title: "頭部"
     images: []
     comment: |
-      ●頭部 クロコダイル科特有の三角の頭。
+      クロコダイル科特有の三角の頭。
   - title: ""
     images:
       - "img/nilecrocodile_lightcolor027.jpg"
@@ -102,27 +102,24 @@ topics:
       - "img/nilecrocodile_lightcolor015.jpg"
     comment: |
       よーく見ると、全身のウロコについた小さな「点」があります。 これはピットと呼ばれる感覚器官なのだそうです。 このコダワリが素晴らしい。
-  - title: ""
+  - title: "ウロコ"
     images:
       - "img/nilecrocodile_lightcolor010.jpg"
       - "img/nilecrocodile_lightcolor025.jpg"
-    comment: |
-      ●胴体
-  - title: ""
+  - title: "胴体"
     images:
       - "img/nilecrocodile_lightcolor018.jpg"
-    comment: |
-      ●手足 前脚は５本指、後ろ脚は４本指。 それぞれに「爪が無い指」があることに注意したい。 （昔、メガネカイマンのガレキ塗装でミスった）。
-  - title: ""
+  - title: "手足"
     images:
       - "img/nilecrocodile_lightcolor009.jpg"
       - "img/nilecrocodile_lightcolor016.jpg"
     comment: |
-      ●尻尾 水中での推進力となる尻尾。
-  - title: ""
+      前脚は５本指、後ろ脚は４本指。 それぞれに「爪が無い指」があることに注意したい。 （昔、メガネカイマンのガレキ塗装でミスった）。
+  - title: "尻尾"
     images:
       - "img/nilecrocodile_lightcolor017.jpg"
     comment: |
+      水中での推進力となる尻尾。
       この無理のないカーブの美しさは、造形と可動設計がそれぞれ良い仕事をした証拠と言えましょう。
 relatedPostEmbed: |
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">いきもの大図鑑のナイルワニ、前回買わずに後悔したのでうれしい。<br />自分へのクリスマスプレゼント。 <a href="https://t.co/sdci3EQ2CP">pic.twitter.com/sdci3EQ2CP</a></p>— いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1871885085299081664?ref_src=twsrc%5Etfw">December 25, 2024</a></blockquote>
