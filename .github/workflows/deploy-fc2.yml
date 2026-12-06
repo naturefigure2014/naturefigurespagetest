@@ -27,10 +27,6 @@ permissions:
   actions: read
   contents: read
 
-concurrency:
-  group: fc2-test
-  cancel-in-progress: false
-
 jobs:
   connection-check:
     if: inputs.connection_test_only
@@ -58,9 +54,12 @@ jobs:
           exit "$status"
 
   build:
+    concurrency:
+      group: fc2-build
+      cancel-in-progress: true
     if: ${{ github.event_name == 'push' || (!inputs.connection_test_only && inputs.artifact_run_id == '') }}
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    timeout-minutes: 240
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -110,43 +109,27 @@ jobs:
           retention-days: 7
           compression-level: 0
 
-      - name: Install lftp
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq lftp
-
-      - name: Deploy to FC2 test directory
-        env:
-          FTP_SERVER: ${{ secrets.FC2_FTP_SERVER }}
-          FTP_USERNAME: ${{ secrets.FC2_FTP_USERNAME }}
-          LFTP_PASSWORD: ${{ secrets.FC2_FTP_PASSWORD }}
-          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run }}
-          FORCE_FULL: ${{ github.event_name == 'workflow_dispatch' && inputs.force_full }}
-        run: node scripts/fc2-incremental-deploy.mjs
-
-      - name: Verify published homepage
-        if: ${{ github.event_name == 'push' || !inputs.dry_run }}
-        run: |
-          curl --silent --show-error --fail --max-time 60 \
-            --header 'Cache-Control: no-cache' \
-            "https://ninjaaquarium.web.fc2.com/test/?run=${GITHUB_RUN_ID}" \
-            --output "$RUNNER_TEMP/fc2-homepage.html"
-          grep --fixed-strings --quiet \
-            '<title>NATURE FIGURE | ネイチャーフィギュアのページ</title>' \
-            "$RUNNER_TEMP/fc2-homepage.html"
-          grep --fixed-strings --quiet \
-            '自然の魅力をカタチにした' \
-            "$RUNNER_TEMP/fc2-homepage.html"
-
   deploy:
-    if: ${{ github.event_name == 'workflow_dispatch' && !inputs.connection_test_only && inputs.artifact_run_id != '' }}
+    concurrency:
+      group: fc2-deploy
+      cancel-in-progress: false
+    if: ${{ always() && (github.event_name == 'push' || !inputs.connection_test_only) && (needs.build.result == 'success' || (github.event_name == 'workflow_dispatch' && inputs.artifact_run_id != '')) }}
+    needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 360
     steps:
       - name: Checkout deployment scripts
         uses: actions/checkout@v4
 
+      - name: Download FC2 build artifact
+        if: ${{ github.event_name == 'push' || inputs.artifact_run_id == '' }}
+        uses: actions/download-artifact@v4
+        with:
+          name: fc2-site-dist
+          path: ./dist/
+
       - name: Download FC2 build artifact from previous run
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.artifact_run_id != '' }}
         uses: actions/download-artifact@v4
         with:
           name: fc2-site-dist
