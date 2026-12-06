@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 東海道フィギュアみやげ 第二弾"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "東海道フィギュアみやげ 第二弾"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Tokaido2
@@ -14,7 +15,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Tokaido2/006
   - kaiyodo/capsule/cap_miyage/Tokaido2/007
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2019.04"
 price: "500円"
 species: "-"

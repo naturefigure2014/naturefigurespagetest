@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 沖縄フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "沖縄フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Okinawa
@@ -18,7 +19,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Okinawa/010
   - kaiyodo/capsule/cap_miyage/Okinawa/011
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2015.06"
 price: "400円"
 species: "-"

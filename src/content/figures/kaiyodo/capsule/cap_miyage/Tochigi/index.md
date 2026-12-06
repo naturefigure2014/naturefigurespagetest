@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 栃木フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "栃木フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Tochigi
@@ -14,7 +15,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Tochigi/006
   - kaiyodo/capsule/cap_miyage/Tochigi/007
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2018.03"
 price: "400円 公式サイト： コチラ"
 species: "-"

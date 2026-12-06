@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 神田明神縁起物フィギュア"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "神田明神縁起物フィギュア"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Kandamyojin
@@ -16,7 +17,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Kandamyojin/008
   - kaiyodo/capsule/cap_miyage/Kandamyojin/010
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2014.12"
 price: "400円"
 species: "-"

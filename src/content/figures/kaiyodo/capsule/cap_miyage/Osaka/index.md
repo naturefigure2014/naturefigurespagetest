@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 大阪フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "大阪フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Osaka
@@ -19,7 +20,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Osaka/011
   - kaiyodo/capsule/cap_miyage/Osaka/012
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2016.01"
 price: "400円"
 species: "-"

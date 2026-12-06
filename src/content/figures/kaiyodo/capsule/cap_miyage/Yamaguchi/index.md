@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 山口フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "山口フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Yamaguchi
@@ -15,7 +16,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Yamaguchi/007
   - kaiyodo/capsule/cap_miyage/Yamaguchi/008
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2017.09"
 price: "400円"
 species: "-"

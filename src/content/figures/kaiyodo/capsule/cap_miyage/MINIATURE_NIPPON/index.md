@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 MINIATURE NIPPON"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "MINIATURE NIPPON"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/MINIATURE_NIPPON
@@ -16,7 +17,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/MINIATURE_NIPPON/008
   - kaiyodo/capsule/cap_miyage/MINIATURE_NIPPON/009
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "-"
 price: "-"
 species: "-"

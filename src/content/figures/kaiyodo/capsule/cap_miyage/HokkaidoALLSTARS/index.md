@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 北海道フィギュアみやげ ALL STARS"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "北海道フィギュアみやげ ALL STARS"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/HokkaidoALLSTARS
@@ -17,7 +18,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/HokkaidoALLSTARS/009
   - kaiyodo/capsule/cap_miyage/HokkaidoALLSTARS/010
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2016.03"
 price: "400円"
 species: "-"

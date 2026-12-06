@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 山手線さんぽフィギュアみやげ 第２弾"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "山手線さんぽフィギュアみやげ 第２弾"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Yamanotesen2
@@ -14,7 +15,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Yamanotesen2/006
   - kaiyodo/capsule/cap_miyage/Yamanotesen2/007
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2018.06"
 price: "400円"
 species: "-"

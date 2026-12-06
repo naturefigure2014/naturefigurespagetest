@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 みちのくフィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "みちのくフィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Michinoku1
@@ -15,7 +16,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Michinoku1/007
   - kaiyodo/capsule/cap_miyage/Michinoku1/008
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2016.04"
 price: "400円"
 species: "-"

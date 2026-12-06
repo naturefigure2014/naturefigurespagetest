@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 上野フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "上野フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Ueno
@@ -15,7 +16,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Ueno/007
   - kaiyodo/capsule/cap_miyage/Ueno/008
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2017.06"
 price: "400円 公式サイト： コチラ"
 species: "-"

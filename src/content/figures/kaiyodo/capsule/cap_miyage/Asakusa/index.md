@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 浅草フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "浅草フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Asakusa
@@ -12,7 +13,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Asakusa/004
   - kaiyodo/capsule/cap_miyage/Asakusa/005
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2021.02"
 price: "500円"
 species: "-"

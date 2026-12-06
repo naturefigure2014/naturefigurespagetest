@@ -1,5 +1,6 @@
 ---
-title: "SAPPORO×ケンエレファント×海洋堂 [フィギュア版]みちのく物産展"
+titleEyebrow: "SAPPORO×ケンエレファント×海洋堂"
+title: "[フィギュア版]みちのく物産展"
 description: ""
 contentType: title
 titleId: kaiyodo/bussanntenn/Michinoku
@@ -23,7 +24,6 @@ figureIds:
   - kaiyodo/bussanntenn/Michinoku/015
   - kaiyodo/bussanntenn/Michinoku/016
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2005.05"
 price: "-"
 species: "-"

@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 上信越フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "上信越フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Joshinetsu
@@ -14,7 +15,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Joshinetsu/006
   - kaiyodo/capsule/cap_miyage/Joshinetsu/007
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2016.08"
 price: "400円 公式サイト： コチラ"
 species: "-"

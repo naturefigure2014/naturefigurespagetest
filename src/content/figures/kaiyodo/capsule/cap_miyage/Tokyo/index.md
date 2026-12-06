@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 東京フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "東京フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Tokyo
@@ -14,7 +15,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Tokyo/006
   - kaiyodo/capsule/cap_miyage/Tokyo/007
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2014.08"
 price: "300円"
 species: "-"

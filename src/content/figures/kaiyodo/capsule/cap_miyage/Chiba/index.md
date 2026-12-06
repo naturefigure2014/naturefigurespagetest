@@ -1,5 +1,6 @@
 ---
-title: "海洋堂×ケンエレファント 千葉フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "千葉フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Chiba
@@ -14,7 +15,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Chiba/006
   - kaiyodo/capsule/cap_miyage/Chiba/007
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2016.12"
 price: "400円"
 species: "-"

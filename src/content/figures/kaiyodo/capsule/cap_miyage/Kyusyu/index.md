@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 九州フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "九州フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Kyusyu
@@ -15,7 +16,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Kyusyu/007
   - kaiyodo/capsule/cap_miyage/Kyusyu/008
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2018.04"
 price: "500円"
 species: "-"
