@@ -1,5 +1,5 @@
 ---
-title: "博物モデリング倶楽部・参 1/35 マチカネワニ骨格"
+title: "1/35 マチカネワニ骨格"
 description: ""
 contentType: title
 titleId: SO-TA/machikanewani
@@ -13,7 +13,7 @@ figureIds:
   - SO-TA/machikanewani/005
   - SO-TA/machikanewani/006
   - SO-TA/machikanewani/007
-seriesName: "-"
+seriesName: "博物モデリング倶楽部・参"
 releaseStart: "2023.09"
 price: "660円（ボックス）/500円（ガチャ）"
 species: "-"

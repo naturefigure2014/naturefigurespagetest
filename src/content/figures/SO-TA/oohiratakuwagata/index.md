@@ -1,5 +1,5 @@
 ---
-title: "アニマリエコレクション 1/1 オオヒラタクワガタ"
+title: "1/1 オオヒラタクワガタ"
 description: ""
 contentType: title
 titleId: SO-TA/oohiratakuwagata
@@ -14,7 +14,7 @@ figureIds:
   - SO-TA/oohiratakuwagata/006
   - SO-TA/oohiratakuwagata/007
   - SO-TA/oohiratakuwagata/008
-seriesName: "-"
+seriesName: "アニマリエコレクション"
 releaseStart: "2024.06"
 price: "660円（ボックス）/500円（ガチャ）"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "アニマリエコレクション 1/1 タマオヤモリ＆アルマジロトカゲ"
+title: "1/1 タマオヤモリ＆アルマジロトカゲ"
 description: ""
 contentType: title
 titleId: SO-TA/tamaoyamori
@@ -13,7 +13,7 @@ figureIds:
   - SO-TA/tamaoyamori/005
   - SO-TA/tamaoyamori/006
   - SO-TA/tamaoyamori/007
-seriesName: "-"
+seriesName: "アニマリエコレクション"
 releaseStart: "2023.02"
 price: "660円（ブラインドボックス）/500円（ガチャ）"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "アニマリエコレクション 1/1 フンコロガシ"
+title: "1/1 フンコロガシ"
 description: ""
 contentType: title
 titleId: SO-TA/funkorogashi
@@ -12,7 +12,7 @@ figureIds:
   - SO-TA/funkorogashi/004
   - SO-TA/funkorogashi/005
   - SO-TA/funkorogashi/006
-seriesName: "-"
+seriesName: "アニマリエコレクション"
 releaseStart: "2022.07"
 price: "500円 監修：福井敬貴"
 species: "-"
