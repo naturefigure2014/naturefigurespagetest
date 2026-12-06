@@ -67,6 +67,7 @@ seriesSections:
     titleIds:
       - id: kaiyodo/poly_aquatales1
       - id: kaiyodo/poly_aquatales2
+      - id: kaiyodo/daiouika
   - name: 水族館フィギュアコレクション
     format: ガチャ
     description: 水族館で限定発売されたシリーズ。
