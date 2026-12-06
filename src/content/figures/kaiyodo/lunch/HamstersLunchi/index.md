@@ -1,5 +1,6 @@
 ---
-title: "海洋堂×北陸製菓 ハムスターズランチ【ひま種】 ハムスターフィギュアコレクション"
+titleEyebrow: "海洋堂×北陸製菓"
+title: "ハムスターズランチ【ひま種】 ハムスターフィギュアコレクション"
 description: ""
 contentType: title
 titleId: kaiyodo/lunch/HamstersLunchi
@@ -23,7 +24,6 @@ figureIds:
   - kaiyodo/lunch/HamstersLunchi/015
   - kaiyodo/lunch/HamstersLunchi/016
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2002.04"
 price: "150円 造形総指揮：松村しのぶ"
 species: "-"

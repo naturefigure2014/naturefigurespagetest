@@ -1,5 +1,6 @@
 ---
-title: "江崎グリコ×海洋堂 タイムスリップグリコ 大阪万博編"
+titleEyebrow: "江崎グリコ×海洋堂"
+title: "タイムスリップグリコ 大阪万博編"
 description: ""
 contentType: title
 titleId: kaiyodo/glico/glicoOsaka
@@ -21,7 +22,6 @@ figureIds:
   - kaiyodo/glico/glicoOsaka/013
   - kaiyodo/glico/glicoOsaka/014
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2005.02"
 price: "294円"
 species: "-"

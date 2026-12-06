@@ -1,5 +1,6 @@
 ---
-title: "グリコ×海洋堂 黒潮コメッコ1 黒潮の魚たち"
+titleEyebrow: "グリコ×海洋堂"
+title: "黒潮コメッコ1 黒潮の魚たち"
 description: ""
 contentType: title
 titleId: kaiyodo/aquatales/komekko1

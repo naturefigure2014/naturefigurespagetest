@@ -1,5 +1,6 @@
 ---
-title: "海洋堂×北陸製菓 ペンギンズランチビスケット ペンギンズフィギュアコレクション2"
+titleEyebrow: "海洋堂×北陸製菓"
+title: "ペンギンズランチビスケット ペンギンズフィギュアコレクション2"
 description: ""
 contentType: title
 titleId: kaiyodo/lunch/penguinslunch2
@@ -17,7 +18,6 @@ figureIds:
   - kaiyodo/lunch/penguinslunch2/009
   - kaiyodo/lunch/penguinslunch2/010
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2002.06"
 price: "150円 造形総指揮：松村しのぶ"
 species: "-"
