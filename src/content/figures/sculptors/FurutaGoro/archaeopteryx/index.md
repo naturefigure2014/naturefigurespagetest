@@ -1,0 +1,27 @@
+---
+collectionStatus: "exibition"
+title: "始祖鳥"
+description: ""
+contentType: figure
+titleId: sculptors/FurutaGoro
+figureId: "013"
+maker: "-"
+sculptor: "古田悟郎"
+species: "始祖鳥"
+speciesGroup: "古代の鳥類"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "ikimonoten029.jpg"
+coverImage: "ikimonoten029.jpg"
+topics:
+  - title: ""
+    images:
+      - "ikimonoten029.jpg"
+      - "ikimonoten030.jpg"
+    comment: |
+      2020年の新作。 「始祖鳥は黒い羽を持っていた」という学説が現在では支持されています。 この始祖鳥は黒をベースとした虹色となっていてとても美しい。 チョコQのカラスもそうでしたが、黒い羽は光の反射で虹色に見えるので、まったく違和感はありません。
+---

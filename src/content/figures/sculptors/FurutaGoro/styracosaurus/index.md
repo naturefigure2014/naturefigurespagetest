@@ -1,0 +1,30 @@
+---
+collectionStatus: "exibition"
+title: "スティラコサウルス"
+description: ""
+contentType: figure
+titleId: sculptors/FurutaGoro
+figureId: "015"
+maker: "-"
+sculptor: "古田悟郎"
+species: "スティラコサウルス"
+speciesGroup: "角竜類"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "blog20220904_173.jpg"
+coverImage: "blog20220904_173.jpg"
+topics:
+  - title: ""
+    images:
+      - "blog20220904_173.jpg"
+      - "blog20220904_174.jpg"
+  - title: ""
+    images:
+      - "blog20220904_175.jpg"
+    comment: |
+      「日本画と恐竜」展 in 海洋堂ホビーランド（2022）にて撮影。
+---

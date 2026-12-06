@@ -23,7 +23,7 @@ const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 const titleEntries = figures.filter((item) => item.data.contentType === "title");
 const entryById = new Map(figures.map((item) => [normalizeId(item.id), item]));
 const collectionStatusFor = (sourceId?: string) => sourceId
-  ? figures.find((item: { id: string; data: { collectionStatus?: "owned" | "notOwned" } }) => normalizeId(item.id) === normalizeId(sourceId))?.data.collectionStatus
+  ? figures.find((item) => normalizeId(item.id) === normalizeId(sourceId))?.data.collectionStatus
   : undefined;
 
 const imageFor = (sourceId?: string, image?: string | number) => {

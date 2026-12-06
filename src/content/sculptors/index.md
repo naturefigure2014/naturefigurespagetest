@@ -14,6 +14,12 @@ creators:
     href: /figures/sculptors/KPG/
   - name: 吉良かずや
     figureFolder: sculptors/KiraKazuya
+  - name: 古田悟郎
+    href: /figures/sculptors/FurutaGoro/
+    figureFolder: sculptors/FurutaGoro
+  - name: 清水ゆう子
+    href: /figures/sculptors/ShimizuYuko/
+    figureFolder: sculptors/ShimizuYuko
   - name: 松村しのぶ
     href: /figures/sculptors/MatsumuraShinobu/
     figureFolder: sculptors/MatsumuraShinobu

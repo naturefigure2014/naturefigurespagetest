@@ -23,7 +23,7 @@ const figures = await getCollection("figures");
 const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 const entryById = new Map(figures.map((item) => [normalizeId(item.id), item]));
 const collectionStatusFor = (sourceId?: string) => sourceId
-  ? figures.find((item: { id: string; data: { collectionStatus?: "owned" | "notOwned" } }) => normalizeId(item.id) === normalizeId(sourceId))?.data.collectionStatus
+  ? figures.find((item) => normalizeId(item.id) === normalizeId(sourceId))?.data.collectionStatus
   : undefined;
 const genreEntries = figures.filter((item) => {
   const isTitle = item.data.contentType === "title";

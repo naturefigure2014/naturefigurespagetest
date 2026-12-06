@@ -1,0 +1,30 @@
+---
+collectionStatus: "exibition"
+title: "モササウルス"
+description: ""
+contentType: figure
+titleId: sculptors/FurutaGoro
+figureId: "016"
+maker: "-"
+sculptor: "古田悟郎"
+species: "モササウルス"
+speciesGroup: "古代の海生爬虫類"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "mosa001.jpg"
+coverImage: "mosa001.jpg"
+topics:
+  - title: ""
+    images:
+      - "mosa001.jpg"
+      - "blog20200711_024.jpg"
+  - title: ""
+    images:
+      - "20191201_024.jpg"
+    comment: |
+      こちらも和歌山産。2015年に作成されました。 和歌山のモササウルスは他の種に比べてヒレが大きいという特徴があります。 まだら模様のものは和歌山県立自然博物館に産状レプリカとともに展示されているもの。
+---

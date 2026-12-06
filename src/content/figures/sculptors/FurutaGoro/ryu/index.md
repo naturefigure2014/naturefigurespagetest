@@ -1,0 +1,27 @@
+---
+collectionStatus: "exibition"
+title: "龍"
+description: ""
+contentType: figure
+titleId: sculptors/FurutaGoro
+figureId: "037"
+maker: "-"
+sculptor: "古田悟郎"
+species: "-"
+speciesGroup: "-"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "ryu.jpg"
+coverImage: "ryu.jpg"
+topics:
+  - title: ""
+    images:
+      - "ryu.jpg"
+      - "ikimonoten028.jpg"
+    comment: |
+      発見 ： てんず～いきものフェス(2018.09)
+---

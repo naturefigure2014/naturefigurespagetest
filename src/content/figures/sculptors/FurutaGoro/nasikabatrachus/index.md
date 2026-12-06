@@ -1,0 +1,23 @@
+---
+collectionStatus: "exibition"
+title: "ナジカバトラクス"
+description: ""
+contentType: figure
+titleId: sculptors/FurutaGoro
+figureId: "030"
+maker: "-"
+sculptor: "古田悟郎"
+species: "ナジカバトラクス"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "ikimonoten010.jpg"
+coverImage: "ikimonoten010.jpg"
+topics:
+  - title: ""
+    images:
+      - "ikimonoten010.jpg"
+---
