@@ -11,7 +11,7 @@ figureIds:
   - yujin/tikyudaishinnka/003
   - yujin/tikyudaishinnka/004
   - yujin/tikyudaishinnka/005
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2004.07"
 price: "300円 原色図鑑シリーズ8"
 species: "-"

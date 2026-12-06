@@ -14,7 +14,7 @@ figureIds:
   - tta/genn_kyoryu/006
   - tta/genn_kyoryu/007
   - tta/genn_kyoryu/008
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2011.08"
 price: "300円"
 species: "-"

@@ -21,7 +21,7 @@ figureIds:
   - yujin/kannshogyo_kai/013
   - yujin/kannshogyo_kai/014
   - yujin/kannshogyo_kai/015
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2007.07"
 price: "-"
 species: "-"

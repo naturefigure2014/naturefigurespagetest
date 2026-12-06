@@ -13,7 +13,7 @@ figureIds:
   - tta/genn_kyoryu_2012/005
   - tta/genn_kyoryu_2012/006
   - tta/genn_kyoryu_2012/007
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "-"
 price: "３００円"
 species: "-"

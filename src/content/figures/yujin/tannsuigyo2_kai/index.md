@@ -25,7 +25,7 @@ figureIds:
   - yujin/tannsuigyo2_kai/017
   - yujin/tannsuigyo2_kai/018
   - yujin/tannsuigyo2_kai/019
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2005.10"
 price: "100円"
 species: "-"

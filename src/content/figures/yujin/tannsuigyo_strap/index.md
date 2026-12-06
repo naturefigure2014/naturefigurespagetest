@@ -7,7 +7,7 @@ kind: series
 maker: "タカラトミーアーツ"
 figureIds:
   - yujin/tannsuigyo_strap/001
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "-"
 price: "-"
 species: "-"

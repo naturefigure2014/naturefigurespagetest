@@ -21,7 +21,7 @@ figureIds:
   - yujin/kame_kai_sai/013
   - yujin/kame_kai_sai/014
   - yujin/kame_kai_sai/015
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2013.10"
 price: "200円"
 species: "-"

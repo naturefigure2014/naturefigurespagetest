@@ -19,7 +19,7 @@ figureIds:
   - yujin/kannshogyo/011
   - yujin/kannshogyo/012
   - yujin/kannshogyo/013
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2006.07"
 price: "２００円"
 species: "-"

@@ -21,7 +21,7 @@ figureIds:
   - yujin/tobasui/013
   - yujin/tobasui/014
   - yujin/tobasui/015
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "-"
 price: "100円"
 species: "-"

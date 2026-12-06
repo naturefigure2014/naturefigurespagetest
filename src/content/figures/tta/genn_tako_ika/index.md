@@ -17,7 +17,7 @@ figureIds:
   - tta/genn_tako_ika/009
   - tta/genn_tako_ika/010
   - tta/genn_tako_ika/011
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2009.07"
 price: "3００円"
 species: "-"

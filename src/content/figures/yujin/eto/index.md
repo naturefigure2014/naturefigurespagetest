@@ -19,7 +19,7 @@ figureIds:
   - yujin/eto/011
   - yujin/eto/012
   - yujin/eto/013
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2003.01"
 price: "百園 監修：奥山秀輝 協力：宮島町立宮島水族館"
 species: "-"
