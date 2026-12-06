@@ -177,7 +177,15 @@ const resourceSections = [
 
       {collectionPhoto && (
         <div class="figure-group-photo">
-          <img src={collectionPhoto} alt={`${entry.data.title}の集合写真`} />
+          <a
+            class="topic-image-link"
+            href={collectionPhoto}
+            data-lightbox-image={collectionPhoto}
+            data-lightbox-alt={`${entry.data.title}の集合写真`}
+            aria-label={`${entry.data.title}の集合写真を拡大表示`}
+          >
+            <img src={collectionPhoto} alt={`${entry.data.title}の集合写真`} />
+          </a>
         </div>
       )}
 
