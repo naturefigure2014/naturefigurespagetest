@@ -1,5 +1,5 @@
 ---
-title: "原色図鑑シリーズ11 原色珊瑚図鑑"
+title: "原色珊瑚図鑑"
 description: ""
 contentType: title
 titleId: yujin/sanngo
@@ -22,7 +22,7 @@ figureIds:
   - yujin/sanngo/014
   - yujin/sanngo/015
   - yujin/sanngo/016
-seriesName: "-"
+seriesName: "原色図鑑シリーズ11"
 releaseStart: "2004.10"
 price: "100円"
 species: "-"

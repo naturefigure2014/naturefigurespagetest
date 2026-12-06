@@ -1,5 +1,5 @@
 ---
-title: "ユージン 原色図鑑シリーズ１３ 原色海水魚図鑑 名古屋港水族館 SPECIAL ASORT"
+title: "原色海水魚図鑑 名古屋港水族館 SPECIAL ASORT"
 description: ""
 contentType: title
 titleId: yujin/kaisuigyo_nagoya
@@ -23,7 +23,7 @@ figureIds:
   - yujin/kaisuigyo_nagoya/015
   - yujin/kaisuigyo_nagoya/016
   - yujin/kaisuigyo_nagoya/017
-seriesName: "-"
+seriesName: "原色図鑑シリーズ１３"
 releaseStart: "2005.03"
 price: "100円"
 species: "-"

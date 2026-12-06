@@ -1,5 +1,5 @@
 ---
-title: "原色図鑑シリーズ１５ 原色日本昆虫図鑑I"
+title: "原色日本昆虫図鑑I"
 description: ""
 contentType: title
 titleId: yujin/konntyu1
@@ -18,7 +18,7 @@ figureIds:
   - yujin/konntyu1/010
   - yujin/konntyu1/011
   - yujin/konntyu1/012
-seriesName: "-"
+seriesName: "原色図鑑シリーズ１５"
 releaseStart: "2005.08"
 price: "200円"
 species: "-"

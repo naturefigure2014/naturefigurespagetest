@@ -1,12 +1,12 @@
 ---
-title: "ユージン 原色図鑑シリーズ「贈」 原色昆虫類甲虫図鑑[株主様ご優待品]"
+title: "原色昆虫類甲虫図鑑[株主様ご優待品]"
 description: ""
 contentType: title
 titleId: yujin/konntyu_kabunushi
 kind: series
 maker: "ユージン"
 figureIds: []
-seriesName: "-"
+seriesName: "原色図鑑シリーズ「贈」"
 releaseStart: "-"
 price: "-"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "原色図鑑シリーズ 原色擬態昆虫"
+title: "原色擬態昆虫"
 description: ""
 contentType: title
 titleId: tta/genn_gitai
@@ -10,7 +10,7 @@ figureIds:
   - tta/genn_gitai/002
   - tta/genn_gitai/003
   - tta/genn_gitai/004
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2021.10"
 price: "400円"
 species: "-"

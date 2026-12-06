@@ -1,5 +1,5 @@
 ---
-title: "原色図鑑シリーズ 日本のトンボ"
+title: "日本のトンボ"
 description: ""
 contentType: title
 titleId: tta/genn_nihonnotonbo
@@ -11,7 +11,7 @@ figureIds:
   - tta/genn_nihonnotonbo/003
   - tta/genn_nihonnotonbo/004
   - tta/genn_nihonnotonbo/005
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2022.10"
 price: "400円"
 species: "-"

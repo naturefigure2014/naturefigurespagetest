@@ -1,5 +1,5 @@
 ---
-title: "ユージン 原色図鑑シリーズ２３ 原色日本昆虫図鑑II"
+title: "原色日本昆虫図鑑II"
 description: ""
 contentType: title
 titleId: yujin/konntyu2
@@ -18,7 +18,7 @@ figureIds:
   - yujin/konntyu2/010
   - yujin/konntyu2/011
   - yujin/konntyu2/012
-seriesName: "-"
+seriesName: "原色図鑑シリーズ２３"
 releaseStart: "2006.04"
 price: "200円"
 species: "-"

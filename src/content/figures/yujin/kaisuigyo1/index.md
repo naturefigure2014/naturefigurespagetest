@@ -1,5 +1,5 @@
 ---
-title: "ユージン 原色図鑑シリーズ１０ 原色海水魚図鑑I"
+title: "原色海水魚図鑑I"
 description: ""
 contentType: title
 titleId: yujin/kaisuigyo1
@@ -23,7 +23,7 @@ figureIds:
   - yujin/kaisuigyo1/015
   - yujin/kaisuigyo1/016
   - yujin/kaisuigyo1/017
-seriesName: "-"
+seriesName: "原色図鑑シリーズ１０"
 releaseStart: "2004.09"
 price: "100円"
 species: "-"

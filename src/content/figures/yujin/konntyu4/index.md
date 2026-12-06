@@ -1,5 +1,5 @@
 ---
-title: "ユージン 原色図鑑シリーズ３０ 原色日本昆虫図鑑IV"
+title: "原色日本昆虫図鑑IV"
 description: ""
 contentType: title
 titleId: yujin/konntyu4
@@ -13,7 +13,7 @@ figureIds:
   - yujin/konntyu4/005
   - yujin/konntyu4/006
   - yujin/konntyu4/007
-seriesName: "-"
+seriesName: "原色図鑑シリーズ３０"
 releaseStart: "2007.08"
 price: "200円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "原色図鑑シリーズ番外編 クマムシ"
+title: "クマムシ"
 description: ""
 contentType: title
 titleId: tta/genn_kumamushi
@@ -10,7 +10,7 @@ figureIds:
   - tta/genn_kumamushi/002
   - tta/genn_kumamushi/003
   - tta/genn_kumamushi/004
-seriesName: "-"
+seriesName: "原色図鑑シリーズ番外編"
 releaseStart: "2023.05"
 price: "400円"
 species: "-"
