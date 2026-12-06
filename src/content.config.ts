@@ -23,6 +23,7 @@ const figures = defineCollection({
     ...common,
     contentType: z.enum(["figure", "title"]).default("figure"),
     titleEyebrow: z.string().optional(),
+    titleSubtitle: z.string().optional(),
     title1: z.string().optional(),
     title2: z.string().optional(),
     kind: z.enum(["series", "singleLineup", "collection", "product"]).optional(),

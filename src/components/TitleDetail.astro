@@ -76,6 +76,7 @@ const resourceSections = [
             )
             : entry.data.title}
         </h1>
+        {entry.data.titleSubtitle && <p class="title-subtitle">{entry.data.titleSubtitle}</p>}
         {entry.data.description && <p class="title-lead">{entry.data.description}</p>}
       </header>
 

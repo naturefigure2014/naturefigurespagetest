@@ -1,5 +1,6 @@
 ---
-title: "キノコとアマガエル ボールチェーン＆フィギュアマスコット"
+title: "キノコとアマガエル"
+titleSubtitle: "ボールチェーン＆フィギュアマスコット"
 description: ""
 contentType: title
 titleId: ikimon/mono/kinoko_amagaeru
