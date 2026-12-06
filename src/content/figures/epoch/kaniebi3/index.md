@@ -1,5 +1,5 @@
 ---
-title: "エポック社 地球生命紀行 蟹・海老。フィギュアコレクションPART3"
+title: "蟹・海老。フィギュアコレクションPART3"
 description: ""
 contentType: title
 titleId: epoch/kaniebi3
@@ -14,7 +14,7 @@ figureIds:
   - epoch/kaniebi3/006
   - epoch/kaniebi3/007
   - epoch/kaniebi3/008
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "2004.11"
 price: "200円 公式サイト： コチラ"
 species: "-"

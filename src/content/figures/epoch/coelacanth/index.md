@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 シーラカンス＆水族館の仲間たち"
+title: "シーラカンス＆水族館の仲間たち"
 description: ""
 contentType: title
 titleId: epoch/coelacanth
@@ -14,7 +14,7 @@ figureIds:
   - epoch/coelacanth/006
   - epoch/coelacanth/007
   - epoch/coelacanth/008
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "2007.11"
 price: "200円"
 species: "-"

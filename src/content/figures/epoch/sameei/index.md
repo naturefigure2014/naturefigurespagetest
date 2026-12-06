@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 「サメ・エイ。」 フィギュアコレクション"
+title: "「サメ・エイ。」 フィギュアコレクション"
 description: ""
 contentType: title
 titleId: epoch/sameei
@@ -14,7 +14,7 @@ figureIds:
   - epoch/sameei/006
   - epoch/sameei/007
   - epoch/sameei/008
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "2003.06"
 price: "200円"
 species: "-"

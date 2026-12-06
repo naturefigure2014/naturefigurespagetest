@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 「ウミガメ＆サンゴ礁を彩る生き物」"
+title: "「ウミガメ＆サンゴ礁を彩る生き物」"
 description: ""
 contentType: title
 titleId: epoch/umigame
@@ -14,7 +14,7 @@ figureIds:
   - epoch/umigame/006
   - epoch/umigame/007
   - epoch/umigame/008
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "2010.02"
 price: "200円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 マグロ＆水族館の人気者ストラップ"
+title: "マグロ＆水族館の人気者ストラップ"
 description: ""
 contentType: title
 titleId: epoch/maguro_strap
@@ -12,7 +12,7 @@ figureIds:
   - epoch/maguro_strap/004
   - epoch/maguro_strap/005
   - epoch/maguro_strap/006
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "-"
 price: "200円"
 species: "-"

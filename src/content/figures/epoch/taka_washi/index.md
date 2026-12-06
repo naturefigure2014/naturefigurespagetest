@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 「鷹・鷲」フィギュアコレクション"
+title: "「鷹・鷲」フィギュアコレクション"
 description: ""
 contentType: title
 titleId: epoch/taka_washi
@@ -12,7 +12,7 @@ figureIds:
   - epoch/taka_washi/004
   - epoch/taka_washi/005
   - epoch/taka_washi/006
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "2003.12"
 price: "200円"
 species: "-"

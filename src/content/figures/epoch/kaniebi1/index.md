@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 蟹・海老。"
+title: "蟹・海老。"
 description: ""
 contentType: title
 titleId: epoch/kaniebi1
@@ -12,7 +12,7 @@ figureIds:
   - epoch/kaniebi1/004
   - epoch/kaniebi1/005
   - epoch/kaniebi1/006
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "2003.03"
 price: "200円"
 species: "-"
