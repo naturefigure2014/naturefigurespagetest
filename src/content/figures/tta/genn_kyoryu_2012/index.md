@@ -13,7 +13,9 @@ figureIds:
   - tta/genn_kyoryu_2012/005
   - tta/genn_kyoryu_2012/006
   - tta/genn_kyoryu_2012/007
-seriesName: "原色図鑑シリーズ"
+seriesName:
+  - "原色図鑑シリーズ"
+  - "立体カプセル百科事典"
 releaseStart: "-"
 price: "３００円"
 species: "-"

@@ -12,7 +12,7 @@ figureIds:
   - tta/amazon/004
   - tta/amazon/005
   - tta/amazon/006
-seriesName: "-"
+seriesName: "立体カプセル百科事典"
 releaseStart: "2015.05"
 price: "300円"
 species: "-"

@@ -17,7 +17,9 @@ figureIds:
   - tta/genn_tako_ika/009
   - tta/genn_tako_ika/010
   - tta/genn_tako_ika/011
-seriesName: "原色図鑑シリーズ"
+seriesName:
+  - "原色図鑑シリーズ"
+  - "立体カプセル百科事典"
 releaseStart: "2009.07"
 price: "3００円"
 species: "-"

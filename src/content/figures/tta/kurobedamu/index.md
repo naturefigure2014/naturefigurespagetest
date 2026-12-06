@@ -11,7 +11,7 @@ figureIds:
   - tta/kurobedamu/003
   - tta/kurobedamu/004
   - tta/kurobedamu/005
-seriesName: "-"
+seriesName: "立体カプセル百科事典"
 releaseStart: "2019.06"
 price: "400円"
 species: "-"

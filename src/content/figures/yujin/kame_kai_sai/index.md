@@ -21,7 +21,9 @@ figureIds:
   - yujin/kame_kai_sai/013
   - yujin/kame_kai_sai/014
   - yujin/kame_kai_sai/015
-seriesName: "原色図鑑シリーズ"
+seriesName:
+  - "原色図鑑シリーズ"
+  - "立体カプセル百科事典"
 releaseStart: "2013.10"
 price: "200円"
 species: "-"

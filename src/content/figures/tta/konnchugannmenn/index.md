@@ -12,7 +12,7 @@ figureIds:
   - tta/konnchugannmenn/004
   - tta/konnchugannmenn/005
   - tta/konnchugannmenn/006
-seriesName: "-"
+seriesName: "立体カプセル百科事典"
 releaseStart: "2011.07"
 price: "300円"
 species: "-"

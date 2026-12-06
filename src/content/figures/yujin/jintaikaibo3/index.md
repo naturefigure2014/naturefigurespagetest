@@ -14,7 +14,7 @@ figureIds:
   - yujin/jintaikaibo3/006
   - yujin/jintaikaibo3/007
   - yujin/jintaikaibo3/008
-seriesName: "-"
+seriesName: "立体カプセル百科事典"
 releaseStart: "2008.11"
 price: "300円 製作協力：株式会社京都科学"
 species: "-"

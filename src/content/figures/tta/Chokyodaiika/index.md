@@ -12,7 +12,7 @@ figureIds:
   - tta/Chokyodaiika/004
   - tta/Chokyodaiika/005
   - tta/Chokyodaiika/006
-seriesName: "-"
+seriesName: "立体カプセル百科事典"
 releaseStart: "2013.07"
 price: "300円"
 species: "-"

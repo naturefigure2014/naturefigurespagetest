@@ -14,7 +14,7 @@ figureIds:
   - yujin/hunting3/006
   - yujin/hunting3/007
   - yujin/hunting3/008
-seriesName: "-"
+seriesName: "立体カプセル百科事典"
 releaseStart: "2011.06"
 price: "300円"
 species: "-"

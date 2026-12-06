@@ -13,7 +13,7 @@ figureIds:
   - tta/gairai/005
   - tta/gairai/006
   - tta/gairai/007
-seriesName: "-"
+seriesName: "立体カプセル百科事典"
 releaseStart: "2010.09"
 price: "200円"
 species: "-"
