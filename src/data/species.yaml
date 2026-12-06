@@ -998,7 +998,6 @@ groups:
       - "フラミンゴ"
       - "ツメバケイ"
       - "オオサイチョウ"
-      - "やいろちょう 八色鳥"
   ヘビ類:
     imageFigureId: ikimon/nature_of_japan/noj1/007
     icon: "〰"
@@ -2468,7 +2467,6 @@ groups:
       - "ソデカラッパ"
       - "クマドリオウギガニ"
       - "ヤマトカラッパ"
-      - "あかいこ 沢蟹"
     subdivisions:
       - name: "ワタリガニ科"
         species:
@@ -2506,7 +2504,6 @@ groups:
       - name: "サワガニ科"
         species:
           - "サワガニ"
-          - "あかいこ 沢蟹"
       - name: "クモガニ科"
         species:
           - "タカアシガニ"
@@ -2806,14 +2803,8 @@ groups:
     imageFigureId: kaiyodo/aquatales/miu2/001
     icon: "◌"
     species:
-      - "プロトプテルス・アンフィビウス"
-      - "ナジカバトラクス"
       - "カッパとオオサンショウウオ"
-      - "ヴェロキラプトル骨格"
-      - "スピノサウルス2020"
-      - "製作過程"
       - "ダイオウホウズキイカとマッコウクジラ"
-      - "第1弾"
       - "ハオリムシ"
       - "ミドリムシ"
       - "フツウミミズ"
@@ -3127,6 +3118,7 @@ groups:
       - "サカバンバスピス"
       - "マウソニア"
       - "ティクターリク"
+      - "プロトプテルス・アンフィビウス"
   古代の両生類:
     imageFigureId: kaiyodo/capsule/seimeishinnka/003
     species:
@@ -3137,6 +3129,7 @@ groups:
       - "クーラスクス"
       - "ベルゼブフォ"
       - "プラティヒストリクス"
+      - "ナジカバトラクス"
   古代の節足動物:
     imageFigureId: kaiyodo/capsule/seimeishinnka/001
     species:

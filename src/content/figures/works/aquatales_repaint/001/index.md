@@ -7,7 +7,7 @@ figureId: "001"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"
-species: "第1弾"
+species: "-"
 price: "-"
 releaseStart: "-"
 genre:
