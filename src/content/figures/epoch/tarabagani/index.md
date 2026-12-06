@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 タラバガニ＆日本近海の魚たち"
+title: "タラバガニ＆日本近海の魚たち"
 description: ""
 contentType: title
 titleId: epoch/tarabagani
@@ -13,7 +13,7 @@ figureIds:
   - epoch/tarabagani/005
   - epoch/tarabagani/006
   - epoch/tarabagani/007
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "-"
 price: "200円"
 species: "-"

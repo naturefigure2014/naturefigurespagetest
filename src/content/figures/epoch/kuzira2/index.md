@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 「クジラ2。」"
+title: "「クジラ2。」"
 description: ""
 contentType: title
 titleId: epoch/kuzira2
@@ -12,7 +12,7 @@ figureIds:
   - epoch/kuzira2/004
   - epoch/kuzira2/005
   - epoch/kuzira2/006
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "2006.10"
 price: "200円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 「ペンギン」＆水族館の人気者"
+title: "「ペンギン」＆水族館の人気者"
 description: ""
 contentType: title
 titleId: epoch/penguin
@@ -14,7 +14,7 @@ figureIds:
   - epoch/penguin/006
   - epoch/penguin/007
   - epoch/penguin/008
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "2009.02"
 price: "200円"
 species: "-"

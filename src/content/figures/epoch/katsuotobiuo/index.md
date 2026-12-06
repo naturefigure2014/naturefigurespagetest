@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 カツオ＆トビウオ と回遊する海の仲間たち"
+title: "カツオ＆トビウオ と回遊する海の仲間たち"
 description: ""
 contentType: title
 titleId: epoch/katsuotobiuo
@@ -12,7 +12,7 @@ figureIds:
   - epoch/katsuotobiuo/004
   - epoch/katsuotobiuo/005
   - epoch/katsuotobiuo/006
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "-"
 price: "200円"
 species: "-"

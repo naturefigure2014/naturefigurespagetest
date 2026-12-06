@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 生きた化石"
+title: "生きた化石"
 description: ""
 contentType: title
 titleId: epoch/ikitakaseki
@@ -14,7 +14,7 @@ figureIds:
   - epoch/ikitakaseki/006
   - epoch/ikitakaseki/007
   - epoch/ikitakaseki/008
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "2003.08"
 price: "200円"
 species: "-"

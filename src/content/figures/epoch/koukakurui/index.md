@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 甲殻類と海の仲間たちストラップ"
+title: "甲殻類と海の仲間たちストラップ"
 description: ""
 contentType: title
 titleId: epoch/koukakurui
@@ -14,7 +14,7 @@ figureIds:
   - epoch/koukakurui/006
   - epoch/koukakurui/007
   - epoch/koukakurui/008
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "-"
 price: "200円"
 species: "-"

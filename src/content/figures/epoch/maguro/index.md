@@ -1,5 +1,5 @@
 ---
-title: "地球生命紀行 「マグロ」＆広大な海に棲む生き物"
+title: "「マグロ」＆広大な海に棲む生き物"
 description: ""
 contentType: title
 titleId: epoch/maguro
@@ -14,7 +14,7 @@ figureIds:
   - epoch/maguro/006
   - epoch/maguro/007
   - epoch/maguro/008
-seriesName: "-"
+seriesName: "地球生命紀行"
 releaseStart: "2009.05"
 price: "200円"
 species: "-"
