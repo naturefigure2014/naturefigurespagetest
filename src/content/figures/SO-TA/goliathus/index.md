@@ -1,5 +1,5 @@
 ---
-title: "アニマリエコレクション 1/1 ゴライアスオオツノハナムグリ"
+title: "1/1 ゴライアスオオツノハナムグリ"
 description: ""
 contentType: title
 titleId: SO-TA/goliathus
@@ -11,7 +11,7 @@ figureIds:
   - SO-TA/goliathus/003
   - SO-TA/goliathus/004
   - SO-TA/goliathus/005
-seriesName: "-"
+seriesName: "アニマリエコレクション"
 releaseStart: "2022.12"
 price: "660円（ブラインドボックス） 500円（ガチャ）"
 species: "-"

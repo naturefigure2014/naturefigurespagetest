@@ -1,5 +1,5 @@
 ---
-title: "アニマリエコレクション ジャクソンカメレオン"
+title: "ジャクソンカメレオン"
 description: ""
 contentType: title
 titleId: SO-TA/jacksonschameleon
@@ -11,7 +11,7 @@ figureIds:
   - SO-TA/jacksonschameleon/003
   - SO-TA/jacksonschameleon/004
   - SO-TA/jacksonschameleon/005
-seriesName: "-"
+seriesName: "アニマリエコレクション"
 releaseStart: "2024.08"
 price: "660円（ボックス）/500円（ガチャ）"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "博物モデリング倶楽部・弐 1/35 アーケロン骨格"
+title: "1/35 アーケロン骨格"
 description: ""
 contentType: title
 titleId: SO-TA/archelon
@@ -11,7 +11,7 @@ figureIds:
   - SO-TA/archelon/003
   - SO-TA/archelon/004
   - SO-TA/archelon/005
-seriesName: "-"
+seriesName: "博物モデリング倶楽部・弐"
 releaseStart: "2022.10"
 price: "500円"
 species: "-"

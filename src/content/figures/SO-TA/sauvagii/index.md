@@ -1,5 +1,5 @@
 ---
-title: "アニマリエコレクション 1/1 アメフクラガエル＆ソバージュネコメガエル"
+title: "1/1 アメフクラガエル＆ソバージュネコメガエル"
 description: ""
 contentType: title
 titleId: SO-TA/sauvagii
@@ -10,7 +10,7 @@ figureIds:
   - SO-TA/sauvagii/002
   - SO-TA/sauvagii/003
   - SO-TA/sauvagii/004
-seriesName: "-"
+seriesName: "アニマリエコレクション"
 releaseStart: "2022.06"
 price: "500円"
 species: "-"

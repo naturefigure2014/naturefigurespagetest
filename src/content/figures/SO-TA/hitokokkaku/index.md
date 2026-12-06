@@ -1,5 +1,5 @@
 ---
-title: "博物モデリング倶楽部・壱 1/12 ヒト骨格"
+title: "1/12 ヒト骨格"
 description: ""
 contentType: title
 titleId: SO-TA/hitokokkaku
@@ -7,7 +7,7 @@ kind: series
 maker: "SO-TA"
 figureIds:
   - SO-TA/hitokokkaku/001
-seriesName: "-"
+seriesName: "博物モデリング倶楽部・壱"
 releaseStart: "2022.01"
 price: "500円"
 species: "-"
