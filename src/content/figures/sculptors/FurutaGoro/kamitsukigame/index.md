@@ -4,7 +4,6 @@ title: "カミツキガメ"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "005"
 maker: "-"
 sculptor: "古田悟郎"
 species: "カミツキガメ"

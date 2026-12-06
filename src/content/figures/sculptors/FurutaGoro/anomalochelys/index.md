@@ -4,7 +4,6 @@ title: "アノマロケリス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "009"
 maker: "-"
 sculptor: "古田悟郎"
 species: "アノマロケリス"

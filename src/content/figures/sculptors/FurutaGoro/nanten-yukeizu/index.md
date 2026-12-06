@@ -4,7 +4,6 @@ title: "南天雄鶏図（通常カラー/鳳凰色）"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "040"
 maker: "-"
 sculptor: "古田悟郎"
 species: "ニワトリ"

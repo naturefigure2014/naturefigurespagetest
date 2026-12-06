@@ -4,7 +4,6 @@ title: "マッコウクジラ骨格"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "035"
 maker: "-"
 sculptor: "古田悟郎"
 species: "マッコウクジラ"

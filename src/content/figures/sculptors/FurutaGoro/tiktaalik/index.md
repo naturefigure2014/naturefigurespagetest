@@ -4,7 +4,6 @@ title: "ティクターリク"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "028"
 maker: "-"
 sculptor: "古田悟郎"
 species: "ティクターリク"

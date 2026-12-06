@@ -4,7 +4,6 @@ title: "スピノサウルスvsアドクス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "014"
 maker: "-"
 sculptor: "古田悟郎"
 speciesEntries:

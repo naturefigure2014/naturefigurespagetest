@@ -4,7 +4,6 @@ title: "モササウルス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "016"
 maker: "-"
 sculptor: "古田悟郎"
 species: "モササウルス"

@@ -4,7 +4,6 @@ title: "アメリカドクトカゲ"
 description: ""
 contentType: figure
 titleId: sculptors/ShimizuYuko
-figureId: "007"
 maker: "-"
 sculptor: "清水ゆう子"
 species: "アメリカドクトカゲ"

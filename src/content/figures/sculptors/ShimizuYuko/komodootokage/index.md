@@ -4,7 +4,6 @@ title: "コモドオオトカゲ"
 description: ""
 contentType: figure
 titleId: sculptors/ShimizuYuko
-figureId: "009"
 maker: "-"
 sculptor: "清水ゆう子"
 species: "コモドオオトカゲ"

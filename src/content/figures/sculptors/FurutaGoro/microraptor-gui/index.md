@@ -4,7 +4,6 @@ title: "ミクロラプトル・グイ"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "011"
 maker: "-"
 sculptor: "古田悟郎"
 species: "ミクロラプトル・グイ"

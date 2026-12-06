@@ -4,7 +4,6 @@ title: "ムカシトカゲ"
 description: ""
 contentType: figure
 titleId: sculptors/ShimizuYuko
-figureId: "001"
 maker: "-"
 sculptor: "清水ゆう子"
 species: "ムカシトカゲ"

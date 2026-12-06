@@ -4,7 +4,6 @@ title: "シネミス・ガメラ"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "006"
 maker: "-"
 sculptor: "古田悟郎"
 species: "シネミス・ガメラ"

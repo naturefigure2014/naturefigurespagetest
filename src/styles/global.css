@@ -550,7 +550,7 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
 .related-post-body { overflow-x: auto; }
 .lineup-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 5px; padding: 10px; }
 .lineup-grid-large { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.lineup-item { display: block; min-width: 0; color: inherit; text-decoration: none; background: #f2f5f3; border-radius: 4px; overflow: hidden; }
+.lineup-item { position: relative; display: block; min-width: 0; color: inherit; text-decoration: none; background: #f2f5f3; border-radius: 4px; overflow: hidden; }
 .lineup-item img, .lineup-placeholder { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: grid; place-items: center; background: #e7eee9; color: #71847b; }
 .lineup-caption { display: block; padding: 7px 8px 8px; }
 .lineup-caption strong { display: block; color: #294d40; font-size: .76rem; line-height: 1.4; }

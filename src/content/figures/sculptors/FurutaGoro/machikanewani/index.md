@@ -4,7 +4,6 @@ title: "マチカネワニ"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "024"
 maker: "-"
 sculptor: "古田悟郎"
 species: "マチカネワニ"

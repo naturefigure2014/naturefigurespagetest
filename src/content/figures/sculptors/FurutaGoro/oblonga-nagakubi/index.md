@@ -4,7 +4,6 @@ title: "オブロンガナガクビ"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "004"
 maker: "-"
 sculptor: "古田悟郎"
 species: "オブロンガナガクビ"

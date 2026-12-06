@@ -48,8 +48,8 @@ figureIds:
   - sculptors/FurutaGoro/emela-ntouka
   - sculptors/FurutaGoro/nanten-yukeizu
   - sculptors/FurutaGoro/jakuchu-white-elephant
-coverImage: "meiolania/ikimonoten042.jpg"
-collectionImage: "meiolania/ikimonoten042.jpg"
+coverImage: "img/furuta_header.jpg"
+collectionImage: "img/furuta_header.jpg"
 ---
 
 海洋堂の多くの生き物フィギュアの塗装見本を手がける造型師さん。<br />

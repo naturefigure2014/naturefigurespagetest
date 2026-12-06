@@ -4,7 +4,6 @@ title: "オドントケリス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "003"
 maker: "-"
 sculptor: "古田悟郎"
 species: "オドントケリス"

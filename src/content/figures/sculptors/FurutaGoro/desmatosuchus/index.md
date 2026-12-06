@@ -4,7 +4,6 @@ title: "デスマトスクス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "026"
 maker: "-"
 sculptor: "古田悟郎"
 species: "デスマトスクス"

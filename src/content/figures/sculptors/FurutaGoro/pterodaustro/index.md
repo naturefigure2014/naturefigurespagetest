@@ -4,7 +4,6 @@ title: "プテロダウストロ"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "019"
 maker: "-"
 sculptor: "古田悟郎"
 species: "プテロダウストロ"

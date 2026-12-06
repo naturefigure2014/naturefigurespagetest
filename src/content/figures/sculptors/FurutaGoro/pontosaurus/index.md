@@ -4,7 +4,6 @@ title: "ポントサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "022"
 maker: "-"
 sculptor: "古田悟郎"
 species: "ポントサウルス"

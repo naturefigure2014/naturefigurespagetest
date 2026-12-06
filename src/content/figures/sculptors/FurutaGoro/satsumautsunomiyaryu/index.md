@@ -4,7 +4,6 @@ title: "サツマウツノミヤリュウ"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "017"
 maker: "-"
 sculptor: "古田悟郎"
 species: "サツマウツノミヤリュウ"

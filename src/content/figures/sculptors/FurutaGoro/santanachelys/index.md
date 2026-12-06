@@ -4,7 +4,6 @@ title: "サンタナケリス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "007"
 maker: "-"
 sculptor: "古田悟郎"
 species: "サンタナケリス"

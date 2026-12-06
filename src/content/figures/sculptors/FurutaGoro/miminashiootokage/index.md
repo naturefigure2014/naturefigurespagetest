@@ -4,7 +4,6 @@ title: "ミミナシオオトカゲ"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "023"
 maker: "-"
 sculptor: "古田悟郎"
 species: "ミミナシオオトカゲ"

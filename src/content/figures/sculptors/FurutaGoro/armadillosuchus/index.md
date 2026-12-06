@@ -4,7 +4,6 @@ title: "アルマジロスクス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "021"
 maker: "-"
 sculptor: "古田悟郎"
 species: "アルマジロスクス"

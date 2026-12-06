@@ -4,7 +4,6 @@ title: "ディプロカウルス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "031"
 maker: "-"
 sculptor: "古田悟郎"
 species: "ディプロカウルス"

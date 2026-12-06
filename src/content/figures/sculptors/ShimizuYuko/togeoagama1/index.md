@@ -4,7 +4,6 @@ title: "トゲオアガマ"
 description: ""
 contentType: figure
 titleId: sculptors/ShimizuYuko
-figureId: "003"
 maker: "-"
 sculptor: "清水ゆう子"
 species: "トゲオアガマ"

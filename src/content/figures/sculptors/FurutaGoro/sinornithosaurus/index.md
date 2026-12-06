@@ -4,8 +4,6 @@ title: "シノルニトサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "012"
-maker: "-"
 sculptor: "古田悟郎"
 species: "シノルニトサウルス"
 price: "-"

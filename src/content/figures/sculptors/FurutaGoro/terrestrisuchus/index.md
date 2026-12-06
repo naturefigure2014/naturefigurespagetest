@@ -4,7 +4,6 @@ title: "テレストリスクス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "025"
 maker: "-"
 sculptor: "古田悟郎"
 species: "テレストリスクス"

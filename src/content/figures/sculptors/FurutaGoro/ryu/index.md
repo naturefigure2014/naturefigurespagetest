@@ -4,7 +4,6 @@ title: "龍"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "037"
 maker: "-"
 sculptor: "古田悟郎"
 species: "-"

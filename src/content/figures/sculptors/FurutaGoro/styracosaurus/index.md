@@ -4,7 +4,6 @@ title: "スティラコサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "015"
 maker: "-"
 sculptor: "古田悟郎"
 species: "スティラコサウルス"

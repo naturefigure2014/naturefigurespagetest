@@ -4,7 +4,6 @@ title: "プロトプテルス・アンフィビウス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "034"
 maker: "-"
 sculptor: "古田悟郎"
 species: "プロトプテルス・アンフィビウス"

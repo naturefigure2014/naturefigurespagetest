@@ -4,7 +4,6 @@ title: "イボイモリ骨格"
 description: ""
 contentType: figure
 titleId: sculptors/ShimizuYuko
-figureId: "002"
 maker: "-"
 sculptor: "清水ゆう子"
 species: "イボイモリ"

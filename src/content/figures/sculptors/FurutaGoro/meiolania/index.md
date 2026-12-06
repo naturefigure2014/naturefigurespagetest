@@ -4,7 +4,6 @@ title: "メイオラニア"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "001"
 maker: "-"
 sculptor: "古田悟郎"
 species: "メイオラニア"

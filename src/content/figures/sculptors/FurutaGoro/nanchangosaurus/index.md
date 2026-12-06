@@ -4,7 +4,6 @@ title: "ナンチャゴサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "027"
 maker: "-"
 sculptor: "古田悟郎"
 species: "ナンチャゴサウルス"

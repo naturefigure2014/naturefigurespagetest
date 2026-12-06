@@ -4,7 +4,6 @@ title: "シャロヴィプテリクス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "020"
 maker: "-"
 sculptor: "古田悟郎"
 species: "シャロヴィプテリクス"

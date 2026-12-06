@@ -4,7 +4,6 @@ title: "プロガノケリス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "010"
 maker: "-"
 sculptor: "古田悟郎"
 species: "プロガノケリス"

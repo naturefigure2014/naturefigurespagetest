@@ -4,7 +4,6 @@ title: "ナジカバトラクス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "030"
 maker: "-"
 sculptor: "古田悟郎"
 species: "ナジカバトラクス"

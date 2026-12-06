@@ -4,7 +4,6 @@ title: "メイオラニア根付/エスパニョラゾウガメ根付"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "002"
 maker: "-"
 sculptor: "古田悟郎"
 speciesEntries:

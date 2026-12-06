@@ -4,7 +4,6 @@ title: "ハイール湖の怪物"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "038"
 maker: "-"
 sculptor: "古田悟郎"
 species: "-"

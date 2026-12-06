@@ -4,7 +4,6 @@ title: "スティロヌルス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "036"
 maker: "-"
 sculptor: "古田悟郎"
 species: "スティロヌルス"

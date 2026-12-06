@@ -4,7 +4,6 @@ title: "プラティヒストリクス"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "018"
 maker: "-"
 sculptor: "古田悟郎"
 species: "プラティヒストリクス"

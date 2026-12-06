@@ -4,7 +4,6 @@ title: "ギアナカイマントカゲ"
 description: ""
 contentType: figure
 titleId: sculptors/ShimizuYuko
-figureId: "005"
 maker: "-"
 sculptor: "清水ゆう子"
 species: "ギアナカイマントカゲ"

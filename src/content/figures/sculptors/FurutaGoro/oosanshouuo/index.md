@@ -4,7 +4,6 @@ title: "オオサンショウウオ"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "033"
 maker: "-"
 sculptor: "古田悟郎"
 species: "オオサンショウウオ"

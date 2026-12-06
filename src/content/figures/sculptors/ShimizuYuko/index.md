@@ -1,30 +1,31 @@
 ---
-title: "清水ゆう子さんオリジナルフィギュア"
-description: "????????????????????"
-contentType: figure
-maker: "海洋堂"
-coverImage: "umiiguana/shimizu001.jpg"
-topics:
-  - title: ??
-    images:
-      - "umiiguana/shimizu001.jpg"
-      - "housekikanahebi/img/housekikanahebi001.jpg"
-      - "mukashitokage/img/mukashitokage001.jpg"
-      - "togeoagama/img/togeoagama001.jpg"
-      - "mizuootokage/img/mizuootokage001.jpg"
-      - "iboimori_tokotsu/img/iboimori_tokotsu001.jpg"
-      - "nihonkanahebi/img/nihonkanahebi001.jpg"
-  - title: "展示作品"
-    images:
-      - "mukashitokage1/mukashi.jpg"
-      - "iboimori-kokkaku/ikimonoten046.jpg"
-      - "togeoagama1/agama.jpg"
-      - "netsuke4/ikimonoten020.jpg"
-      - "gianakaimantokage/giana.jpg"
-      - "saiiguana/ikimonoten018.jpg"
-      - "americadokutokage/dokutokage.jpg"
-      - "umiiguana/ikimonoten047.jpg"
-      - "komodootokage/ikimonoten017.jpg"
+title: "清水ゆう子さんの作品"
+description: ""
+contentType: title
+titleId: sculptors/ShimizuYuko
+kind: collection
+sculptor: "清水ゆう子"
+lineupLayout: large
+figureIds:
+  - sculptors/ShimizuYuko/housekikanahebi
+  - sculptors/ShimizuYuko/mukashitokage
+  - sculptors/ShimizuYuko/togeoagama
+  - sculptors/ShimizuYuko/mizuootokage
+  - sculptors/ShimizuYuko/iboimori_tokotsu
+  - sculptors/ShimizuYuko/nihonkanahebi
+  - sculptors/ShimizuYuko/mukashitokage1
+  - sculptors/ShimizuYuko/iboimori-kokkaku
+  - sculptors/ShimizuYuko/togeoagama1
+  - sculptors/ShimizuYuko/netsuke4
+  - sculptors/ShimizuYuko/gianakaimantokage
+  - sculptors/ShimizuYuko/saiiguana
+  - sculptors/ShimizuYuko/americadokutokage
+  - sculptors/ShimizuYuko/umiiguana
+  - sculptors/ShimizuYuko/komodootokage
+coverImage: "img/shimizu001.jpg"
+collectionImage: "img/shimizu001.jpg"
 ---
 
-????????????????????
+古田さんと同じく、海洋堂の塗装師として活躍されている清水さん。<br />
+東山カプセルズーや天王寺カプセルズーなど、可愛らしい雰囲気のシリーズを担当することが多いそうです。<br />
+造型師としては爬虫類を得意としており、多くのトカゲ作品を発表しています。

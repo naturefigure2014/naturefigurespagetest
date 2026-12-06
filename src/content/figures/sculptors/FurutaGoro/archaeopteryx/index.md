@@ -4,7 +4,6 @@ title: "始祖鳥"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "013"
 maker: "-"
 sculptor: "古田悟郎"
 species: "始祖鳥"

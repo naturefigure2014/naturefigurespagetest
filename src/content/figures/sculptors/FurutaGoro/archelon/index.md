@@ -4,7 +4,6 @@ title: "アーケロン"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro
-figureId: "008"
 maker: "-"
 sculptor: "古田悟郎"
 species: "アーケロン"
