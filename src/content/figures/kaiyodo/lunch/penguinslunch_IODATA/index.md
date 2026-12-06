@@ -1,5 +1,6 @@
 ---
-title: "I-Oデータ×海洋堂コラボ I♡DESK"
+titleEyebrow: "I-Oデータ×海洋堂コラボ"
+title: "I♡DESK"
 description: ""
 contentType: title
 titleId: kaiyodo/lunch/penguinslunch_IODATA
@@ -7,7 +8,6 @@ kind: series
 maker: "海洋堂"
 figureIds: []
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "-"
 price: "-"
 species: "-"

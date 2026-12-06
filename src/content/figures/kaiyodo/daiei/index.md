@@ -1,5 +1,6 @@
 ---
-title: "×北陸製菓 大英博物館 古代エジプトの遺産"
+titleEyebrow: "海洋堂×北陸製菓"
+title: "大英博物館 古代エジプトの遺産"
 description: ""
 contentType: title
 titleId: kaiyodo/daiei
@@ -15,7 +16,6 @@ figureIds:
   - kaiyodo/daiei/007
   - kaiyodo/daiei/008
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2003.11"
 price: "330円 企画：海洋堂 販売：北陸製菓"
 species: "-"

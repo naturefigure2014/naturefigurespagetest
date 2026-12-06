@@ -1,5 +1,6 @@
 ---
-title: "海洋堂×北陸製菓 ズーラシアランチ・ジャングルクラッカー"
+titleEyebrow: "海洋堂×北陸製菓"
+title: "ズーラシアランチ・ジャングルクラッカー"
 description: ""
 contentType: title
 titleId: kaiyodo/lunch/zoorasia
@@ -18,7 +19,6 @@ figureIds:
   - kaiyodo/lunch/zoorasia/010
   - kaiyodo/lunch/zoorasia/011
 executiveProducer: "松村しのぶ"
-seriesName: "-"
 releaseStart: "2004.03"
 price: "２２０円"
 species: "-"

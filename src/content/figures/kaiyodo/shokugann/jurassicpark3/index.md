@@ -1,5 +1,6 @@
 ---
-title: "×コカコーラ ジュラシックパーク3 スペシャルフィギュアコレクション"
+titleEyebrow: "海洋堂×コカコーラ"
+title: "ジュラシックパーク3 スペシャルフィギュアコレクション"
 description: ""
 contentType: title
 titleId: kaiyodo/shokugann/jurassicpark3
@@ -20,7 +21,6 @@ figureIds:
   - kaiyodo/shokugann/jurassicpark3/012
   - kaiyodo/shokugann/jurassicpark3/013
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2001.08"
 price: "-"
 species: "-"

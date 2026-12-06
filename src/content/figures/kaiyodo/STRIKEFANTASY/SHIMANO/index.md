@@ -1,5 +1,6 @@
 ---
-title: "SHIMANO×海洋堂 STRIKE FANTASY フィギュア22AWシマノオンラインショー限定カラー"
+titleEyebrow: "SHIMANO×海洋堂"
+title: "STRIKE FANTASY フィギュア22AWシマノオンラインショー限定カラー"
 description: ""
 contentType: title
 titleId: kaiyodo/STRIKEFANTASY/SHIMANO
@@ -11,7 +12,6 @@ figureIds:
   - kaiyodo/STRIKEFANTASY/SHIMANO/003
   - kaiyodo/STRIKEFANTASY/SHIMANO/004
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2022.08"
 price: "3,850円"
 species: "-"

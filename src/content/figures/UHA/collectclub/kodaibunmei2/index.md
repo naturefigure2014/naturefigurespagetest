@@ -1,5 +1,6 @@
 ---
-title: "UHA味覚糖×ﾏｯｸｽﾌｧｸﾄﾘｰ コレクト倶楽部【古代文明編２】"
+titleEyebrow: "UHA味覚糖×ﾏｯｸｽﾌｧｸﾄﾘｰ"
+title: "コレクト倶楽部【古代文明編２】"
 description: ""
 contentType: title
 titleId: UHA/collectclub/kodaibunmei2
@@ -25,7 +26,6 @@ figureIds:
   - UHA/collectclub/kodaibunmei2/017
   - UHA/collectclub/kodaibunmei2/018
   - UHA/collectclub/kodaibunmei2/019
-seriesName: "-"
 releaseStart: "2004.04"
 price: "300円"
 species: "-"
