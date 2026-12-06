@@ -159,6 +159,7 @@ const resourceSections = [
                       {figureId && <span class="figure-id-label">{figureId}</span>}
                       <span class="figure-name">{entry.data.title}</span>
                     </h1>
+                    {entry.data.titleSubtitle && <p class="title-subtitle">{entry.data.titleSubtitle}</p>}
                   </div>
                 )}
           {hasTitleId && (

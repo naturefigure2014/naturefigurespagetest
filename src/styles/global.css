@@ -308,6 +308,9 @@ body:has(.detail-style) { background: #f8faf8; }
 .figure-layout.detail-style .figure-title-banner .figure-title-context,
 .title-layout.detail-style .title-heading .title-series-label,
 .title-layout.detail-style .title-heading .title-eyebrow { color: #fff; }
+.title-subtitle { margin: 2px 0 0; font-size: .78rem; font-weight: 600; line-height: 1.5; overflow-wrap: anywhere; }
+.title-layout.detail-style .title-heading .title-subtitle,
+.figure-layout.detail-style .figure-title-banner .title-subtitle { color: #fff; }
 .figure-layout.detail-style .figure-heading > div { width: 100%; gap: 0; }
 .figure-layout.detail-style .figure-heading > div > p:first-child { width: 100%; margin: 0; padding: 6px 9px; background: #2c7a55; color: #fff; border-radius: 4px; }
 .figure-layout.detail-style .figure-heading > div > p:first-child.maker-badge { border: 0; border-radius: 4px; }
