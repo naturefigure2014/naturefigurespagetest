@@ -85,13 +85,17 @@ const heroImage = page.data.heroSourceId
   : undefined;
 ---
 
-<BaseLayout title={`${page.data.pageTitle ?? "シリーズ"} | ${page.data.maker} | NATURE FIGURE`}>
+<BaseLayout title={page.data.maker === page.data.pageTitle ? `${page.data.pageTitle} | NATURE FIGURE` : `${page.data.pageTitle ?? "シリーズ"} | ${page.data.maker} | NATURE FIGURE`}>
   <div class="maker-detail">
     <div class="maker-detail-content">
       <div class="breadcrumb">
         <a href={siteUrl("/")}>ホーム</a> /
         <a href={siteUrl("/makers/")}>メーカー・タイトルから探す</a> /
-        <a href={siteUrl(page.id.startsWith("kaiyodo/") ? "/makers/kaiyodo/" : "/makers/")}>{page.data.maker}</a> /
+        {page.data.maker !== page.data.pageTitle && (
+          <>
+            <a href={siteUrl(page.id.startsWith("kaiyodo/") ? "/makers/kaiyodo/" : "/makers/")}>{page.data.maker}</a> /
+          </>
+        )}
         {page.data.pageTitle}
       </div>
 
