@@ -7,7 +7,7 @@ figureId: "019"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"
-species: "ヴェロキラプトル骨格"
+species: "ヴェロキラプトル"
 price: "-"
 releaseStart: "-"
 genre:
