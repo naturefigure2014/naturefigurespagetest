@@ -1,5 +1,5 @@
 ---
-title: "ユージン 原色図鑑シリーズ 原色淡水魚図鑑I"
+title: "原色淡水魚図鑑I"
 description: ""
 contentType: title
 titleId: yujin/tannsuigyo1
@@ -22,7 +22,7 @@ figureIds:
   - yujin/tannsuigyo1/014
   - yujin/tannsuigyo1/015
   - yujin/tannsuigyo1/016
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2003.05"
 price: "100円"
 species: "-"

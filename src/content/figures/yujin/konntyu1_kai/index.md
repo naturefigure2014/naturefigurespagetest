@@ -1,5 +1,5 @@
 ---
-title: "ユージン 原色図鑑シリーズ24 原色日本昆虫図鑑I [改訂増補版]"
+title: "原色日本昆虫図鑑I [改訂増補版]"
 description: ""
 contentType: title
 titleId: yujin/konntyu1_kai
@@ -23,7 +23,7 @@ figureIds:
   - yujin/konntyu1_kai/015
   - yujin/konntyu1_kai/016
   - yujin/konntyu1_kai/017
-seriesName: "-"
+seriesName: "原色図鑑シリーズ24"
 releaseStart: "2006.07"
 price: "200円"
 species: "-"

@@ -13,7 +13,7 @@ figureIds:
   - tta/nannkyokuhokkyoku/005
   - tta/nannkyokuhokkyoku/006
   - tta/nannkyokuhokkyoku/007
-seriesName: "-"
+seriesName: "立体カプセル百科事典"
 releaseStart: "2012.09"
 price: "300円"
 species: "-"

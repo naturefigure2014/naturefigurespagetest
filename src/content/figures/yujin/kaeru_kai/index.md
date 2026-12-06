@@ -1,5 +1,5 @@
 ---
-title: "原色図鑑シリーズ19 原色両生類カエル図鑑 [新改訂版]"
+title: "原色両生類カエル図鑑 [新改訂版]"
 description: ""
 contentType: title
 titleId: yujin/kaeru_kai
@@ -21,7 +21,7 @@ figureIds:
   - yujin/kaeru_kai/013
   - yujin/kaeru_kai/014
   - yujin/kaeru_kai/015
-seriesName: "-"
+seriesName: "原色図鑑シリーズ19"
 releaseStart: "2006.02"
 price: "200円"
 species: "-"

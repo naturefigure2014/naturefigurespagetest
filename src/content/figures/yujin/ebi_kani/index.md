@@ -20,7 +20,7 @@ figureIds:
   - yujin/ebi_kani/012
   - yujin/ebi_kani/014
   - yujin/ebi_kani/015
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2005.09"
 price: "２００円"
 species: "-"

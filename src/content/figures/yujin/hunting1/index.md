@@ -13,7 +13,7 @@ figureIds:
   - yujin/hunting1/005
   - yujin/hunting1/006
   - yujin/hunting1/007
-seriesName: "-"
+seriesName: "立体カプセル百科事典"
 releaseStart: "2007.12"
 price: "300円"
 species: "-"

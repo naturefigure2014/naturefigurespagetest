@@ -13,7 +13,7 @@ figureIds:
   - tta/nakamimarumie/005
   - tta/nakamimarumie/006
   - tta/nakamimarumie/007
-seriesName: "-"
+seriesName: "立体カプセル百科事典"
 releaseStart: "2006.06"
 price: "200円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "ユージン 原色図鑑シリーズ２７ 原色日本昆虫図鑑III"
+title: "原色日本昆虫図鑑III"
 description: ""
 contentType: title
 titleId: yujin/konntyu3
@@ -13,7 +13,7 @@ figureIds:
   - yujin/konntyu3/005
   - yujin/konntyu3/006
   - yujin/konntyu3/007
-seriesName: "-"
+seriesName: "原色図鑑シリーズ２７"
 releaseStart: "2007.02"
 price: "200円"
 species: "-"

@@ -14,7 +14,9 @@ figureIds:
   - tta/genn_kaiseihonyurui/006
   - tta/genn_kaiseihonyurui/007
   - tta/genn_kaiseihonyurui/008
-seriesName: "-"
+seriesName:
+  - "原色図鑑シリーズ"
+  - "立体カプセル百科事典"
 releaseStart: "2010.08"
 price: "300円"
 species: "-"

@@ -11,7 +11,7 @@ figureIds:
   - yujin/asahiyama/003
   - yujin/asahiyama/004
   - yujin/asahiyama/005
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2007.06"
 price: "300円"
 species: "-"

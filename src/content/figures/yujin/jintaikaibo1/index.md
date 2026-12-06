@@ -15,7 +15,7 @@ figureIds:
   - yujin/jintaikaibo1/007
   - yujin/jintaikaibo1/008
   - yujin/jintaikaibo1/009
-seriesName: "-"
+seriesName: "原色図鑑シリーズ"
 releaseStart: "2004.05"
 price: "200円 製作協力：株式会社京都科学"
 species: "-"

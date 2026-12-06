@@ -1,5 +1,5 @@
 ---
-title: "ユージン 原色図鑑シリーズ７ 原色爬虫類カメ目図鑑 [新改訂版]"
+title: "原色爬虫類カメ目図鑑 [新改訂版]"
 description: ""
 contentType: title
 titleId: yujin/kame_kai
@@ -24,7 +24,7 @@ figureIds:
   - yujin/kame_kai/016
   - yujin/kame_kai/017
   - yujin/kame_kai/018
-seriesName: "-"
+seriesName: "原色図鑑シリーズ７"
 releaseStart: "2004.03"
 price: "100円"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "原色図鑑シリーズ１２ 原色海水魚図鑑II"
+title: "原色海水魚図鑑II"
 description: ""
 contentType: title
 titleId: yujin/kaisuigyo2
@@ -23,7 +23,7 @@ figureIds:
   - yujin/kaisuigyo2/015
   - yujin/kaisuigyo2/016
   - yujin/kaisuigyo2/017
-seriesName: "-"
+seriesName: "原色図鑑シリーズ１２"
 releaseStart: "2005.01"
 price: "100円"
 species: "-"
