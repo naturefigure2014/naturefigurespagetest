@@ -1,5 +1,6 @@
 ---
-title: "SAPPORO×ケンエレファント×海洋堂 [フィギュア版]中国四国物産展"
+titleEyebrow: "SAPPORO×ケンエレファント×海洋堂"
+title: "[フィギュア版]中国四国物産展"
 description: ""
 contentType: title
 titleId: kaiyodo/bussanntenn/Chugokushikoku
@@ -22,7 +23,6 @@ figureIds:
   - kaiyodo/bussanntenn/Chugokushikoku/014
   - kaiyodo/bussanntenn/Chugokushikoku/015
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2007.01"
 price: "-"
 species: "-"

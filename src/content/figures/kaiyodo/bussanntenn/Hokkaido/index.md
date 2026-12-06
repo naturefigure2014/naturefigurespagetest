@@ -1,5 +1,6 @@
 ---
-title: "SAPPORO×ケンエレファント×海洋堂 [フィギュア版]北海道大物産展"
+titleEyebrow: "SAPPORO×ケンエレファント×海洋堂"
+title: "[フィギュア版]北海道大物産展"
 description: ""
 contentType: title
 titleId: kaiyodo/bussanntenn/Hokkaido
@@ -22,7 +23,6 @@ figureIds:
   - kaiyodo/bussanntenn/Hokkaido/014
   - kaiyodo/bussanntenn/Hokkaido/015
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2003.07"
 price: "-"
 species: "-"

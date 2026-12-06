@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 信州フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "信州フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Shinsyu
@@ -14,7 +15,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Shinsyu/006
   - kaiyodo/capsule/cap_miyage/Shinsyu/007
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2017.08"
 price: "400円"
 species: "-"

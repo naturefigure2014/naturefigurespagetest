@@ -1,5 +1,6 @@
 ---
-title: "SAPPORO×ケンエレファント×海洋堂 [フィギュア版]沖縄物産展（色替えバージョン）"
+titleEyebrow: "SAPPORO×ケンエレファント×海洋堂"
+title: "[フィギュア版]沖縄物産展（色替えバージョン）"
 description: ""
 contentType: title
 titleId: kaiyodo/bussanntenn/Okinawa2
@@ -23,7 +24,6 @@ figureIds:
   - kaiyodo/bussanntenn/Okinawa2/015
   - kaiyodo/bussanntenn/Okinawa2/016
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2004.10"
 price: "-"
 species: "-"

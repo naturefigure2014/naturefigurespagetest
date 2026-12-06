@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 福岡フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "福岡フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Fukuoka
@@ -13,7 +14,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Fukuoka/005
   - kaiyodo/capsule/cap_miyage/Fukuoka/006
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2019.04"
 price: "500円"
 species: "-"

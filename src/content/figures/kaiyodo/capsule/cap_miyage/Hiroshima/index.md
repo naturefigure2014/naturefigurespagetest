@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 広島フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "広島フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Hiroshima
@@ -12,7 +13,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Hiroshima/004
   - kaiyodo/capsule/cap_miyage/Hiroshima/005
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2018.05"
 price: "400円"
 species: "-"

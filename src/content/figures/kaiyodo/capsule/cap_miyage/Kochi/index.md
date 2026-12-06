@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 高知フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "高知フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Kochi
@@ -18,7 +19,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Kochi/010
   - kaiyodo/capsule/cap_miyage/Kochi/011
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2015.09"
 price: "400円"
 species: "-"

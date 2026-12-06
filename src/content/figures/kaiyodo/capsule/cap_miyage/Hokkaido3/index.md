@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 新千歳空港限定 北海道フィギュアみやげ Vol.3"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "新千歳空港限定 北海道フィギュアみやげ Vol.3"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Hokkaido3
@@ -14,7 +15,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Hokkaido3/006
   - kaiyodo/capsule/cap_miyage/Hokkaido3/007
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2014.02"
 price: "400円"
 species: "-"

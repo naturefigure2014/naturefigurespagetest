@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 北海道フィギュアみやげ Vol.4"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "北海道フィギュアみやげ Vol.4"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Hokkaido4
@@ -15,7 +16,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Hokkaido4/007
   - kaiyodo/capsule/cap_miyage/Hokkaido4/008
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2015.07"
 price: "400円"
 species: "-"

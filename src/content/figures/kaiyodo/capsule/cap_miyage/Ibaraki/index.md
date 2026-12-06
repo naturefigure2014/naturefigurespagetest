@@ -1,5 +1,6 @@
 ---
-title: "ケンエレファント×海洋堂 茨城フィギュアみやげ"
+titleEyebrow: "ケンエレファント×海洋堂"
+title: "茨城フィギュアみやげ"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Ibaraki
@@ -14,7 +15,6 @@ figureIds:
   - kaiyodo/capsule/cap_miyage/Ibaraki/006
   - kaiyodo/capsule/cap_miyage/Ibaraki/007
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2016.02"
 price: "400円"
 species: "-"
