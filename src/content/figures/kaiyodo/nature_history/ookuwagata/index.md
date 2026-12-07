@@ -1,11 +1,11 @@
 ---
-title: "自然史モデルコレクション レジンキャストキット 3 オオクワガタ"
+title: "レジンキャストキット 3 オオクワガタ"
 description: ""
 contentType: figure
 maker: "海洋堂"
 sculptor: "木下隆志"
 executiveProducer: "-"
-seriesName: "-"
+seriesName: "自然史モデルコレクション Life on the Earth"
 species: "オオクワガタ"
 speciesGroup: "カブトムシ・クワガタ類"
 price: "7,800円"

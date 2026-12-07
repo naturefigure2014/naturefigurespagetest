@@ -1,5 +1,5 @@
 ---
-title: "自然史モデルコレクション Life on the Earth ネコ（親子4体セット）レジンキャストモデル"
+title: "ネコ（親子4体セット）レジンキャストモデル"
 description: ""
 contentType: title
 titleId: kaiyodo/nature_history/cat
@@ -11,7 +11,7 @@ figureIds:
   - kaiyodo/nature_history/cat/003
   - kaiyodo/nature_history/cat/004
 executiveProducer: "-"
-seriesName: "-"
+seriesName: "自然史モデルコレクション Life on the Earth"
 releaseStart: "-"
 price: "2,000円"
 species: "-"
