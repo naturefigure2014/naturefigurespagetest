@@ -24,13 +24,6 @@ const featuredFigures = featuredFigureIds
   .map((id) => figureById.get(id))
   .filter((item): item is (typeof figures)[number] => Boolean(item));
 
-const categoryLabels: Record<string, string> = {
-  diary: "日記",
-  event: "イベント",
-  outing: "施設・訪問",
-  note: "その他"
-};
-
 const recentPosts = (await getCollection("blog"))
   .sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0) || compareContentId(a, b))
   .slice(0, 3);
@@ -103,21 +96,20 @@ const recentPosts = (await getCollection("blog"))
     <div class="home-blog-grid">
       {recentPosts.map((post) => (
         <a class="home-blog-card" href={siteUrl(`/blog/${normalizeId(post.id)}/`)}>
-          {post.data.coverImage ? (
-            <img src={siteUrl(post.data.coverImage)} alt="" loading="lazy" />
-          ) : (
-            <span class="home-blog-placeholder">NATURE<br />FIGURE</span>
-          )}
+          <span class="home-blog-media">
+            {post.data.coverImage ? (
+              <img src={siteUrl(post.data.coverImage)} alt="" loading="lazy" />
+            ) : (
+              <span class="home-blog-placeholder">NATURE<br />FIGURE</span>
+            )}
+          </span>
           <span class="home-blog-body">
             <strong>{post.data.title}</strong>
-            <span class="home-blog-meta">
-              {post.data.date && (
-                <time datetime={post.data.date.toISOString()}>
-                  {post.data.date.toLocaleDateString("ja-JP", { year: "numeric", month: "2-digit", day: "2-digit" })}
-                </time>
-              )}
-              <span class="home-blog-tag">{categoryLabels[post.data.category] ?? post.data.category}</span>
-            </span>
+            {post.data.date && (
+              <time datetime={post.data.date.toISOString()}>
+                {post.data.date.toLocaleDateString("ja-JP", { year: "numeric", month: "2-digit", day: "2-digit" })}
+              </time>
+            )}
           </span>
         </a>
       ))}
