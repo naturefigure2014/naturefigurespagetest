@@ -6,7 +6,7 @@ titleId: works/animatales_repaint
 figureId: "025"
 maker: "-"
 sculptor: "-"
-species: "クサガメ（日本の動物１）"
+species: "クサガメ"
 price: "-"
 releaseStart: "-"
 genre:
