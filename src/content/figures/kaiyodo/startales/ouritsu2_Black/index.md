@@ -1,5 +1,7 @@
 ---
+seriesName: "STAR TALES"
 title: "THE ROYAL MUSEUM OF SCIENCE 王立科学博物館 第二展示場【黒のフロンティア】"
+shortTitle: "王立科学博物館 第二展示場【黒のフロンティア】"
 description: ""
 contentType: title
 titleId: kaiyodo/startales/ouritsu2_Black
@@ -15,7 +17,6 @@ figureIds:
   - kaiyodo/startales/ouritsu2_Black/007
   - kaiyodo/startales/ouritsu2_Black/008
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2004.07"
 price: "300円 総監督：岡田斗司夫 造形企画制作：海洋堂"
 species: "-"

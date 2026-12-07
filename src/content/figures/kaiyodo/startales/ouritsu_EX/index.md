@@ -23,8 +23,8 @@ freetag:
     value: "2007年"
   - label: "出版"
     value: "三才ブックス"
-coverImage: "img/SpaceShuttle001.jpg"
-collectionImage: "img/SpaceShuttle001.jpg"
+coverImage: "001/SpaceShuttle001.jpg"
+collectionImage: "001/SpaceShuttle001.jpg"
 ---
 
 ### 概要

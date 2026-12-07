@@ -1,5 +1,7 @@
 ---
+seriesName: "STAR TALES"
 title: "THE ROYAL MUSEUM OF SCIENCE 王立科学博物館 第一展示場【月とその彼方】"
+shortTitle: "王立科学博物館 第一展示場"
 description: ""
 contentType: title
 titleId: kaiyodo/startales/ouritsu1
@@ -16,7 +18,6 @@ figureIds:
   - kaiyodo/startales/ouritsu1/008
   - kaiyodo/startales/ouritsu1/009
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "2003.08"
 price: "300円 総監督：岡田斗司夫 造形企画制作：海洋堂"
 species: "-"

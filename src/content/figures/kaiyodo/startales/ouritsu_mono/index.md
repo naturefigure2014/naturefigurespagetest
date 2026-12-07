@@ -23,8 +23,8 @@ freetag:
     value: "2003年"
   - label: "出版"
     value: "ワールドフォトプレス"
-coverImage: "img/ouritsu1mono008.jpg"
-collectionImage: "img/ouritsu1mono008.jpg"
+coverImage: "001/ouritsu1mono008.jpg"
+collectionImage: "001/ouritsu1mono008.jpg"
 ---
 
 ### 概要

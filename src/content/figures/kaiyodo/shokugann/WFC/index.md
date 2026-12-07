@@ -6,22 +6,19 @@ titleId: kaiyodo/shokugann/WFC
 kind: series
 maker: "海洋堂"
 figureIds:
-  - kaiyodo/shokugann/WFC/001
+  - kaiyodo/dinotales/dinotales_2002_seismosaurus/003
   - kaiyodo/animatales/syutenn/053
   - kaiyodo/shokugann/WFC/003
   - kaiyodo/shokugann/WFC/004
-executiveProducer: "-"
-seriesName: "-"
-releaseStart: "-"
+executiveProducer: "松村しのぶ"
+releaseStart: "2002.04"
 price: "-"
-species: "-"
-speciesGroup: "-"
 genre:
   - "-"
 tags:
   - "-"
-coverImage: "img/dino2002seisumo001.jpg"
-collectionImage: "img/dino2002seisumo001.jpg"
+coverImage: "003/anima_chocoq_book_012.jpg"
+collectionImage: "003/anima_chocoq_book_012.jpg"
 ---
 
 「小学二年生」2002年4月～6月号に「ワンダーフィギュアコレクション」としてネイチャーフィギュアが連続で付属しました。<br />
