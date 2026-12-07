@@ -22,8 +22,6 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
-  - label: "ネットミームの裏側にある人々の機微に触れたようで、なんとも暖かな気持ちです。ご覧いただけると嬉しいです（広報2号） https"
-    value: "//t.co/w09g8lqxXS"
 coverImage: "img/sacabambaspis011.jpg"
 collectionImage: "img/sacabambaspis011.jpg"
 resources:

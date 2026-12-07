@@ -17,10 +17,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "2004年4月28日～5月4日(愛知"
-    value: "高島屋)"
-  - label: "2004年8月4日～8月9日(京都"
-    value: "高島屋)"
   - label: "造形企画制作"
     value: "海洋堂"
   - label: "カプセルカラー"

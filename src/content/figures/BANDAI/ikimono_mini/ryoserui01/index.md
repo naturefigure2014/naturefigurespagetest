@@ -24,8 +24,6 @@ freetag:
     value: "守亜"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "イシカワは彩色と造形をリンクさせながら（よく見るととわかります）作りました。 https"
-    value: "//t.co/7QbWQAJ1Fp pic.twitter.com/qJJMNQadIG"
 coverImage: "img/ryoserui01_028.jpg"
 collectionImage: "img/ryoserui01_028.jpg"
 resources:

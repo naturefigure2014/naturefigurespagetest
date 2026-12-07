@@ -22,8 +22,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "SPIRITS 価格"
-    value: "680円"
   - label: "公式サイト"
     value: "コチラ"
 coverImage: "img/konchu2_039.jpg"

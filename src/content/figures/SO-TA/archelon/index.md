@@ -24,8 +24,6 @@ freetag:
     value: "現代美術二等兵 ふじわらかつひと"
   - label: "DIRECTOR"
     value: "SO-TA 動物部"
-  - label: "発売 楽しみです！ #SOーTA https"
-    value: "//t.co/hVQbStrzGg"
 coverImage: "img/archelon025.jpg"
 collectionImage: "img/archelon025.jpg"
 resources:

@@ -31,8 +31,6 @@ freetag:
     value: "国立科学博物館"
   - label: "原型監修・解説文"
     value: "山田"
-  - label: "格(国立科学博物館) 原型制作"
-    value: "EXPO"
 coverImage: "img/kaisei.jpg"
 collectionImage: "img/kaisei.jpg"
 resources:

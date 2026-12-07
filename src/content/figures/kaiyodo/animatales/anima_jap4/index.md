@@ -45,8 +45,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "12月8日(西日本) 販売元"
-    value: "フルタ"
   - label: "カプセルカラー"
     value: "青 (シークレットのみ白や黄色の場合あり)"
 coverImage: "img/anima_jap4_018.jpg"

@@ -20,8 +20,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "CTスキャン用ダンゴムシ標本作成"
-    value: "阪本優介（むし社）"
   - label: "標本スキャン"
     value: "株式会社JMC"
   - label: "可動構造"

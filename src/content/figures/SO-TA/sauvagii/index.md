@@ -21,10 +21,6 @@ tags:
 freetag:
   - label: "原型・監修"
     value: "蟹蟲修造"
-  - label: "#SOーTA https"
-    value: "//t.co/Fvu3vL86Uu pic.twitter.com/csRZhAwSlM"
-  - label: "どうぞ宜しくお願いします！ #SOーTA https"
-    value: "//t.co/Fvu3vL86Uu pic.twitter.com/rhn6zdJinN"
 topics:
   - title: ""
     images:

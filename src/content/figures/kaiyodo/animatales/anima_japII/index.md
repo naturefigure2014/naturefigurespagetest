@@ -33,8 +33,6 @@ price: "300円"
 tags:
   - "-"
 freetag:
-  - label: "【海洋堂カプセルQミュージアム 日本の動物コレクション 2"
-    value: "沖縄奄美/やんばるの森】"
   - label: "造形企画制作"
     value: "海洋堂"
 coverImage: "img/japIIall.jpg"

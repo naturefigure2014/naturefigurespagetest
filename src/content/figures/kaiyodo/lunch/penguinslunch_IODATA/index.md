@@ -16,9 +16,7 @@ genre:
   - "-"
 tags:
   - "-"
-freetag:
-  - label: "PC周辺機器メーカーのI-Oデータが「デスク周りに和める空間を」というコンセプトで、海洋堂のペンギンフィギュアと液晶ディスプレイの上に置けるオリジナル台座、背景画のセットを「Reposer(ルポゼ)」と名付けて配布しました。公式サイト"
-    value: "コチラ"
+freetag: []
 coverImage: "img/iodata001.jpg"
 collectionImage: "img/iodata001.jpg"
 ---

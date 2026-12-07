@@ -17,8 +17,6 @@ tags:
 freetag:
   - label: "HJ掲載"
     value: "'92年1月号 真・世界動物誌 「採れたて特急便」No.1"
-  - label: "僕ら新参コレクターにとっては「ギラファノコギリクワガタ」の別名の方がおなじみ。調べてみると、どうやらムシキングあたりで世間への浸透度が変わったようです（出典"
-    value: "どうぶつのくに->ファーブル伊藤の昆虫つれづれ草->Vol.15"
 figureTopImage: "img/giraffa002.jpg"
 coverImage: "img/giraffa002.jpg"
 topics:

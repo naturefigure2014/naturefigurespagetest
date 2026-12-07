@@ -25,8 +25,6 @@ freetag:
     value: "豊平両生爬虫類研究所"
   - label: "企画総指揮"
     value: "佐藤純也"
-  - label: "全5種 500円 カプセルトイ https"
-    value: "//t.co/lrvEapaenH pic.twitter.com/9VodGQ90Hm"
 coverImage: "img/sabanna_tokusou045.jpg"
 collectionImage: "img/sabanna_tokusou045.jpg"
 resources:

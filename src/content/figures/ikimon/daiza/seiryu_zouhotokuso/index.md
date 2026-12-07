@@ -30,10 +30,6 @@ freetag:
     value: "コチラ"
   - label: "朝7"
     value: "00からずっと働いてたのでそろそろ寝ますね pic.twitter.com/FFYDIPLA5T"
-  - label: "是非お手元に！ https"
-    value: "//t.co/U5wUt4tsMq"
-  - label: "「完全再現と言っても過言ではない」 緻密な造形の魚フィギュアのカプセルトイに釣り師からも感動の声 https"
-    value: "//t.co/nRfGSYaEQ6 @itm_nlab"
 coverImage: "img/seiryu_zouhotokuso033.jpg"
 collectionImage: "img/seiryu_zouhotokuso033.jpg"
 resources:

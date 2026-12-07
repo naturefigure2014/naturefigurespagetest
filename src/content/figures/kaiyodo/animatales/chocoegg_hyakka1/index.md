@@ -25,8 +25,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "1,300円(通常版) 出版社"
-    value: "小学館"
   - label: "通常版"
     value: "ライチョウ（冬羽）"
   - label: "BOX版"

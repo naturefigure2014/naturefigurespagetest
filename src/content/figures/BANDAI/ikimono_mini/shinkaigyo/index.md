@@ -21,8 +21,6 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
-  - label: "原型、彩色担当いたしました。よろしくお引き立てくださいまし。 https"
-    value: "//t.co/dDIA7c90i8"
 coverImage: "img/shinkaigyo014.jpg"
 collectionImage: "img/shinkaigyo014.jpg"
 resources:

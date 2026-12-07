@@ -19,8 +19,6 @@ freetag:
     value: "コチラ"
   - label: "https"
     value: "//t.co/MlQehWP5qz pic.twitter.com/PxNs2FnQ1b"
-  - label: "よろしくお願いします。 https"
-    value: "//t.co/49SeftWsVS pic.twitter.com/XUmVukni70"
 figureTopImage: "img/pantherchameleon_header.jpg"
 coverImage: "img/pantherchameleon_header.jpg"
 resources:

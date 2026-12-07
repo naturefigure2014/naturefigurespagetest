@@ -20,8 +20,6 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "ユニオンクリエイティブのページ 、 海洋堂のページ"
-  - label: "海洋堂直営店ではBカラー"
-    value: "海中イメージも発売中。"
 figureTopImage: "img/kuzira003.jpg"
 coverImage: "img/kuzira003.jpg"
 topics:

@@ -27,9 +27,7 @@ genre:
   - "-"
 tags:
   - "-"
-freetag:
-  - label: "公式ページ１ 公式ページ２ 監修"
-    value: "解説：土屋光太郎（東京海洋大学）"
+freetag: []
 coverImage: "img/takoika.jpg"
 collectionImage: "img/takoika.jpg"
 resources:

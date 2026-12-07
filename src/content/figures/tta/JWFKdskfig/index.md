@@ -18,9 +18,7 @@ genre:
   - "-"
 tags:
   - "-"
-freetag:
-  - label: "JP・JW関連フィギュア"
-    value: "ジュラシックパーク限定チョコラザウルス 、 ジュラシックパーク３ｽﾍﾟｼｬﾙﾌｨｷﾞｭｱｺﾚｸｼｮﾝ 、 恐竜発掘記白亜紀 、 セガプライズジュラシックワールドプレミアムフィギュア"
+freetag: []
 coverImage: "img/JWFKdf004.jpg"
 collectionImage: "img/JWFKdf004.jpg"
 ---

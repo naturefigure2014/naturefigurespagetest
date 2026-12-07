@@ -33,8 +33,6 @@ freetag:
     value: "ニュートラルコーポレーション"
   - label: "関連シリーズ"
     value: "深海生物(Deep Odyssey1) 、 深海生物2(Deep Odyssey"
-  - label: "近年の特別展限定ガチャ"
-    value: "宇宙への挑戦 （２０１４）、 生命進化立体図鑑 （２０１５）、 恐竜博 （２０１６）"
 coverImage: "img/AFCshinkai2_007.jpg"
 collectionImage: "img/AFCshinkai2_007.jpg"
 resources:

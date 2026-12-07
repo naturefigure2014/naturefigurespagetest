@@ -26,8 +26,6 @@ freetag:
     value: "安藤ハザマ"
   - label: "黒部ダム公式サイト"
     value: "コチラ"
-  - label: "、公式ページ(タカトミ)"
-    value: "コチラ"
 coverImage: "img/kurobe001.jpg"
 collectionImage: "img/kurobe001.jpg"
 resources:

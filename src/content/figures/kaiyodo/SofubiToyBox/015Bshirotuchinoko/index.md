@@ -20,12 +20,6 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "ユニオンクリエイティブのページ"
-  - label: "3色展開されたツチノコ。 015A"
-    value: "ノーマル"
-  - label: "は一般販売、 015C"
-    value: "黒"
-  - label: "は海洋堂直営店限定、そしてこちらの15B"
-    value: "白は販売元のユニオンクリエイティブのオンラインショップ限定カラーとして販売されました。"
 figureTopImage: "img/tsuchinokoB002.jpg"
 coverImage: "img/tsuchinokoB002.jpg"
 topics:

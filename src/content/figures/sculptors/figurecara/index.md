@@ -11,9 +11,7 @@ figureIds:
   - 'sculptors/figurecara/ceratoserolis'
   - 'sculptors/figurecara/mukademinoumiushi'
   - 'sculptors/figurecara/ookawauso'
-freetag:
-  - label: 'ごいちさんによるページ'
-    value: 'フィギュアカラ生物群集'
+freetag: []
 coverImage: 'tsumebakei/img/tsumebakei001.jpg'
 ---
 

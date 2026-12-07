@@ -24,10 +24,6 @@ freetag:
     value: "コチラ"
   - label: "原型モデル作成"
     value: "佐藤真啓(KAME HOUSE)"
-  - label: "彩色モデル作成（カエル）"
-    value: "田中寛晃（C.S.Model Design）"
-  - label: "彩色モデル作成（石）"
-    value: "三浦二郎（Count blue）"
 coverImage: "img/amagaeru015.jpg"
 collectionImage: "img/amagaeru015.jpg"
 resources:

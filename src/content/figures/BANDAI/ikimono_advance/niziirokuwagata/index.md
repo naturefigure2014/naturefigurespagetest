@@ -25,8 +25,6 @@ freetag:
     value: "三浦二郎（Count blue）"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "彩色モデルの作成は色々思考錯誤を繰り返しながらの大変な作業でしたが、綺麗な商品に仕上げて下さいまして嬉しいです。 #いきもの大図鑑アドバンス #ニジイロクワガタ https"
-    value: "//t.co/LZARKD7dLp"
   - label: "https"
     value: "//t.co/flWWedxN6G"
 coverImage: "img/niziiro001.jpg"

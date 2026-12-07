@@ -18,8 +18,6 @@ tags:
 freetag:
   - label: "原型製作・監修"
     value: "長汐"
-  - label: "響（株式会社GB2 代表）DIRECTOR"
-    value: "SO-TA 動物部"
 coverImage: "img/hito001.jpg"
 collectionImage: "img/hito001.jpg"
 ---

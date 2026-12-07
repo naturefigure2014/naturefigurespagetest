@@ -24,10 +24,6 @@ freetag:
     value: "コチラ"
   - label: "原型・彩色"
     value: "守亜"
-  - label: "僕も見つけ次第やります。 https"
-    value: "//t.co/R0P9gTy1tX"
-  - label: "2列になった上顎の歯は当然として、鼻の穴の出口（？）まで作ってるの少し偉くない？まあそんなの誰にも評価してもらえないけどねえ。 https"
-    value: "//t.co/8zEiE5Tg3o"
 coverImage: "img/osanshouo033.jpg"
 collectionImage: "img/osanshouo033.jpg"
 resources:

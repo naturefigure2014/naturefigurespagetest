@@ -557,7 +557,9 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
 .lineup-caption em { display: block; color: #1976b9; font-size: .65rem; font-style: normal; font-weight: 800; }
 .lineup-caption small { display: block; color: #73857e; font-size: .65rem; margin-top: 2px; }
 .title-basic-card { padding-bottom: 15px; }
-.title-basic-card .info-list { margin-top: 0; }
+.title-basic-card .info-list { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); margin-top: 0; }
+.title-basic-card .info-list dt,
+.title-basic-card .info-list dd { min-width: 0; overflow-wrap: anywhere; }
 .title-collection-photo {
   margin-bottom: 14px;
   border: 1px solid #cfe0d8;

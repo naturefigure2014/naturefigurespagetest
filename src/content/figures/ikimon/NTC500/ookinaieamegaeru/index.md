@@ -24,8 +24,6 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "商品開発の過程にも着目していただき、なんと新作『大きなイエアメガエル』のEPサンプルや修正指示書を特別展示中🐸… https"
-    value: "//t.co/QEtBHU7M2a pic.twitter.com/4SNGPkK9ei"
 coverImage: "img/ookinaieamegaeru024.jpg"
 collectionImage: "img/ookinaieamegaeru024.jpg"
 resources:

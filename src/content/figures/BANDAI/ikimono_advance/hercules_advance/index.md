@@ -26,8 +26,6 @@ freetag:
     value: "コチラ"
   - label: "カプセル版"
     value: "ツノと後翅に分割有り、スタンド無し。"
-  - label: "ガシャポンオンライン版"
-    value: "ツノと後翅に分割無し、スタンド有り。"
 coverImage: "img/herculesAd001.jpg"
 collectionImage: "img/herculesAd001.jpg"
 resources:

@@ -16,8 +16,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "原型制作・造形総指揮"
-    value: "松村しのぶ"
   - label: "監修"
     value: "真鍋真博士（国立科学博物館副館長）"
   - label: "公式サイト"

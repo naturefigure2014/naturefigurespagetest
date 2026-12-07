@@ -23,8 +23,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "/ 2012年5月 価格"
-    value: "300円"
   - label: "公式サイト"
     value: "ハンティングトロフィーⅢ 、 アニマルヘッドコレクション"
 coverImage: "img/animalhead017.jpg"

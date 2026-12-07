@@ -35,9 +35,7 @@ genre:
   - "-"
 tags:
   - "-"
-freetag:
-  - label: "2001年発売。一箱250円、ブラインドパッケージ仕様。発売元"
-    value: "バンダイ"
+freetag: []
 coverImage: "img/sekaishizenn_africa301.jpg"
 collectionImage: "img/sekaishizenn_africa301.jpg"
 resources:

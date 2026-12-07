@@ -43,8 +43,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "2001年6月(全国) 価格"
-    value: "158円"
   - label: "造形企画制作"
     value: "海洋堂"
   - label: "造形総指揮"

@@ -32,9 +32,7 @@ genre:
   - "-"
 tags:
   - "-"
-freetag:
-  - label: "監修/カード解説・写真提供"
-    value: "山口吉彦(アマゾン研究家/文化人類学者)"
+freetag: []
 coverImage: "img/amazon001.jpg"
 collectionImage: "img/amazon001.jpg"
 resources:

@@ -23,8 +23,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "2011年7月5日～9月25日（東京会場） 価格"
-    value: "400円"
   - label: "公式サイト"
     value: "コチラ"
 coverImage: "img/greece003.jpg"

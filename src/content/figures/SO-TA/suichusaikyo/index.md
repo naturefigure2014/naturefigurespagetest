@@ -27,8 +27,6 @@ freetag:
     value: "SO-TA"
   - label: "フィギュア原型"
     value: "蟹蟲修造"
-  - label: "公式による紹介ブログ"
-    value: "コチラ"
 coverImage: "img/suichu021.jpg"
 collectionImage: "img/suichu021.jpg"
 ---

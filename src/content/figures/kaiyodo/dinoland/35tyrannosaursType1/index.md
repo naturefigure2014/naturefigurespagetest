@@ -17,8 +17,6 @@ tags:
 freetag:
   - label: "スケール"
     value: "1/35"
-  - label: "ソフビキット版 販売開始"
-    value: "1990年"
 figureTopImage: "img/tyranno_type1_014.jpg"
 coverImage: "img/tyranno_type1_014.jpg"
 topics:

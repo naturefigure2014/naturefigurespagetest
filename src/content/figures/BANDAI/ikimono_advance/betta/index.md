@@ -25,12 +25,6 @@ freetag:
     value: "田中寛晃（C.S.Model Design）"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "ベタ（Betta)、 和名"
-    value: "トウギョ〈闘魚〉。"
-  - label: "フレアリング時の姿で製作しているのでエラなどもそれに合わせた形状で立体化しています。 https"
-    value: "//t.co/7p30mIsCOZ pic.twitter.com/iwZAakMrCc"
-  - label: "ハーフよりはフルっていうほうがインパクトがありそうなのは分かるけれどもね。 https"
-    value: "//t.co/CmXvEzcuCN"
 coverImage: "img/betta001.jpg"
 collectionImage: "img/betta001.jpg"
 resources:

@@ -15,11 +15,7 @@ genre:
   - "-"
 tags:
   - "-"
-freetag:
-  - label: "原型制作・プロデュース"
-    value: "シャロン"
-  - label: "コック 公式カタログ"
-    value: "コチラ"
+freetag: []
 coverImage: "001/lightup001.jpg"
 collectionImage: "001/lightup001.jpg"
 ---

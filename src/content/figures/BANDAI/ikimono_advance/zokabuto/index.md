@@ -21,10 +21,6 @@ tags:
 freetag:
   - label: "標本スキャン"
     value: "株式会社JMC"
-  - label: "ゾウカブト彩色モデル作成"
-    value: "三浦二郎（Count blue）"
-  - label: "ヘラクレス彩色モデル作成"
-    value: "田中寛晃（C.S.Model Design）"
   - label: "公式サイト"
     value: "コチラ"
 coverImage: "img/zokabuto030.jpg"

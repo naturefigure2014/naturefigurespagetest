@@ -28,8 +28,6 @@ freetag:
     value: "株式会社JMC"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "いきもの大図鑑もいいけど、うちの剥製も見て！ #私の作品もっと沢山の人に広がれ祭り https"
-    value: "//t.co/ELeGxemndL pic.twitter.com/MVsUjCFKBL"
 coverImage: "img/kokakurui01_031.jpg"
 collectionImage: "img/kokakurui01_031.jpg"
 resources:

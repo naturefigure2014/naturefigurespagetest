@@ -21,8 +21,6 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
-  - label: "あ、そんなわけで、この夏発売のいきもの大図鑑クジラの原型を担当いたしました。シロナガスクジラは作っていて、（こんなに大きく作っていいの？）って思いながらおっかなびっくり仕上げました。 a href=\"https"
-    value: "//t.co/NcywYRJkGf\">pic.twitter.com/NcywYRJkGf"
 coverImage: "img/kujira026.jpg"
 collectionImage: "img/kujira026.jpg"
 resources:

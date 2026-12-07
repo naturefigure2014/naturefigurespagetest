@@ -25,8 +25,6 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
-  - label: "つまり「地球生命紀行」シリーズとは、安全性とリアルな造形・塗装を両立させたシリーズなのであります。エポック社は現在でも「低価格・安全性」を重視した製品作りでバンダイ・タカトミとガチャ業界で肩を並べています（参考"
-    value: "エポック社のカプセルトイが攻め過ぎている理由 ）。"
 coverImage: "img/kaniebi3_031.jpg"
 collectionImage: "img/kaniebi3_031.jpg"
 resources:

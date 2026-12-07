@@ -23,8 +23,6 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "順次発売中のNTC「大きなオオハシ」の大きさの参考に…ならない！ほんものかわいいよ！（広報2号） https"
-    value: "//t.co/ecgZSaDneQ pic.twitter.com/2LOhXBKZ5a"
 coverImage: "img/ookinaoohashi_header.jpg"
 collectionImage: "img/ookinaoohashi_header.jpg"
 resources:

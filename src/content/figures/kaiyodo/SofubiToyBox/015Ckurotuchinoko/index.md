@@ -18,14 +18,10 @@ tags:
 freetag:
   - label: "企画制作"
     value: "海洋堂"
-  - label: "造形アドバイス・デザイン監修"
-    value: "松村しのぶ"
   - label: "公式サイト"
     value: "海洋堂のページ"
   - label: "カラバリ"
     value: "015Aノーマル 、 015B"
-  - label: "造形アドバイス・デザイン監修"
-    value: "松村しのぶ"
 figureTopImage: "img/kurotuchinoko005.jpg"
 coverImage: "img/kurotuchinoko005.jpg"
 topics:

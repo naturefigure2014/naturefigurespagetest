@@ -32,8 +32,6 @@ tags:
 freetag:
   - label: "監修"
     value: "鳥羽水族館"
-  - label: "豊平両生爬虫類研究所 企画総指揮"
-    value: "佐藤純也"
 coverImage: "img/genn_tobasui006.jpg"
 collectionImage: "img/genn_tobasui006.jpg"
 resources:

@@ -24,8 +24,6 @@ freetag:
     value: "福井敬貴"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "原型の監修で携わっております。 https"
-    value: "//t.co/r8XfuLicvt pic.twitter.com/lagybyijMQ"
 coverImage: "img/tonbo038.jpg"
 collectionImage: "img/tonbo038.jpg"
 resources:

@@ -24,8 +24,6 @@ freetag:
     value: "田中寛晃（C.S.Model Design）"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "よろしくお願いいたします。 https"
-    value: "//t.co/sCqyBZGG7s"
 coverImage: "img/tagame024.jpg"
 collectionImage: "img/tagame024.jpg"
 resources:

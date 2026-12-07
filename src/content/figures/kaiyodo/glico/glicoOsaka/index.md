@@ -30,9 +30,7 @@ genre:
   - "-"
 tags:
   - "-"
-freetag:
-  - label: "フィギュアプロデュース"
-    value: "海洋堂"
+freetag: []
 coverImage: "img/glicoOsaka070.jpg"
 collectionImage: "img/glicoOsaka070.jpg"
 ---

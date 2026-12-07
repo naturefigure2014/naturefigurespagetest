@@ -35,8 +35,6 @@ freetag:
     value: "松村しのぶ"
   - label: "原型塗装"
     value: "清水ゆう子"
-  - label: "アートディレクション"
-    value: "大岡寛典事務所"
 coverImage: "img/atlasanima028.jpg"
 collectionImage: "img/atlasanima028.jpg"
 resources:

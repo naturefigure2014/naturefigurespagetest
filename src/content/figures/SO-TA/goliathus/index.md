@@ -22,10 +22,6 @@ tags:
 freetag:
   - label: "原型・監修"
     value: "福井敬貴"
-  - label: "100mmオーバーのビッグサイズで、脚や触角の太さも実物そのまま。ツノの発達具合や色彩、ポージングも迫力がでるように拘っています。 https"
-    value: "//t.co/IIZCYakCjg pic.twitter.com/Yuiwl7PwCY"
-  - label: "亜種と表記されていることがありますが、それは誤りになります。 https"
-    value: "//t.co/6QR7i0ew6I"
 coverImage: "img/goliathus042.jpg"
 collectionImage: "img/goliathus042.jpg"
 resources:

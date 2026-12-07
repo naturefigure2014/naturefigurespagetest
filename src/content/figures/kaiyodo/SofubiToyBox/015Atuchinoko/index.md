@@ -18,14 +18,10 @@ tags:
 freetag:
   - label: "企画制作"
     value: "海洋堂"
-  - label: "造形アドバイス・デザイン監修"
-    value: "松村しのぶ"
   - label: "公式サイト"
     value: "ユニオンクリエイティブのページ 、 海洋堂のページ"
   - label: "カラバリ"
     value: "015B アルビノ 、 015C"
-  - label: "造形アドバイス・デザイン監修"
-    value: "松村しのぶ"
 figureTopImage: "img/tuchinoko003.jpg"
 coverImage: "img/tuchinoko003.jpg"
 topics:

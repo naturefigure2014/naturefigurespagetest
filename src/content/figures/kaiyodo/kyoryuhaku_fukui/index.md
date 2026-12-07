@@ -21,8 +21,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "2008年6月(フクイサウルス) 価格"
-    value: "1000円"
   - label: "造形企画制作"
     value: "海洋堂"
   - label: "販売場所"

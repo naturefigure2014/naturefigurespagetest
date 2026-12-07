@@ -27,8 +27,6 @@ tags:
 freetag:
   - label: "造形制作"
     value: "松村しのぶ"
-  - label: "その輝きに会いに来てね❗️ https"
-    value: "//t.co/LGDXLeI6xw"
 coverImage: "img/inochidama021.jpg"
 collectionImage: "img/inochidama021.jpg"
 resources:

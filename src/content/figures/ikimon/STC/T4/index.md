@@ -22,8 +22,6 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "“ @NTC_kitanclub"
-    value: "大きなファージ模型が。ビーズファージは売り切れの様子。残念！ pic.twitter.com/M7qvlnadRT ”宣言します！ファージはいずれ商品化します！！！(今しこたま酔ってます)"
 coverImage: "img/T4_007.jpg"
 collectionImage: "img/T4_007.jpg"
 resources:

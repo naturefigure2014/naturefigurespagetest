@@ -20,13 +20,7 @@ genre:
   - "-"
 tags:
   - "-"
-freetag:
-  - label: "PLANNER・DIRECTOR"
-    value: "SO-TA 動物部"
-  - label: "ここ数年取り組んでいた企画がついに公開されました！ https"
-    value: "//t.co/MlFIggvJxP"
-  - label: "詳しくはこちら👇🏻 https"
-    value: "//t.co/cCzfGwVEeo pic.twitter.com/TaYsXU8NlK"
+freetag: []
 coverImage: "img/rojohakubutsukan_soshoku023.jpg"
 collectionImage: "img/rojohakubutsukan_soshoku023.jpg"
 resources:

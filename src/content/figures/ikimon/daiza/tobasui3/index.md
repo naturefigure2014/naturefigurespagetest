@@ -30,8 +30,6 @@ freetag:
     value: "佐藤純也"
   - label: "公式ブログ"
     value: "コチラ"
-  - label: "「鳥羽水族館立体コレクション」はシステムサービス社の「 立体鑑賞図館シリーズ 」の特別版として、「第1弾"
-    value: "水の回廊＆海獣の王国と小さな仲間たち」、「第2弾：古代の海・ジャングルワールド」がリリースされていました。"
 coverImage: "img/tobasui3_071.jpg"
 collectionImage: "img/tobasui3_071.jpg"
 ---

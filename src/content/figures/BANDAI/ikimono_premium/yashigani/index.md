@@ -21,8 +21,6 @@ freetag:
     value: "細川満彦"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "バンダイ様のWebページにてご紹介いただきましたので、ご興味ある方はご覧ください。 #いきもの大図鑑 #ヤシガニ https"
-    value: "//t.co/y1D9Z7JO3m"
 figureTopImage: "img/yashigani019.jpg"
 coverImage: "img/yashigani019.jpg"
 resources:

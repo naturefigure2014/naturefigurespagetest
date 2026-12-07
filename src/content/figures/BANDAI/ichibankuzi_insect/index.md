@@ -19,8 +19,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "SPIRITS 価格"
-    value: "680円"
   - label: "公式サイト"
     value: "コチラ"
 coverImage: "img/ichiban_B005.jpg"

@@ -28,8 +28,6 @@ freetag:
     value: "SO-TA 動物部"
   - label: "公式サイト"
     value: "ボックス版 、 カプセル版"
-  - label: "ボックストイ版には遊泳バージョンの手足パーツが付いて、2タイプに差し替えられます。 https"
-    value: "//t.co/hQFCXASOmK pic.twitter.com/1S0KMbFVw2"
 coverImage: "img/machikane026.jpg"
 collectionImage: "img/machikane026.jpg"
 resources:

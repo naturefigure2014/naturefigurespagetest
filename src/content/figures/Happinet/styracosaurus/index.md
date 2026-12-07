@@ -13,9 +13,7 @@ genre:
   - "-"
 tags:
   - "-"
-freetag:
-  - label: "ソフビだからってのもあるにしても、今見るとほっそいですね～。 https"
-    value: "//t.co/vGKDMKt4Gk"
+freetag: []
 figureTopImage: "img/styracosaurus020.jpg"
 coverImage: "img/styracosaurus020.jpg"
 resources:

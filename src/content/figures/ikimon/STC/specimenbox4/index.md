@@ -27,8 +27,6 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "また、昆虫のサイズも「原寸大」となっています。（広報2号） https"
-    value: "//t.co/UhKfbXyPFk pic.twitter.com/IYK3WufxNC"
 coverImage: "img/specimenbox4_015.jpg"
 collectionImage: "img/specimenbox4_015.jpg"
 resources:

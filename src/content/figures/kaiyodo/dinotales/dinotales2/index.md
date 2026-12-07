@@ -86,8 +86,6 @@ freetag:
     value: "海洋堂"
   - label: "造形総指揮"
     value: "松村しのぶ"
-  - label: "・ 特殊ペイントフィギュア付きボックス （Ａ"
-    value: "アロサウルス・アロサウルス（骨格）・アノマロカリス、Ｂ：ブラキオサウルス、ステゴサウルス、サウロペルタ、Ｃ：スミロドン、メガテリウム、アウストラロピテクス。それぞれディスプレイＢＯＸ（販促で店頭に置かれたものと同じ）入り。）"
 coverImage: "img/chocora2all1.jpg"
 collectionImage: "img/chocora2all1.jpg"
 ---

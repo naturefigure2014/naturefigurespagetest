@@ -21,8 +21,6 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
-  - label: "胴体・手足を動かして様々なポージングをとることもできちゃいます☺ https"
-    value: "//t.co/AmYnvsAvmq #クマムシ pic.twitter.com/R1KSPMTo1m"
 coverImage: "img/kumamushi018.jpg"
 collectionImage: "img/kumamushi018.jpg"
 resources:

@@ -18,10 +18,6 @@ freetag:
     value: "学研プラス"
   - label: "公式サイト"
     value: "コチラ"
-  - label: "恐竜骨格モデルのページ"
-    value: "コチラ"
-  - label: "荒木先生による紹介ページ"
-    value: "コチラ"
 figureTopImage: "img/ga_tricera002.jpg"
 coverImage: "img/ga_tricera002.jpg"
 themes:

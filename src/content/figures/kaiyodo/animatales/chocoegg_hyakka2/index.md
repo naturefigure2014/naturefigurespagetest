@@ -22,8 +22,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "1,300円(通常版) 出版社"
-    value: "小学館"
   - label: "通常版"
     value: "イシイルカ (リクゼンイルカ型)"
   - label: "BOX版"

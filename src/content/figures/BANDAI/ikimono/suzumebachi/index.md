@@ -21,8 +21,6 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
-  - label: "このリボジオシリーズではダイオウサソリとアカテガニが発売されています。 https"
-    value: "//t.co/etbYpxlcIH pic.twitter.com/4aXamEFwHg"
 coverImage: "img/hachi027.jpg"
 collectionImage: "img/hachi027.jpg"
 topics:

@@ -23,8 +23,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "2015年1月(ﾌｨｷﾞｭｱ) 価格"
-    value: "200円"
   - label: "公式サイト"
     value: "ﾏｸﾞｽﾄ 、 ﾌｨｷﾞｭｱ"
   - label: "監修"

@@ -26,8 +26,6 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
-  - label: "ホビージャパンによるインタビュー"
-    value: "コチラ"
 coverImage: "img/tyranno034.jpg"
 collectionImage: "img/tyranno034.jpg"
 resources:

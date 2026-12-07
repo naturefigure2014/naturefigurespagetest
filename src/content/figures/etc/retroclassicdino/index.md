@@ -35,8 +35,6 @@ freetag:
     value: "海洋堂"
   - label: "荒木先生のページ"
     value: "コチラ"
-  - label: "130円(シリーズ2"
-    value: "ドリンク付属版)"
 coverImage: "img/retrodino026.jpg"
 collectionImage: "img/retrodino026.jpg"
 resources:
