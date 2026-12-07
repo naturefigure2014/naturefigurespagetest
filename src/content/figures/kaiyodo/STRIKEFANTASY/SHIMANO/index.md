@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "SHIMANO×海洋堂"
-title: "STRIKE FANTASY フィギュア22AWシマノオンラインショー限定カラー"
+title: "STRIKE FANTASY"
+titleSubtitle: "シマノオンラインショー限定カラー"
 description: ""
 contentType: title
 titleId: kaiyodo/STRIKEFANTASY/SHIMANO
