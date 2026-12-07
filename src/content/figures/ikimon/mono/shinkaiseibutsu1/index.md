@@ -1,5 +1,6 @@
 ---
-title: "深海生物 ボールチェーン＆マグネット"
+title: "深海生物"
+titleSubtitle: "ボールチェーン＆マグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/shinkaiseibutsu1

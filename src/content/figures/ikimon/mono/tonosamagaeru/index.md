@@ -1,5 +1,6 @@
 ---
-title: "トノサマガエルとシュレーゲルアオガエルとアマガエル ボールチェーン＆マグネット"
+title: "トノサマガエルとシュレーゲルアオガエルとアマガエル"
+titleSubtitle: "ボールチェーン＆マグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/tonosamagaeru

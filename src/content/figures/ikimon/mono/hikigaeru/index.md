@@ -1,5 +1,6 @@
 ---
-title: "ヒキガエルとアマガエル ボールチェーン＆マグネット"
+title: "ヒキガエルとアマガエル"
+titleSubtitle: "ボールチェーン＆マグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/hikigaeru

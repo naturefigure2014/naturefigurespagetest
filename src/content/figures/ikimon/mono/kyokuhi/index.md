@@ -1,5 +1,6 @@
 ---
-title: "棘皮動物の裸殻 マグネット＆ボールチェーン"
+title: "棘皮動物の裸殻"
+titleSubtitle: "マグネット＆ボールチェーン"
 description: ""
 contentType: title
 titleId: ikimon/mono/kyokuhi

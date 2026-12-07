@@ -1,5 +1,6 @@
 ---
-title: "イモリとオオサンショウウオ ボールチェーン＆マグネット"
+title: "イモリとオオサンショウウオ"
+titleSubtitle: "ボールチェーン＆マグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/imori_oosannsyouuo

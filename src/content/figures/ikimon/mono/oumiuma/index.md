@@ -1,5 +1,6 @@
 ---
-title: "オオウミウマ フィギュアマグネット"
+title: "オオウミウマ"
+titleSubtitle: "フィギュアマグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/oumiuma

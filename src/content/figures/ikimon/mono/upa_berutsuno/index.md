@@ -1,5 +1,6 @@
 ---
-title: "ウーパールーパーとベルツノガエルとアカメアマガエルとマルメタピオカガエル ボールチェーン＆マグネット"
+title: "ウーパールーパーとベルツノガエルとアカメアマガエルとマルメタピオカガエル"
+titleSubtitle: "ボールチェーン＆マグネット"
 description: ""
 contentType: title
 titleId: ikimon/mono/upa_berutsuno

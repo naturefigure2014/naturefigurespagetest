@@ -1,5 +1,6 @@
 ---
-title: "キノコとアマガエル 新色 ボールチェーン＆フィギュアマスコット"
+title: "キノコとアマガエル 新色"
+titleSubtitle: "ボールチェーン＆フィギュアマスコット"
 description: ""
 contentType: title
 titleId: ikimon/mono/kinoko_amagaeru_newcolour

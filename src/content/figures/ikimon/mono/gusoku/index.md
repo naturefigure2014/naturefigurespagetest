@@ -1,5 +1,6 @@
 ---
-title: "ダイオウグソクムシとオオグソクムシ ボールチェーン＆フィギュアマスコット"
+title: "ダイオウグソクムシとオオグソクムシ"
+titleSubtitle: "ボールチェーン＆フィギュアマスコット"
 description: ""
 contentType: title
 titleId: ikimon/mono/gusoku
