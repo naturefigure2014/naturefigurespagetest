@@ -1,5 +1,6 @@
 ---
-title: "サワガニ フィギュアマスコット"
+title: "サワガニ"
+titleSubtitle: "フィギュアマスコット"
 description: ""
 contentType: title
 titleId: ikimon/mono/sawagani_plus
