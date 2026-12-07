@@ -1,0 +1,128 @@
+---
+import "../styles/global.css";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { siteUrl } from "../lib/site-url";
+---
+
+<BaseLayout title="サイト内検索 | NATURE FIGURE" description="フィギュアのタイトルや種名、メーカーなどから検索できます。">
+  <section class="site-search">
+    <p class="eyebrow">SEARCH</p>
+    <h1>サイト内検索</h1>
+    <p class="site-search-lead">フィギュアのタイトル、種名、メーカー、シリーズ名などで検索できます。</p>
+
+    <form class="site-search-form" id="site-search-form" action={siteUrl("/search/")} method="get" role="search">
+      <label class="sr-only" for="site-search-query">検索キーワード</label>
+      <span aria-hidden="true">⌕</span>
+      <input id="site-search-query" name="q" type="search" placeholder="例：ニホンザル、海洋堂、カプセルQ" autocomplete="off" />
+      <button type="submit">検索</button>
+    </form>
+
+    <p class="site-search-status" id="site-search-status" role="status" aria-live="polite">キーワードを入力してください。</p>
+    <ul class="site-search-results" id="site-search-results" aria-label="検索結果"></ul>
+  </section>
+</BaseLayout>
+
+<script>
+  type SearchEntry = {
+    title: string;
+    details: string;
+    href: string;
+    searchText: string;
+  };
+
+  const form = document.querySelector<HTMLFormElement>("#site-search-form");
+  const input = document.querySelector<HTMLInputElement>("#site-search-query");
+  const status = document.querySelector<HTMLElement>("#site-search-status");
+  const results = document.querySelector<HTMLUListElement>("#site-search-results");
+  let searchIndex: SearchEntry[] | undefined;
+  let searchIndexPromise: Promise<SearchEntry[]> | undefined;
+  let renderId = 0;
+
+  const normalize = (value: string) => value.normalize("NFKC").toLocaleLowerCase("ja");
+  const loadSearchIndex = () => {
+    searchIndexPromise ??= fetch(`${import.meta.env.BASE_URL.replace(/\/$/, "")}/search-index.json`)
+      .then((response) => {
+        if (!response.ok) throw new Error(`Search index request failed: ${response.status}`);
+        return response.json() as Promise<SearchEntry[]>;
+      })
+      .then((entries) => {
+        searchIndex = entries;
+        return entries;
+      });
+    return searchIndexPromise;
+  };
+
+  const renderResults = async () => {
+    if (!input || !status || !results) return;
+    const currentRenderId = ++renderId;
+    const query = normalize(input.value.trim());
+    results.replaceChildren();
+
+    if (!query) {
+      status.textContent = "キーワードを入力してください。";
+      return;
+    }
+
+    status.textContent = "検索しています…";
+    const terms = query.split(/\s+/).filter(Boolean);
+
+    try {
+      const entries = searchIndex ?? await loadSearchIndex();
+      if (currentRenderId !== renderId) return;
+
+      const matches = entries
+        .filter((entry) => {
+          const text = normalize(entry.searchText);
+          return terms.every((term) => text.includes(term));
+        })
+        .map((entry) => ({
+          entry,
+          score: terms.reduce(
+            (total, term) => total + (normalize(entry.title).includes(term) ? 1 : 0),
+            0
+          )
+        }))
+        .sort((a, b) => b.score - a.score || a.entry.title.localeCompare(b.entry.title, "ja"));
+
+      const shownMatches = matches.slice(0, 100);
+      status.textContent = matches.length
+        ? `${matches.length}件見つかりました${matches.length > shownMatches.length ? `（上位${shownMatches.length}件を表示）` : ""}`
+        : "該当するフィギュア・タイトルは見つかりませんでした。";
+
+      for (const { entry } of shownMatches) {
+        const item = document.createElement("li");
+        const link = document.createElement("a");
+        const title = document.createElement("strong");
+        const details = document.createElement("span");
+
+        link.href = entry.href;
+        title.textContent = entry.title;
+        details.className = "site-search-result-details";
+        details.textContent = entry.details;
+        link.append(title, details);
+        item.append(link);
+        results.append(item);
+      }
+    } catch (error) {
+      if (currentRenderId !== renderId) return;
+      console.error("Failed to load the site search index.", error);
+      status.textContent = "検索データを読み込めませんでした。ページを再読み込みしてください。";
+    }
+  };
+
+  form?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const url = new URL(window.location.href);
+    const query = input?.value.trim() ?? "";
+    if (query) url.searchParams.set("q", query);
+    else url.searchParams.delete("q");
+    window.history.replaceState({}, "", url);
+    void renderResults();
+  });
+  input?.addEventListener("input", () => void renderResults());
+
+  if (input) {
+    input.value = new URLSearchParams(window.location.search).get("q") ?? "";
+    if (input.value.trim()) void renderResults();
+  }
+</script>

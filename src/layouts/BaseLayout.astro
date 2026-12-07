@@ -29,10 +29,12 @@ const {
         <a data-nav-section="/makers" href={siteUrl("/makers/")}>メーカーから探す</a>
         <a data-nav-section="/sculptors" href={siteUrl("/sculptors/")}>クリエイターから探す</a>
         <a data-nav-section="/works" href={siteUrl("/works/")}>塗装・改造</a>
-        <a data-nav-section="/figures" href={siteUrl("/figures/")}>フィギュア一覧</a>
         <a data-nav-section="/blog" href={siteUrl("/blog/")}>ブログ</a>
       </nav>
-      <div class="header-tools" aria-hidden="true"><span>⌕</span><span>◌</span></div>
+      <div class="header-tools">
+        <a class="header-search" href={siteUrl("/search/")} aria-label="サイト内検索">⌕</a>
+        <span aria-hidden="true">◌</span>
+      </div>
     </header>
     <main>
       <slot />
