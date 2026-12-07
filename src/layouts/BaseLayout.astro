@@ -33,7 +33,15 @@ const {
       </nav>
       <div class="header-tools">
         <a class="header-search" href={siteUrl("/search/")} aria-label="サイト内検索">⌕</a>
-        <span aria-hidden="true">◌</span>
+        <a
+          class="header-social"
+          href="https://x.com/aquarium_ninja"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Xアカウント（@aquarium_ninja）"
+        >
+          <img src={siteUrl("/images/x-profile.png")} alt="" width="34" height="34" />
+        </a>
       </div>
     </header>
     <main>
