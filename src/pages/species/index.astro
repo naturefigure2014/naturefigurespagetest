@@ -9,6 +9,7 @@ import {
   getSpeciesTaxonomy,
   getSpeciesTaxonomyGroups,
   getSpeciesTaxonomyPathSegment,
+  UNCLASSIFIED_GROUP,
   type SpeciesTaxonomyNode
 } from "../../lib/species";
 import { siteUrl } from "../../lib/site-url";
@@ -20,6 +21,11 @@ const figures = entries.filter(
 type Figure = (typeof figures)[number];
 const taxonomy = getSpeciesTaxonomy();
 const speciesGroups = getSpeciesGroups();
+const searchableSpecies = Array.from(new Set(
+  figures.flatMap((figure) => getSpeciesEntries(figure.data)
+    .filter((entry) => entry.species && entry.species !== "-" && entry.speciesGroup !== UNCLASSIFIED_GROUP)
+    .map((entry) => entry.species))
+)).sort((a, b) => a.localeCompare(b, "ja"));
 
 const belongsToNode = (figure: Figure, node: SpeciesTaxonomyNode) => {
   const groups = getSpeciesTaxonomyGroups(node);
@@ -94,6 +100,16 @@ const speciesForNode = (node: SpeciesTaxonomyNode) =>
       <button type="submit">検索</button>
     </form>
     <p class="species-search-status" id="species-search-status" aria-live="polite"></p>
+    <section class="species-search-results" id="species-search-results" hidden>
+      <h2>生き物の検索結果</h2>
+      <ul>
+        {searchableSpecies.map((name) => (
+          <li hidden>
+            <a href={siteUrl(`/species/species/${encodeURIComponent(name)}/`)}>{name}</a>
+          </li>
+        ))}
+      </ul>
+    </section>
 
     <div class="species-category-list">
       {Object.entries(taxonomy).map(([title, root]) => (
@@ -136,16 +152,29 @@ const speciesForNode = (node: SpeciesTaxonomyNode) =>
   const input = document.querySelector<HTMLInputElement>("#species-query");
   const status = document.querySelector<HTMLElement>("#species-search-status");
   const cards = Array.from(document.querySelectorAll<HTMLElement>(".species-group-card"));
+  const results = document.querySelector<HTMLElement>("#species-search-results");
+  const species = Array.from(document.querySelectorAll<HTMLElement>("#species-search-results li"));
 
   form?.addEventListener("submit", (event) => {
     event.preventDefault();
     const query = input?.value.trim().toLocaleLowerCase() ?? "";
-    let visible = 0;
+    let visibleCards = 0;
     cards.forEach((card) => {
       const matches = !query || (card.dataset.species ?? "").toLocaleLowerCase().includes(query);
       card.hidden = !matches;
-      if (matches) visible += 1;
+      if (matches) visibleCards += 1;
     });
-    if (status) status.textContent = query && visible === 0 ? "該当する分類が見つかりませんでした。" : "";
+    let visibleSpecies = 0;
+    species.forEach((item) => {
+      const matches = Boolean(query) && (item.textContent ?? "").toLocaleLowerCase().includes(query);
+      item.hidden = !matches;
+      if (matches) visibleSpecies += 1;
+    });
+    if (results) results.hidden = visibleSpecies === 0;
+    if (status) {
+      status.textContent = !query ? "" : visibleSpecies > 0
+        ? `生き物 ${visibleSpecies}件`
+        : visibleCards === 0 ? "該当する生き物や分類が見つかりませんでした。" : "";
+    }
   });
 </script>

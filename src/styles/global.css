@@ -162,6 +162,12 @@ h2 { margin-top: 2.5rem; }
 .species-search button:hover { background: #116c52; }
 .species-search button:focus-visible { outline: 2px solid #176b55; outline-offset: 2px; }
 .species-search-status { min-height: 0; margin: 0 4px; color: #a05252; font-size: .72rem; }
+.species-search-results { margin-top: 12px; padding: 14px; border: 1px solid #dce7e2; border-radius: 5px; background: #fff; }
+.species-search-results h2 { margin: 0 0 10px; color: #176b55; font-size: .95rem; }
+.species-search-results ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.species-search-results a { display: block; padding: 6px 10px; border: 1px solid #dce7e2; border-radius: 4px; color: #236653; font-size: .8rem; text-decoration: none; }
+.species-search-results a:hover { border-color: #8db9a6; }
+.species-search-results a:focus-visible { outline: 2px solid #32866a; outline-offset: 2px; }
 .species-category { display: grid; grid-template-columns: 195px minmax(0, 1fr); gap: 18px; margin-top: 12px; padding: 14px 0 18px; border: 0; border-bottom: 1px solid #e3ebe7; border-radius: 0; background: transparent; }
 .species-category-intro { position: relative; display: flex; align-items: flex-start; gap: 10px; min-width: 0; padding: 2px 2px 30px; }
 .species-category-icon { display: grid; flex: 0 0 43px; width: 43px; height: 43px; place-items: center; border-radius: 50%; background: #289d78; color: #fff; font-size: 1.35rem; }
