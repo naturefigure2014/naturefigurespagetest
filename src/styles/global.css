@@ -72,7 +72,8 @@ h2 { margin-top: 2.5rem; }
 .home-section-heading h2 { flex: 1; margin: 0; color: #294d40; font-size: 1.12rem; }
 .home-section-heading a { color: #39785f; font-size: .78rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
 
-.home-figure-grid, .home-blog-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.home-figure-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.home-blog-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .home-figure-grid--recent { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .home-figure-card, .home-blog-card {
   position: relative; display: block; overflow: hidden;
@@ -116,8 +117,20 @@ h2 { margin-top: 2.5rem; }
 .home-figure-grid--recent .home-figure-caption time {
   min-width: 0; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
-.home-blog-meta { display: flex; align-items: center; gap: 8px; margin-top: 6px; color: #73857e; font-size: .72rem; }
-.home-blog-tag { padding: 2px 8px; border-radius: 999px; background: #eaf3ee; color: #2c7a55; font-weight: 700; }
+.home-blog-card { display: grid; grid-template-columns: 40% minmax(0, 1fr); }
+.home-blog-media { position: relative; grid-column: 1; grid-row: 1; overflow: hidden; aspect-ratio: 4 / 3; }
+.home-blog-media > img, .home-blog-media > .home-blog-placeholder {
+  position: absolute; inset: 0; width: 100%; height: 100%; min-width: 0; aspect-ratio: auto; object-fit: cover;
+}
+.home-blog-body {
+  display: grid; grid-template-columns: minmax(0, 1fr); grid-column: 2; grid-row: 1;
+  align-content: center; gap: 2px; min-width: 0; padding: 8px 12px;
+}
+.home-blog-body strong { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.home-blog-body time {
+  display: block; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  color: #73857e; font-size: .74rem;
+}
 
 .legacy-blog-content { overflow-wrap: anywhere; }
 .legacy-blog-content table { width: 100%; border-collapse: collapse; }
@@ -145,6 +158,10 @@ h2 { margin-top: 2.5rem; }
   .home-figure-grid--recent .home-figure-caption strong,
   .home-figure-grid--recent .home-figure-caption small,
   .home-figure-grid--recent .home-figure-caption time { line-height: 1.25; }
+  .home-blog-grid { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .home-blog-card { grid-template-columns: 35% minmax(0, 1fr); }
+  .home-blog-body { gap: 1px; padding: 4px 12px; }
+  .home-blog-body strong, .home-blog-body time { line-height: 1.25; }
 }
 
 /* SPECIES */
