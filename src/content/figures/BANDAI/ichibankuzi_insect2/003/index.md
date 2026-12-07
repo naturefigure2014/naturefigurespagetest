@@ -6,7 +6,7 @@ titleId: BANDAI/ichibankuzi_insect2
 figureId: "003"
 maker: "BANDAI SPIRITS"
 sculptor: "-"
-species: "アゲハチョウ"
+species: "-"
 speciesGroup: "-"
 price: "680円"
 releaseStart: "2021.07"

@@ -11,7 +11,7 @@ genre:
 tags:
   - "-"
 speciesEntries:
-  - species: "ネコ"
+  - species: "ニホンネコ"
     speciesGroup: "食肉類"
   - species: "龍"
     speciesGroup: "-"

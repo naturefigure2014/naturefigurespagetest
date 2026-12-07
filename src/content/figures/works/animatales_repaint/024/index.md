@@ -6,7 +6,7 @@ titleId: works/animatales_repaint
 figureId: "024"
 maker: "-"
 sculptor: "-"
-species: "エトピリカ（日本の動物１）"
+species: "エトピリカ"
 price: "-"
 releaseStart: "-"
 genre:
