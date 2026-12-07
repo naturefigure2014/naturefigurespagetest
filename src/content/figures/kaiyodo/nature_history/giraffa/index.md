@@ -1,11 +1,11 @@
 ---
-title: "自然史モデルコレクション レジンキャストキット 1 キバナガノコギリクワガタ"
+title: "レジンキャストキット 1 キバナガノコギリクワガタ"
 description: ""
 contentType: figure
 maker: "海洋堂"
 sculptor: "木下隆志"
 executiveProducer: "-"
-seriesName: "-"
+seriesName: "自然史モデルコレクション Life on the Earth"
 species: "ギラファノコギリクワガタ"
 speciesGroup: "カブトムシ・クワガタ類"
 price: "6,800円"
