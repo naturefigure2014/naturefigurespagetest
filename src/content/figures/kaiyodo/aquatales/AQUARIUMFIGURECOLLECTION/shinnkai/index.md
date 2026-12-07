@@ -1,5 +1,5 @@
 ---
-title: "水族館フィギュアコレクション [特別版] 深海生物"
+title: "深海生物"
 description: ""
 contentType: title
 titleId: kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai
@@ -13,7 +13,7 @@ figureIds:
   - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai/005
   - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai/006
 executiveProducer: "松村しのぶ"
-seriesName: "アクアテイルズ"
+seriesName: "AQUARIUM FIGURE COLLECTION [水族館フィギュアコレクション] [特別版]"
 releaseStart: "2016.05"
 price: "500円"
 species: "-"

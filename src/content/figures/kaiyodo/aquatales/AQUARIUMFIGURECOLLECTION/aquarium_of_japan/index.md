@@ -1,5 +1,5 @@
 ---
-title: "AQUARIUM FIGURE COLLECTION [水族館フィギュアコレクション] 日本の水族館"
+title: "日本の水族館"
 description: ""
 contentType: title
 titleId: kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan
@@ -19,7 +19,7 @@ figureIds:
   - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan/011
   - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan/012
 executiveProducer: "松村しのぶ"
-seriesName: "アクアテイルズ"
+seriesName: "AQUARIUM FIGURE COLLECTION [水族館フィギュアコレクション]"
 releaseStart: "2015.04"
 price: "400円 造形製作：海洋堂"
 species: "-"

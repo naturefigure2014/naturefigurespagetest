@@ -1,5 +1,5 @@
 ---
-title: "AQUARIUM FIGURE COLLECTION [水族館フィギュアコレクション] 日本の水族館（2019）"
+title: "日本の水族館（2019）"
 description: ""
 contentType: title
 titleId: kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan_2019
@@ -19,7 +19,7 @@ figureIds:
   - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan_2019/011
   - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan_2019/012
 executiveProducer: "-"
-seriesName: "アクアテイルズ"
+seriesName: "AQUARIUM FIGURE COLLECTION [水族館フィギュアコレクション]"
 releaseStart: "2019.10"
 price: "500円 造形製作：海洋堂 制作総指揮：松村しのぶ"
 species: "-"

@@ -1,5 +1,5 @@
 ---
-title: "水族館フィギュアコレクション [特別版] 深海生物 （2017年版）"
+title: "深海生物 （2017年版）"
 description: ""
 contentType: title
 titleId: kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai2
@@ -13,7 +13,7 @@ figureIds:
   - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai2/005
   - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai2/006
 executiveProducer: "-"
-seriesName: "アクアテイルズ"
+seriesName: "AQUARIUM FIGURE COLLECTION [水族館フィギュアコレクション] [特別版]"
 releaseStart: "2017.07"
 price: "500円 造形企画制作：海洋堂 制作総指揮：松村しのぶ"
 species: "-"
