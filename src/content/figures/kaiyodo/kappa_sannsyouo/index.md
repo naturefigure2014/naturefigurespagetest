@@ -10,7 +10,7 @@ figureIds:
   - kaiyodo/kappa_sannsyouo/001
   - kaiyodo/kappa_sannsyouo/002
 executiveProducer: "-"
-seriesName: "-"
+seriesName: ""
 releaseStart: "-"
 price: "-"
 species: "オオサンショウウオ"
@@ -19,8 +19,8 @@ genre:
   - "-"
 tags:
   - "-"
-coverImage: "img/kappa_sansyouo001.jpg"
-collectionImage: "img/kappa_sansyouo001.jpg"
+coverImage: "001/kappa_sansyouo001.jpg"
+collectionImage: "001/kappa_sansyouo001.jpg"
 ---
 
 原型制作：松村しのぶ<br />
