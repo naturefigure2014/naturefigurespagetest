@@ -61,6 +61,13 @@ const figures = defineCollection({
       speciesGroup: z.string().optional()
     })).default([]),
     collectionImage: z.union([z.string(), z.number()]).optional(),
+    collectionImageCrop: z.object({
+      aspectRatio: z.tuple([z.number().positive(), z.number().positive()]),
+      position: z.tuple([
+        z.number().min(0).max(100),
+        z.number().min(0).max(100)
+      ]).default([50, 50])
+    }).optional(),
     // 個別フィギュアページ専用の集合写真（collectionImageより小さく表示）
     figureTopImage: z.union([z.string(), z.number()]).optional(),
     resources: z.object({
@@ -83,7 +90,8 @@ const figures = defineCollection({
     topics: z.array(z.object({
       title: z.string(),
       images: z.array(z.union([z.string(), z.number()])).default([]),
-      comment: z.string().optional()
+      comment: z.string().optional(),
+      embedHtml: z.string().optional()
     })).default([])
   })
 });

@@ -3,7 +3,7 @@ title: "ヘラクレスオオカブト"
 description: ""
 contentType: figure
 titleId: kaiyodo/shokugann/WFC
-figureId: "003"
+figureId: "6月号"
 maker: "海洋堂"
 sculptor: "木下隆志"
 executiveProducer: "-"

@@ -236,6 +236,7 @@ const resourceSections = [
               </div>
             )}
             {topic.comment && <p class="topic-comment">{topic.comment}</p>}
+            {topic.embedHtml && <div class="topic-embed" set:html={topic.embedHtml}></div>}
           </div>
         </section>
       ))}

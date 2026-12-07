@@ -7,7 +7,7 @@ kind: series
 maker: "海洋堂"
 figureIds:
   - kaiyodo/shokugann/WFC/001
-  - kaiyodo/shokugann/WFC/002
+  - kaiyodo/animatales/syutenn/053
   - kaiyodo/shokugann/WFC/003
   - kaiyodo/shokugann/WFC/004
 executiveProducer: "-"

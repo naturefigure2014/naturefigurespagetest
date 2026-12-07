@@ -618,6 +618,16 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
   width: 100%;
   height: auto;
 }
+.title-collection-photo.is-cropped .topic-image-link {
+  aspect-ratio: var(--collection-image-ratio);
+  overflow: hidden;
+}
+.title-collection-photo.is-cropped img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--collection-image-position);
+}
 .figure-group-photo {
   margin-bottom: 14px;
   border: 1px solid #cfe0d8;

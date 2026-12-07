@@ -11,7 +11,7 @@ figureIds:
   - kaiyodo/dinotales/dinotales_2002_seismosaurus/003
   - kaiyodo/dinotales/dinotales_2002_seismosaurus/004
   - kaiyodo/dinotales/dinotales_2002_seismosaurus/005
-executiveProducer: "-"
+executiveProducer: "松村しのぶ"
 seriesName: "ダイノテイルズ"
 releaseStart: "-"
 price: "-"
@@ -21,13 +21,16 @@ genre:
   - "-"
 tags:
   - "-"
-coverImage: "img/dino2002_013.jpg"
-collectionImage: "img/dino2002_013.jpg"
+coverImage: "004/wonfes003.jpg"
+collectionImage: "004/wonfes003.jpg"
+collectionImageCrop:
+  aspectRatio: [16, 9]
+  position: [50, 50]
 topics:
   - title: "1/15スケールフィギュア（松村さん）"
     images:
-      - "img/seisumo001.jpg"
-      - "img/seisumo002.jpg"
+      - "../../../sculptors/MatsumuraShinobu/seismosaurus/seisumo001.jpg"
+      - "../../../sculptors/MatsumuraShinobu/seismosaurus/seisumo002.jpg"
     comment: |
       関連フィギュアとして、こちらは会場に展示された松村さんによる大型フィギュア。 世界最大の恐竜博2002の図録には、このフィギュアの制作に関する記事が掲載されています。 現在はフィギュアミュージアム黒壁に展示されています（2020.11現在）。
 ---

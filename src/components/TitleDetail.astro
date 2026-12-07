@@ -41,6 +41,7 @@ const hasCustomTitle = Boolean(entry.data.title1 || entry.data.title2);
 const collectionPhoto = entry.data.collectionImage
   ? resolveFigureImage(entry.id, entry.data.collectionImage)
   : undefined;
+const collectionImageCrop = entry.data.collectionImageCrop;
 const resourceSections = [
   ["解説書", "guide", entry.data.resources.guide],
   ["ディスプレイポップ", "display-pop", entry.data.resources.displayPop],
@@ -82,7 +83,12 @@ const resourceSections = [
       </header>
 
       {collectionPhoto && (
-        <div class="title-collection-photo">
+        <div
+          class:list={["title-collection-photo", { "is-cropped": collectionImageCrop }]}
+          style={collectionImageCrop
+            ? `--collection-image-ratio: ${collectionImageCrop.aspectRatio[0]} / ${collectionImageCrop.aspectRatio[1]}; --collection-image-position: ${collectionImageCrop.position[0]}% ${collectionImageCrop.position[1]}%;`
+            : undefined}
+        >
           <a
             class="topic-image-link"
             href={collectionPhoto}
