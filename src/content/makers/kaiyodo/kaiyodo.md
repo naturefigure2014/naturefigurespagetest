@@ -145,25 +145,4 @@ seriesSections:
   - listingName: 吉良かずやｵﾘｼﾞﾅﾙﾌｨｷﾞｭｱ
     name: 吉良かずやｵﾘｼﾞﾅﾙﾌｨｷﾞｭｱ
     format: オリジナル
-freeThemesDescription: ジャンルやシリーズにとらわれないテーマから、海洋堂のフィギュアを紹介します。
-freeThemesSections:
-  - name: 恐竜博限定フィギュア
-    format: ガチャ
-    cards:
-      - name: 「驚異の大恐竜博」(2004)
-        href: "/figures/kaiyodo/kyoryuhaku2004/"
-        sourceId: kaiyodo/kyoryuhaku2004
-        image: coverImage
-      - name: 世界の巨大恐竜博2006
-        href: "/figures/kaiyodo/kyoryuhaku2006/"
-        sourceId: kaiyodo/kyoryuhaku2006
-        image: coverImage
-      - name: アニマテイルズ 水辺の生き物
-        href: "#"
-        sourceId: kaiyodo/aqualand
-        image: img/aqualand_header.png
-      - name: アニマテイルズ 深海の生き物
-        href: "#"
-        sourceId: kaiyodo/aqualand
-        image: img/aqualand_header.png
 ---

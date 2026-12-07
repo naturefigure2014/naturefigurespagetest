@@ -171,6 +171,7 @@ const badgesForTitle = (section: (typeof entry.data.seriesSections)[number], tit
         </div>
       </section>
 
+      {entry.data.freeThemesSections.length > 0 && (
       <section class="maker-detail-section">
         <div class="maker-detail-section-heading"><span></span><h2>テーマから探す</h2></div>
         {entry.data.freeThemesDescription && <p class="maker-detail-section-description">{entry.data.freeThemesDescription}</p>}
@@ -191,6 +192,7 @@ const badgesForTitle = (section: (typeof entry.data.seriesSections)[number], tit
           ))}
         </div>
       </section>
+      )}
     </div>
   </div>
 </BaseLayout>
