@@ -1,4 +1,5 @@
 ---
+seriesName: "STAR TALES"
 title: "図録 王立科学博物館"
 description: ""
 contentType: title
@@ -9,7 +10,6 @@ figureIds:
   - kaiyodo/startales/ouritsu_EX/001
   - kaiyodo/startales/ouritsu_EX/002
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "-"
 price: "3,080円 出版：三才ブックス"
 species: "-"

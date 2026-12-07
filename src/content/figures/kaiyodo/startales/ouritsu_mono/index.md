@@ -1,5 +1,7 @@
 ---
+seriesName: "STAR TALES"
 title: "ワールドフォトプレス モノ・マガジン2003年8-16/9-2合併号 王立科学博物館 第一展示場 X1 鷲は舞い降りた アポロ11号"
+shortTitle: "王立科学博物館 第一展示場 X1 鷲は舞い降りた アポロ11号"
 description: ""
 contentType: title
 titleId: kaiyodo/startales/ouritsu_mono
@@ -9,7 +11,6 @@ figureIds:
   - kaiyodo/startales/ouritsu_mono/001
   - kaiyodo/startales/ouritsu_mono/002
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "-"
 price: "880円 出版：ワールドフォトプレス"
 species: "-"
