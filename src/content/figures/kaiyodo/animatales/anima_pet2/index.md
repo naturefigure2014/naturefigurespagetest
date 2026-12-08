@@ -60,6 +60,12 @@ resources:
     image: "img/pet2book1.jpg"
   package:
     image: "img/pet2hako.jpg"
+topics:
+  - title: "パッケージ"
+    images:
+      - "img/hako013.jpg"
+      - "img/hako014.jpg"
+    comment: |
 ---
 
 販売開始時期：2001年9月　販売元：フルタ<br />

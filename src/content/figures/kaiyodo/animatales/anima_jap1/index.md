@@ -59,6 +59,7 @@ topics:
   - title: "パッケージ(単品)"
     images:
       - "img/anima1hako1.jpg"
+      - "img/chocoegg1hako2.jpg"
     comment: |
   - title: "パッケージ(2個セット)"
     images:

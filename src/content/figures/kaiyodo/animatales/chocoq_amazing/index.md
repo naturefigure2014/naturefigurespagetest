@@ -53,6 +53,12 @@ resources:
     image: "img/chocoqamazingkaisetsu.jpg"
   package:
     image: "img/ChocoQAAhakoL.jpg"
+topics:
+  - title: "パッケージ"
+    images:
+      - "img/hako032.jpg"
+      - "img/hako033.jpg"
+    comment: |
 ---
 
 販売開始時期：2003年11月　発売者：タカラ　販売者：ドリームズ・カム・トゥルー<br />

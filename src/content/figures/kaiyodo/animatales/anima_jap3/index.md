@@ -73,11 +73,12 @@ collectionImage: "img/anima_jap3_071.jpg"
 topics:
   - title: "パッケージ(単品)"
     images:
-      - "img/chocoegg3hako.jpg"
+      - "img/chocoegg3hako1.jpg"
+      - "img/anima3hako.jpg"
     comment: |
   - title: "パッケージ(2個セット)"
     images:
-      - "img/chocoegg3hako2.jpg"
+      - "img/chocoegg3hako3.jpg"
     comment: |
   - title: "パッケージ(ボックス)"
     images:

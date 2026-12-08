@@ -55,6 +55,13 @@ resources:
     image: "img/chocoqpet5.jpg"
     description: |
       今回のテーマカラーである赤を基調としたデザイン。
+topics:
+  - title: "パッケージ"
+    images:
+      - "img/ChocoQPet5hakoL.jpg"
+      - "img/hako030.jpg"
+      - "img/hako031.jpg"
+    comment: |
 ---
 
 発売日：2005年10月　販売元：タカラ<br />

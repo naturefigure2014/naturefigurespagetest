@@ -27,6 +27,12 @@ resources:
     image: "img/parco005.jpg"
     description: |
       未開封のものを譲っていただきました。おそらくヒメネズミは入っていないでしょう。賞味期限は02年01月。食べたら死にます。
+topics:
+  - title: "パッケージ"
+    images:
+      - "img/anima5hakoparco.jpg"
+      - "img/parcohako.jpg"
+    comment: |
 ---
 
 販売時期：2001年2月2日～2月14日　原型製作：松村しのぶ<br />
