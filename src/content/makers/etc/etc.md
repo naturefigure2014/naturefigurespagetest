@@ -62,7 +62,6 @@ seriesSections:
     format: 食玩
     titleIds:
       - furuta/dinomodels
-      - furuta/chocoegg_omoshiro
       - furuta/chocoegg_omoshiro6
       - furuta/chocoegg_omoshiro_senzanko
       - furuta/chocoegg_omoshiro7
