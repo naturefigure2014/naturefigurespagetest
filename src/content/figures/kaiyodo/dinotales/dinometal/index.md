@@ -22,8 +22,8 @@ freetag:
     value: "味覚糖"
   - label: "造形企画制作"
     value: "海洋堂"
-coverImage: "001/dinometal001.jpg"
-collectionImage: "001/dinometal001.jpg"
+coverImage: "001/dinometal009.jpg"
+collectionImage: "001/dinometal009.jpg"
 ---
 
 販売開始時期：2003年2月　価格???　販売元：味覚糖　造形企画制作：海洋堂<br />
