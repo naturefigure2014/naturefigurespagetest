@@ -1,5 +1,6 @@
 ---
 title: "チョコラザウルス 恐竜・古代生物フィギュアコレクション キャンペーン品・販促品"
+shortTitle: "チョコラザウルス 販促品"
 description: ""
 contentType: title
 titleId: kaiyodo/dinotales/dinotales1_sp

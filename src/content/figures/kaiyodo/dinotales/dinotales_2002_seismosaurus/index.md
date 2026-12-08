@@ -1,5 +1,6 @@
 ---
 title: "チョコラザウルス 恐竜・古代生物フィギュアコレクション 「世界最大の恐竜博2002」限定 セイスモサウルス"
+shortTitle: "チョコラザウルス 世界最大の恐竜博2002 セイスモサウルス"
 description: ""
 contentType: title
 titleId: kaiyodo/dinotales/dinotales_2002_seismosaurus
