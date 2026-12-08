@@ -21,8 +21,8 @@ genre:
   - "-"
 tags:
   - "-"
-coverImage: "img/mihon2_001.jpg"
-collectionImage: "img/mihon2_001.jpg"
+coverImage: "001/mihon2_001.jpg"
+collectionImage: "001/mihon2_001.jpg"
 ---
 
 このページではチョコエッグに関する販売促進物やその他グッズを紹介します。<br />
