@@ -1,5 +1,6 @@
 ---
 title: "チョコエッグ ペット動物コレクション 第1弾"
+shortTitle: "チョコエッグ ペット動物1"
 description: ""
 contentType: title
 titleId: kaiyodo/animatales/anima_pet1

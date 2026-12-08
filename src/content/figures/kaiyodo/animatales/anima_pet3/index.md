@@ -1,5 +1,6 @@
 ---
 title: "チョコQ アニマテイルズ ペット動物3"
+shortTitle: "チョコQ ペット動物3"
 description: ""
 contentType: title
 titleId: kaiyodo/animatales/anima_pet3
