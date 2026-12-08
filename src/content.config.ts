@@ -1,4 +1,12 @@
 import { defineCollection, z } from "astro:content";
+import { glob } from "astro/loaders";
+
+const contentLoader = (collection: string) =>
+  glob({
+    pattern: "**/*.md",
+    base: `./src/content/${collection}`,
+    generateId: ({ entry }) => entry.replace(/\\/g, "/").replace(/\.md$/i, "")
+  });
 
 const common = {
   title: z.string(),
@@ -18,7 +26,7 @@ const resourceSchema = z.object({
 });
 
 const figures = defineCollection({
-  type: "content",
+  loader: contentLoader("figures"),
   schema: z.object({
     ...common,
     contentType: z.enum(["figure", "title"]).default("figure"),
@@ -104,7 +112,7 @@ const seriesCardBadge = z.object({
 });
 
 const works = defineCollection({
-  type: "content",
+  loader: contentLoader("works"),
   schema: z.union([
     z.object({
       ...common,
@@ -118,7 +126,7 @@ const works = defineCollection({
 });
 
 const blog = defineCollection({
-  type: "content",
+  loader: contentLoader("blog"),
   schema: z.object({
     ...common,
     category: z.enum(["diary", "event", "outing", "note"]).default("note"),
@@ -131,7 +139,7 @@ const blog = defineCollection({
 });
 
 const makers = defineCollection({
-  type: "content",
+  loader: contentLoader("makers"),
   schema: z.object({
     maker: z.string(),
     pageTitle: z.string().optional(),
@@ -200,7 +208,7 @@ const makers = defineCollection({
 });
 
 const sculptors = defineCollection({
-  type: "content",
+  loader: contentLoader("sculptors"),
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),
