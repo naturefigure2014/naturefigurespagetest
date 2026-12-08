@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "海洋堂×北陸製菓"
 title: "ハムスターズランチ【ひま種】 ハムスターフィギュアコレクション"
+shortTitle: "ハムスターズランチ【ひま種】"
 description: ""
 contentType: title
 titleId: kaiyodo/lunch/HamstersLunchi
