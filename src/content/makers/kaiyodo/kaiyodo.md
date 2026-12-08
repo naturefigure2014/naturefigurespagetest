@@ -36,6 +36,12 @@ seriesSections:
     name: アクアテイルズ
     format: ガチャ
     href: "/makers/kaiyodo/aquatales/"
+    titleIds:
+      - kaiyodo/aquatales/komekko1
+      - kaiyodo/aquatales/kyoto
+      - kaiyodo/aquatales/zuroku/zuroku1
+      - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan
+      - kaiyodo/poly_aquatales1
   - listingName: その他食玩・書籍付属フィギュア
     format: 食玩
     href: "/makers/kaiyodo/syokugan/"
