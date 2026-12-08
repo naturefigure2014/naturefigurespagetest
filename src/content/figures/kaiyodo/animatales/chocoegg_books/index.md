@@ -23,8 +23,8 @@ freetag:
     value: "講談社"
   - label: "出版社"
     value: "講談社"
-coverImage: "img/chocoeggbook001.jpg"
-collectionImage: "img/chocoeggbook001.jpg"
+coverImage: "001/chocoeggbook001.jpg"
+collectionImage: "001/chocoeggbook001.jpg"
 ---
 
 【チョコエッガー】<br />

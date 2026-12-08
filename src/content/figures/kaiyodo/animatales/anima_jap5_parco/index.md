@@ -18,8 +18,8 @@ genre:
   - "-"
 tags:
   - "-"
-coverImage: "img/parco002.jpg"
-collectionImage: "img/parco002.jpg"
+coverImage: "001/parco002.jpg"
+collectionImage: "001/parco002.jpg"
 resources:
   guide:
     image: "img/himenezumibook.jpg"

@@ -23,8 +23,8 @@ freetag:
     value: "（株）大洋書房"
   - label: "発売"
     value: "アクアハウス（株）"
-coverImage: "img/anima_chocoq_book_010.jpg"
-collectionImage: "img/anima_chocoq_book_010.jpg"
+coverImage: "../chocoq_zassi/img/anima_chocoq_book_010.jpg"
+collectionImage: "../chocoq_zassi/img/anima_chocoq_book_010.jpg"
 ---
 
 発売日：2004年　価格：1,280円　発行：（株）大洋書房　発売：アクアハウス（株）<br />
