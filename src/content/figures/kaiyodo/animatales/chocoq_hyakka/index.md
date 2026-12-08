@@ -21,8 +21,8 @@ tags:
 freetag:
   - label: "出版社"
     value: "小学館"
-coverImage: "img/anima_chocoq_book004.jpg"
-collectionImage: "img/anima_chocoq_book004.jpg"
+coverImage: "../chocoq_zassi/img/anima_chocoq_book004.jpg"
+collectionImage: "../chocoq_zassi/img/anima_chocoq_book004.jpg"
 resources:
   guide:
     image: "chocoq_zassi/img/chocoqqhyakka.jpg"

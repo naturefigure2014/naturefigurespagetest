@@ -28,8 +28,8 @@ freetag:
     value: "カムリツクシガモ"
   - label: "カプセルカラー"
     value: "青"
-coverImage: "img/kannmuri002.jpg"
-collectionImage: "img/kannmuri002.jpg"
+coverImage: "001/kannmuri002.jpg"
+collectionImage: "001/kannmuri002.jpg"
 ---
 
 ### 概要

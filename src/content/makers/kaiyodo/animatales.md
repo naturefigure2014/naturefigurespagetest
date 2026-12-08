@@ -49,15 +49,27 @@ seriesSections:
         badges:
           - label: serieseNo
             text: "ペット2"
-      - kaiyodo/animatales/chocoegg_books
-      - kaiyodo/animatales/chocoegg_books2
+      - id: kaiyodo/animatales/chocoegg_books
+        badges:
+          - label: serieseNo
+            text: "書籍"
+      - id: kaiyodo/animatales/chocoegg_books2
+        badges:
+          - label: serieseNo
+            text: "書籍"
       - kaiyodo/animatales/chocoegg_classic
       - kaiyodo/animatales/chocoegg_gold
       - kaiyodo/animatales/chocoegg_hako
       - kaiyodo/animatales/chocoegg_hansoku
       - kaiyodo/animatales/chocoegg_hongkong
-      - kaiyodo/animatales/chocoegg_hyakka1
-      - kaiyodo/animatales/chocoegg_hyakka2
+      - id: kaiyodo/animatales/chocoegg_hyakka1
+        badges:
+          - label: serieseNo
+            text: "書籍"
+      - id: kaiyodo/animatales/chocoegg_hyakka2
+        badges:
+          - label: serieseNo
+            text: "書籍"
   - name: 週刊日本の天然記念物　動物編　立体動物模型
     format: 書籍付録
     description: 週刊誌の付録となったもの。
@@ -116,18 +128,36 @@ seriesSections:
         badges:
           - label: serieseNo
             text: "11"
-      - kaiyodo/animatales/chocoq_hyakka
-      - kaiyodo/animatales/chocoq_shokuganmagazine
+      - id: kaiyodo/animatales/chocoq_hyakka
+        badges:
+          - label: serieseNo
+            text: "書籍"
+      - id: kaiyodo/animatales/chocoq_shokuganmagazine
+        badges:
+          - label: serieseNo
+            text: "書籍"
       - id: kaiyodo/animatales/chocoq_sp
         badges:
           - label: limited
       - id: kaiyodo/animatales/chocoq_takashimaya
         badges:
           - label: limited
-      - kaiyodo/animatales/chocoq_zassi
-      - kaiyodo/animatales/anima_pet3
-      - kaiyodo/animatales/anima_pet4
-      - kaiyodo/animatales/anima_pet5
+      - id: kaiyodo/animatales/chocoq_zassi
+        badges:
+          - label: serieseNo
+            text: "書籍"
+      - id: kaiyodo/animatales/anima_pet3
+        badges:
+          - label: serieseNo
+            text: "ペット3"
+      - id: kaiyodo/animatales/anima_pet4
+        badges:
+          - label: serieseNo
+            text: "ペット4"
+      - id: kaiyodo/animatales/anima_pet5
+        badges:
+          - label: serieseNo
+            text: "ペット5"
       - kaiyodo/animatales/chocoq_amazing
   - name: カプセルQミュージアム 日本の動物コレクション
     format: ガチャ
