@@ -1,5 +1,6 @@
 ---
 title: "チョコQ アニマテイルズ 日本の動物8"
+shortTitle: "チョコQ 日本の動物8"
 description: ""
 contentType: title
 titleId: kaiyodo/animatales/anima_jap8
