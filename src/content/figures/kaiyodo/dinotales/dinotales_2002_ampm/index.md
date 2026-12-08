@@ -1,5 +1,6 @@
 ---
 title: "チョコラザウルス 恐竜・古代生物フィギュアコレクション 「世界最大の恐竜博2002」 ampm限定 恐竜コレクション"
+shortTitle: "チョコラザウルス 世界最大の恐竜博2002 ampm限定"
 description: ""
 contentType: title
 titleId: kaiyodo/dinotales/dinotales_2002_ampm
