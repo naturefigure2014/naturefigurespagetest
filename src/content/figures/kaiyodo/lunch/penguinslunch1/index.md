@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "海洋堂×北陸製菓"
 title: "ペンギンズランチビスケット ペンギンズフィギュアコレクション1"
+shortTitle: "ペンギンズランチ1"
 description: ""
 contentType: title
 titleId: kaiyodo/lunch/penguinslunch1
