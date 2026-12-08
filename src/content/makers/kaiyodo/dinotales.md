@@ -39,10 +39,17 @@ seriesSections:
       - id: kaiyodo/dinotales/dinotales_2002_ampm
         badges:
           - label: limited
-      - kaiyodo/dinotales/dinotales_2002_seismosaurus
+      - id: kaiyodo/dinotales/dinotales_2002_seismosaurus
+        badges:
+          - label: limited
       - kaiyodo/dinotales/dinometal
-      - kaiyodo/dinotales/dinotales_book
-      - kaiyodo/dinotales/dinotales_jurassic
+      - id: kaiyodo/dinotales/dinotales_book
+        badges:
+          - label: serieseNo
+            text: 書籍
+      - id: kaiyodo/dinotales/dinotales_jurassic
+        badges:
+          - label: limited
   - name: 恐竜模型図鑑
     format: 食玩
     titleIds:
