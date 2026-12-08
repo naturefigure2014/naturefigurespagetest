@@ -1,5 +1,6 @@
 ---
 title: "チョコラザウルス 恐竜・古代生物フィギュアコレクション Limited Edition JURASSIC PARK INSTITUTE TOUR 限定版"
+shortTitle: "チョコラザウルス JURASSIC PARK INSTITUTE TOUR 限定版"
 description: ""
 contentType: title
 titleId: kaiyodo/dinotales/dinotales_jurassic
