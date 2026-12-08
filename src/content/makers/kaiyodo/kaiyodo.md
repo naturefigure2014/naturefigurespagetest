@@ -26,6 +26,12 @@ seriesSections:
     name: ダイノテイルズ
     format: ガチャ
     href: "/makers/kaiyodo/dinotales/"
+    titleIds:
+      - kaiyodo/dinotales/dinotales1
+      - kaiyodo/dinotales/dinotales4
+      - kaiyodo/dinotales/dinotales_2002
+      - kaiyodo/dinotales/dinotales5
+      - kaiyodo/dinotales/dinotales_sofubi/2001/tyranno_normal
   - listingName: アクアテイルズ
     name: アクアテイルズ
     format: ガチャ
