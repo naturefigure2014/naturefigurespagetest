@@ -1,5 +1,6 @@
 ---
 title: "恐竜模型図鑑 海洋堂 ダイノテイルズ6"
+shortTitle: "恐竜模型図鑑 ダイノテイルズ6"
 description: ""
 contentType: title
 titleId: kaiyodo/dinotales/dinotales6
