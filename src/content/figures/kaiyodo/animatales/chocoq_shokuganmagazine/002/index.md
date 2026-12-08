@@ -15,22 +15,22 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "anima_chocoq_book001.jpg"
-coverImage: "anima_chocoq_book001.jpg"
+figureTopImage: "../../chocoq_zassi/img/anima_chocoq_book001.jpg"
+coverImage: "../../chocoq_zassi/img/anima_chocoq_book001.jpg"
 topics:
   - title: ""
     images:
-      - "anima_chocoq_book001.jpg"
-      - "anima_chocoq_book002.jpg"
+      - "../../chocoq_zassi/img/anima_chocoq_book001.jpg"
+      - "../../chocoq_zassi/img/anima_chocoq_book002.jpg"
   - title: ""
     images:
-      - "anima_chocoq_book003.jpg"
-      - "anima_chocoq_sp006.jpg"
+      - "../../chocoq_zassi/img/anima_chocoq_book003.jpg"
+      - "../../chocoq_sp/006/anima_chocoq_sp006.jpg"
     comment: |
       さまざまな色になるサワガニ。 日本の動物では全4種類が存在します。
   - title: ""
     images:
-      - "chocoq9spbook.jpg"
+      - "../../chocoq_zassi/img/chocoq9spbook.jpg"
     comment: |
       解説書も付属。
 ---
