@@ -56,6 +56,11 @@ resources:
       キャンペーン告知あり・なし "ボクサームササビ"に注目。
   package:
     image: "img/chocoegg4hako.jpg"
+topics:
+  - title: "パッケージ"
+    images:
+      - "img/anima4hako.jpg"
+    comment: |
 ---
 
 ### 概要

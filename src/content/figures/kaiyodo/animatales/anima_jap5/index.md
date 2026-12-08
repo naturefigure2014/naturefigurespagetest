@@ -55,6 +55,11 @@ resources:
       前期版は白地。解説書は別紙。 後期版は青地。モノによってはBE-PAL読者投票の結果アリ。
   package:
     image: "img/chocoegg5hako.jpg"
+topics:
+  - title: "パッケージ"
+    images:
+      - "img/anima5hako.jpg"
+    comment: |
 ---
 ### 概要
 販売開始時期：2001年3月　販売元：フルタ　原型製作：松村しのぶ　カプセルカラー：青<br />

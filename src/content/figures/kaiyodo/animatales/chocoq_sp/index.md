@@ -35,6 +35,12 @@ resources:
     image: "img/chocoqlimitedkaisetsu.jpg"
   package:
     image: "img/ChocoQSPhakoL.jpg"
+topics:
+  - title: "パッケージ"
+    images:
+      - "img/hako034.jpg"
+      - "img/hako035.jpg"
+    comment: |
 ---
 
 販売時期：2004年12月25日～2005年1月10日　販売元：タカラ<br />

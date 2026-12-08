@@ -41,6 +41,14 @@ resources:
     image: "img/chocoq11kaisetsu.jpg"
   package:
     image: "img/chocoQ11hako1.jpg"
+topics:
+  - title: "パッケージ"
+    images:
+      - "img/chocoQ11hako2.jpg"
+      - "img/ChocoQ11hakoL.jpg"
+      - "img/hako028.jpg"
+      - "img/hako029.jpg"
+    comment: |
 ---
 
 ### 概要

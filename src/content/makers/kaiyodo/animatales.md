@@ -59,7 +59,6 @@ seriesSections:
             text: "書籍"
       - kaiyodo/animatales/chocoegg_classic
       - kaiyodo/animatales/chocoegg_gold
-      - kaiyodo/animatales/chocoegg_hako
       - kaiyodo/animatales/chocoegg_hansoku
       - kaiyodo/animatales/chocoegg_hongkong
       - id: kaiyodo/animatales/chocoegg_hyakka1
