@@ -1,5 +1,6 @@
 ---
 title: "ASAHIYAMA Capsule ZOO 【オオカミの森】完成記念数量限定公式フィギュア"
+shortTitle: "旭山カプセルズー 【オオカミの森】完成記念数量限定公式フィギュア"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/asahiyama/asahiyama_limited

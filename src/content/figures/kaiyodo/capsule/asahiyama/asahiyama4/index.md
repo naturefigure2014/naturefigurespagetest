@@ -1,5 +1,6 @@
 ---
 title: "ASAHIYAMA Capsule ZOO Vol.4 スノードーム"
+shortTitle: "旭山カプセルズー4 スノードーム"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/asahiyama/asahiyama4
