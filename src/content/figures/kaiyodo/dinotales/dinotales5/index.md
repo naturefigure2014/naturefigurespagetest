@@ -1,5 +1,6 @@
 ---
 title: "恐竜模型図鑑 海洋堂C.C.ザウルス DINOTALES-5"
+shortTitle: "恐竜模型図鑑 C.C.ザウルス"
 description: ""
 contentType: title
 titleId: kaiyodo/dinotales/dinotales5
