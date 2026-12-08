@@ -1,6 +1,9 @@
 {
   "name": "nature-figure",
   "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
