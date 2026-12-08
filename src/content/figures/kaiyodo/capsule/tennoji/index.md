@@ -1,5 +1,6 @@
 ---
 title: "海洋堂 天王寺動物園公式 カプセルフィギュア TENNOJI Capsule ZOO"
+shortTitle: "天王寺カプセルズー"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/tennoji

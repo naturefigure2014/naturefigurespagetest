@@ -1,5 +1,6 @@
 ---
 title: "ASAHIYAMA Capsule ZOO Vol.2 旭山動物園マグネット/ ASAHIYAMA Magnet ZOO ファミリーマート限定 旭山動物園マグネット・ズー"
+shortTitle: "旭山カプセルズー2 旭山動物園マグネット"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/asahiyama/asahiyama2
@@ -30,6 +31,10 @@ freetag:
 coverImage: "img/asahiyama2_013.jpg"
 collectionImage: "img/asahiyama2_013.jpg"
 resources:
+  guide:
+    images:
+      - "img/asahiyama2_book2.jpg"
+      - "img/asahiyama2book.jpg"
   package:
     image: "img/asahiyama2fukuro.jpg"
 ---

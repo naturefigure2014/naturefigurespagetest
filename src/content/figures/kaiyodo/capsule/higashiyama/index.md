@@ -1,5 +1,6 @@
 ---
 title: "東山動植物園 CAPSULE ZOO"
+shortTitle: "東山カプセルズー"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/higashiyama

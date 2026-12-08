@@ -1,5 +1,6 @@
 ---
 title: "ASAHIYAMA Capsule ZOO Vol.3 旭山動物園ヴィネット"
+shortTitle: "旭山カプセルズー3 旭山動物園ヴィネット"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/asahiyama/asahiyama3

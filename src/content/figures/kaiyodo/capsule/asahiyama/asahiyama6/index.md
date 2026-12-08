@@ -1,5 +1,6 @@
 ---
 title: "ASAHIYAMA Capsule ZOO Vol.6 旭山動物園マグネット"
+shortTitle: "旭山カプセルズー6 旭山動物園マグネット"
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/asahiyama/asahiyama6
