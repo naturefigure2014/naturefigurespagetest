@@ -20,9 +20,18 @@ seriesSections:
           - label: serieseNo
             text: 第1弾
       - kaiyodo/dinotales/dinotales1_ver2
-      - kaiyodo/dinotales/dinotales2
-      - kaiyodo/dinotales/dinotales3
-      - kaiyodo/dinotales/dinotales4
+      - id: kaiyodo/dinotales/dinotales2
+        badges:
+          - label: serieseNo
+            text: 第2弾
+      - id: kaiyodo/dinotales/dinotales3
+        badges:
+          - label: serieseNo
+            text: 第3弾
+      - id: kaiyodo/dinotales/dinotales4
+        badges:
+          - label: serieseNo
+            text: 第4弾
       - kaiyodo/dinotales/dinotales1_sp
       - id: kaiyodo/dinotales/dinotales_2002
         badges:
@@ -30,16 +39,32 @@ seriesSections:
       - id: kaiyodo/dinotales/dinotales_2002_ampm
         badges:
           - label: limited
-      - kaiyodo/dinotales/dinotales_2002_seismosaurus
+      - id: kaiyodo/dinotales/dinotales_2002_seismosaurus
+        badges:
+          - label: limited
       - kaiyodo/dinotales/dinometal
-      - kaiyodo/dinotales/dinotales_book
-      - kaiyodo/dinotales/dinotales_jurassic
+      - id: kaiyodo/dinotales/dinotales_book
+        badges:
+          - label: serieseNo
+            text: 書籍
+      - id: kaiyodo/dinotales/dinotales_jurassic
+        badges:
+          - label: limited
   - name: 恐竜模型図鑑
     format: 食玩
     titleIds:
-      - kaiyodo/dinotales/dinotales5
-      - kaiyodo/dinotales/dinotales6
-      - kaiyodo/dinotales/dinotales7
+      - id: kaiyodo/dinotales/dinotales5
+        badges:
+          - label: serieseNo
+            text: 第5弾
+      - id: kaiyodo/dinotales/dinotales6
+        badges:
+          - label: serieseNo
+            text: 第6弾
+      - id: kaiyodo/dinotales/dinotales7
+        badges:
+          - label: serieseNo
+            text: 第7弾
   - name: ダイノテイルズ・コレクションシリーズ
     format: 食玩
     titleIds:
