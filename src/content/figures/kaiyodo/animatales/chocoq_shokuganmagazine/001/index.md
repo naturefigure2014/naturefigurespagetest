@@ -15,19 +15,19 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "anima_chocoq_book_010.jpg"
-coverImage: "anima_chocoq_book_010.jpg"
+figureTopImage: "../../chocoq_zassi/img/anima_chocoq_book_010.jpg"
+coverImage: "../../chocoq_zassi/img/anima_chocoq_book_010.jpg"
 topics:
   - title: ""
     images:
-      - "anima_chocoq_book_010.jpg"
-      - "anima_chocoq_book_011.jpg"
+      - "../../chocoq_zassi/img/anima_chocoq_book_010.jpg"
+      - "../../chocoq_zassi/img/anima_chocoq_book_011.jpg"
     comment: |
       やや色が薄めのヤエヤマミナミイシガメ。 色見本と比べるとだいぶ緑が強い。
   - title: ""
     images:
-      - "anima_chocoq_book_008.jpg"
-      - "anima_chocoq_book_009.jpg"
+      - "../../chocoq_zassi/img/anima_chocoq_book_008.jpg"
+      - "../../chocoq_zassi/img/anima_chocoq_book_009.jpg"
     comment: |
       日本の動物９と比較。腹部の模様も面積が小さい。
 ---
