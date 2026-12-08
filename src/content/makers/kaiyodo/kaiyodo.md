@@ -46,9 +46,11 @@ seriesSections:
     format: 食玩
     href: "/makers/kaiyodo/syokugan/"
     titleIds:
-      - kaiyodo/shokugann/MyHappyAIBO
-      - kaiyodo/shokugann/reddataanimals
-      - kaiyodo/shokugann/sakamotoryoma
+      - kaiyodo/lunch/zoorasia
+      - kaiyodo/startales/ouritsu1
+      - kaiyodo/lunch/penguinslunch1
+      - kaiyodo/daiei
+      - kaiyodo/shokugann/hokkaido_land
   - listingName: カプセルQミュージアム
     name: カプセルQミュージアム
     format: ガチャ
