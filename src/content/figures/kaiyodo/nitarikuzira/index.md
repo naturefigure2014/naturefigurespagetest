@@ -20,8 +20,12 @@ freetag:
 figureTopImage: "img/nitarikuzira001.jpg"
 coverImage: "img/nitarikuzira001.jpg"
 resources:
+  guide:
+    image: "img/nitari_kaisetsu.jpg"
   package:
-    image: "img/nitarikuzira004.jpg"
+    images:
+      - "img/nitarikuzira004.jpg"
+      - "img/nitari_hako.jpg"
     description: |
       今回はスポンジ素材の梱包材ではなくプラスチックのパッケージ。
 topics:
