@@ -12,7 +12,8 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "^6.4.8",
+    "@astrojs/markdown-remark": "^7.3.10",
+    "astro": "^7.4.14",
     "js-yaml": "^5.5.0"
   }
 }
