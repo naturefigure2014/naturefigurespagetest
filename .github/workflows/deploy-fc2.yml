@@ -77,7 +77,7 @@ jobs:
         uses: actions/cache@v4
         with:
           path: node_modules/.astro
-          key: astro-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: astro-${{ runner.os }}-${{ github.run_id }}
           restore-keys: |
             astro-${{ runner.os }}-
 
