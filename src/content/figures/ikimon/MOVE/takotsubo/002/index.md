@@ -27,11 +27,11 @@ topics:
     images:
       - "takotsubo011.jpg"
       - "takotsubo012.jpg"
-  - title: "マダコのフィギュア"
+  - title: ""
     images:
       - "takotsubo013.jpg"
       - "takotsubo014.jpg"
-  - title: ""
+  - title: "マダコのフィギュア"
     images:
       - "takotsubo024.jpg"
 ---
