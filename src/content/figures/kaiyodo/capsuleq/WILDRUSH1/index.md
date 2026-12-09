@@ -1,5 +1,6 @@
 ---
 title: "WILD RUSH ワイルド・ラッシュ 真・世界動物誌 第1章 アフリカ・サバンナ編"
+shortTitle: "ワイルド・ラッシュ1 アフリカ・サバンナ編"
 description: ""
 contentType: title
 kind: series

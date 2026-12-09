@@ -1,5 +1,6 @@
 ---
 title: "WILD RUSH ワイルド・ラッシュ 真・世界動物誌 第3章 極地・北極圏編"
+shortTitle: "ワイルド・ラッシュ3 極地・北極圏編"
 description: ""
 contentType: title
 kind: series
