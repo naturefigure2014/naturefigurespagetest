@@ -7,14 +7,54 @@ import { resolveFigureImage } from "../../../../lib/figure-images";
 import { resolveMakerImage } from "../../../../lib/maker-images";
 import { makerNames } from "../../../../lib/maker";
 import { siteUrl } from "../../../../lib/site-url";
+import { cacheKeyFor } from "../../../../lib/cache-key.mjs";
 
 export async function getStaticPaths() {
   const makerPages = await getCollection("makers");
+  const entries = makerPages;
+  const figures = await getCollection("figures");
+
+  const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
+  const referencedIds = (entry: (typeof entries)[number]) => {
+    const ids = new Set<string>();
+    const add = (value: unknown) => {
+      if (typeof value === "string") ids.add(normalizeId(value));
+      else if (value && typeof value === "object" && "id" in value) {
+        const id = (value as { id?: unknown }).id;
+        if (typeof id === "string") ids.add(normalizeId(id));
+      }
+    };
+    const addCard = (card: { sourceId?: string }) => {
+      if (card.sourceId) ids.add(normalizeId(card.sourceId));
+    };
+    for (const section of entry.data.seriesSections ?? []) {
+      section.itemIds?.forEach(add);
+      section.titleIds?.forEach(add);
+      section.cards?.forEach(addCard);
+    }
+    for (const section of entry.data.freeThemesSections ?? []) {
+      section.cards?.forEach(addCard);
+    }
+    for (const genre of entry.data.genres ?? []) {
+      if (genre.sourceId) ids.add(normalizeId(genre.sourceId));
+    }
+    if (entry.data.heroSourceId) ids.add(normalizeId(entry.data.heroSourceId));
+    return ids;
+  };
   const genrePages = makerPages.filter((entry) => entry.data.genreSlug);
-  return genrePages.map((entry) => ({
-    params: { slug: entry.data.genreSlug },
-    props: { entry }
-  }));
+  return genrePages.map((entry) => {
+    const refs = referencedIds(entry);
+    const keyFigures = figures.filter(
+      (item) =>
+        makerNames(item.data.maker).includes(entry.data.maker) ||
+        refs.has(normalizeId(item.id))
+    );
+    return {
+      params: { slug: entry.data.genreSlug },
+      props: { entry },
+      cacheKey: cacheKeyFor([entry, ...keyFigures])
+    };
+  });
 }
 
 const { entry: page } = Astro.props;

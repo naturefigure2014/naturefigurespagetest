@@ -7,6 +7,7 @@ import { getThemeGroupOf, getThemeGroups, getThemeNodeOf } from "../../../lib/th
 import { getSpeciesEntries } from "../../../lib/species";
 import { getEffectiveThemes } from "../../../lib/habitat";
 import { siteUrl } from "../../../lib/site-url";
+import { cacheKeyFor, dataFileHash } from "../../../lib/cache-key.mjs";
 
 export async function getStaticPaths() {
   const allFigures = (await getCollection("figures")).filter(
@@ -19,16 +20,33 @@ export async function getStaticPaths() {
         node.children.length > 0 ? node.children : [node.name]
       )
     );
-  const paths: { params: { theme: string; species: string } }[] = [];
+  const extras = [
+    dataFileHash("themes.yaml"),
+    dataFileHash("habitat-themes.yaml"),
+    dataFileHash("species.yaml")
+  ];
+  const paths: { params: { theme: string; species: string }; cacheKey: string }[] = [];
   for (const theme of creatureThemes) {
-    const speciesSet = new Set<string>();
+    const membersBySpecies = new Map<string, typeof allFigures>();
     for (const figure of allFigures) {
       if (!getEffectiveThemes(figure.data).has(theme)) continue;
-      for (const entry of getSpeciesEntries(figure.data)) {
-        if (entry.species && entry.species !== "-") speciesSet.add(entry.species);
+      const names = new Set(
+        getSpeciesEntries(figure.data)
+          .map((entry) => entry.species)
+          .filter((species) => species && species !== "-")
+      );
+      for (const species of names) {
+        const members = membersBySpecies.get(species) ?? [];
+        members.push(figure);
+        membersBySpecies.set(species, members);
       }
     }
-    for (const species of speciesSet) paths.push({ params: { theme, species } });
+    for (const [species, members] of membersBySpecies) {
+      paths.push({
+        params: { theme, species },
+        cacheKey: cacheKeyFor(members, extras)
+      });
+    }
   }
   return paths;
 }
