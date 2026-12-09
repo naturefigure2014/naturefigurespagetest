@@ -17,7 +17,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2021.05"
 price: "400円"
 coverImage: "img/yudoku2_020.jpg"
-collectionImage: "img/yudoku2_002.jpg"
+collectionImage: "img/yudoku2_020.jpg"
 resources:
   guide:
     image: "img/yudoku2_book.jpg"
@@ -30,10 +30,10 @@ topics:
 ---
 
 ■概要<br />
-			販売開始：2021年5月　販売元：海洋堂　価格：400円　造形総指揮：松村しのぶ<br />
-			公式サイト：<a href="https://kaiyodo.co.jp/items/capsule/cqm133/" target="_blank">コチラ</a><br />
-			シリーズ第２弾。「<a href="../yudokukikenn">2014年に発売された第１弾</a>なんかオタク以外覚えてねーよ！」というツッコミをしてはいけない。<br />
-			<br />
-			■仕様<br />
-			前作は軟質素材でジョークグッズ的な側面を持ち、モノによっては（というかカエルが）姿勢を保てないという、フィギュアとして飾るには問題がありました。<br />
-			一方で本作はそれほどやわらかいというわけでは無いので、ストラップを外せばいつものようにフィギュアとして楽しめます。<br />
+販売開始：2021年5月　販売元：海洋堂　価格：400円　造形総指揮：松村しのぶ<br />
+公式サイト：<a href="https://kaiyodo.co.jp/items/capsule/cqm133/" target="_blank">コチラ</a><br />
+シリーズ第２弾。「<a href="../yudokukikenn">2014年に発売された第１弾</a>なんかオタク以外覚えてねーよ！」というツッコミをしてはいけない。<br />
+<br />
+■仕様<br />
+前作は軟質素材でジョークグッズ的な側面を持ち、モノによっては（というかカエルが）姿勢を保てないという、フィギュアとして飾るには問題がありました。<br />
+一方で本作はそれほどやわらかいというわけでは無いので、ストラップを外せばいつものようにフィギュアとして楽しめます。<br />

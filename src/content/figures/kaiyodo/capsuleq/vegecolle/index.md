@@ -20,7 +20,7 @@ figureIds:
 releaseStart: "2013.02"
 price: "300円"
 coverImage: "img/vege025.jpg"
-collectionImage: "img/vege001.jpg"
+collectionImage: "001/vege001.jpg"
 resources:
   guide:
     image: "img/vegebook1.jpg"
