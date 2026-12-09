@@ -2,15 +2,30 @@
 import "../../../styles/global.css";
 import TitleDetail from "../../../components/TitleDetail.astro";
 import { getCollection } from "astro:content";
+import { cacheKeyFor } from "../../../lib/cache-key.mjs";
 
 export async function getStaticPaths() {
   const entries = await getCollection("figures");
+  const normalizeId = (id) => id.replace(/\/index(?:\.md)?$/, "");
   return entries
     .filter((entry) => entry.data.contentType === "title")
-    .map((entry) => ({
-      params: { slug: entry.id.replace(/\/index(?:\.md)?$/, "") },
-      props: { entry }
-    }));
+    .map((entry) => {
+      // TitleDetail renders this entry plus its lineup figures, so the
+      // cache key covers the entry and every figure it lists.
+      const listedFigureIds = new Set(entry.data.figureIds.map(normalizeId));
+      const children = entries.filter((figure) => {
+        if (figure.data.contentType === "title") return false;
+        return listedFigureIds.size > 0
+          ? listedFigureIds.has(normalizeId(figure.id))
+          : normalizeId(figure.data.titleId ?? "") === normalizeId(entry.id);
+      });
+      const deps = [entry, ...children].sort((a, b) => (a.id < b.id ? -1 : 1));
+      return {
+        params: { slug: normalizeId(entry.id) },
+        props: { entry },
+        cacheKey: cacheKeyFor(deps)
+      };
+    });
 }
 
 const { entry } = Astro.props;

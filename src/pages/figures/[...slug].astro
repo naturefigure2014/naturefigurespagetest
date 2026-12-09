@@ -9,15 +9,69 @@ import { formatFigureId } from "../../lib/figure-id";
 import { makerBadgeClass, makerNames } from "../../lib/maker";
 import { siteUrl } from "../../lib/site-url";
 import { isTitleForFigure } from "../../lib/figure-title.mjs";
+import { cacheKeyFor } from "../../lib/cache-key.mjs";
 
 export async function getStaticPaths() {
   const entries = await getCollection("figures");
+  const works = (await getCollection("works")).filter(isWork);
+  const blogs = await getCollection("blog");
+  const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
+  const figureByNormalizedId = new Map(entries.map((e) => [normalizeId(e.id), e] as const));
+  const figuresByTitleId = new Map<string, typeof entries>();
+  for (const figure of entries) {
+    if (figure.data.contentType === "title") continue;
+    const key = normalizeId(figure.data.titleId ?? "");
+    const list = figuresByTitleId.get(key) ?? [];
+    list.push(figure);
+    figuresByTitleId.set(key, list);
+  }
+  const worksByNormalizedId = new Map(works.map((w) => [normalizeId(w.id), w] as const));
+  const blogsByFigureId = new Map<string, typeof blogs>();
+  for (const blog of blogs) {
+    for (const figureId of blog.data.relatedFigures) {
+      const key = normalizeId(figureId);
+      const list = blogsByFigureId.get(key) ?? [];
+      list.push(blog);
+      blogsByFigureId.set(key, list);
+    }
+  }
   return entries
     .filter((entry) => entry.data.contentType !== "title")
-    .map((entry) => ({
-      params: { slug: entry.id.replace(/\/index(?:\.md)?$/, "") },
-      props: { entry }
-    }));
+    .map((entry) => {
+      // The page also renders its parent title, sibling figures under the
+      // same title, and related works/blogs, so the cache key covers all
+      // of those entries as well as the figure itself.
+      const title = entries.find((item) => isTitleForFigure(item, entry));
+      const normalizedTitleId = title
+        ? normalizeId(title.id)
+        : normalizeId(entry.data.titleId ?? "");
+      const depByKey = new Map<string, unknown>();
+      const addDep = (dep: { id: string }) => depByKey.set(normalizeId(dep.id), dep);
+      addDep(entry);
+      if (title) addDep(title);
+      for (const sibling of figuresByTitleId.get(normalizedTitleId) ?? []) addDep(sibling);
+      if (title) {
+        for (const figureId of title.data.figureIds) {
+          const figure = figureByNormalizedId.get(normalizeId(figureId));
+          if (figure) addDep(figure);
+        }
+      }
+      for (const workId of entry.data.workIds) {
+        const work = worksByNormalizedId.get(normalizeId(workId));
+        if (work) depByKey.set(`works:${normalizeId(work.id)}`, work);
+      }
+      for (const blog of blogsByFigureId.get(normalizeId(entry.id)) ?? []) {
+        depByKey.set(`blog:${normalizeId(blog.id)}`, blog);
+      }
+      const deps = [...depByKey.values()].sort((a, b) =>
+        (a as { id: string }).id < (b as { id: string }).id ? -1 : 1
+      );
+      return {
+        params: { slug: normalizeId(entry.id) },
+        props: { entry },
+        cacheKey: cacheKeyFor(deps as never)
+      };
+    });
 }
 
 const { entry } = Astro.props;

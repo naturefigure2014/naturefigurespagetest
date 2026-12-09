@@ -3,12 +3,14 @@ import "../../styles/global.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection, render } from "astro:content";
 import { siteUrl } from "../../lib/site-url";
+import { cacheKeyFor } from "../../lib/cache-key.mjs";
 
 export async function getStaticPaths() {
   const entries = await getCollection("blog");
   return entries.map((entry) => ({
     params: { slug: entry.id.replace(/\/index(?:\.md)?$/, "") },
-    props: { entry }
+    props: { entry },
+    cacheKey: cacheKeyFor([entry])
   }));
 }
 
