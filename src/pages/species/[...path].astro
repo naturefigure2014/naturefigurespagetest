@@ -3,27 +3,36 @@ import "../../styles/global.css";
 import SpeciesGroupDetail from "../../components/SpeciesGroupDetail.astro";
 import SpeciesSubgroupGrid from "../../components/SpeciesSubgroupGrid.astro";
 import {
+  getSpeciesEntries,
   getSpeciesGroups,
   getSpeciesTaxonomy,
   getSpeciesTaxonomyPathSegment
 } from "../../lib/species";
+import { getSortedCollection as getCollection } from "../../lib/content";
+import { cacheKeyFor, dataFileHash } from "../../lib/cache-key.mjs";
 
 const taxonomy = getSpeciesTaxonomy();
 const speciesGroups = getSpeciesGroups();
 
 export async function getStaticPaths() {
   const taxonomy = getSpeciesTaxonomy();
+  const figures = await getCollection("figures");
+  const speciesFigures = figures.filter(
+    (item) => getSpeciesEntries(item.data).length > 0
+  );
+  const key = cacheKeyFor(speciesFigures, [dataFileHash("species.yaml")]);
   const paths = [];
   for (const [rootName, root] of Object.entries(taxonomy)) {
     for (const [categoryName, category] of Object.entries(root.categories ?? {})) {
       const categoryPath = [rootName, categoryName];
-      paths.push({ params: { path: categoryPath.join("/") } });
+      paths.push({ params: { path: categoryPath.join("/") }, cacheKey: key });
       if ((category.groups ?? []).length > 1) {
         for (const group of category.groups ?? []) {
           paths.push({
             params: {
               path: [...categoryPath, getSpeciesTaxonomyPathSegment(group)].join("/")
-            }
+            },
+            cacheKey: key
           });
         }
       }

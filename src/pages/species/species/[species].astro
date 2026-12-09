@@ -4,6 +4,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import FigureCardGrid from "../../../components/FigureCardGrid.astro";
 import { getSortedCollection as getCollection } from "../../../lib/content";
 import { getSpeciesEntries, UNCLASSIFIED_GROUP } from "../../../lib/species";
+import { cacheKeyFor, dataFileHash } from "../../../lib/cache-key.mjs";
 import { siteUrl } from "../../../lib/site-url";
 
 const allEntries = await getCollection("figures");
@@ -13,16 +14,25 @@ const figures = allEntries.filter(
 
 export async function getStaticPaths() {
   const entries = await getCollection("figures");
-  const species = [
-    ...new Set(
-      entries
-        .filter((item) => item.data.contentType !== "title")
-        .flatMap((item) => getSpeciesEntries(item.data)
-          .filter((entry) => entry.speciesGroup !== UNCLASSIFIED_GROUP)
-          .map((entry) => entry.species))
-    )
-  ];
-  return species.map((name) => ({ params: { species: name } }));
+  const membersBySpecies = new Map<string, typeof entries>();
+  for (const item of entries) {
+    if (item.data.contentType === "title") continue;
+    const names = new Set(
+      getSpeciesEntries(item.data)
+        .filter((entry) => entry.speciesGroup !== UNCLASSIFIED_GROUP)
+        .map((entry) => entry.species)
+    );
+    for (const name of names) {
+      const members = membersBySpecies.get(name) ?? [];
+      members.push(item);
+      membersBySpecies.set(name, members);
+    }
+  }
+  const yamlHash = dataFileHash("species.yaml");
+  return [...membersBySpecies].map(([name, members]) => ({
+    params: { species: name },
+    cacheKey: cacheKeyFor(members, [yamlHash])
+  }));
 }
 
 const rawSpecies = Astro.params.species;

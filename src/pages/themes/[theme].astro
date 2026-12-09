@@ -8,11 +8,29 @@ import { getThemeGroupOf, getThemeGroups, getThemeNodeOf } from "../../lib/theme
 import { getSpeciesEntries, getSpeciesGroups, getSpeciesTaxonomy, getSpeciesTaxonomyGroups } from "../../lib/species";
 import { getEffectiveThemes } from "../../lib/habitat";
 import { siteUrl } from "../../lib/site-url";
+import { cacheKeyFor, dataFileHash } from "../../lib/cache-key.mjs";
 
-export function getStaticPaths() {
+export async function getStaticPaths() {
+  const allFigures = (await getCollection("figures")).filter(
+    (item) => item.data.contentType !== "title"
+  );
+  const themeSets = allFigures.map((item) => getEffectiveThemes(item.data));
+  const extras = [
+    dataFileHash("themes.yaml"),
+    dataFileHash("habitat-themes.yaml"),
+    dataFileHash("species.yaml")
+  ];
   return getThemeGroups().flatMap((group) =>
     group.subgroups.flatMap((node) =>
-      [node.name, ...node.children].map((theme) => ({ params: { theme } }))
+      [node.name, ...node.children].map((theme) => {
+        const relevant = new Set(
+          node.name === theme ? [theme, ...node.children] : [theme]
+        );
+        const members = allFigures.filter((_, index) =>
+          [...relevant].some((name) => themeSets[index].has(name))
+        );
+        return { params: { theme }, cacheKey: cacheKeyFor(members, extras) };
+      })
     )
   );
 }
