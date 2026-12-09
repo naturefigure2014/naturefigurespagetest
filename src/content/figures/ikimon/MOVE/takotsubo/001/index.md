@@ -17,13 +17,13 @@ tags:
 figureTopImage: "takotsubo001.jpg"
 coverImage: "takotsubo001.jpg"
 topics:
-  - title: ""
+  - title: "フィギュア全体"
     images:
       - "takotsubo001.jpg"
       - "takotsubo002.jpg"
     comment: |
       世界最大のタコ。マダコとの大きさの対比や、深く鮮やかな体色、大きく迫力ある吸盤など、造形上の「ダイナミックさ」や迫力を表現するために選出されたと考えられる。
-  - title: ""
+  - title: "ツボから出した状態"
     images:
       - "takotsubo003.jpg"
       - "takotsubo004.jpg"
@@ -35,7 +35,7 @@ topics:
     images:
       - "takotsubo007.jpg"
       - "takotsubo008.jpg"
-  - title: ""
+  - title: "ミズダコのフィギュア"
     images:
       - "takotsubo023.jpg"
 ---
