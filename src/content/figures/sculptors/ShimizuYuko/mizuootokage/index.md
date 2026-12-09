@@ -50,7 +50,6 @@ relatedPostEmbed: |
       <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">昨日の遠征の戦利品<br>その1<br>古田さん、清水さんの根付け<br>カメは即完売。危なかった… <a href="https://t.co/fJz8lj9Glk">pic.twitter.com/fJz8lj9Glk</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1042036717249626117?ref_src=twsrc%5Etfw">September 18, 2018</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
       <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">清水さんご本人による塗装のミズオオトカゲ根付購入。<br>VIP待遇で展示するのです。 <a href="https://t.co/7eqc0bafPD">pic.twitter.com/7eqc0bafPD</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1066587900505088000?ref_src=twsrc%5Etfw">November 25, 2018</a></blockquote>
-			     
 ---
 
 ### 概要
