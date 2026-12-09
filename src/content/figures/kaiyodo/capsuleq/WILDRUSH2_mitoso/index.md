@@ -1,5 +1,6 @@
 ---
 title: "WILD RUSH ワイルド・ラッシュ 真・世界動物誌 第2章 南アメリカ・アマゾン編 特別未塗装バージョン"
+shortTitle: "ワイルド・ラッシュ2 南アメリカ・アマゾン編 特別未塗装バージョン"
 description: ""
 contentType: title
 kind: series

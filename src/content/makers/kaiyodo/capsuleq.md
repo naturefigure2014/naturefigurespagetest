@@ -40,6 +40,7 @@ seriesSections:
       - kaiyodo/capsuleq/kyoryuhakkutsuki/8_exhibition
       - kaiyodo/capsuleq/kyoryuhakkutsuki/9_carnivore
       - kaiyodo/capsuleq/kyoryuhakkutsuki/10_hunter
+      - kaiyodo/miniQ/002
   - name: 古生物のタイトル
     format: ガチャ
     titleIds:
@@ -95,6 +96,24 @@ seriesSections:
       - kaiyodo/capsuleq/hukurou
       - kaiyodo/capsuleq/hukurou2
       - kaiyodo/capsuleq/hukurou3
+  - name: 動物全般のタイトル
+    format: ガチャ
+    titleIds:
+      - kaiyodo/capsuleq/chinnzyu1
+      - kaiyodo/capsuleq/chinnzyu2
+      - kaiyodo/capsuleq/fushigipet
+      - kaiyodo/capsuleq/honekore1
+      - kaiyodo/capsuleq/honekore2
+      - kaiyodo/capsuleq/jppet1
+      - kaiyodo/capsuleq/kopanda
+      - kaiyodo/capsuleq/kopanda2
+      - kaiyodo/capsuleq/manekineko1
+      - kaiyodo/capsuleq/manekineko2
+      - kaiyodo/capsuleq/microcosmos
+      - kaiyodo/capsuleq/nyanslife
+      - kaiyodo/capsuleq/sango
+      - kaiyodo/capsuleq/yudokukikenn
+      - kaiyodo/capsuleq/yudokukikenn2
   - name: 日本の文化のタイトル
     format: ガチャ
     titleIds:
@@ -110,38 +129,22 @@ seriesSections:
       - kaiyodo/capsule/SouvenirOfNippon/kumadori
       - kaiyodo/capsule/SouvenirOfNippon/matsumotokoshiro
       - kaiyodo/capsule/SouvenirOfNippon/Tradition
+      - kaiyodo/miniQ/001
   - name: キャラクターのタイトル
     format: ガチャ
     titleIds:
       - kaiyodo/capsuleq/yotsubato1
       - kaiyodo/capsuleq/yotsubato2
       - kaiyodo/capsuleq/ezono
-  - name: すべて
+  - name: その他のタイトル
     format: ガチャ
     titleIds:
-      - kaiyodo/capsuleq/chinnzyu1
-      - kaiyodo/capsuleq/chinnzyu2
       - kaiyodo/capsuleq/egypt
-      - kaiyodo/capsuleq/fushigipet
-      - kaiyodo/capsuleq/honekore1
-      - kaiyodo/capsuleq/honekore2
-      - kaiyodo/capsuleq/jppet1
       - kaiyodo/capsuleq/kanndume
-      - kaiyodo/capsuleq/kopanda
-      - kaiyodo/capsuleq/kopanda2
-      - kaiyodo/capsuleq/manekineko1
-      - kaiyodo/capsuleq/manekineko2
-      - kaiyodo/capsuleq/microcosmos
-      - kaiyodo/capsuleq/nyanslife
       - kaiyodo/capsuleq/ooparts
-      - kaiyodo/capsuleq/sango
       - kaiyodo/capsuleq/UMA
       - kaiyodo/capsuleq/vegecolle
-      - kaiyodo/capsuleq/yudokukikenn
-      - kaiyodo/capsuleq/yudokukikenn2
-  - name: miniQ
-    format: ガチャ
-    titleIds:
-      - kaiyodo/miniQ/001
-      - kaiyodo/miniQ/002
 ---
+
+### About
+海洋堂が展開する、ミニチュアフィギュアのシリーズ。2013年に始まったカプセルフィギュアの「カプセルQミュージアム」、オープンパッケージ・クローズドパッケージで販売された「miniQ（miniature cube）」を掲載します。
