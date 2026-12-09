@@ -17,13 +17,13 @@ tags:
 figureTopImage: "takotsubo009.jpg"
 coverImage: "takotsubo009.jpg"
 topics:
-  - title: ""
+  - title: "フィギュア全体"
     images:
       - "takotsubo009.jpg"
       - "takotsubo010.jpg"
     comment: |
       日本で最も馴染み深い「タコの代表格」。食用や伝統的なタコツボ漁のイメージに最も合致する絶対的な王道であり、ラインナップの軸として外せない存在。
-  - title: ""
+  - title: "ツボから出した状態"
     images:
       - "takotsubo011.jpg"
       - "takotsubo012.jpg"
@@ -31,7 +31,7 @@ topics:
     images:
       - "takotsubo013.jpg"
       - "takotsubo014.jpg"
-  - title: ""
+  - title: "マダコのフィギュア"
     images:
       - "takotsubo024.jpg"
 ---

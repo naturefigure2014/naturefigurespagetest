@@ -17,13 +17,13 @@ tags:
 figureTopImage: "takotsubo015.jpg"
 coverImage: "takotsubo015.jpg"
 topics:
-  - title: ""
+  - title: "フィギュア全体"
     images:
       - "takotsubo015.jpg"
       - "takotsubo016.jpg"
     comment: |
       日本の沿岸に生息する小型のタコ。小ぶりで可愛らしいサイズ感に加え、胴体（頭部）に見られる特有の金色・青色の金環模様など、他の2種とは異なる緻密なデザイン的アクセントとして選ばれたと考えられる。
-  - title: ""
+  - title: "ツボから出した状態"
     images:
       - "takotsubo017.jpg"
       - "takotsubo018.jpg"
