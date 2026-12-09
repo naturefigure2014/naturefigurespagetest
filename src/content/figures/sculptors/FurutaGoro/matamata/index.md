@@ -52,7 +52,6 @@ relatedPostEmbed: |
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">根付もギリギリ購入<br>今日は良い日です。 <a href="https://t.co/89ujDhAqMi">pic.twitter.com/89ujDhAqMi</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1041523983668019200?ref_src=twsrc%5Etfw">September 17, 2018</a></blockquote> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">昨日の遠征の戦利品<br>その1<br>古田さん、清水さんの根付け<br>カメは即完売。危なかった… <a href="https://t.co/fJz8lj9Glk">pic.twitter.com/fJz8lj9Glk</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1042036717249626117?ref_src=twsrc%5Etfw">September 18, 2018</a></blockquote>
-			
 ---
 
 ### 概要
