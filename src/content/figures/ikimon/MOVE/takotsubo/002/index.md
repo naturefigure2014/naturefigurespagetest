@@ -7,7 +7,6 @@ titleId: ikimon/MOVE/takotsubo
 figureId: "002"
 maker: "いきもん"
 sculptor: "KOW"
-executiveProducer: "佐藤純也"
 species: "マダコ"
 price: "500円"
 releaseStart: "2026.08"
