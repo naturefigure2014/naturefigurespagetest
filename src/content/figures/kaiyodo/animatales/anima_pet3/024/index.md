@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet3
 figureId: "024"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "シャモ"
 speciesGroup: "キジ・ニワトリ類"
 price: "-"

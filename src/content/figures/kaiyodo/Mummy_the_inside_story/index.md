@@ -21,6 +21,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://kaiyodo.co.jp/products/mummy.html"
 figureTopImage: "img/mummy011.jpg"
 coverImage: "img/mummy011.jpg"
 topics:

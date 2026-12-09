@@ -24,6 +24,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://kaiyodo.co.jp/items/capsuleq/doraemon01/"
 coverImage: "img/draemon011.jpg"
 collectionImage: "img/draemon011.jpg"
 ---

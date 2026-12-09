@@ -1,5 +1,7 @@
 ---
-title: "アクアワールド オリジナルフィギュアコレクション SHARKS 1st."
+date: 2026-08-05
+seriesName: "アクアワールド オリジナルフィギュアコレクション"
+title: "SHARKS 1st."
 description: ""
 contentType: title
 titleId: FOR/AQUAWORLD_sharks1
@@ -11,7 +13,6 @@ figureIds:
   - FOR/AQUAWORLD_sharks1/003
   - FOR/AQUAWORLD_sharks1/004
   - FOR/AQUAWORLD_sharks1/005
-seriesName: "-"
 releaseStart: "-"
 price: "500円"
 species: "-"

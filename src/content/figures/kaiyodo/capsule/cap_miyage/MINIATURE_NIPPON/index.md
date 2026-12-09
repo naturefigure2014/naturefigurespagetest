@@ -32,6 +32,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kenelephant.co.jp/gc0070a/"
 coverImage: "img/MN001.jpg"
 collectionImage: "img/MN001.jpg"
 topics:

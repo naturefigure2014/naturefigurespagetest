@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap3
 figureId: "055"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "オオハクチョウ"
 speciesGroup: "チョウ・ガ類"
 price: "-"

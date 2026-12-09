@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap5
 figureId: "134"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ニホンマムシ"
 speciesGroup: "ヘビ類"
 price: "-"

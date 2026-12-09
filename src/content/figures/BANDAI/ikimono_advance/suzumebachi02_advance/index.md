@@ -24,6 +24,7 @@ freetag:
     value: "田中寛晃（C.S.Model Design）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_hornet02/"
 coverImage: "img/suzumebachi02_advance025.jpg"
 collectionImage: "img/suzumebachi02_advance025.jpg"
 resources:

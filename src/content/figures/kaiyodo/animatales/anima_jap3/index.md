@@ -55,7 +55,6 @@ figureIds:
   - kaiyodo/animatales/anima_jap3/094
   - kaiyodo/animatales/anima_jap3/095
   - kaiyodo/animatales/anima_jap3/096
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2000.02"
 price: "-"

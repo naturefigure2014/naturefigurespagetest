@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap3
 figureId: "069"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ハヤブサ"
 speciesGroup: "猛禽類"
 price: "-"

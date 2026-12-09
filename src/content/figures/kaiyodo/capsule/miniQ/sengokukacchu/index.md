@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/miniq/mqn009b/"
 coverImage: "img/kacchu017.jpg"
 collectionImage: "img/kacchu017.jpg"
 resources:

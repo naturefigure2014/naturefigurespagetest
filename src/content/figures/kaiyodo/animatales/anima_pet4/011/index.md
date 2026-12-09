@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet4
 figureId: "011"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ネザーランドドワーフ"
 speciesGroup: "齧歯・兎類"
 price: "-"

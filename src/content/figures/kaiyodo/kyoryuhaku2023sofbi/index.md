@@ -1,8 +1,9 @@
 ---
-title: "恐竜博2023 ティラノサウルス・レックス ソフトビニール製塗装済み組立完成モデル"
+title: "恐竜博2023 ティラノサウルス・レックス"
+titleSubTite: "ソフトビニール製塗装済み組立完成モデル"
 description: ""
 contentType: figure
-date: 2026-11-22
+date: 2024-11-22
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"
@@ -20,6 +21,7 @@ freetag:
     value: "真鍋真博士（国立科学博物館副館長）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/limited-item/001967/"
 figureTopImage: "img/tyranno2023_001.jpg"
 coverImage: "img/tyranno2023_001.jpg"
 resources:

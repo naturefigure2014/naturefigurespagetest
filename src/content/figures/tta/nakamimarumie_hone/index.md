@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y899607"
 coverImage: "img/nakami_hone013.jpg"
 collectionImage: "img/nakami_hone013.jpg"
 resources:

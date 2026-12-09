@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap3
 figureId: "095"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "アカナマダ"
 speciesGroup: "深海魚類"
 price: "-"

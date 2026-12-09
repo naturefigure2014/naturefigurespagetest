@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_mantis/"
   - label: "標本スキャン"
     value: "株式会社キャステム"
   - label: "標本制作・協力"

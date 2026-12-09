@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap11
 figureId: "005"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ダイサギ"
 speciesGroup: "水鳥"
 price: "180円"

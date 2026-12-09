@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap9
 figureId: "013"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ヒャン"
 speciesGroup: "ヘビ類"
 price: "-"

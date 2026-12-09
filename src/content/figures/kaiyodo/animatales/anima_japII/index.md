@@ -27,7 +27,6 @@ figureIds:
   - kaiyodo/animatales/anima_japII/010
   - kaiyodo/animatales/anima_japII/011
   - kaiyodo/animatales/anima_japII/012
-executiveProducer: "-"
 releaseStart: "2013.05"
 price: "300円"
 tags:

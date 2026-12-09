@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap6
 figureId: "164"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "オオミズナギドリ"
 speciesGroup: "海鳥"
 price: "-"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_japII
 figureId: "007"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ハナサキガエル"
 speciesGroup: "カエル類"
 price: "300円 造形企画制作：海洋堂"

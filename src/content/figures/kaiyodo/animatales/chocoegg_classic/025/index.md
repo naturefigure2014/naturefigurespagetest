@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoegg_classic
 figureId: "025"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ツチノコ"
 speciesGroup: "その他"
 price: "-"

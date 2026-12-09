@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet1
 figureId: "009"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ウィペット"
 speciesGroup: "食肉類"
 price: "-"

@@ -34,6 +34,7 @@ freetag:
     value: "宮島町立宮島水族館"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.takaratomy-arts.co.jp/items/item.html?n=Y925917"
 coverImage: "img/eto028.jpg"
 collectionImage: "img/eto028.jpg"
 resources:

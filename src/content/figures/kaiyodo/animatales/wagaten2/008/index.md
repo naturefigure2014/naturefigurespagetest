@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten2
 figureId: "008"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ダイトウオオコウモリ"
 speciesGroup: "その他哺乳類"
 price: "-"

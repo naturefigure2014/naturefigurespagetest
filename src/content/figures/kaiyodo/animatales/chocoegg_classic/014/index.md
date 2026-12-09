@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoegg_classic
 figureId: "014"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ビワコオオナマズ"
 speciesGroup: "ウナギ・ナマズ類"
 price: "-"

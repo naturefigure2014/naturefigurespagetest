@@ -16,6 +16,7 @@ freetag:
     value: "蟹蟲修造（アオジタトカゲ）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://1kuji.com/products/reptiles2"
 coverImage: "img/aojitatokage_header.jpg"
 figureTopImage: "img/aojitatokage_header.jpg"
 resources:

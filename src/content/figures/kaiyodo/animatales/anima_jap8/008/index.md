@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap8
 figureId: "008"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "エナガ"
 speciesGroup: "小鳥・身近な鳥"
 price: "-"

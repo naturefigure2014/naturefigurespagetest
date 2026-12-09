@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap3
 figureId: "062"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ヤマセミ"
 speciesGroup: "ブッポウソウ・カワセミ類"
 price: "-"

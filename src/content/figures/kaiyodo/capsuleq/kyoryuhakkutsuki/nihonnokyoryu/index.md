@@ -35,6 +35,7 @@ freetag:
     value: "松村しのぶ"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/capsule/museum-dinosaurjapan-of-dinosaur/"
 coverImage: "img/nihonnokyoryu004.jpg"
 collectionImage: "img/nihonnokyoryu004.jpg"
 ---

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoegg_classic
 figureId: "011"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "フクロウ"
 speciesGroup: "猛禽類"
 price: "-"

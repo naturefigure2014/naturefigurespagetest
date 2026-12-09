@@ -25,6 +25,7 @@ freetag:
     value: "田中寛晃（C.S.Model Design）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_giant_mantis/"
 coverImage: "img/ookamakiri_shoryobatta031.jpg"
 collectionImage: "img/ookamakiri_shoryobatta031.jpg"
 resources:

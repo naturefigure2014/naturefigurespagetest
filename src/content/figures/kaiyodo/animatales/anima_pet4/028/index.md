@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet4
 figureId: "028"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ワカケホンセイインコ"
 speciesGroup: "オウム・インコ類"
 price: "-"

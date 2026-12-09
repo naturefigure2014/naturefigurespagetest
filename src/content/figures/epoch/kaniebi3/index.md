@@ -25,6 +25,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://epoch.jp/rc/capsule/2004/item/2004/2004_11/csk_kaniEbi3.html"
 coverImage: "img/kaniebi3_031.jpg"
 collectionImage: "img/kaniebi3_031.jpg"
 resources:

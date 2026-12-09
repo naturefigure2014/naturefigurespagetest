@@ -6,7 +6,6 @@ titleId: works/dinotales_repaint
 figureId: "005"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "シネミス・ガメラ"
 price: "-"
 releaseStart: "-"

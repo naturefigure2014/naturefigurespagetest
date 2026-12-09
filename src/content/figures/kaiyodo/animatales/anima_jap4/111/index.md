@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap4
 figureId: "111"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "イシイルカ"
 speciesGroup: "クジラ・イルカ類"
 price: "-"

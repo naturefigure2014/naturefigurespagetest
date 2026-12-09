@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap11
 figureId: "001"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ヤマガラ"
 speciesGroup: "小鳥・身近な鳥"
 price: "180円"

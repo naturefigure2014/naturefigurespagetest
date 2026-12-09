@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten1
 figureId: "003"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ニホンイタチ"
 speciesGroup: "食肉類"
 price: "1000円"

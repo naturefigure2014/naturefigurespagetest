@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap9
 figureId: "011"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "タマシギ"
 speciesGroup: "水鳥"
 price: "-"

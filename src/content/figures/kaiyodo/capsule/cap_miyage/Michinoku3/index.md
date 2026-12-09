@@ -30,6 +30,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/michinoku03/"
 coverImage: "img/michinoku3_024.jpg"
 collectionImage: "img/michinoku3_024.jpg"
 resources:

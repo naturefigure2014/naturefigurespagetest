@@ -10,7 +10,6 @@ figureIds:
   - kaiyodo/animatales/chocoq_zassi/002
   - kaiyodo/animatales/chocoq_zassi/003
   - kaiyodo/animatales/chocoq_zassi/004
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "-"
 price: "-"

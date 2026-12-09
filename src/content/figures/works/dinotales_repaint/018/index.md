@@ -6,7 +6,6 @@ titleId: works/dinotales_repaint
 figureId: "018"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ボレアロペルタ"
 price: "-"
 releaseStart: "-"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten3
 figureId: "011"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "オオワシ"
 speciesGroup: "猛禽類"
 price: "-"

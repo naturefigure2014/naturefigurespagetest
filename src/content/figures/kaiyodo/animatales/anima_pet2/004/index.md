@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet2
 figureId: "004"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ベルツノガエル"
 speciesGroup: "カエル類"
 price: "-"

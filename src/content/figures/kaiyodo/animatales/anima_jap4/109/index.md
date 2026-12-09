@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap4
 figureId: "109"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "スルメイカ"
 speciesGroup: "イカ類"
 price: "-"

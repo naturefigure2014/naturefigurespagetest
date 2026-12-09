@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoegg_classic
 figureId: "008"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "エトピリカ"
 speciesGroup: "海鳥"
 price: "-"

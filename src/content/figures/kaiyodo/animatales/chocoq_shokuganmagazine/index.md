@@ -8,7 +8,6 @@ maker: "海洋堂"
 figureIds:
   - kaiyodo/animatales/chocoq_shokuganmagazine/001
   - kaiyodo/animatales/chocoq_shokuganmagazine/002
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "-"
 price: "1,280円 発行：（株）大洋書房 発売：アクアハウス（株）"

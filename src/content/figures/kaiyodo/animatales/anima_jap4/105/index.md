@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap4
 figureId: "105"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "キレンジャク"
 speciesGroup: "小鳥・身近な鳥"
 price: "-"

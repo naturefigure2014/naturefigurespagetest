@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/syutenn
 figureId: "031"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ミヤコタナゴ"
 speciesGroup: "コイ・フナ類"
 price: "850円（1号のみ500円）"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoq_amazing
 figureId: "022"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ハッピー"
 speciesGroup: "その他/未分類"
 price: "-"

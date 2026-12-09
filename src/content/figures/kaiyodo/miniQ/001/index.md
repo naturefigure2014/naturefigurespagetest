@@ -18,6 +18,7 @@ freetag:
     value: "2016年2月"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://kaiyodo.co.jp/items/others/kyd-mq001/"
 figureTopImage: "img/miniAshura001.jpg"
 coverImage: "img/miniAshura001.jpg"
 themes:

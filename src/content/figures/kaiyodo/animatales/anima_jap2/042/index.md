@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap2
 figureId: "042"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "タヌキ"
 speciesGroup: "食肉類"
 price: "-"

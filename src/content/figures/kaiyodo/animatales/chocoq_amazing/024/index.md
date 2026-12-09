@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoq_amazing
 figureId: "024"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "イチゴヤドクガエル"
 speciesGroup: "カエル類"
 price: "-"

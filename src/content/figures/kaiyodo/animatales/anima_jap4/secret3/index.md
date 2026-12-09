@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap4
 figureId: "SECRET3"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "キタダニリュウ"
 speciesGroup: "その他古生物"
 price: "-"

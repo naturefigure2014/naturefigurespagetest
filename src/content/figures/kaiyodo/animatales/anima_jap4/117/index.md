@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap4
 figureId: "117"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "エラブウミヘビ"
 speciesGroup: "ヘビ類"
 price: "-"

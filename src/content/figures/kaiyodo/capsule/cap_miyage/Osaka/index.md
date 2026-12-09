@@ -35,6 +35,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/osaka01/"
   - label: "記者会見の動画"
     value: "YouTubeリンク"
 coverImage: "img/osaka030.jpg"

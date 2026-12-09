@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoegg_classic
 figureId: "018"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "オオハクチョウ"
 speciesGroup: "チョウ・ガ類"
 price: "-"

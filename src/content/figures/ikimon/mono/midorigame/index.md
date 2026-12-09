@@ -23,6 +23,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://naturetechnicolour.com/ntc_14/"
 coverImage: "img/midorigame021.jpg"
 collectionImage: "img/midorigame021.jpg"
 resources:

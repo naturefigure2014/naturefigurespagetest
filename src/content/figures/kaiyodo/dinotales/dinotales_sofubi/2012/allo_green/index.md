@@ -17,6 +17,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://kaiyodo.co.jp/items/nature-dinosaur/kyd-001555/"
 figureTopImage: "allo002.jpg"
 coverImage: "allo002.jpg"
 topics:

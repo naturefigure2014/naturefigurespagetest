@@ -27,6 +27,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y979668"
 coverImage: "img/umiushi007.jpg"
 collectionImage: "img/umiushi007.jpg"
 ---

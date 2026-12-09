@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap6
 figureId: "167"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "スズメ"
 speciesGroup: "小鳥・身近な鳥"
 price: "-"

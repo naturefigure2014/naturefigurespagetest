@@ -27,6 +27,7 @@ freetag:
     value: "三浦二郎（Count blue）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/kuwagata09/"
   - label: "・くわがた04"
     value: "一部ラインナップのカプセル台座と後翅を削除"
   - label: "・くわがた05"

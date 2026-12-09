@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap6
 figureId: "163"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ザトウクジラ"
 speciesGroup: "クジラ・イルカ類"
 price: "-"

@@ -40,7 +40,6 @@ figureIds:
   - kaiyodo/animatales/anima_pet2/031
   - kaiyodo/animatales/anima_pet2/032
   - kaiyodo/animatales/anima_pet2/033
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2001.09"
 price: "-"

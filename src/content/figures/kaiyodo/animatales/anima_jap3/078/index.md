@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap3
 figureId: "078"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ウスバカゲロウ"
 speciesGroup: "その他昆虫"
 price: "-"

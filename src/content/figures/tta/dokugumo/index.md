@@ -23,6 +23,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y987519"
 coverImage: "img/dokugumo016.jpg"
 collectionImage: "img/dokugumo016.jpg"
 resources:

@@ -23,7 +23,6 @@ figureIds:
   - kaiyodo/animatales/anima_japVIII/006
   - kaiyodo/animatales/anima_japVIII/007
   - kaiyodo/animatales/anima_japVIII/008
-executiveProducer: "-"
 releaseStart: "2014.12"
 price: "300円"
 tags:

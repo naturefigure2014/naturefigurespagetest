@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://shikoku-aquarium.jp/pressrelease/archive/113/"
 coverImage: "img/shikoku015.jpg"
 collectionImage: "img/shikoku015.jpg"
 resources:

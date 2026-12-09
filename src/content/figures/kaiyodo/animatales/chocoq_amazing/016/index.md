@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoq_amazing
 figureId: "016"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "キングチーター"
 speciesGroup: "食肉類"
 price: "-"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet1
 figureId: "034"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ミシシッピアカミミガメ"
 speciesGroup: "カメ類"
 price: "-"

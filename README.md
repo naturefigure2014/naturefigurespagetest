@@ -17,6 +17,18 @@ titleEyebrow: "特別展『深海』会場特別先行販売"
 title: "ダイオウイカ 精密ポリストーンフィギュア"
 ```
 
+## 基本情報のリンク
+
+`freetag` に `url`（HTTPまたはHTTPS）を指定すると、`value` が下線付きの
+リンクになり、別タブで開きます。`url` のない項目は通常の文字列として表示します。
+
+```yaml
+freetag:
+  - label: "公式サイト"
+    value: "コチラ"
+    url: "https://example.com/"
+```
+
 ## タイトルのラインナップ
 
 通常は `figureIds` にフィギュアのIDを列挙します。見出し別に表示する場合は、
@@ -132,6 +144,7 @@ npm run build
 
 GitHub Pagesへの公開とは別に、GitHub ActionsからFC2の
 `https://ninjaaquarium.web.fc2.com/test/` に公開します。
+
 `main` へのpush後に自動でビルド・公開し、手動実行もできます。
 
 1. FC2の管理画面「FTP設定」でFTP接続ロックを解除し、FTPホスト名、
@@ -197,3 +210,23 @@ FC2有料版はディスク容量が合計10 GB、FTP経由の1ファイルの�
 FC2の残り容量は既存サイトと共有するため、公開前に管理画面でも確認してください。
 転送元から削除された古いファイルはサーバーに残るため、必要に応じてFTPソフトで
 整理してください。本番サイトのルートを転送先に指定しないでください。
+
+## 旧サイトからのリダイレクト準備
+
+旧サイトのHTMLとフィギュアの旧HTMLバックアップが完全一致する場合、およびブログの
+`legacyPath` が示す場合に、FC2のルート公開を想定したリダイレクトHTMLを別フォルダに
+生成できます。出力先は事前に存在しないフォルダを指定してください。
+
+```powershell
+node scripts\prepare-fc2-redirects.mjs "C:\My Web Sites\mysite2" "C:\astro\7\src\content" "C:\redirects-prepared"
+```
+
+`redirects` 以下が旧サイトと同じ相対パスのHTML、`mapping.json` が対応表と未対応
+ページの一覧です。移行先が不明なページやFC2で利用できない可能性がある旧パスは
+生成しません。`test` とFrontPage管理用フォルダも対象外です。リダイレクトはHTTP
+301ではなく、JavaScriptとmeta refreshによるページ移動です。
+
+現在のFC2用ビルドは `/test/` 向けです。ルート向けの新サイトを準備・公開してから、
+旧サイトをバックアップし、新サイトのファイルと競合しないことを確認した上で
+`redirects` の中身を配置してください。先に配置すると移転先が404になります。
+未対応ページは個別に移行先を確認してください。

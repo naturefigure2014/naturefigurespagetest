@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_japV
 figureId: "004"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "シュレーゲルアオガエル"
 speciesGroup: "カエル類"
 price: "300円 造形企画制作：海洋堂"

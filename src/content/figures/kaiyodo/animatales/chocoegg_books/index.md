@@ -8,7 +8,6 @@ maker: "海洋堂"
 figureIds:
   - kaiyodo/animatales/chocoegg_books/001
   - kaiyodo/animatales/chocoegg_books/002
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2000.09"
 price: "980円 出版社：講談社"

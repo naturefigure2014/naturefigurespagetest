@@ -24,6 +24,7 @@ freetag:
     value: "福井敬貴"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y053450"
 coverImage: "img/tonbo038.jpg"
 collectionImage: "img/tonbo038.jpg"
 resources:

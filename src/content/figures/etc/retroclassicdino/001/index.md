@@ -6,7 +6,6 @@ titleId: etc/retroclassicdino
 figureId: "001"
 maker: "海洋堂"
 sculptor: "荒木一成 製作協力：海洋堂"
-executiveProducer: "-"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 price: "300円"

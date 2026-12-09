@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap7
 figureId: "174"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "エゾユキウサギ"
 speciesGroup: "齧歯・兎類"
 price: "-"

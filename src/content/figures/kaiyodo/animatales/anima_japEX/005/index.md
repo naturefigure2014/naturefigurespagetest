@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_japEX
 figureId: "005"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "コクチバス"
 speciesGroup: "バス類"
 price: "300円 造形企画制作：海洋堂"

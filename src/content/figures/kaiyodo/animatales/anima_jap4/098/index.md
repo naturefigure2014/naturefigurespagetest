@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap4
 figureId: "098"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "トノサマバッタ"
 speciesGroup: "バッタ・コオロギ類"
 price: "-"

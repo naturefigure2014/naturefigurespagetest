@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten3
 figureId: "004"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "アカウミガメ"
 speciesGroup: "カメ類"
 price: "-"

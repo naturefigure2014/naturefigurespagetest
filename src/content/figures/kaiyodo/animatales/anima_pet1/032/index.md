@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet1
 figureId: "032"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "チャボ"
 speciesGroup: "キジ・ニワトリ類"
 price: "-"

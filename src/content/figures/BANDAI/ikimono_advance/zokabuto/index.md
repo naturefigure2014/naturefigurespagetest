@@ -23,6 +23,7 @@ freetag:
     value: "株式会社JMC"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_actaeon_mars/"
 coverImage: "img/zokabuto030.jpg"
 collectionImage: "img/zokabuto030.jpg"
 resources:

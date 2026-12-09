@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet3
 figureId: "005"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "マンチカン"
 speciesGroup: "食肉類"
 price: "-"

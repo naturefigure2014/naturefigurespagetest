@@ -28,6 +28,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_ogasawarasp/"
 coverImage: "img/ogasawara_tokuso39.jpg"
 collectionImage: "img/ogasawara_tokuso39.jpg"
 ---

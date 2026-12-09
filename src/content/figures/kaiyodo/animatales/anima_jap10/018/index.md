@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap10
 figureId: "018"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "オイカワ"
 speciesGroup: "コイ・フナ類"
 price: "-"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten3
 figureId: "006"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "エラブウミヘビ"
 speciesGroup: "ヘビ類"
 price: "-"

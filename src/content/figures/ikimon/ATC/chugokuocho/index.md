@@ -29,6 +29,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://ameblo.jp/kitanclub/entry-11370203747.html"
 coverImage: "img/chugokuocho039.jpg"
 collectionImage: "img/chugokuocho039.jpg"
 topics:

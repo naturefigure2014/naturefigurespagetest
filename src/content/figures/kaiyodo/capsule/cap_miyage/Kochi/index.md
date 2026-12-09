@@ -38,6 +38,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/kochi/"
 coverImage: "img/kochi027.jpg"
 collectionImage: "img/kochi027.jpg"
 resources:

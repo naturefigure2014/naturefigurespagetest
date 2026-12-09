@@ -14,7 +14,6 @@ figureIds:
   - works/shinkai_daiza/006
   - works/shinkai_daiza/007
   - works/shinkai_daiza/008
-executiveProducer: "-"
 seriesName: "-"
 releaseStart: "-"
 price: "-"

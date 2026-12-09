@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet2
 figureId: "010"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ペルシャ"
 speciesGroup: "食肉類"
 price: "-"

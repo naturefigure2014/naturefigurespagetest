@@ -24,6 +24,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/okamototaro/at005/"
 coverImage: "img/TaroMP023.jpg"
 collectionImage: "img/TaroMP023.jpg"
 resources:

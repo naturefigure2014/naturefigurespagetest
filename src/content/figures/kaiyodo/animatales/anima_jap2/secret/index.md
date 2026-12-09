@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap2
 figureId: "SECRET"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ツチノコ"
 speciesGroup: "その他"
 price: "-"

@@ -31,7 +31,6 @@ figureIds:
   - kaiyodo/animatales/anima_jap8/022
   - kaiyodo/animatales/anima_jap8/023
   - kaiyodo/animatales/anima_jap8/024
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2004.02"
 price: "-"

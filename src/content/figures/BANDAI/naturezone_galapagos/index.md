@@ -26,6 +26,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.bandai.co.jp/catalog/item.php?jan_cd=4543112166968000"
 coverImage: "img/galapagos025.jpg"
 collectionImage: "img/galapagos025.jpg"
 ---

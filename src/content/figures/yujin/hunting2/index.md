@@ -25,6 +25,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/osusume/item_21.html"
 coverImage: "img/hunting2_008.jpg"
 collectionImage: "img/hunting2_008.jpg"
 ---

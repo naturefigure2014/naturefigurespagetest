@@ -14,7 +14,6 @@ figureIds:
   - kaiyodo/animatales/wagaten1/006
   - kaiyodo/animatales/wagaten1/007
   - kaiyodo/animatales/wagaten1/008
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2002.07"
 price: "1000円"

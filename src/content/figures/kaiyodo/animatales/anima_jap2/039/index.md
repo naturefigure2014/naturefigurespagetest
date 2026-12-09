@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap2
 figureId: "039"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ウサギコウモリ"
 speciesGroup: "コウモリ類"
 price: "-"

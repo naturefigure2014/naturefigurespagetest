@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap2
 figureId: "033"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ゲンジボタル"
 speciesGroup: "その他昆虫"
 price: "-"

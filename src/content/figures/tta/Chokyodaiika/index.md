@@ -23,6 +23,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.takaratomy-arts.co.jp/items/item.html?n=Y811524"
   - label: "監修"
     value: "国立極地研究所 EXPO"
 coverImage: "img/kyodaiika021.jpg"

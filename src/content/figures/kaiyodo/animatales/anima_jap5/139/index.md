@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap5
 figureId: "139"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ハクビシン"
 speciesGroup: "食肉類"
 price: "-"

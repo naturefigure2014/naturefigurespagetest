@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet3
 figureId: "009"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ダルメシアン"
 speciesGroup: "食肉類"
 price: "-"

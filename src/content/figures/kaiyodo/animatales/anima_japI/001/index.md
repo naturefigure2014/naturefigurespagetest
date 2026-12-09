@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_japI
 figureId: "001"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ニホンザル"
 speciesGroup: "霊長類"
 price: "300円 造形企画製作：海洋堂"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoq_amazing
 figureId: "014"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ウミイグアナ"
 speciesGroup: "トカゲ類"
 price: "-"

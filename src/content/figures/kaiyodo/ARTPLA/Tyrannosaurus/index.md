@@ -26,6 +26,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/plasticmodel/ap016/"
 coverImage: "img/tyranno034.jpg"
 collectionImage: "img/tyranno034.jpg"
 resources:

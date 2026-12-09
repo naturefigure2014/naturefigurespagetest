@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoegg_books2
 figureId: "001"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "カンムリツクシガモ"
 speciesGroup: "水鳥"
 price: "950円 出版社：平凡社 木村義志・著"

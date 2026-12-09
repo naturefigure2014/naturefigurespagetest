@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet2
 figureId: "015"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "パグ"
 speciesGroup: "食肉類"
 price: "-"

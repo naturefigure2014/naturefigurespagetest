@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap6
 figureId: "150"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "エゾモモンガ"
 speciesGroup: "齧歯・兎類"
 price: "-"

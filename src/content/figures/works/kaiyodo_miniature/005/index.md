@@ -6,7 +6,6 @@ titleId: works/kaiyodo_miniature
 figureId: "005"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ニホンザル"
 price: "-"
 releaseStart: "-"

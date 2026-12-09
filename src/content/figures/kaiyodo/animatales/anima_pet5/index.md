@@ -33,7 +33,6 @@ figureIds:
   - kaiyodo/animatales/anima_pet5/024
   - kaiyodo/animatales/anima_pet5/025
   - kaiyodo/animatales/anima_pet5/026
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2005.10"
 price: "-"

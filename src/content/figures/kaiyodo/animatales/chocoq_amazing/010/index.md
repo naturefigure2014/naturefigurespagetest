@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoq_amazing
 figureId: "010"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ラブラドールレトリバー"
 speciesGroup: "食肉類"
 price: "-"

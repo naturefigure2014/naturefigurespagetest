@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/syutenn
 figureId: "007"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "モリアオガエル"
 speciesGroup: "カエル類"
 price: "850円（1号のみ500円）"

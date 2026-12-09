@@ -33,6 +33,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/hokkaido-allstars/#579"
 coverImage: "img/hokkaidoAS008.jpg"
 collectionImage: "img/hokkaidoAS008.jpg"
 resources:

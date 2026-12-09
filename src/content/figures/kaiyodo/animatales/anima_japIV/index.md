@@ -25,7 +25,6 @@ figureIds:
   - kaiyodo/animatales/anima_japIV/008
   - kaiyodo/animatales/anima_japIV/009
   - kaiyodo/animatales/anima_japIV/010
-executiveProducer: "-"
 releaseStart: "2013.11"
 price: "300円"
 tags:

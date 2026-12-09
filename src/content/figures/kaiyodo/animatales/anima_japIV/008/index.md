@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_japIV
 figureId: "008"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ミナミテナガエビ"
 speciesGroup: "エビ類"
 price: "300円 造形企画制作：海洋堂"

@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y066221"
 coverImage: "img/kumamushi018.jpg"
 collectionImage: "img/kumamushi018.jpg"
 resources:

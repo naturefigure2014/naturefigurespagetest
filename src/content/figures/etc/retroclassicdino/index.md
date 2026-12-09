@@ -19,7 +19,6 @@ figureIds:
   - etc/retroclassicdino/011
   - etc/retroclassicdino/012
   - etc/retroclassicdino/013
-executiveProducer: "-"
 seriesName: "-"
 releaseStart: "2002.08"
 price: "300円"

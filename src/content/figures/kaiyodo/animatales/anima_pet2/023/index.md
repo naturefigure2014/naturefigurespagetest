@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet2
 figureId: "023"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "イエリクロボタンインコ"
 speciesGroup: "オウム・インコ類"
 price: "-"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap7
 figureId: "171"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "イイズナ"
 speciesGroup: "食肉類"
 price: "-"

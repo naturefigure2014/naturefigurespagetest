@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://qualia-45.jp/distinations/dino_sf/"
 coverImage: "img/kyoryuzukan018.jpg"
 collectionImage: "img/kyoryuzukan018.jpg"
 resources:

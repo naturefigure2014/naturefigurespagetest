@@ -6,7 +6,6 @@ titleId: works/kaiyodo_miniature
 figureId: "018"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ヤマトカラッパ"
 price: "-"
 releaseStart: "-"

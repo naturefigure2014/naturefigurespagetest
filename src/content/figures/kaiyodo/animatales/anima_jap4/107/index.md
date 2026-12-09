@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap4
 figureId: "107"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "アオミオカタニシ"
 speciesGroup: "カタツムリ・ナメクジ類"
 price: "-"

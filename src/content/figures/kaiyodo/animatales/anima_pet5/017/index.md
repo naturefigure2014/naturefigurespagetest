@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet5
 figureId: "017"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ミニブタ"
 speciesGroup: "偶蹄類"
 price: "-"

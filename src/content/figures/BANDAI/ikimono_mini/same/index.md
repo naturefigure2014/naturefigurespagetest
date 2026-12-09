@@ -23,6 +23,7 @@ freetag:
     value: "守亜"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/mini_shark/"
   - label: "エポック社"
     value: "地球生命紀行「サメ・エイ」"
   - label: "タカラトミーアーツ"

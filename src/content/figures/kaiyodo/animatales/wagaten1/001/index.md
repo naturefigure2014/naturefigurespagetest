@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten1
 figureId: "001"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ツシマヤマネコ"
 speciesGroup: "齧歯・兎類"
 price: "1000円"

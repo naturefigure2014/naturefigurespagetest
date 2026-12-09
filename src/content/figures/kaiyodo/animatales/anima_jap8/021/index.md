@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap8
 figureId: "021"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "トカラノコギリクワガタ"
 speciesGroup: "カブトムシ・クワガタ類"
 price: "-"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap10
 figureId: "016"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "コンジンテナガエビ"
 speciesGroup: "エビ類"
 price: "-"

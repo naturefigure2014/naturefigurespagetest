@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://tama-kyu.com/lineup/ari-hati/"
 coverImage: "img/ari-hachi013.JPG"
 collectionImage: "img/ari-hachi013.JPG"
 resources:

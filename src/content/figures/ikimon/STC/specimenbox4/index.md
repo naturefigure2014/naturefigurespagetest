@@ -27,6 +27,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/stc_specimenbox4/"
 coverImage: "img/specimenbox4_015.jpg"
 collectionImage: "img/specimenbox4_015.jpg"
 resources:

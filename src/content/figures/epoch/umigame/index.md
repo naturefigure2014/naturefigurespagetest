@@ -25,6 +25,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://epoch.jp/rc/capsule/2010/main/m02/img06.html"
 coverImage: "img/umigame001.jpg"
 collectionImage: "img/umigame001.jpg"
 resources:

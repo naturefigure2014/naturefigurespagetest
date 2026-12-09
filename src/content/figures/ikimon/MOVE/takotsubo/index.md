@@ -23,6 +23,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_takotsubo/"
 coverImage: "img/takotsubo022.jpg"
 collectionImage: "img/takotsubo022.jpg"
 relatedPostEmbed: |

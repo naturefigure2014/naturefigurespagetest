@@ -24,6 +24,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc400_australia/"
 coverImage: "img/Australia022.jpg"
 collectionImage: "img/Australia022.jpg"
 resources:

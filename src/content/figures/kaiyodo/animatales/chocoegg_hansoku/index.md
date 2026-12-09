@@ -11,7 +11,6 @@ figureIds:
   - kaiyodo/animatales/chocoegg_hansoku/003
   - kaiyodo/animatales/chocoegg_hansoku/004
   - kaiyodo/animatales/chocoegg_hansoku/005
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "-"
 price: "-"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap8
 figureId: "006"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ハコネサンショウウオ"
 speciesGroup: "イモリ・サンショウウオ類"
 price: "-"

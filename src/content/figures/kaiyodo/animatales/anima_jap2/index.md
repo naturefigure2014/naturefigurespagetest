@@ -32,7 +32,6 @@ figureIds:
   - kaiyodo/animatales/anima_jap2/047
   - kaiyodo/animatales/anima_jap2/048
   - kaiyodo/animatales/anima_jap2/secret
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "-"
 price: "-"

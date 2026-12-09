@@ -45,6 +45,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.takaratomy-arts.co.jp/items/item.html?n=Y954924"
   - label: "関連"
     value: "原色地球大進化図鑑 、 原色大恐竜図鑑"
 coverImage: "img/kyoryuzukan043.jpg"

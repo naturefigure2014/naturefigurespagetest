@@ -6,7 +6,6 @@ titleId: etc/retroclassicdino
 figureId: "010"
 maker: "海洋堂"
 sculptor: "荒木一成 製作協力：海洋堂"
-executiveProducer: "-"
 species: "エラスモサウルス"
 speciesGroup: "古代の海生爬虫類"
 price: "300円"

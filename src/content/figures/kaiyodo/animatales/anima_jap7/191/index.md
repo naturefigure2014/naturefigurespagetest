@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap7
 figureId: "191"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "オオスズメバチ"
 speciesGroup: "ハチ・アリ類"
 price: "-"

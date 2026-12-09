@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap11
 figureId: "011"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ニシコククジラ"
 speciesGroup: "クジラ・イルカ類"
 price: "180円"

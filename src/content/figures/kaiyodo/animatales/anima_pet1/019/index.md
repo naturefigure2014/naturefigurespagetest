@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet1
 figureId: "019"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ランチュウ"
 speciesGroup: "コイ・フナ類"
 price: "-"

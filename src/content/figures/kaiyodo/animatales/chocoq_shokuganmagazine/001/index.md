@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoq_shokuganmagazine
 figureId: "001"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: ""
 speciesGroup: "カメ類"
 price: "1,280円 発行：（株）大洋書房 発売：アクアハウス（株）"

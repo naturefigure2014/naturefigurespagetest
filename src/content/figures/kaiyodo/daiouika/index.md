@@ -3,7 +3,6 @@ titleEyebrow: "特別展『深海』会場特別先行販売"
 title: "ダイオウイカ 精密ポリストーンフィギュア"
 description: ""
 contentType: figure
-date: 2026-11-23
 figureTopImage: img/daiouika002.jpg
 maker: "海洋堂"
 sculptor: 菅谷　中

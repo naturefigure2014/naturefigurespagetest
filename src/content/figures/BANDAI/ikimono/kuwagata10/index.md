@@ -28,6 +28,7 @@ freetag:
     value: "三浦二郎（Count blue）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/kuwagata10/"
 coverImage: "img/kuwagata10_042.jpg"
 collectionImage: "img/kuwagata10_042.jpg"
 resources:

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoegg_hansoku
 figureId: "004"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 themes:
   - "販促品"
 price: "-"

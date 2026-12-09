@@ -26,6 +26,7 @@ freetag:
     value: "三浦二郎（Count blue）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/beetle08/"
 coverImage: "img/kabutomushi08_021.jpg"
 collectionImage: "img/kabutomushi08_021.jpg"
 resources:

@@ -29,6 +29,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_turtle_special_edition/"
 coverImage: "img/nihonn_kame_tokuso039.jpg"
 collectionImage: "img/nihonn_kame_tokuso039.jpg"
 resources:

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/syutenn
 figureId: "023"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ウマ"
 speciesGroup: "奇蹄類"
 price: "850円（1号のみ500円）"

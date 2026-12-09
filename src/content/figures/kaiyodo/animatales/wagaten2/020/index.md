@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten2
 figureId: "020"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "柴犬"
 speciesGroup: "食肉類"
 price: "-"

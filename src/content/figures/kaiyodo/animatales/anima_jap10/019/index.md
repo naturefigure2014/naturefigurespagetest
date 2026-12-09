@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap10
 figureId: "019"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "マダラロリカリア"
 speciesGroup: "ウナギ・ナマズ類"
 price: "-"

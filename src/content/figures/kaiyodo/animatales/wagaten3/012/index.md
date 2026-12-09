@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten3
 figureId: "012"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "カマイルカ"
 speciesGroup: "クジラ・イルカ類"
 price: "-"

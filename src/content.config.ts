@@ -45,7 +45,8 @@ const figures = defineCollection({
     executiveProducer: z.string().optional(),
     freetag: z.array(z.object({
       label: z.string(),
-      value: z.string()
+      value: z.string(),
+      url: z.string().url().regex(/^https?:\/\//i).optional()
     })).default([]),
     series: z.array(z.string()).default([]),
     // TITLE横断のジャンル分類（例: aquatic, animals, paleontology, culture）。

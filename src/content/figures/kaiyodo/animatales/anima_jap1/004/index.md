@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap1
 figureId: "004"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "テン"
 speciesGroup: "食肉類"
 price: "-"

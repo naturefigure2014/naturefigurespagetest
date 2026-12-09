@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet2
 figureId: "007"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "コキンチョウ"
 speciesGroup: "小鳥・身近な鳥"
 price: "-"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap9
 figureId: "021"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ツノシマクジラ"
 speciesGroup: "クジラ・イルカ類"
 price: "-"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet5
 figureId: "008"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ブリティッシュショートヘアー"
 speciesGroup: "食肉類"
 price: "-"

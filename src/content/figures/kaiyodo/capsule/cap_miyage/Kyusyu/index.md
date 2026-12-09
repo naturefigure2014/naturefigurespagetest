@@ -31,6 +31,7 @@ freetag:
     value: "(株)ケンエレファント"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/kyushu/"
 coverImage: "img/kyusyu030.jpg"
 collectionImage: "img/kyusyu030.jpg"
 resources:

@@ -27,6 +27,7 @@ freetag:
     value: "三浦二郎（Count blue）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_jewelscarab_rainbowbeetle/"
 coverImage: "img/purachinakogane016.jpg"
 collectionImage: "img/purachinakogane016.jpg"
 resources:

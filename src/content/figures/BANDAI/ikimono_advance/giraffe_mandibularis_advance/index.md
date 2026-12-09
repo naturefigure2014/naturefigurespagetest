@@ -25,6 +25,7 @@ freetag:
     value: "三浦二郎（Count blue）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_giraffe_mandibularis/"
 coverImage: "img/giraffe_mandibularis030.jpg"
 collectionImage: "img/giraffe_mandibularis030.jpg"
 resources:

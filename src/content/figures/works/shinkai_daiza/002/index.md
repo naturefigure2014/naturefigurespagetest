@@ -6,7 +6,6 @@ titleId: works/shinkai_daiza
 figureId: "002"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "メンダコ"
 price: "-"
 releaseStart: "-"

@@ -24,6 +24,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_housefrog/"
 coverImage: "img/ookinaieamegaeru024.jpg"
 collectionImage: "img/ookinaieamegaeru024.jpg"
 resources:

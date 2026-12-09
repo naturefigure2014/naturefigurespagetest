@@ -36,7 +36,6 @@ figureIds:
   - kaiyodo/dinoland/skull_mini_model
   - kaiyodo/dinoland/skull_model/Velociraptor
   - kaiyodo/dinoland/styracosaurus
-  - kaiyodo/dinoland/temp
 topics:
   - title: ??
     images: []

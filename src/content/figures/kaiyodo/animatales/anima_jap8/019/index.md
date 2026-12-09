@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap8
 figureId: "019"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "アメリカザリガニ"
 speciesGroup: "エビ類"
 price: "-"

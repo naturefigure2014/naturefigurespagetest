@@ -29,6 +29,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/capsule/art-piece-led/"
 coverImage: "img/TaroQhikari020.jpg"
 collectionImage: "img/TaroQhikari020.jpg"
 resources:

@@ -6,7 +6,6 @@ titleId: works/aquatales_repaint
 figureId: "007"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ウツボ"
 price: "-"
 releaseStart: "-"

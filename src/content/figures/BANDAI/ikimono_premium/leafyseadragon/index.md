@@ -19,6 +19,7 @@ freetag:
     value: "細川満彦"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/pre_leafy_sea_dragon/"
 figureTopImage: "img/leafyseadragon001.jpg"
 coverImage: "img/leafyseadragon001.jpg"
 resources:

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap10
 figureId: "004"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "マンシュウハリネズミ"
 speciesGroup: "食虫類"
 price: "-"

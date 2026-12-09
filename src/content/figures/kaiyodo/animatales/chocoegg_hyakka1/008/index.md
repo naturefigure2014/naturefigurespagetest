@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoegg_hyakka1
 figureId: "008"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ライチョウ"
 speciesGroup: "チョウ・ガ類"
 price: "3,500円(BOX版) 1,300円(通常版) 出版社：小学館"

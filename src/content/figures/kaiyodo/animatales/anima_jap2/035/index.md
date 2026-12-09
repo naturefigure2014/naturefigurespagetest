@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap2
 figureId: "035"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "シマドジョウ"
 speciesGroup: "ウナギ・ナマズ類"
 price: "-"

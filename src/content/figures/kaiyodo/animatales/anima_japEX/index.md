@@ -22,7 +22,6 @@ figureIds:
   - kaiyodo/animatales/anima_japEX/005
   - kaiyodo/animatales/anima_japEX/006
   - kaiyodo/animatales/anima_japEX/007
-executiveProducer: "-"
 releaseStart: "2015.03"
 price: "300円"
 tags:

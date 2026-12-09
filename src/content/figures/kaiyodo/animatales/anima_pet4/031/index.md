@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet4
 figureId: "031"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ニホンネコ"
 speciesGroup: "食肉類"
 price: "-"

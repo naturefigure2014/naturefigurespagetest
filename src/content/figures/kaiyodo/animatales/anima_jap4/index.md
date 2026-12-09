@@ -34,7 +34,6 @@ figureIds:
   - kaiyodo/animatales/anima_jap4/secret1
   - kaiyodo/animatales/anima_jap4/secret2
   - kaiyodo/animatales/anima_jap4/secret3
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2000.09"
 price: "-"

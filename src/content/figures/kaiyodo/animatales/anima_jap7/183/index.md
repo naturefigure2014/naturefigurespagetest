@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap7
 figureId: "183"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "キョン"
 speciesGroup: "偶蹄類"
 price: "-"

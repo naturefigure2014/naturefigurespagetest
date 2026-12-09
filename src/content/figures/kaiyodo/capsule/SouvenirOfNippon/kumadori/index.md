@@ -39,6 +39,7 @@ freetag:
     value: "松竹株式会社"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kenelephant.co.jp/gc0052/"
 coverImage: "img/kumadori024.jpg"
 collectionImage: "img/kumadori024.jpg"
 resources:

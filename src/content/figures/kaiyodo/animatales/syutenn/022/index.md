@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/syutenn
 figureId: "022"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "コウノトリ"
 speciesGroup: "水鳥"
 price: "850円（1号のみ500円）"

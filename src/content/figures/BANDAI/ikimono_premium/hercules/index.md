@@ -19,6 +19,7 @@ freetag:
     value: "飯島和彦（むし社）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/hercules_beetle/"
 figureTopImage: "img/hercules022.JPG"
 coverImage: "img/hercules022.JPG"
 resources:

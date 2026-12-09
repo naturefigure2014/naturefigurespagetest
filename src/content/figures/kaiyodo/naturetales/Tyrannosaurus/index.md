@@ -17,6 +17,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/nature-tales/nt006/"
 figureTopImage: "img/Tyrannosaurus041.jpg"
 coverImage: "img/Tyrannosaurus041.jpg"
 resources:

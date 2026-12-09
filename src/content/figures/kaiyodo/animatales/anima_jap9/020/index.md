@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap9
 figureId: "020"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "キジバト"
 speciesGroup: "カラス・ハト類"
 price: "-"

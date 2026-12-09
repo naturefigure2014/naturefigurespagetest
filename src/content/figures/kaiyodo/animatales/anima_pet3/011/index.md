@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet3
 figureId: "011"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "オカメインコ"
 speciesGroup: "オウム・インコ類"
 price: "-"

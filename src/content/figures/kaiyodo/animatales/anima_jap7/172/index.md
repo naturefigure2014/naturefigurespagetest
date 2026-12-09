@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap7
 figureId: "172"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ミズラモグラ"
 speciesGroup: "食虫類"
 price: "-"

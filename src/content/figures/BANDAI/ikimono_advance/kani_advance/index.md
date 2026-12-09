@@ -23,6 +23,7 @@ freetag:
     value: "魚道部！剥製師 Ricky（力石眞弘）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/crab03/"
 coverImage: "img/kani_adv018.jpg"
 collectionImage: "img/kani_adv018.jpg"
 resources:

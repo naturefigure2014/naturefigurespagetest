@@ -39,6 +39,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.furuta.co.jp/chocoegg/2003.html"
   - label: "監修・解説"
     value: "畑 正憲(ムツゴロウ)"
 coverImage: "img/omoshiro7_021.jpg"

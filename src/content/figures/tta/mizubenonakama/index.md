@@ -20,6 +20,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y873898"
 coverImage: "img/mizubenonakama018.jpg"
 collectionImage: "img/mizubenonakama018.jpg"
 resources:

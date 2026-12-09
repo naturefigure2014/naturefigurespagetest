@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/mini_deepseafish/"
 coverImage: "img/shinkaigyo014.jpg"
 collectionImage: "img/shinkaigyo014.jpg"
 resources:

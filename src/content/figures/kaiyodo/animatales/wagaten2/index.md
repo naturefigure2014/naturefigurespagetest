@@ -26,7 +26,6 @@ figureIds:
   - kaiyodo/animatales/wagaten2/018
   - kaiyodo/animatales/wagaten2/019
   - kaiyodo/animatales/wagaten2/020
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2002.12"
 price: "-"

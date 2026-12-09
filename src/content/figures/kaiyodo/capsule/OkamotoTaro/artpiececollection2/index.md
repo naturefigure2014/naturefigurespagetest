@@ -32,6 +32,7 @@ freetag:
     value: "2013年"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/capsule/art-piece02/"
   - label: "●再販"
     value: "2017年"
 coverImage: "img/TaroAPC2_016.jpg"

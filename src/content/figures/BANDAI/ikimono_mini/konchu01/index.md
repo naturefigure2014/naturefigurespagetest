@@ -23,6 +23,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/mini_insect01/"
 coverImage: "img/konchu01_036.jpg"
 collectionImage: "img/konchu01_036.jpg"
 ---

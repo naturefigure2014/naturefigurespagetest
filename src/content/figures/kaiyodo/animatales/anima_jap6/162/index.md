@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap6
 figureId: "162"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "カスミサンショウウオ"
 speciesGroup: "イモリ・サンショウウオ類"
 price: "-"

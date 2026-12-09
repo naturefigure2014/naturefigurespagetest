@@ -35,6 +35,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.furuta.co.jp/chocoegg/2003.html"
 coverImage: "img/uchu019.jpg"
 collectionImage: "img/uchu019.jpg"
 resources:

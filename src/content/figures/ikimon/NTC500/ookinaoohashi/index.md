@@ -23,6 +23,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_bigtoucan/"
 coverImage: "img/ookinaoohashi_header.jpg"
 collectionImage: "img/ookinaoohashi_header.jpg"
 resources:

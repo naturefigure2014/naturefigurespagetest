@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y963032"
 coverImage: "img/genn304.jpg"
 collectionImage: "img/genn304.jpg"
 resources:

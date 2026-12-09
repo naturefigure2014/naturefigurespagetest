@@ -24,6 +24,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://bpnavi.jp/s/kuji/pc/medias/show_by_key/insect02"
 coverImage: "img/konchu2_039.jpg"
 collectionImage: "img/konchu2_039.jpg"
 topics:

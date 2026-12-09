@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten2
 figureId: "006"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "カブトムシ"
 speciesGroup: "カブトムシ・クワガタ類"
 price: "-"

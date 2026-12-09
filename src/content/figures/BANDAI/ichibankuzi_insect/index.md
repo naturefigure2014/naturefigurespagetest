@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://bpnavi.jp/s/kuji/pc/medias/show_by_key/insect"
 coverImage: "img/ichiban_B005.jpg"
 collectionImage: "img/ichiban_B005.jpg"
 topics:

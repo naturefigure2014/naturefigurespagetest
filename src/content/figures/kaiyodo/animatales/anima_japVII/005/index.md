@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_japVII
 figureId: "005"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "イタチザメ"
 speciesGroup: "サメ・エイ類"
 price: "300円 造形企画制作：海洋堂"

@@ -25,6 +25,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://naturetechnicolour.com/ntc_34/"
   - label: "監修"
     value: "豊平両生爬虫類研究所"
   - label: "企画総指揮"

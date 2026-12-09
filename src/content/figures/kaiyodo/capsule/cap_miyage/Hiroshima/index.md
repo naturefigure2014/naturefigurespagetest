@@ -28,6 +28,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/hiroshima01/"
 coverImage: "img/hiroshima013.jpg"
 collectionImage: "img/hiroshima013.jpg"
 resources:

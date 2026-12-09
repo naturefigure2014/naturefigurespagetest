@@ -6,7 +6,6 @@ titleId: works/dinotales_repaint
 figureId: "019"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ヴェロキラプトル"
 price: "-"
 releaseStart: "-"

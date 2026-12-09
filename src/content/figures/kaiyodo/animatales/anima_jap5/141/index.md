@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap5
 figureId: "141"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "イシダイ"
 speciesGroup: "スズキ目の魚類"
 price: "-"

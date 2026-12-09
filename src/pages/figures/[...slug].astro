@@ -10,6 +10,7 @@ import { makerBadgeClass, makerNames } from "../../lib/maker";
 import { siteUrl } from "../../lib/site-url";
 import { isTitleForFigure } from "../../lib/figure-title.mjs";
 import { cacheKeyFor } from "../../lib/cache-key.mjs";
+import { getSpeciesEntries, UNCLASSIFIED_GROUP } from "../../lib/species";
 
 export async function getStaticPaths() {
   const entries = await getCollection("figures");
@@ -87,6 +88,22 @@ const normalizedTitleId = title
   ? normalizeContentId(title.id)
   : normalizeContentId(entry.data.titleId ?? "");
 const titleHref = title ? siteUrl(`/figures/${normalizeContentId(title.id)}/`) : undefined;
+const relatedSpecies = entry.data.contentType === "figure"
+  ? Array.from(new Set(
+      getSpeciesEntries(entry.data)
+        .filter((species) => species.species !== "-" && species.speciesGroup !== UNCLASSIFIED_GROUP)
+        .map((species) => species.species)
+    ))
+  : [];
+const speciesImageFor = (species: string) => {
+  const figure = figures
+    .filter((item) => item.data.contentType !== "title" && getSpeciesEntries(item.data).some((e) => e.species === species))
+    .at(-1);
+  if (!figure) return undefined;
+  return [figure.data.coverImage, ...figure.data.topics.flatMap((topic) => topic.images)]
+    .map((image) => resolveFigureImage(figure.id, image))
+    .find((resolved) => resolved !== undefined);
+};
 const relatedFigures = figures.filter(
   (figure) =>
     figure.data.contentType !== "title" &&
@@ -374,10 +391,12 @@ const resourceSections = [
           {title && titleHref && (
             <>
               <dt>収録タイトル</dt>
-              <dd><a href={titleHref}>{title.data.title}</a></dd>
+              <dd><a class="title-link" href={titleHref}>{title.data.title}</a></dd>
             </>
           )}
-          {freeTags.map(({ label, value }) => <><dt>{label}</dt><dd>{value}</dd></>)}
+          {freeTags.map(({ label, value, url }) => (
+            <><dt>{label}</dt><dd>{url ? <a class="freetag-link" href={url} target="_blank" rel="noopener noreferrer">{value}</a> : value}</dd></>
+          ))}
           {entry.data.executiveProducer && <><dt>製作総指揮</dt><dd>{entry.data.executiveProducer}</dd></>}
         </dl>
 
@@ -388,6 +407,21 @@ const resourceSections = [
         )}
       </section>
       )}
+
+      {relatedSpecies.map((species) => (
+        <section class="sidebar-card related-card">
+          <h2>他の{species}のフィギュア</h2>
+          <a class="related-item" href={siteUrl(`/species/species/${encodeURIComponent(species)}/`)}>
+            {speciesImageFor(species)
+              ? <img src={speciesImageFor(species)} alt="" />
+              : <span class="related-placeholder">SPECIES</span>}
+            <span>
+              <strong>{species}のフィギュア一覧を見る</strong>
+            </span>
+            <b>›</b>
+          </a>
+        </section>
+      ))}
 
       {title && titleHref && (
         <section class="sidebar-card related-card contained-title-card">

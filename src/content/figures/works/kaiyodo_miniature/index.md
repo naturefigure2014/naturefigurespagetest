@@ -25,7 +25,6 @@ figureIds:
   - works/kaiyodo_miniature/017
   - works/kaiyodo_miniature/018
   - works/kaiyodo_miniature/019
-executiveProducer: "-"
 seriesName: "-"
 releaseStart: "-"
 price: "-"

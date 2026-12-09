@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet4
 figureId: "001"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "メキシコサラマンダー"
 speciesGroup: "イモリ・サンショウウオ類"
 price: "-"

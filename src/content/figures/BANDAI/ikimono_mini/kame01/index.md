@@ -24,6 +24,7 @@ freetag:
     value: "守亜"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/mini_kame01/"
 coverImage: "img/kame01_029.jpg"
 collectionImage: "img/kame01_029.jpg"
 resources:

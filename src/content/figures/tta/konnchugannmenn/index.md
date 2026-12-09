@@ -23,6 +23,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.takaratomy-arts.co.jp/items/item.html?n=Y990328"
   - label: "監修"
     value: "海野和男"
 coverImage: "img/gannmenn001.jpg"

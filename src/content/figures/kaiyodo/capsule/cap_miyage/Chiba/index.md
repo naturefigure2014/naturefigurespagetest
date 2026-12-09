@@ -26,6 +26,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/chiba/"
   - label: "企画制作・発売元"
     value: "(株)ケンエレファント"
   - label: "造形・企画制作"

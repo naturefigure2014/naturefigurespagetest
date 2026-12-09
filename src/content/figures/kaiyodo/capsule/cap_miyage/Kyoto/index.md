@@ -34,6 +34,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/kyoto/"
 coverImage: "img/kyoto001.jpg"
 collectionImage: "img/kyoto001.jpg"
 resources:

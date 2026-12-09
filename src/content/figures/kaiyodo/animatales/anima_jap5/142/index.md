@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap5
 figureId: "142"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "グリーンアノール"
 speciesGroup: "トカゲ類"
 price: "-"

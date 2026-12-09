@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoegg_gold
 figureId: "003"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "モリアオガエル"
 speciesGroup: "カエル類"
 price: "-"

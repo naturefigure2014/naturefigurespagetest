@@ -31,6 +31,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/yamaguchi-vol-1/#1132"
 coverImage: "img/yamaguchi027.jpg"
 collectionImage: "img/yamaguchi027.jpg"
 resources:

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoegg_classic
 figureId: "010"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "クチベニマイマイ"
 speciesGroup: "カタツムリ・ナメクジ類"
 price: "-"

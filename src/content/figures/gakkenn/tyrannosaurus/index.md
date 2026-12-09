@@ -18,6 +18,7 @@ freetag:
     value: "学研プラス"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://hon.gakken.jp/book/1860400300"
 figureTopImage: "img/ga_tyranno009.jpg"
 coverImage: "img/ga_tyranno009.jpg"
 themes:

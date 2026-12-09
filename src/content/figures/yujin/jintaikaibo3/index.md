@@ -27,6 +27,7 @@ freetag:
     value: "株式会社京都科学"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y975899"
 coverImage: "img/jintai3_015.jpg"
 collectionImage: "img/jintai3_015.jpg"
 resources:

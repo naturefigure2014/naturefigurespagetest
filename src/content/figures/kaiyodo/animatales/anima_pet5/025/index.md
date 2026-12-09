@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet5
 figureId: "025"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ニワトリ"
 speciesGroup: "キジ・ニワトリ類"
 price: "-"

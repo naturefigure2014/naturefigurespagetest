@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten1
 figureId: "007"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ニホンアカガエル"
 speciesGroup: "カエル類"
 price: "1000円"

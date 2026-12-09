@@ -29,6 +29,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://naturetechnicolour.com/ntc_satoyama/"
 coverImage: "img/satoyama056.jpg"
 collectionImage: "img/satoyama056.jpg"
 resources:

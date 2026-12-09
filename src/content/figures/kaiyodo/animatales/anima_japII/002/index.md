@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_japII
 figureId: "002"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ジュゴン"
 speciesGroup: "海牛類"
 price: "300円 造形企画制作：海洋堂"

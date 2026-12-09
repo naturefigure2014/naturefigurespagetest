@@ -31,7 +31,6 @@ figureIds:
   - kaiyodo/animatales/chocoq_amazing/023
   - kaiyodo/animatales/chocoq_amazing/024
   - kaiyodo/animatales/chocoq_amazing/025
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2003.11"
 price: "-"

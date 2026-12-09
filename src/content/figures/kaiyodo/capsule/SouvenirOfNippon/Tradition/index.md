@@ -28,6 +28,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/capsule/souvenir-of-nippon/"
 coverImage: "img/tradition026.jpg"
 collectionImage: "img/tradition026.jpg"
 resources:

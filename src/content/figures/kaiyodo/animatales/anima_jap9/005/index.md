@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap9
 figureId: "005"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ヤエヤマミナミイシガメ"
 speciesGroup: "カメ類"
 price: "-"

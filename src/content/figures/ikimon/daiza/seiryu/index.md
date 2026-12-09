@@ -31,6 +31,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_22/"
 coverImage: "img/seiryu_046.jpg"
 collectionImage: "img/seiryu_046.jpg"
 ---

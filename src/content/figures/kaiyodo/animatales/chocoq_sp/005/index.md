@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoq_sp
 figureId: "005"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ハロウェルアマガエル"
 speciesGroup: "カエル類"
 price: "-"

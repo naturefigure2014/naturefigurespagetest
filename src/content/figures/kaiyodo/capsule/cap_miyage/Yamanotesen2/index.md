@@ -30,6 +30,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/yamanote2/#1378"
 coverImage: "img/yamanote2_024.jpg"
 collectionImage: "img/yamanote2_024.jpg"
 resources:

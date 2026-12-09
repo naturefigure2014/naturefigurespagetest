@@ -29,6 +29,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/capsule/artpiece/"
 coverImage: "img/TaroAPC1_003.jpg"
 collectionImage: "img/TaroAPC1_003.jpg"
 ---

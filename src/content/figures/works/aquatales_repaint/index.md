@@ -13,7 +13,6 @@ figureIds:
   - works/aquatales_repaint/005
   - works/aquatales_repaint/006
   - works/aquatales_repaint/007
-executiveProducer: "-"
 seriesName: "-"
 releaseStart: "-"
 price: "-"

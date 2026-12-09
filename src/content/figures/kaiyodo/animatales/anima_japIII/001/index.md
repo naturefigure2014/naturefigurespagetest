@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_japIII
 figureId: "001"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "タヌキ"
 speciesGroup: "食肉類"
 price: "300円 造形企画製作：海洋堂"

@@ -21,6 +21,7 @@ freetag:
     value: "細川満彦"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/ult_crocodile01_light/"
 figureTopImage: "img/nilecrocodile_lightcolor024.jpg"
 coverImage: "img/nilecrocodile_lightcolor024.jpg"
 resources:

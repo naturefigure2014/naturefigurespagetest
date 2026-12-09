@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet4
 figureId: "017"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "レッキス"
 speciesGroup: "食肉類"
 price: "-"

@@ -26,6 +26,7 @@ freetag:
     value: "三浦二郎（Count blue）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_sabertooth_longhorn_beetle/"
 coverImage: "img/ookibausubakamikiri_hanmyo023.jpg"
 collectionImage: "img/ookibausubakamikiri_hanmyo023.jpg"
 resources:

@@ -4,7 +4,6 @@ description: ""
 contentType: figure
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 seriesName: "-"
 species: "ティラノサウルス"
 price: "-"

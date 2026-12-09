@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten2
 figureId: "011"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "トノサマバッタ"
 speciesGroup: "バッタ・コオロギ類"
 price: "-"

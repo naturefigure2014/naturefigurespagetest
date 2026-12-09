@@ -25,6 +25,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/limited-item/hrtm/"
 coverImage: "img/tomamu005.jpg"
 collectionImage: "img/tomamu005.jpg"
 resources:

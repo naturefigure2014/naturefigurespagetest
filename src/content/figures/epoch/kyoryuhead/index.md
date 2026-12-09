@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://epoch.jp/rc/capsule/products/?detail=kyoryuhead"
 coverImage: "img/kyoryuhead014.jpg"
 collectionImage: "img/kyoryuhead014.jpg"
 ---

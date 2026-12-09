@@ -23,6 +23,7 @@ freetag:
     value: "樹山（玩具箱）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/dmc_canine/"
 coverImage: "img/yaseinoinuka_header.jpg"
 collectionImage: "img/yaseinoinuka_header.jpg"
 resources:

@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://kitan.jp/products/moriguchiosamu_cat_new"
 coverImage: "img/shinneko015.jpg"
 collectionImage: "img/shinneko015.jpg"
 resources:

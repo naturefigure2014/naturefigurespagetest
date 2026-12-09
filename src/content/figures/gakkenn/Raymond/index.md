@@ -20,6 +20,7 @@ freetag:
     value: "学研"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kagaku.gakken.jp/dinosaur/"
 figureTopImage: "img/Raymond016.jpg"
 coverImage: "img/Raymond016.jpg"
 resources:

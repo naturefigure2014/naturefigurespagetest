@@ -23,6 +23,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://qualia-45.jp/distinations/churaumi-capsule/"
 coverImage: "img/churaumi023.jpg"
 collectionImage: "img/churaumi023.jpg"
 resources:

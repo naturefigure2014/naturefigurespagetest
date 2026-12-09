@@ -20,7 +20,6 @@ figureIds:
   - kaiyodo/animatales/wagaten3/012
   - kaiyodo/animatales/wagaten3/013
   - kaiyodo/animatales/wagaten3/014
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2003.04"
 price: "-"

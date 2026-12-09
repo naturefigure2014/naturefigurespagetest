@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet5
 figureId: "012"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ジャービル"
 speciesGroup: "齧歯・兎類"
 price: "-"

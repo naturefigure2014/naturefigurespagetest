@@ -9,7 +9,6 @@ figureIds:
   - kaiyodo/animatales/chocoegg_gold/001
   - kaiyodo/animatales/chocoegg_gold/002
   - kaiyodo/animatales/chocoegg_gold/003
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "-"
 price: "-"

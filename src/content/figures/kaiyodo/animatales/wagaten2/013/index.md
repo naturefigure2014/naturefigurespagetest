@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten2
 figureId: "013"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ニホンアマガエル"
 speciesGroup: "カエル類"
 price: "-"

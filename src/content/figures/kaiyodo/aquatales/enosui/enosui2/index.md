@@ -37,6 +37,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.web-aquarium.net/wonderland/zuroku_se/zuroku_se_02.html"
   - label: "関連"
     value: "新江ノ島水族館立体生物図録 、 世界博物画立体図録 、 新江ノ島水族館立体生物図録【復刻版】"
 coverImage: "img/enosui2_038.jpg"

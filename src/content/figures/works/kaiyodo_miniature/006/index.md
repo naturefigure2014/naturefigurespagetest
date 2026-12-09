@@ -6,7 +6,6 @@ titleId: works/kaiyodo_miniature
 figureId: "006"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ヒグマ"
 price: "-"
 releaseStart: "-"

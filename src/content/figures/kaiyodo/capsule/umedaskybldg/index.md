@@ -29,6 +29,7 @@ freetag:
     value: "橋爪紳也（建築史家・大阪府立大学教授）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/capsule/umeda_skybldg/"
 coverImage: "img/umeda029.jpg"
 collectionImage: "img/umeda029.jpg"
 resources:

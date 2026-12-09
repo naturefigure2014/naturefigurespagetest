@@ -25,6 +25,7 @@ freetag:
     value: "田中寛晃（C.S.Model Design）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_tortoise02/"
 coverImage: "img/kame02_advance023.jpg"
 collectionImage: "img/kame02_advance023.jpg"
 resources:

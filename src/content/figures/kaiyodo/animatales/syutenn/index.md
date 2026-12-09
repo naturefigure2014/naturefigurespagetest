@@ -63,7 +63,6 @@ figureIds:
   - kaiyodo/animatales/syutenn/055
   - kaiyodo/animatales/syutenn/056
   - kaiyodo/animatales/syutenn/057
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2002.06"
 price: "850円（1号のみ500円）"

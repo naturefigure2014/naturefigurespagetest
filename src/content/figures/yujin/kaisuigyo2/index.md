@@ -36,6 +36,7 @@ freetag:
     value: "豊平両生爬虫類研究所"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.takaratomy-arts.co.jp/items/item.html?n=Y935268"
 coverImage: "img/genn_kaisuigyo036.jpg"
 collectionImage: "img/genn_kaisuigyo036.jpg"
 resources:

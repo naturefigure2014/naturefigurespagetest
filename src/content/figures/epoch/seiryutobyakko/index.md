@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://tarlin-capsule.jp/product/241"
 coverImage: "img/seiryu018.jpg"
 collectionImage: "img/seiryu018.jpg"
 resources:

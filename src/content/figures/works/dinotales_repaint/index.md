@@ -25,7 +25,6 @@ figureIds:
   - works/dinotales_repaint/017
   - works/dinotales_repaint/018
   - works/dinotales_repaint/019
-executiveProducer: "-"
 seriesName: "-"
 releaseStart: "-"
 price: "-"

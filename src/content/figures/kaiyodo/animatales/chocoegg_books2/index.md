@@ -9,7 +9,6 @@ figureIds:
   - kaiyodo/animatales/chocoegg_books2/001
   - kaiyodo/animatales/chocoegg_books2/002
   - kaiyodo/animatales/chocoegg_books2/003
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2000.10"
 price: "950円 出版社：平凡社 木村義志・著"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap10
 figureId: "010"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ミシシッピアカミミガメ"
 speciesGroup: "カメ類"
 price: "-"

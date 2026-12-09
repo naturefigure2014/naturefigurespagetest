@@ -32,8 +32,10 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_24/"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntcmonoplus_seaslugmagnet/"
 coverImage: "img/umiushi075.jpg"
 collectionImage: "img/umiushi075.jpg"
 resources:

@@ -26,6 +26,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_oceani_special-edition/"
 coverImage: "img/kaiyo1_tokuso039.jpg"
 collectionImage: "img/kaiyo1_tokuso039.jpg"
 resources:

@@ -25,6 +25,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://kaiyodo.co.jp/greece/"
 coverImage: "img/greece003.jpg"
 collectionImage: "img/greece003.jpg"
 resources:

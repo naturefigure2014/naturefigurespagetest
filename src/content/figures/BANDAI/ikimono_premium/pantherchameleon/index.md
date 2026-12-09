@@ -17,6 +17,7 @@ freetag:
     value: "守亜"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/pre_panther_chameleon/"
   - label: "https"
     value: "//t.co/MlQehWP5qz pic.twitter.com/PxNs2FnQ1b"
 figureTopImage: "img/pantherchameleon_header.jpg"

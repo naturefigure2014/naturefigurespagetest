@@ -12,7 +12,6 @@ figureIds:
   - kaiyodo/animatales/chocoq_sp/004
   - kaiyodo/animatales/chocoq_sp/005
   - kaiyodo/animatales/chocoq_sp/006
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "-"
 price: "-"

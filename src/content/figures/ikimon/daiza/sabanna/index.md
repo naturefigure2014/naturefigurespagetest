@@ -31,6 +31,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_savanna/"
 coverImage: "img/sabanna082.jpg"
 collectionImage: "img/sabanna082.jpg"
 ---

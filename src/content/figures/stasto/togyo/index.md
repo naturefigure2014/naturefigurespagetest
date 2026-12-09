@@ -23,6 +23,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://stasto.co.jp/products_ss/beta/"
 coverImage: "img/togyo009.jpg"
 collectionImage: "img/togyo009.jpg"
 resources:

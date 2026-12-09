@@ -33,6 +33,7 @@ freetag:
     value: "松村しのぶ"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/capsule/cqm140/"
 coverImage: "img/hunter038.jpg"
 collectionImage: "img/hunter038.jpg"
 resources:

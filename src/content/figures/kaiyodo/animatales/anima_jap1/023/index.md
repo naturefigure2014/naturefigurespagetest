@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap1
 figureId: "023"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "エトピリカ"
 speciesGroup: "海鳥"
 price: "-"

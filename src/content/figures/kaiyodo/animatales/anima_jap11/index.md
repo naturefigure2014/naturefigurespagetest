@@ -24,7 +24,6 @@ figureIds:
   - kaiyodo/animatales/anima_jap11/015
   - kaiyodo/animatales/anima_jap11/016
   - kaiyodo/animatales/anima_jap11/017
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2006.03"
 price: "180円"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_pet1
 figureId: "008"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ヒョウモントカゲモドキ"
 speciesGroup: "トカゲ類"
 price: "-"

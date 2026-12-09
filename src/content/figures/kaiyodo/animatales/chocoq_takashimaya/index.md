@@ -1,17 +1,14 @@
 ---
 title: "チョコQ日本の動物8 アメリカザリガニ(青色変異個体) 「進め海洋堂」付録版"
 description: ""
-contentType: title
-titleId: kaiyodo/animatales/chocoq_takashimaya
-kind: series
+contentType: figure
 maker: "海洋堂"
-figureIds: []
-executiveProducer: "-"
+sculptor: "松村しのぶ"
 seriesName: "アニマテイルズ"
-releaseStart: "-"
-price: "-"
 species: "アメリカザリガニ"
 speciesGroup: "エビ類"
+price: "-"
+releaseStart: "-"
 genre:
   - "-"
 tags:
@@ -21,8 +18,32 @@ freetag:
     value: "海洋堂"
   - label: "カプセルカラー"
     value: "水色( 8弾 と同じ)"
+figureTopImage: "img/takashimaya007.jpg"
 coverImage: "img/takashimaya007.jpg"
-collectionImage: "img/takashimaya007.jpg"
+topics:
+  - title: ""
+    images:
+      - "img/takashimaya007.jpg"
+      - "img/takashimaya001.jpg"
+    comment: |
+      8弾のリペイント。 アメリカザリガニが赤いのは普段食べるエサに含まれる色素によるもの。そこでこの色素を含まないサバを与え続けるとこのように青くなるようです。しかしこれは栄養失調の証。あまり良い状態ではないようですね。
+  - title: ""
+    images:
+      - "img/takashimaya002.jpg"
+      - "img/takashimaya003.jpg"
+    comment: |
+      後に発売されたスペシャルエディション版(右)と比較。尾のグラデーションが大きな違いでしょうか。 脚の接地の仕方もスペシャルエディション版では変更されています(今回のは8弾の通常色版と同じ接地の仕方)。
+  - title: ""
+    images:
+      - "img/zariganibooks.jpg"
+    comment: |
+      上から8弾通常色、高島屋版、スペシャルエディション版。 解説は同じ。
+  - title: ""
+    images:
+      - "img/takashimaya004.jpg"
+      - "img/takashimaya005.jpg"
+    comment: |
+      フィギュアだけでなく、通常の8弾と同じようにお菓子付きで配布されました。特別なステッカーが上部に貼ってあります。
 ---
 
 販売時期：2004年3月31日～4月12日(東京：高島屋)<br />

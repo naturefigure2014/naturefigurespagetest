@@ -28,6 +28,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_seiryuu_specially_expandededition/"
   - label: "朝7"
     value: "00からずっと働いてたのでそろそろ寝ますね pic.twitter.com/FFYDIPLA5T"
 coverImage: "img/seiryu_zouhotokuso033.jpg"

@@ -27,6 +27,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.takaratomy-arts.co.jp/items/item.html?n=Y992117"
   - label: "監修"
     value: "国立科学博物館"
   - label: "原型監修・解説文"

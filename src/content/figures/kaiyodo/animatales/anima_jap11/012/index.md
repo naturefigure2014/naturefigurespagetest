@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap11
 figureId: "012"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "カラフトマス"
 speciesGroup: "サケ・マス類"
 price: "180円"

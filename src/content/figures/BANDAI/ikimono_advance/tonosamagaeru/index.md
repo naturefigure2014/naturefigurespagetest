@@ -26,6 +26,7 @@ freetag:
     value: "田中寛晃（C.S.Model Design）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_blackspotted_pond_frog/"
 coverImage: "img/tonosamagaeru015.jpg"
 collectionImage: "img/tonosamagaeru015.jpg"
 resources:

@@ -6,7 +6,6 @@ titleId: works/aquatales_repaint
 figureId: "005"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ザトウクジラ"
 price: "-"
 releaseStart: "-"

@@ -25,6 +25,7 @@ freetag:
     value: "守亜"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/mini_amphibian02/"
 coverImage: "img/ryoserui02_024.jpg"
 collectionImage: "img/ryoserui02_024.jpg"
 resources:

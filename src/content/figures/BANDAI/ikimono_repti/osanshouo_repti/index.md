@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/repti_4/"
   - label: "原型・彩色"
     value: "守亜"
 coverImage: "img/osanshouo033.jpg"

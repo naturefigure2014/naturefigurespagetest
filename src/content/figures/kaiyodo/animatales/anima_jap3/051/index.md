@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap3
 figureId: "051"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "タツノオトシゴ"
 speciesGroup: "タツノオトシゴ類"
 price: "-"

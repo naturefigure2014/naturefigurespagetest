@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.takaratomy-arts.co.jp/items/item.html?n=Y933363"
   - label: "関連"
     value: "恐竜大図鑑"
 coverImage: "001/tikyuzukann011.jpg"

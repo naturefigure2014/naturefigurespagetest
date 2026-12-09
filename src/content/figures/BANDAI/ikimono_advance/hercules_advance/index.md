@@ -24,6 +24,7 @@ freetag:
     value: "有限会社虫社"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_hercules_beetle/"
   - label: "カプセル版"
     value: "ツノと後翅に分割有り、スタンド無し。"
 coverImage: "img/herculesAd001.jpg"

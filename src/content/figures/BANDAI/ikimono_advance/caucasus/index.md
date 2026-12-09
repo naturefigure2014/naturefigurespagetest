@@ -26,6 +26,7 @@ freetag:
     value: "三浦二郎（Count blue）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_caucasus/"
 coverImage: "img/caucasus032.jpg"
 collectionImage: "img/caucasus032.jpg"
 resources:

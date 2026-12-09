@@ -25,6 +25,7 @@ freetag:
     value: "三浦二郎（Count blue）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_Rainbow_beetle/"
   - label: "https"
     value: "//t.co/flWWedxN6G"
 coverImage: "img/niziiro001.jpg"

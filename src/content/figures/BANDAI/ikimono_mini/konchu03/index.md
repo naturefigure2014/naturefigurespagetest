@@ -23,6 +23,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/mini_insect03/"
   - label: "標本CTスキャン"
     value: "株式会社JMC"
   - label: "彩色"

@@ -28,6 +28,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/asakusa01/#1508"
 coverImage: "img/asakusa022.jpg"
 collectionImage: "img/asakusa022.jpg"
 resources:

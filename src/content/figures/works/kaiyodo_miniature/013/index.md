@@ -6,7 +6,6 @@ titleId: works/kaiyodo_miniature
 figureId: "013"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "チーター"
 price: "-"
 releaseStart: "-"

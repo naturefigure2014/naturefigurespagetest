@@ -38,6 +38,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/okinawa/"
 coverImage: "img/okinawa042.jpg"
 collectionImage: "img/okinawa042.jpg"
 resources:

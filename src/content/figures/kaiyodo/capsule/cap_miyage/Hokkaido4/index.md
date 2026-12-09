@@ -31,6 +31,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/hokkaido04/"
 coverImage: "img/hokkaido4_001.jpg"
 collectionImage: "img/hokkaido4_001.jpg"
 resources:

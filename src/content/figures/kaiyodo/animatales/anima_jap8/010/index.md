@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap8
 figureId: "010"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ゴイサギ"
 speciesGroup: "水鳥"
 price: "-"

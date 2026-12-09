@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap6
 figureId: "168"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ミクラミヤマクワガタ"
 speciesGroup: "カブトムシ・クワガタ類"
 price: "-"

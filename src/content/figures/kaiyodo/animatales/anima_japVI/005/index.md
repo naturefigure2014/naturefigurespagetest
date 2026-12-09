@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_japVI
 figureId: "005"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "エゾシマリス"
 speciesGroup: "齧歯・兎類"
 price: "300円 造形企画製作：海洋堂"

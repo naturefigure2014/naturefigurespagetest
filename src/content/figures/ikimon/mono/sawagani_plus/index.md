@@ -25,6 +25,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/release_ntcmono_sawagani/"
   - label: "企画総指揮"
     value: "佐藤純也"
 coverImage: "img/sawaganiPlus050.jpg"

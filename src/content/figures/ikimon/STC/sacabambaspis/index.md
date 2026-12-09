@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/stc_sacabambaspis/"
 coverImage: "img/sacabambaspis011.jpg"
 collectionImage: "img/sacabambaspis011.jpg"
 resources:

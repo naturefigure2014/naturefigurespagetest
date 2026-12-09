@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_tree_frog/"
   - label: "原型モデル作成"
     value: "佐藤真啓(KAME HOUSE)"
 coverImage: "img/amagaeru015.jpg"

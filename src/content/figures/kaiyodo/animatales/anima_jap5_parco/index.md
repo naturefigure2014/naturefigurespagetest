@@ -8,7 +8,6 @@ maker: "海洋堂"
 figureIds:
   - kaiyodo/animatales/anima_jap5_parco/001
   - kaiyodo/animatales/anima_jap5_parco/002
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "-"
 price: "-"

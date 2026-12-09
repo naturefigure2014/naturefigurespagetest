@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten2
 figureId: "003"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "アズマモグラ"
 speciesGroup: "食虫類"
 price: "-"

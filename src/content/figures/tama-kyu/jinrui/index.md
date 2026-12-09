@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://tama-kyu.com/lineup/evolution-of-humanity/"
 coverImage: "img/jinrui001.jpg"
 collectionImage: "img/jinrui001.jpg"
 resources:

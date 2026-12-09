@@ -33,7 +33,6 @@ figureIds:
   - kaiyodo/animatales/anima_jap5/144
   - kaiyodo/animatales/anima_jap5/secret1
   - kaiyodo/animatales/anima_jap5/secret2
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2001.03"
 price: "-"

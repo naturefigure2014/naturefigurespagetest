@@ -24,6 +24,7 @@ freetag:
     value: "守亜"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/mini_shark02/"
 coverImage: "img/same02_023.jpg"
 collectionImage: "img/same02_023.jpg"
 resources:

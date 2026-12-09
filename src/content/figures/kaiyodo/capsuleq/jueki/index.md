@@ -28,6 +28,7 @@ freetag:
     value: "松村しのぶ"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.capsuleq.in/m/catalog/2015_jyueki/index.htm"
 coverImage: "img/zyueki019.jpg"
 collectionImage: "img/zyueki019.jpg"
 resources:

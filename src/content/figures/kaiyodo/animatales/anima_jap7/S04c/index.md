@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap7
 figureId: "S04c"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "オオクワガタ"
 speciesGroup: "カブトムシ・クワガタ類"
 price: "-"

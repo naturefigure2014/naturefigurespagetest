@@ -23,6 +23,7 @@ freetag:
     value: "竹内しんぜん"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/dmc_dinosaur01/"
 coverImage: "img/kyoryu01_024.jpg"
 collectionImage: "img/kyoryu01_024.jpg"
 resources:

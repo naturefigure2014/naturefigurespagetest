@@ -254,7 +254,9 @@ const resourceSections = [
               <dd class="series-names">{seriesNames.map((name) => <span>{name}</span>)}</dd>
             </>
           )}
-          {entry.data.freetag.map(({ label, value }) => <><dt>{label}</dt><dd>{value}</dd></>)}
+          {entry.data.freetag.map(({ label, value, url }) => (
+            <><dt>{label}</dt><dd>{url ? <a class="freetag-link" href={url} target="_blank" rel="noopener noreferrer">{value}</a> : value}</dd></>
+          ))}
           <dt>収録数</dt><dd>{lineup.length}種類</dd>
         </dl>
         {entry.data.tags.length > 0 && (

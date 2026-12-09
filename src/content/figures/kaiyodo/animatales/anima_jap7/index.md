@@ -33,7 +33,6 @@ figureIds:
   - kaiyodo/animatales/anima_jap7/S04a
   - kaiyodo/animatales/anima_jap7/S04b
   - kaiyodo/animatales/anima_jap7/S04c
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2003.03"
 price: "-"

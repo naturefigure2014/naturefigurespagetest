@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/products/detail.html?jan_code=4549660467458000"
 coverImage: "img/hachi027.jpg"
 collectionImage: "img/hachi027.jpg"
 topics:

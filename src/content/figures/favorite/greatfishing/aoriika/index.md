@@ -20,6 +20,7 @@ freetag:
     value: "ポリレジン"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.e-favorite.net/products/discontinued_items/gf/"
 figureTopImage: "img/aoriika001.jpg"
 coverImage: "img/aoriika001.jpg"
 topics:

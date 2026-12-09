@@ -21,6 +21,7 @@ freetag:
     value: "細川満彦"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/birgus_latro/"
 figureTopImage: "img/yashigani019.jpg"
 coverImage: "img/yashigani019.jpg"
 resources:

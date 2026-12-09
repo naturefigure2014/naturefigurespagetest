@@ -32,6 +32,7 @@ freetag:
     value: "古田悟郎"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.capsuleq.in/m/catalog/13_01.20dino/index.htm"
 coverImage: "img/tyrannosaurus018.jpg"
 collectionImage: "img/tyrannosaurus018.jpg"
 resources:

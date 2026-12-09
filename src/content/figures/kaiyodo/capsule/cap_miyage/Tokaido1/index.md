@@ -30,6 +30,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/tokaido/"
 coverImage: "img/tokaido1_021.jpg"
 collectionImage: "img/tokaido1_021.jpg"
 resources:

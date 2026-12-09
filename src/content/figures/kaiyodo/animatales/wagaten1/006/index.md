@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/wagaten1
 figureId: "006"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "アオミオカタニシ"
 speciesGroup: "カタツムリ・ナメクジ類"
 price: "1000円"

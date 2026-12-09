@@ -6,7 +6,6 @@ titleId: works/dinotales_repaint
 figureId: "014"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "イグアノドン"
 price: "-"
 releaseStart: "-"

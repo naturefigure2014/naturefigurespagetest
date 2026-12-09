@@ -6,7 +6,6 @@ titleId: works/kaiyodo_miniature
 figureId: "008"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "クロサイ"
 price: "-"
 releaseStart: "-"

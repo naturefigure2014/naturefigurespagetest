@@ -6,7 +6,6 @@ titleId: works/dinotales_repaint
 figureId: "013"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ティラノサウルス"
 price: "-"
 releaseStart: "-"

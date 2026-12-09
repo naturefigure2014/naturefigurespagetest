@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap11
 figureId: "007"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "チョウゲンボウ"
 speciesGroup: "チョウ・ガ類"
 price: "180円"

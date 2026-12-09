@@ -23,6 +23,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntcflocky_fukuragaeru/"
 coverImage: "img/fukuragaeru018.jpg"
 collectionImage: "img/fukuragaeru018.jpg"
 resources:

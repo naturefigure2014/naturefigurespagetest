@@ -27,7 +27,6 @@ figureIds:
   - kaiyodo/animatales/anima_japI/010
   - kaiyodo/animatales/anima_japI/011
   - kaiyodo/animatales/anima_japI/012
-executiveProducer: "-"
 releaseStart: "2013.01"
 price: "300円"
 tags:
@@ -37,6 +36,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/capsule/japan_animal_collection/"
 coverImage: "img/japIall.jpg"
 collectionImage: "img/japIall.jpg"
 resources:

@@ -6,7 +6,6 @@ titleId: works/shinkai_daiza
 figureId: "003"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "アカマンボウ"
 price: "-"
 releaseStart: "-"

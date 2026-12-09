@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoq_sp
 figureId: "004"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "アメリカザリガニ"
 speciesGroup: "エビ類"
 price: "-"

@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/syutenn
 figureId: "016"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "シマアカネ"
 speciesGroup: "トンボ類"
 price: "850円（1号のみ500円）"

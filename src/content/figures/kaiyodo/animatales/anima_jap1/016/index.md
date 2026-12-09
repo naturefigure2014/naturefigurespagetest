@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_jap1
 figureId: "016"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ヒミズ"
 speciesGroup: "食虫類"
 price: "-"

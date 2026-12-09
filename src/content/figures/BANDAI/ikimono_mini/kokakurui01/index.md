@@ -28,6 +28,7 @@ freetag:
     value: "株式会社JMC"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/mini_shellfish/"
 coverImage: "img/kokakurui01_031.jpg"
 collectionImage: "img/kokakurui01_031.jpg"
 resources:

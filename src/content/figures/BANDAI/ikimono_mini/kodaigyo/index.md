@@ -24,6 +24,7 @@ freetag:
     value: "守亜"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/mini_fish/"
 coverImage: "img/kodaigyo024.jpg"
 collectionImage: "img/kodaigyo024.jpg"
 resources:

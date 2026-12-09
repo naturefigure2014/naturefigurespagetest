@@ -23,6 +23,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_big-toad/"
 coverImage: "img/hikigaeru023.jpg"
 collectionImage: "img/hikigaeru023.jpg"
 resources:

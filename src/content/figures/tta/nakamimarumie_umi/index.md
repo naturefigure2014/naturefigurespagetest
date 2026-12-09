@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y891052"
 coverImage: "img/nakami_umi011.jpg"
 collectionImage: "img/nakami_umi011.jpg"
 resources:

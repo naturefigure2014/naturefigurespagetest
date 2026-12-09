@@ -6,7 +6,6 @@ titleId: works/shinkai_daiza
 figureId: "004"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ダイオウホウズキイカ"
 price: "-"
 releaseStart: "-"

@@ -23,6 +23,7 @@ freetag:
     value: "福井敬貴"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y895210"
 coverImage: "img/gitai019.jpg"
 collectionImage: "img/gitai019.jpg"
 resources:

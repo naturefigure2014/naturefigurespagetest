@@ -31,6 +31,7 @@ freetag:
     value: "佐藤真啓（KAME HOUSE）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/frog/"
 coverImage: "img/berutsuno013.jpg"
 collectionImage: "img/berutsuno013.jpg"
 resources:

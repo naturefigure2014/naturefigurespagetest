@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/chocoq_sp
 figureId: "001"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "イイズナ"
 speciesGroup: "食肉類"
 price: "-"

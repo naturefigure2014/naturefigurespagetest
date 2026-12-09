@@ -1,4 +1,5 @@
 ---
+date: 2026-08-06
 title: "お遍路"
 description: ""
 contentType: figure

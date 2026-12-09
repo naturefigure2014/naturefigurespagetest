@@ -41,6 +41,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.web-aquarium.net/wonderland/zuroku_se/index.html"
 coverImage: "img/enosui1_061.jpg"
 collectionImage: "img/enosui1_061.jpg"
 resources:

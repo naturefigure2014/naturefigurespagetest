@@ -32,6 +32,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.takaratomy-arts.co.jp/items/item.html?n=Y953514"
   - label: "監修"
     value: "豊平両生爬虫類研究所"
 coverImage: "img/genn_kaeru_kai_035.jpg"

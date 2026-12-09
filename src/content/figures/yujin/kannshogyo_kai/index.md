@@ -36,6 +36,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://www.takaratomy-arts.co.jp/items/item.html?n=Y999901"
   - label: "関連"
     value: "原色観賞魚図鑑"
 coverImage: "img/kansyo_kai008.jpg"

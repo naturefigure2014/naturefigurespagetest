@@ -21,6 +21,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/mini_whale/"
 coverImage: "img/kujira026.jpg"
 collectionImage: "img/kujira026.jpg"
 resources:

@@ -30,6 +30,7 @@ freetag:
     value: "海洋堂"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/ibaraki01/#425"
 coverImage: "img/ibaraki025.jpg"
 collectionImage: "img/ibaraki025.jpg"
 resources:

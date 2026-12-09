@@ -8,7 +8,6 @@ maker: "海洋堂"
 figureIds:
   - kaiyodo/animatales/chocoq_hyakka/001
   - kaiyodo/animatales/chocoq_hyakka/002
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2003.01"
 price: "999円 出版社：小学館"

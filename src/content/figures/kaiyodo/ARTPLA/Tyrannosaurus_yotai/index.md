@@ -17,6 +17,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/plasticmodel/ap000/"
 figureTopImage: "img/Tyrannosaurus_yotai001.jpg"
 coverImage: "img/Tyrannosaurus_yotai001.jpg"
 resources:

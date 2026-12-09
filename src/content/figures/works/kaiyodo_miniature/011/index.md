@@ -6,7 +6,6 @@ titleId: works/kaiyodo_miniature
 figureId: "011"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ツシマヤマネコ"
 price: "-"
 releaseStart: "-"

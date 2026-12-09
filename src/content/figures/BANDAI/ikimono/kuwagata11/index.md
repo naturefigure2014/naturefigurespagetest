@@ -1,4 +1,5 @@
 ---
+date: 2026-08-28
 title: "くわがた11"
 description: ""
 contentType: title
@@ -27,6 +28,7 @@ freetag:
     value: "三浦二郎（Count blue）"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://parks2.bandainamco-am.co.jp/item/PRE_4582769934667.html?utm_source=gashapon.jp&utm_medium=special&utm_campaign=dangomushi"
 coverImage: "img/kuwagata11_022.jpg"
 collectionImage: "img/kuwagata11_022.jpg"
 resources:

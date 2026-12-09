@@ -6,7 +6,6 @@ titleId: works/aquatales_repaint
 figureId: "002"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ダイオウホウズキイカとマッコウクジラ"
 price: "-"
 releaseStart: "-"

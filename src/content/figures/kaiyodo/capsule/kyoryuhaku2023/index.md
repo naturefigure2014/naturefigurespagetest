@@ -28,6 +28,7 @@ freetag:
     value: "松村しのぶ"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://kaiyodo.co.jp/items/limited-item/001966/"
 coverImage: "img/kyoryuhaku2023_024.jpg"
 collectionImage: "img/kyoryuhaku2023_024.jpg"
 resources:

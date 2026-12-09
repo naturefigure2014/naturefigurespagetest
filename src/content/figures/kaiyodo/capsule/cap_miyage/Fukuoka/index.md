@@ -29,6 +29,7 @@ freetag:
     value: "(株)ヘソプロダクション"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://figure-miyage.com/figurelineup/fukuoka01"
 coverImage: "img/fukuoka030.jpg"
 collectionImage: "img/fukuoka030.jpg"
 resources:

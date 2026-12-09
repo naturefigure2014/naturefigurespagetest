@@ -9,7 +9,6 @@ figureIds:
   - sculptors/KiraKazuya/hakone/001
   - sculptors/KiraKazuya/hakone/002
   - sculptors/KiraKazuya/hakone/007
-executiveProducer: "-"
 seriesName: "-"
 releaseStart: "-"
 price: "3,000円"

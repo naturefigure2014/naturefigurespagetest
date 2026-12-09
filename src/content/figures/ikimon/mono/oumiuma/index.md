@@ -28,6 +28,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntcmonoplus_giant-seahorse_magnet/"
   - label: "企画総指揮"
     value: "佐藤純也"
 coverImage: "img/oumiuma012.jpg"

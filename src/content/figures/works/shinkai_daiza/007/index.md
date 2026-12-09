@@ -6,7 +6,6 @@ titleId: works/shinkai_daiza
 figureId: "007"
 maker: "海洋堂"
 sculptor: "-"
-executiveProducer: "-"
 species: "ウロコフネタマガイ"
 price: "-"
 releaseStart: "-"

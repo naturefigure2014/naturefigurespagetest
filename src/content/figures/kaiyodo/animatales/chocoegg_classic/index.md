@@ -31,7 +31,6 @@ figureIds:
   - kaiyodo/animatales/chocoegg_classic/023
   - kaiyodo/animatales/chocoegg_classic/024
   - kaiyodo/animatales/chocoegg_classic/025
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2002.02"
 price: "-"

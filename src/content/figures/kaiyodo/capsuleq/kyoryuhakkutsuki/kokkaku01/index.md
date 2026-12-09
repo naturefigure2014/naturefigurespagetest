@@ -33,6 +33,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://kaiyodo.co.jp/items/capsuleq/dinosaur-skeleton/"
   - label: "造形監修"
     value: "松村しのぶ"
 coverImage: "img/kokkaku040.jpg"

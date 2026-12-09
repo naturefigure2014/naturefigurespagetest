@@ -22,6 +22,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://gashapon.jp/dangomushi/special/adv_grasshopper/"
   - label: "標本スキャン"
     value: "株式会社JMC"
   - label: "彩色モデル作成"

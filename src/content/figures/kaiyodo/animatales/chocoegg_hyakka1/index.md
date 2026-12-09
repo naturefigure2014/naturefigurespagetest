@@ -14,7 +14,6 @@ figureIds:
   - kaiyodo/animatales/chocoegg_hyakka1/006
   - kaiyodo/animatales/chocoegg_hyakka1/007
   - kaiyodo/animatales/chocoegg_hyakka1/008
-executiveProducer: "-"
 seriesName: "アニマテイルズ"
 releaseStart: "2000.10"
 price: "3,500円(BOX版) 1,300円(通常版) 出版社：小学館"

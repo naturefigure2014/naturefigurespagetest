@@ -6,7 +6,6 @@ titleId: kaiyodo/animatales/anima_japVIII
 figureId: "006"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
 species: "ライチョウ"
 speciesGroup: "チョウ・ガ類"
 price: "300円 造形企画製作：海洋堂"

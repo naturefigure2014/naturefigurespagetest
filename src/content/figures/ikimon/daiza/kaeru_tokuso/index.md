@@ -29,6 +29,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "https://naturetechnicolour.com/ntc_frog_specialedition/"
 coverImage: "img/kaeru_tokuso040.jpg"
 collectionImage: "img/kaeru_tokuso040.jpg"
 resources:

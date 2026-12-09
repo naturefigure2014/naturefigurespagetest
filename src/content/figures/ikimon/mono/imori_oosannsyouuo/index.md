@@ -25,6 +25,7 @@ freetag:
     value: "佐藤純也"
   - label: "公式サイト"
     value: "コチラ"
+    url: "http://naturetechnicolour.com/ntc_51/"
 coverImage: "img/oosannsyouuo010.jpg"
 collectionImage: "img/oosannsyouuo010.jpg"
 resources:

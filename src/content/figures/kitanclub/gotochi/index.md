@@ -1,5 +1,6 @@
 ---
-title: "奇譚クラブ あすなろ舎 ご当地図鑑シリーズ ご当地解剖図鑑"
+serieseName: "あすなろ舎 ご当地図鑑シリーズ"
+title: "ご当地解剖図鑑"
 description: ""
 contentType: title
 titleId: kitanclub/gotochi
