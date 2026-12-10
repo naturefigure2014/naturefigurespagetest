@@ -18,6 +18,7 @@ writeFileSync(join(dir, "index.md"), `---
 title: ""
 date: ${date}
 category: note
+# coverImage: "./001.jpg"
 ---
 
 本文を書く。
