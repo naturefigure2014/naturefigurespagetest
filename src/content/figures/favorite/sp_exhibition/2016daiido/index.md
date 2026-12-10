@@ -1,8 +1,8 @@
 ---
-title: "favorite 恐竜の大移動展限定モデル"
+title: "恐竜の大移動展限定モデル"
 description: ""
 contentType: figure
-maker: "-"
+maker: "favorite"
 sculptor: "荒木一成"
 seriesName: "-"
 species: "-"

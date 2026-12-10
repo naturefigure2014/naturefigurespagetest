@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: favorite/softmodel/dinosaur
 figureId: "003"
-maker: "フェバリット"
+maker: "favorite"
 sculptor: "荒木一成"
 species: "羽毛ティラノサウルス"
 speciesGroup: "獣脚類"

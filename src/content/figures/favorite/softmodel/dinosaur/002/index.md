@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: favorite/softmodel/dinosaur
 figureId: "002"
-maker: "フェバリット"
+maker: "favorite"
 sculptor: "荒木一成"
 species: "アロサウルス"
 speciesGroup: "獣脚類"

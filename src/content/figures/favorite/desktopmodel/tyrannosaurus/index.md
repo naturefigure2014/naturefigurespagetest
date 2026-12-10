@@ -1,8 +1,8 @@
 ---
-title: "favorite デスクトップモデル ティラノサウルス"
+title: "デスクトップモデル ティラノサウルス"
 description: ""
 contentType: figure
-maker: "-"
+maker: "favorite"
 sculptor: "-"
 seriesName: "-"
 species: "ティラノサウルス"

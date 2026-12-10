@@ -1,8 +1,8 @@
 ---
-title: "favorite アオリイカ(メス)"
+title: "アオリイカ(メス)"
 description: ""
 contentType: figure
-maker: "-"
+maker: "favorite"
 sculptor: "-"
 seriesName: "-"
 species: "アオリイカ"

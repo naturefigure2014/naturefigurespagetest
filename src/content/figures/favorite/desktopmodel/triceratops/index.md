@@ -1,8 +1,8 @@
 ---
-title: "favorite デスクトップモデル トリケラトプス"
+title: "デスクトップモデル トリケラトプス"
 description: ""
 contentType: figure
-maker: "-"
+maker: "favorite"
 sculptor: "-"
 seriesName: "-"
 species: "トリケラトプス"
