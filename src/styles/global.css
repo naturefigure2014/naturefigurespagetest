@@ -819,6 +819,10 @@ body.lightbox-open { overflow: hidden; }
 /* BLOG */
 .blog-layout { display: grid; grid-template-columns: 230px minmax(0, 1fr); gap: 34px; align-items: start; }
 .blog-sidebar { position: sticky; top: 92px; }
+.blog-filter-row { display: none; }
+.filter-select { min-width: 0; }
+.filter-select span { display: block; font-size: .78rem; color: #68766f; margin-bottom: 4px; }
+.filter-select select { width: 100%; border: 1px solid #d8ded9; background: #fff; border-radius: 7px; padding: 9px 8px; font: inherit; font-size: .85rem; color: #34433c; }
 .search-box { display: flex; align-items: center; gap: 8px; border: 1px solid #d8ded9; background: #fff; border-radius: 8px; padding: 0 12px; }
 .search-box span { font-size: 1.35rem; color: #60736a; }
 .search-box input { width: 100%; border: 0; outline: 0; padding: 12px 0; background: transparent; font: inherit; font-size: .88rem; }
@@ -883,12 +887,8 @@ body.lightbox-open { overflow: hidden; }
   .blog-sidebar { position: static; }
   .filter-section { margin-top: 14px; padding-bottom: 10px; border-bottom: 0; }
   .filter-section h2 { display: none; }
-  .archive-section h2 { display: block; font-size: .82rem; color: #68766f; margin-bottom: 8px; }
-  .archive-list { display: flex; flex-wrap: nowrap; gap: 7px; overflow-x: auto; padding-bottom: 4px; }
-  .archive-list button { width: auto; flex: 0 0 auto; justify-content: center; padding: 7px 13px; border: 1px solid #e0e7e3; background: #fff; border-radius: 999px; }
-  .archive-list button span { display: none; }
-  .archive-list button.is-active { border-color: #b9ddca; }
-  .archive-all { width: auto; margin-top: 7px; padding: 7px 13px; border: 1px solid #e0e7e3; background: #fff; border-radius: 999px; color: #3d4b45; font-weight: 400; }
+  .blog-sidebar .filter-section { display: none; }
+  .blog-filter-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
   .filter-list { display: flex; flex-wrap: wrap; gap: 7px; }
   .filter-button { width: auto; padding: 7px 13px; border: 1px solid #e0e7e3; background: #fff; border-radius: 999px; }
   .filter-button span { display: none; }
