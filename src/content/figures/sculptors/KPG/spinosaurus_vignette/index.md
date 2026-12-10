@@ -19,6 +19,7 @@ topics:
     images:
       - 'img/spinosaurus_vignette001.jpg'
       - 'img/spinosaurus_vignette005.jpg'
+      - 'https://ninjaaquarium.web.fc2.com/blog/img2024_07_12/blog20241214_038.jpg'
     comment: "水辺でノコギリエイを狙うスピノサウルス。 横長のシルエットになりがちな恐竜フィギュアですが、デフォルメ＋台座によって、ヴィネットとしてまとまっています。\n今回、カラーは巨大恐竜展に展示されていたスピノロボを参考にして塗装しました。\nノコギリエイは波の影を意識して塗装してみましたが・・・、どうでしょう。"
   - title: '塗装したもの'
     images:
@@ -48,7 +49,8 @@ topics:
       - 'img/spinosaurus_vignette010.jpg'
       - 'img/spinosaurus_vignette015.jpg'
   - title: '作業記録'
-    images: []
+    images:
+      - 'https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211127_399.jpg'
     comment: '2025/04に作業開始。 塗装設計に苦手意識がありますが、今回はオリジナルカラーで行くぞ！と意気込み、まずは設計してみる。 テーマはニシキテグリ（東海大学海洋学部博物館で撮影）。'
   - title: '作業記録'
     images:
