@@ -10,7 +10,8 @@ species: "ニワトリ"
 speciesGroup: "キジ・ニワトリ類"
 releaseStart: "2013.12"
 figureTopImage: "img/himawari008.jpg"
-coverImage: "img/himawari008.jpg"
+coverImage: "img/himawari001.jpg"
+collectionImage: "img/himawari005.jpg"
 resources:
   package:
     image: "img/himawari005.jpg"
