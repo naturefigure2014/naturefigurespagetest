@@ -55,26 +55,27 @@ topics:
   - title: '作業記録'
     images:
       - 'img/spinosaurus_vignette016.jpg'
-    comment: "ん－－、どうでしょう。 個人的にはイマイチだな～と思い、全部ボツ。 前述の通り、恐竜博で見たスピノを参考にするのでした。\n全体にイエローをエアブラシで塗装したのち、模様を描いていきます。"
+    comment: 'ん－－、どうでしょう。 個人的にはイマイチだな～と思い、全部ボツ。 前述の通り、恐竜博で見たスピノを参考にするのでした。'
   - title: '作業記録'
     images:
       - 'img/spinosaurus_vignette018.jpg'
       - 'img/spinosaurus_vignette019.jpg'
-    comment: '写真でどう見えるか、一旦”いつもの”撮影ブースで確認します。'
+    comment: '全体にイエローをエアブラシで塗装したのち、模様を描いていきます。'
   - title: '作業記録'
     images:
       - 'img/spinosaurus_vignette020.jpg'
       - 'img/spinosaurus_vignette021.jpg'
-    comment: "足が寂しいなと思い、足首に模様を追加することにします。\n目や歯、爪を塗装。"
+    comment: '写真でどう見えるか、一旦”いつもの”撮影ブースで確認します。'
   - title: '作業記録'
     images:
       - 'img/spinosaurus_vignette023.jpg'
-    comment: 'エイは水中表現。'
+    comment: "足が寂しいなと思い、足首に模様を追加することにします。\n目や歯、爪を塗装。"
   - title: '作業記録'
     images:
       - 'img/spinosaurus_vignette024.jpg'
       - 'img/spinosaurus_vignette025.jpg'
       - 'img/spinosaurus_vignette017.jpg'
+    comment: 'エイは水中表現。'
   - title: '作例'
     images: []
     comment: 'ogyharaさんによる塗装見本です。 博物マニア(2024)で撮影したもの。'
@@ -85,9 +86,10 @@ topics:
   - title: '作例'
     images:
       - 'img/spinosaurus_vignette028.jpg'
-  - title: '投稿'
-    images: []
-    comment: "10万ボルト放ちそうな色合い。 pic.twitter.com/28FGa0rImk— いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) April 14, 2025\nノコギリエイは4工程。波の影っぽさを出したい。 pic.twitter.com/9q6iujukmU— いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) April 16, 2025"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">10万ボルト放ちそうな色合い。 <a href="https://t.co/28FGa0rImk">pic.twitter.com/28FGa0rImk</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1911694751713415312?ref_src=twsrc%5Etfw">April 14, 2025</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ノコギリエイは4工程。<br>波の影っぽさを出したい。 <a href="https://t.co/9q6iujukmU">pic.twitter.com/9q6iujukmU</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1912520967873786205?ref_src=twsrc%5Etfw">April 16, 2025</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 titleId: 'sculptors/KPG'
 speciesEntries:
   - species: 'スピノサウルス'
