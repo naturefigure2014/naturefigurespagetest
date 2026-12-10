@@ -37,7 +37,7 @@ const categories = [...new Set(items.map((item) => item.data.category))];
     <aside class="blog-sidebar" aria-label="ブログの絞り込み">
       <label class="search-box">
         <span aria-hidden="true">⌕</span>
-        <input id="blog-search" type="search" placeholder="記事を検索…" autocomplete="off" />
+        <input id="blog-search" type="search" placeholder="タイトル・本文を検索…" autocomplete="off" data-index-url={siteUrl("/blog/search-index.json")} />
       </label>
 
       <div class="blog-filter-row">
@@ -104,10 +104,11 @@ const categories = [...new Set(items.map((item) => item.data.category))];
           return (
             <article
               class="blog-card"
+              data-id={normalizeId(item.id)}
               data-category={item.data.category}
               data-year={year ?? ""}
-              data-title={item.data.title.toLowerCase()}
-              data-description={(item.data.description ?? "").toLowerCase()}
+              data-title={item.data.title.normalize("NFKC").toLowerCase()}
+              data-description={(item.data.description ?? "").normalize("NFKC").toLowerCase()}
               data-date={item.data.date?.getTime() ?? 0}
             >
               <a href={siteUrl(`/blog/${normalizeId(item.id)}/`)} class="blog-card-link">
@@ -155,12 +156,37 @@ const categories = [...new Set(items.map((item) => item.data.category))];
   let activeCategory = "all";
   let activeYear = "all";
 
+  // 本文検索インデックスは、検索欄が使われたタイミングで遅延取得する。
+  // 取得前・取得失敗時はタイトルと概要だけを対象にする。
+  let searchIndex: Map<string, string> | null = null;
+  let indexRequested = false;
+
+  function ensureSearchIndex() {
+    if (indexRequested || !search?.dataset.indexUrl) return;
+    indexRequested = true;
+    fetch(search.dataset.indexUrl)
+      .then((res) => (res.ok ? res.json() : Promise.reject(new Error(String(res.status)))))
+      .then((entries: [string, string][]) => {
+        searchIndex = new Map(entries);
+        render();
+      })
+      .catch(() => {
+        // 取得できなくてもタイトル・概要検索はそのまま使える
+      });
+  }
+
   function render() {
-    const query = (search?.value ?? "").trim().toLowerCase();
+    const terms = (search?.value ?? "")
+      .normalize("NFKC")
+      .toLowerCase()
+      .split(/\s+/)
+      .filter(Boolean);
     const visible = cards.filter((card) => {
       const categoryOk = activeCategory === "all" || card.dataset.category === activeCategory;
       const yearOk = activeYear === "all" || card.dataset.year === activeYear;
-      const textOk = !query || `${card.dataset.title} ${card.dataset.description}`.includes(query);
+      const haystack = searchIndex?.get(card.dataset.id ?? "")
+        ?? `${card.dataset.title} ${card.dataset.description}`;
+      const textOk = terms.every((term) => haystack.includes(term));
       return categoryOk && yearOk && textOk;
     });
 
@@ -205,7 +231,11 @@ const categories = [...new Set(items.map((item) => item.data.category))];
     render();
   });
 
-  search?.addEventListener("input", render);
+  search?.addEventListener("focus", ensureSearchIndex);
+  search?.addEventListener("input", () => {
+    ensureSearchIndex();
+    render();
+  });
   sort?.addEventListener("change", render);
   render();
 </script>
