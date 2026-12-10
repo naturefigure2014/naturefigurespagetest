@@ -5,6 +5,8 @@ import { load } from "js-yaml";
 export interface ThemeNode {
   name: string;
   children: string[];
+  // カード表示画像。URL・絶対パス・フィギュアID・フィギュアID/ファイル名 のいずれか。
+  image?: string;
 }
 
 export interface ThemeGroup {
@@ -12,7 +14,7 @@ export interface ThemeGroup {
   subgroups: ThemeNode[];
 }
 
-type RawNode = string | { name: string; children?: string[] };
+type RawNode = string | { name: string; children?: string[]; image?: string };
 
 let groups: ThemeGroup[] | undefined;
 
@@ -27,7 +29,7 @@ export const getThemeGroups = (): ThemeGroup[] => {
       subgroups: (value?.subgroups ?? []).map((node) =>
         typeof node === "string"
           ? { name: node, children: [] }
-          : { name: node.name, children: node.children ?? [] }
+          : { name: node.name, children: node.children ?? [], image: node.image }
       )
     }));
   }

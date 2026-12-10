@@ -7,7 +7,8 @@ import { getThemeGroups, type ThemeNode } from "../../lib/themes";
 import { getEffectiveThemes } from "../../lib/habitat";
 import { siteUrl } from "../../lib/site-url";
 
-const figures = (await getCollection("figures")).filter(
+const allFigures = await getCollection("figures");
+const figures = allFigures.filter(
   (item) => item.data.contentType !== "title" && getEffectiveThemes(item.data).size > 0
 );
 const groupIcons = ["❖", "✧", "➤", "✦"];
@@ -16,7 +17,24 @@ const figuresFor = (node: ThemeNode) =>
   figures.filter((figure) =>
     [node.name, ...node.children].some((name) => getEffectiveThemes(figure.data).has(name))
   );
+const specifiedImage = (node: ThemeNode) => {
+  const image = node.image;
+  if (!image) return undefined;
+  if (/^https?:\/\//.test(image)) return image;
+  if (image.startsWith("/")) return siteUrl(image);
+  const fileMatch = image.match(/^(.*)\/([^/]+\.(?:jpg|jpeg|png|webp|gif))$/i);
+  const figureId = fileMatch ? fileMatch[1] : image;
+  const figure = allFigures.find(
+    (item) => item.id.replace(/\/index(?:\.md)?$/, "") === figureId
+  );
+  if (!figure) return undefined;
+  return resolveFigureImage(
+    figure.id,
+    fileMatch ? fileMatch[2] : figure.data.coverImage ?? figure.data.topics.flatMap((topic) => topic.images)[0]
+  );
+};
 const imageFor = (node: ThemeNode) =>
+  specifiedImage(node) ??
   figuresFor(node)
     .map((figure) =>
       resolveFigureImage(

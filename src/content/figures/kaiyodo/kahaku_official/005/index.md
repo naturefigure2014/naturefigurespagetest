@@ -10,6 +10,8 @@ maker: "海洋堂"
 sculptor: "山本聖士"
 figureTopImage: "kahaku009.jpg"
 coverImage: "kahaku009.jpg"
+themes:
+  - "植物"
 topics:
   - title: ""
     images:
