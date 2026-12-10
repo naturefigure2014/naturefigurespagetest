@@ -1,7 +1,7 @@
 ---
 title: "静岡旅行① 磐田市香りの博物館 「海洋堂の小さなフィギュア展」ほか"
 date: 2022-08-14
-category: outing
+category: "kaiyodo-ex"
 legacyPath: "/blog/blog20220814.html"
 coverImage: "/images/blog/ab7b3f63bdb5446df16b1c02f3c5a76e7284d99c1b1d825e986f9ec7a06d030c.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "自粛明け施設めぐり① なごすい編"
 date: 2020-06-24
-category: outing
+category: "zoo-aquarium"
 legacyPath: "/blog/blog20200624.html"
 coverImage: "/images/blog/88a22cd2ad64c7c8aa77ede2cbb32495a59057e6972c70138d2208de51789a48.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "海洋堂と虫虫展 in 海洋堂ホビーランド、松村さん講演会 その１"
 date: 2022-05-08
-category: outing
+category: "kaiyodo-ex"
 legacyPath: "/blog/blog20220508.html"
 coverImage: "/images/blog/af694e264859e05b0c47d5f89737d29a9f80a614f8fac78a84371fcaba1e2363.webp"
 ---

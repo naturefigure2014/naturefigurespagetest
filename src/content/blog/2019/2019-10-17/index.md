@@ -1,7 +1,7 @@
 ---
 title: "ワンフェス２０１９上海と最近のトピックスなど その２"
 date: 2019-10-17
-category: note
+category: "event"
 legacyPath: "/blog/blog20191017_2.html"
 ---
 

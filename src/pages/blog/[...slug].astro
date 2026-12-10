@@ -5,6 +5,7 @@ import { getCollection, render } from "astro:content";
 import { siteUrl } from "../../lib/site-url";
 import { resolveBlogCoverImage } from "../../lib/blog-images";
 import { cacheKeyFor } from "../../lib/cache-key.mjs";
+import { blogCategoryLabels } from "../../lib/blog-categories";
 
 export async function getStaticPaths() {
   const entries = await getCollection("blog");
@@ -22,7 +23,7 @@ const hasTweets = /twitter-tweet|(?:twitter|x)\.com\/\w+\/status\//.test(entry.b
 ---
 <BaseLayout title={`${entry.data.title} | NATURE FIGURE`} description={entry.data.description}>
   <div class="breadcrumb"><a href={siteUrl("/blog/")}>BLOG</a> / {entry.data.title}</div>
-  <p class="eyebrow">{entry.data.category.toUpperCase()}</p>
+  <p class="eyebrow">{blogCategoryLabels[entry.data.category] ?? entry.data.category}</p>
   <h1>{entry.data.title}</h1>
   {entry.data.date && <p class="meta">{entry.data.date.toLocaleDateString("ja-JP")}</p>}
   <article class="detail legacy-blog-content">

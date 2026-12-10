@@ -1,7 +1,7 @@
 ---
 title: "「日本画と恐竜」展 in 海洋堂ホビーランド"
 date: 2022-09-04
-category: note
+category: "kaiyodo-ex"
 legacyPath: "/blog/blog20220904_2.html"
 coverImage: "/images/blog/409c09a0a13a9253257e1605e7b89e52cf9d8dbecadb740f7754b3d1551c5dba.webp"
 ---

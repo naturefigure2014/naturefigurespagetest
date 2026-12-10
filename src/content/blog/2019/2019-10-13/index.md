@@ -1,7 +1,7 @@
 ---
 title: "大阪、民博と海洋堂カフェ"
 date: 2019-10-13
-category: outing
+category: "museum"
 legacyPath: "/blog/blog20191013.html"
 coverImage: "/images/blog/ff5e0995841e2e42dd2c45e0a59c08bf46d6637d99367050bc2aa33161b0915d.webp"
 ---

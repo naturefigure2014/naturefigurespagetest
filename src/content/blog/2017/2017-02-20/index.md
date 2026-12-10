@@ -1,7 +1,7 @@
 ---
 title: "春休みその2：碧南海浜水族館"
 date: 2017-02-20
-category: outing
+category: "zoo-aquarium"
 legacyPath: "/blog/blog20170220.html"
 coverImage: "/images/blog/4d5f56a7dba1f7bfe65dde84fdc68cc44b31a7626f6dc4d655df805a511c6294.webp"
 ---

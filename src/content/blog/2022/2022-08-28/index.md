@@ -1,7 +1,7 @@
 ---
 title: "海洋堂フィギュア展 in メイカーズピア"
 date: 2022-08-28
-category: note
+category: "kaiyodo-ex"
 legacyPath: "/blog/blog20220828_2.html"
 coverImage: "/images/blog/4c22a58c74d037c90ea7be616d869060ef97ab01df664e1f64987aa66ef2b79f.webp"
 ---

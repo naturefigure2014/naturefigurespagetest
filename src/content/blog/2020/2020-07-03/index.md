@@ -1,7 +1,7 @@
 ---
 title: "自粛明け施設めぐり③ 生命の海科学館編"
 date: 2020-07-03
-category: outing
+category: "museum"
 legacyPath: "/blog/blog20200703.html"
 coverImage: "/images/blog/73cc501a884bfcbf93fdf93beeac5528100c26159241753dce4785deb8f85853.webp"
 ---

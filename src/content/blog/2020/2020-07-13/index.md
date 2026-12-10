@@ -1,7 +1,7 @@
 ---
 title: "夏休み2020③アドベンチャーワールド"
 date: 2020-07-13
-category: outing
+category: "zoo-aquarium"
 legacyPath: "/blog/blog20200713.html"
 coverImage: "/images/blog/78fc7e618d91df8926eb4094823fe58215a68a21ba33fc91deecdbfd26821e5d.webp"
 ---

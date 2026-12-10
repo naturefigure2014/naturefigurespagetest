@@ -1,7 +1,7 @@
 ---
 title: "「2019年期待のフィギュアたち」"
 date: 2019-01-12
-category: note
+category: "figure-info"
 legacyPath: "/blog/blog20190112.html"
 ---
 

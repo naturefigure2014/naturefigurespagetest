@@ -1,7 +1,7 @@
 ---
 title: "静岡旅行② 日本平動物園ほか"
 date: 2022-08-14
-category: note
+category: "zoo-aquarium"
 legacyPath: "/blog/blog20220814_2.html"
 coverImage: "/images/blog/55015a305b07faf70ef36b601e3cc827775b90211e9bf0d5d4893afa0b453cf2.webp"
 ---

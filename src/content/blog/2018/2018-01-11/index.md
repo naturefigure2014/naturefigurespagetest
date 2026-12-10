@@ -1,7 +1,7 @@
 ---
 title: "「2018年期待のフィギュアたち」"
 date: 2018-01-11
-category: note
+category: "figure-info"
 legacyPath: "/blog/blog20180111.html"
 coverImage: "/images/blog/ea308f2ed366d0c815e530dda3cdcf3415683c44366dcbee0a6b2656c365f74e.webp"
 ---
