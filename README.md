@@ -105,7 +105,9 @@ npm run new-blog -- 2026-12-02 2   # 同日の2本目 (2026-12-02-2)
 ```
 
 フロントマターは `title`・`date`・`category`（`note` / `event` / `outing`）が基本です。
-トップや一覧で使う画像は `coverImage` に `public` 配下のパスで指定できます。
+トップや一覧で使う画像は `coverImage` に、記事フォルダからの相対パス
+（例 `./001.jpg`）で指定できます。`public` 配下の絶対パス
+（例 `/images/blog/xxx.webp`）も使えます。
 
 ```md
 ![代替テキスト](./001.jpg "キャプション")

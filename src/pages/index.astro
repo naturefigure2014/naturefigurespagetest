@@ -4,6 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import { getSortedCollection as getCollection } from "../lib/content";
 import { compareContentId, selectRecentFigures } from "../lib/content-order.mjs";
 import { resolveFigureImage } from "../lib/figure-images";
+import { resolveBlogCoverImage } from "../lib/blog-images";
 import { makerNames } from "../lib/maker";
 import { siteUrl } from "../lib/site-url";
 
@@ -94,11 +95,13 @@ const recentPosts = (await getCollection("blog"))
       <a href={siteUrl("/blog/")}>すべての記事を見る ›</a>
     </div>
     <div class="home-blog-grid">
-      {recentPosts.map((post) => (
+      {recentPosts.map((post) => {
+        const cover = resolveBlogCoverImage(post.id, post.data.coverImage);
+        return (
         <a class="home-blog-card" href={siteUrl(`/blog/${normalizeId(post.id)}/`)}>
           <span class="home-blog-media">
-            {post.data.coverImage ? (
-              <img src={siteUrl(post.data.coverImage)} alt="" loading="lazy" />
+            {cover ? (
+              <img src={cover} alt="" loading="lazy" />
             ) : (
               <span class="home-blog-placeholder">NATURE<br />FIGURE</span>
             )}
@@ -112,7 +115,8 @@ const recentPosts = (await getCollection("blog"))
             )}
           </span>
         </a>
-      ))}
+        );
+      })}
     </div>
   </section>
 </BaseLayout>

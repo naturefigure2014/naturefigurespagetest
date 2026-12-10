@@ -4,6 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { render } from "astro:content";
 import { getSortedCollection as getCollection } from "../../lib/content";
 import { resolveFigureImage } from "../../lib/figure-images";
+import { resolveBlogCoverImage } from "../../lib/blog-images";
 import { isWork } from "../../lib/works";
 import { formatFigureId } from "../../lib/figure-id";
 import { makerBadgeClass, makerNames } from "../../lib/maker";
@@ -492,16 +493,19 @@ const resourceSections = [
       {relatedBlogs.length > 0 && (
         <section class="sidebar-card related-card">
           <h2>関連するブログ</h2>
-          {relatedBlogs.slice(0, 3).map((blog) => (
+          {relatedBlogs.slice(0, 3).map((blog) => {
+            const cover = resolveBlogCoverImage(blog.id, blog.data.coverImage);
+            return (
             <a class="related-item" href={siteUrl(`/blog/${normalizeContentId(blog.id)}/`)}>
-              {blog.data.coverImage ? <img src={siteUrl(blog.data.coverImage)} alt="" /> : <span class="related-placeholder">BLOG</span>}
+              {cover ? <img src={cover} alt="" /> : <span class="related-placeholder">BLOG</span>}
               <span>
                 <strong>{blog.data.title}</strong>
                 <small>{blog.data.date ? formatDate(blog.data.date) : ""}</small>
               </span>
               <b>›</b>
             </a>
-          ))}
+            );
+          })}
         </section>
       )}
 

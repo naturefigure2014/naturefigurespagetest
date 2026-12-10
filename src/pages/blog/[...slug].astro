@@ -3,6 +3,7 @@ import "../../styles/global.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getCollection, render } from "astro:content";
 import { siteUrl } from "../../lib/site-url";
+import { resolveBlogCoverImage } from "../../lib/blog-images";
 import { cacheKeyFor } from "../../lib/cache-key.mjs";
 
 export async function getStaticPaths() {
@@ -15,6 +16,7 @@ export async function getStaticPaths() {
 }
 
 const { entry } = Astro.props;
+const coverImage = resolveBlogCoverImage(entry.id, entry.data.coverImage);
 const { Content } = await render(entry);
 const hasTweets = /twitter-tweet|(?:twitter|x)\.com\/\w+\/status\//.test(entry.body ?? "");
 ---
@@ -24,7 +26,7 @@ const hasTweets = /twitter-tweet|(?:twitter|x)\.com\/\w+\/status\//.test(entry.b
   <h1>{entry.data.title}</h1>
   {entry.data.date && <p class="meta">{entry.data.date.toLocaleDateString("ja-JP")}</p>}
   <article class="detail legacy-blog-content">
-    {entry.data.coverImage && <img class="hero-image" src={siteUrl(entry.data.coverImage)} alt={entry.data.title} />}
+    {coverImage && <img class="hero-image" src={coverImage} alt={entry.data.title} />}
     <Content />
   </article>
   {hasTweets && <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>}

@@ -4,6 +4,7 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getSortedCollection as getCollection } from "../../lib/content";
 import { compareContentId } from "../../lib/content-order.mjs";
 import { siteUrl } from "../../lib/site-url";
+import { resolveBlogCoverImage } from "../../lib/blog-images";
 
 const items = (await getCollection("blog"))
   .sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0) || compareContentId(a, b));
@@ -97,6 +98,7 @@ const categories = [...new Set(items.map((item) => item.data.category))];
 
       <div id="blog-list" class="blog-list">
         {items.map((item) => {
+          const cover = resolveBlogCoverImage(item.id, item.data.coverImage);
           const year = item.data.date?.getFullYear();
           const date = item.data.date?.toLocaleDateString("ja-JP", { year: "numeric", month: "2-digit", day: "2-digit" });
           return (
@@ -119,8 +121,8 @@ const categories = [...new Set(items.map((item) => item.data.category))];
                   {item.data.description && <p>{item.data.description}</p>}
                 </div>
                 <div class="blog-card-media">
-                  {item.data.coverImage ? (
-                    <img src={siteUrl(item.data.coverImage)} alt="" loading="lazy" />
+                  {cover ? (
+                    <img src={cover} alt="" loading="lazy" />
                   ) : (
                     <div class="blog-placeholder" aria-hidden="true"><span>NATURE<br />FIGURE</span></div>
                   )}
