@@ -5,7 +5,9 @@ contentType: title
 titleId: yujin/konntyu_kabunushi
 kind: series
 maker: "ユージン"
-figureIds: []
+figureIds:
+  - yujin/konntyu_kabunushi/001
+  - yujin/konntyu_kabunushi/002
 seriesName: "原色図鑑シリーズ「贈」"
 releaseStart: "-"
 price: "-"
