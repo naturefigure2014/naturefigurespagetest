@@ -1,7 +1,7 @@
 ---
 title: "始まりました2021年 その１"
 date: 2021-01-03
-category: note
+category: "figure-info"
 legacyPath: "/blog/blog20210103.html"
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "「北海道への旅」 その１ 千歳水族館"
 date: 2016-12-19
-category: outing
+category: "zoo-aquarium"
 legacyPath: "/blog/blog20161219.html"
 coverImage: "/images/blog/45e8a89cf75e152781e2b918bafc399e18dc010413abe7e7082dcb832e930d2d.webp"
 ---

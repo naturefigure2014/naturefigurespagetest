@@ -1,7 +1,7 @@
 ---
 title: "夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"
 date: 2021-08-27
-category: outing
+category: "kaiyodo-ex"
 legacyPath: "/blog/blog20210827.html"
 coverImage: "/images/blog/885ba67fa8178d691916c0432d9e3cb18c3ba3976182433cf5e8ed75d06d8bd5.webp"
 ---

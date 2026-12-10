@@ -1,7 +1,7 @@
 ---
 title: "自粛明け施設めぐり④ 東山動物園編"
 date: 2020-07-05
-category: outing
+category: "zoo-aquarium"
 legacyPath: "/blog/blog20200705.html"
 coverImage: "/images/blog/84d2963add6bd9e27ed2fee1407d60fa1e2309a5a84f50c45bd5dcd2e31d082f.webp"
 ---

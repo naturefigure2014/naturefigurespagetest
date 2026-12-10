@@ -5,20 +5,17 @@ import { getSortedCollection as getCollection } from "../../lib/content";
 import { compareContentId } from "../../lib/content-order.mjs";
 import { siteUrl } from "../../lib/site-url";
 import { resolveBlogCoverImage } from "../../lib/blog-images";
+import { blogCategoryLabels, blogCategoryOrder } from "../../lib/blog-categories";
 
 const items = (await getCollection("blog"))
   .sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0) || compareContentId(a, b));
 const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 
-const categoryLabels: Record<string, string> = {
-  diary: "日記",
-  event: "イベント",
-  outing: "施設・訪問",
-  note: "その他"
-};
+const categoryLabels = blogCategoryLabels;
 
 const years = [...new Set(items.map((item) => item.data.date?.getFullYear()).filter(Boolean))] as number[];
-const categories = [...new Set(items.map((item) => item.data.category))];
+const categories = [...new Set(items.map((item) => item.data.category))]
+  .sort((a, b) => blogCategoryOrder.indexOf(a) - blogCategoryOrder.indexOf(b));
 ---
 
 <BaseLayout title="BLOG | NATURE FIGURE" description="フィギュアと生きものをめぐる記録。">

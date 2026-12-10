@@ -1,7 +1,7 @@
 ---
 title: "大阪めぐりなど"
 date: 2020-11-14
-category: note
+category: "kaiyodo-ex"
 legacyPath: "/blog/blog20201114_2.html"
 coverImage: "/images/blog/42b7638a5038d7a1f23d6f75b3345580551985964605089d625fb7e4ba9e8681.webp"
 ---

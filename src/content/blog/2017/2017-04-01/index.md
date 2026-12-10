@@ -1,7 +1,7 @@
 ---
 title: "「春休みその6(終)：フィギュアミュージアム黒壁ふたたび」"
 date: 2017-04-01
-category: outing
+category: "kaiyodo-ex"
 legacyPath: "/blog/blog20170401.html"
 coverImage: "/images/blog/38edf7bc63af3459ddbbeaf4a51e6dfd2a2f55475f74f9cf233c066f844a89d3.webp"
 ---

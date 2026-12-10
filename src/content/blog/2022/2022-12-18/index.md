@@ -1,7 +1,7 @@
 ---
 title: "いきもにあ2022"
 date: 2022-12-18
-category: note
+category: "event"
 legacyPath: "/blog/blog20221218_2.html"
 coverImage: "/images/blog/4d0934b2ca2d8ce18d41a02c6bce10bda7110bc9810b271ab92269ed0f309801.webp"
 ---

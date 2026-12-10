@@ -1,7 +1,7 @@
 ---
 title: "琵琶湖博物館①"
 date: 2019-04-11
-category: outing
+category: "museum"
 legacyPath: "/blog/blog20190411.html"
 coverImage: "/images/blog/deda34a46f683b402b37a2ae6bdc60e6749204056cf8f10f404cda76bc636fb6.webp"
 ---

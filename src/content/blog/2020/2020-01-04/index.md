@@ -1,7 +1,7 @@
 ---
 title: "始まりました2020"
 date: 2020-01-04
-category: note
+category: "figure-info"
 legacyPath: "/blog/blog20200104.html"
 coverImage: "/images/blog/4768b8c32dc19ef8a6e57850626ba352efec6c443c9e567ce6e9a164538e8e6e.webp"
 ---
