@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_dispay/kyoryu01
 figureId: "004"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "竹内しんぜん"
 species: "モササウルス"
 speciesGroup: "古代の海生爬虫類"
 price: "1,000円"

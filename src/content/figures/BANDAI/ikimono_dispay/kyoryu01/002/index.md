@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_dispay/kyoryu01
 figureId: "002"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "竹内しんぜん"
 species: "トリケラトプス"
 speciesGroup: "角竜類"
 price: "1,000円"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_dispay/kyoryu01
 figureId: "003"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "竹内しんぜん"
 species: "スピノサウルス"
 speciesGroup: "獣脚類"
 price: "1,000円"
