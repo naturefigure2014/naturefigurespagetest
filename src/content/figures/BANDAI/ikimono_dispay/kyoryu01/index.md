@@ -5,6 +5,7 @@ contentType: title
 titleId: BANDAI/ikimono_dispay/kyoryu01
 kind: series
 maker: "バンダイ"
+sculptor: "竹内しんぜん"
 figureIds:
   - BANDAI/ikimono_dispay/kyoryu01/001
   - BANDAI/ikimono_dispay/kyoryu01/002
@@ -19,8 +20,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "原型"
-    value: "竹内しんぜん"
   - label: "公式サイト"
     value: "コチラ"
     url: "https://gashapon.jp/dangomushi/special/dmc_dinosaur01/"
