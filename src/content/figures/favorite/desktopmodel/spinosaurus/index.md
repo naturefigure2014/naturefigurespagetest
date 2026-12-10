@@ -1,8 +1,8 @@
 ---
-title: "favorite デスクトップモデル スピノサウルス"
+title: "デスクトップモデル スピノサウルス"
 description: ""
 contentType: figure
-maker: "-"
+maker: "favorite"
 sculptor: "-"
 seriesName: "-"
 species: "スピノサウルス"

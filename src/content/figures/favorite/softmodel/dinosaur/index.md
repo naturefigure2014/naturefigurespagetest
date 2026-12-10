@@ -1,10 +1,10 @@
 ---
-title: "Favorite DINOSAUR SOFTMODEL"
+title: "DINOSAUR SOFTMODEL"
 description: ""
 contentType: title
 titleId: favorite/softmodel/dinosaur
 kind: series
-maker: "フェバリット"
+maker: "favorite"
 figureIds:
   - favorite/softmodel/dinosaur/001
   - favorite/softmodel/dinosaur/002

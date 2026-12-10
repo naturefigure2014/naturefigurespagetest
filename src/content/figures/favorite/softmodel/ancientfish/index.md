@@ -1,10 +1,10 @@
 ---
-title: "Favorite Ancient Fish SoftModel"
+title: "Ancient Fish SoftModel"
 description: ""
 contentType: title
 titleId: favorite/softmodel/ancientfish
 kind: series
-maker: "-"
+maker: "favorite"
 figureIds:
   - favorite/softmodel/ancientfish/001
   - favorite/softmodel/ancientfish/002
