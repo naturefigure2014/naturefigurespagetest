@@ -882,7 +882,13 @@ body.lightbox-open { overflow: hidden; }
   .blog-layout { grid-template-columns: 1fr; gap: 18px; }
   .blog-sidebar { position: static; }
   .filter-section { margin-top: 14px; padding-bottom: 10px; border-bottom: 0; }
-  .filter-section h2, .archive-section { display: none; }
+  .filter-section h2 { display: none; }
+  .archive-section h2 { display: block; font-size: .82rem; color: #68766f; margin-bottom: 8px; }
+  .archive-list { display: flex; flex-wrap: nowrap; gap: 7px; overflow-x: auto; padding-bottom: 4px; }
+  .archive-list button { width: auto; flex: 0 0 auto; justify-content: center; padding: 7px 13px; border: 1px solid #e0e7e3; background: #fff; border-radius: 999px; }
+  .archive-list button span { display: none; }
+  .archive-list button.is-active { border-color: #b9ddca; }
+  .archive-all { width: auto; margin-top: 7px; padding: 7px 13px; border: 1px solid #e0e7e3; background: #fff; border-radius: 999px; color: #3d4b45; font-weight: 400; }
   .filter-list { display: flex; flex-wrap: wrap; gap: 7px; }
   .filter-button { width: auto; padding: 7px 13px; border: 1px solid #e0e7e3; background: #fff; border-radius: 999px; }
   .filter-button span { display: none; }

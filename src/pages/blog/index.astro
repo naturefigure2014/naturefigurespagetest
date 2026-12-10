@@ -58,7 +58,7 @@ const categories = [...new Set(items.map((item) => item.data.category))];
             <button type="button" data-year={year}>{year} <span>{items.filter((item) => item.data.date?.getFullYear() === year).length}</span></button>
           ))}
         </div>
-        <button class="archive-all" type="button" data-year="all">もっと見る ＋</button>
+        <button class="archive-all" type="button" data-year="all">すべての年</button>
       </section>
     </aside>
 
