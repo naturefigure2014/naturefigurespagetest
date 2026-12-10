@@ -19,7 +19,17 @@ export async function getStaticPaths() {
           ? listedFigureIds.has(normalizeId(figure.id))
           : normalizeId(figure.data.titleId ?? "") === normalizeId(entry.id);
       });
-      const deps = [entry, ...children].sort((a, b) => (a.id < b.id ? -1 : 1));
+      // The breadcrumb shows the creator page name for sculptors titles.
+      const creator = normalizeId(entry.id).startsWith("sculptors/")
+        ? entries.find(
+            (item) =>
+              normalizeId(item.id) ===
+              normalizeId(entry.id).split("/").slice(0, 2).join("/")
+          )
+        : undefined;
+      const deps = [entry, ...children, ...(creator ? [creator] : [])].sort(
+        (a, b) => (a.id < b.id ? -1 : 1)
+      );
       return {
         params: { slug: normalizeId(entry.id) },
         props: { entry },

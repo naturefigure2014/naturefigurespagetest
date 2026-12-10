@@ -12,6 +12,7 @@ import { siteUrl } from "../../lib/site-url";
 import { isTitleForFigure } from "../../lib/figure-title.mjs";
 import { cacheKeyFor } from "../../lib/cache-key.mjs";
 import { getSpeciesEntries, UNCLASSIFIED_GROUP } from "../../lib/species";
+import { makerBreadcrumbSegment, isCreatorPageId } from "../../lib/breadcrumb";
 
 export async function getStaticPaths() {
   const entries = await getCollection("figures");
@@ -51,6 +52,12 @@ export async function getStaticPaths() {
       const addDep = (dep: { id: string }) => depByKey.set(normalizeId(dep.id), dep);
       addDep(entry);
       if (title) addDep(title);
+      // The breadcrumb shows the creator page name for sculptors figures.
+      if (normalizeId(entry.id).startsWith("sculptors/")) {
+        const creatorId = normalizeId(entry.id).split("/").slice(0, 2).join("/");
+        const creator = figureByNormalizedId.get(creatorId);
+        if (creator) addDep(creator);
+      }
       for (const sibling of figuresByTitleId.get(normalizedTitleId) ?? []) addDep(sibling);
       if (title) {
         for (const figureId of title.data.figureIds) {
@@ -89,6 +96,13 @@ const normalizedTitleId = title
   ? normalizeContentId(title.id)
   : normalizeContentId(entry.data.titleId ?? "");
 const titleHref = title ? siteUrl(`/figures/${normalizeContentId(title.id)}/`) : undefined;
+const ownMakers = makerNames(entry.data.maker).filter((name) => name !== "-");
+const makerSegment = makerBreadcrumbSegment(
+  entry.id,
+  ownMakers.length > 0 ? entry.data.maker : title?.data.maker,
+  figures
+);
+const showTitleSegment = Boolean(title && titleHref && !isCreatorPageId(title.id));
 const relatedSpecies = entry.data.contentType === "figure"
   ? Array.from(new Set(
       getSpeciesEntries(entry.data)
@@ -168,11 +182,11 @@ const resourceSections = [
 ---
 <BaseLayout title={`${entry.data.title} | NATURE FIGURE`} description={entry.data.description}>
   <div class="breadcrumb">
-    <a href={siteUrl("/")}>ホーム</a> /
-    {isSculptor
-      ? <a href={siteUrl("/sculptors/")}>クリエイターから探す</a>
-      : <a href={siteUrl("/figures/")}>フィギュア</a>}
-    {title && titleHref && <> / <a href={titleHref}>{title.data.title}</a></>}
+    <a href={siteUrl("/")}>ホーム</a>
+    {makerSegment && <> / {makerSegment.href
+      ? <a href={makerSegment.href}>{makerSegment.label}</a>
+      : makerSegment.label}</>}
+    {showTitleSegment && title && <> / <a href={titleHref}>{title.data.title}</a></>}
     / {entry.data.title}
   </div>
 

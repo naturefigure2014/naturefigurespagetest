@@ -10,6 +10,7 @@ import { makerBadgeClass, makerNames } from "../lib/maker";
 import { siteUrl } from "../lib/site-url";
 import { groupLineup, orderLineupByFigureIds } from "../lib/lineup-groups.mjs";
 import MakerCardBadges from "./MakerCardBadges.astro";
+import { makerBreadcrumbSegment } from "../lib/breadcrumb";
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
@@ -37,6 +38,7 @@ const lineupSections = groupLineup(
   entry.data.lineupHeading ?? (isSculptor ? "" : "ラインナップ")
 );
 const titleMakers = makerNames(entry.data.maker);
+const makerSegment = makerBreadcrumbSegment(entry.id, entry.data.maker, figures);
 const hasCustomTitle = Boolean(entry.data.title1 || entry.data.title2);
 const collectionPhoto = entry.data.collectionImage
   ? resolveFigureImage(entry.id, entry.data.collectionImage)
@@ -52,10 +54,10 @@ const resourceSections = [
 ---
 <BaseLayout title={`${entry.data.title} | NATURE FIGURE`} description={entry.data.description}>
   <div class="breadcrumb">
-    <a href={siteUrl("/")}>ホーム</a> /
-    {isSculptor
-      ? <a href={siteUrl("/sculptors/")}>クリエイターから探す</a>
-      : <a href={siteUrl("/titles/")}>タイトル</a>}
+    <a href={siteUrl("/")}>ホーム</a>
+    {makerSegment && <> / {makerSegment.href
+      ? <a href={makerSegment.href}>{makerSegment.label}</a>
+      : makerSegment.label}</>}
     / {entry.data.title}
   </div>
 
