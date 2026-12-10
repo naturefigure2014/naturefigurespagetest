@@ -7,6 +7,7 @@ figureId: "005"
 species: "ニホンネコ"
 speciesGroup: "食肉類"
 maker: "海洋堂"
+sculptor: "松村しのぶ"
 figureTopImage: "manekineko1_001.jpg"
 coverImage: "manekineko1_001.jpg"
 topics:

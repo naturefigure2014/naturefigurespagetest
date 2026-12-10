@@ -7,6 +7,7 @@ figureId: "002"
 species: "スコティッシュフォールド"
 speciesGroup: "食肉類"
 maker: "海洋堂"
+sculptor: "松村しのぶ"
 figureTopImage: "manekineko1_015.jpg"
 coverImage: "manekineko1_015.jpg"
 topics:

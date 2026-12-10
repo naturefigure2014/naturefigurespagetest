@@ -7,6 +7,7 @@ figureId: "004"
 species: "マンチカン"
 speciesGroup: "食肉類"
 maker: "海洋堂"
+sculptor: "松村しのぶ"
 figureTopImage: "manekineko2_005.jpg"
 coverImage: "manekineko2_005.jpg"
 topics:

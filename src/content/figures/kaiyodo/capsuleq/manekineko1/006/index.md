@@ -7,6 +7,7 @@ figureId: "006"
 species: "ベンガルトラ"
 speciesGroup: "食肉類"
 maker: "海洋堂"
+sculptor: "松村しのぶ"
 figureTopImage: "manekineko1_007.jpg"
 coverImage: "manekineko1_007.jpg"
 topics:

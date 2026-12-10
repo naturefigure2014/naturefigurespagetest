@@ -7,6 +7,7 @@ figureId: "003"
 species: "サーバル"
 speciesGroup: "食肉類"
 maker: "海洋堂"
+sculptor: "松村しのぶ"
 figureTopImage: "manekineko2_001.jpg"
 coverImage: "manekineko2_001.jpg"
 topics:
