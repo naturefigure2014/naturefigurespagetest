@@ -12,6 +12,11 @@ const titleEntries = new Map(
     .filter((entry) => entry.data.contentType === "title")
     .map((entry) => [normalizeId(entry.id), entry])
 );
+const figureEntries = new Map(
+  figures
+    .filter((entry) => entry.data.contentType !== "title")
+    .map((entry) => [normalizeId(entry.id), entry])
+);
 type Pickup = { title: string; id?: string; href?: string; imageSourceId?: string; image?: string | number };
 type Maker = { name: string; english: string; href?: string; pickups: Pickup[] };
 
@@ -35,23 +40,28 @@ const makers: Maker[] = [
     { title: "ネイチャーテクニカラー 日本のカメ", id: "ikimon/daiza/nihonn_kame" }
   ] },
   { name: "バンダイ", english: "BANDAI", href: "/makers/BANDAI/BANDAI/", pickups: [
-    { title: "いきもの大図鑑 アドバンス ヘラクレスオオカブト", id: "BANDAI/ikimono_advance/hercules_advance" },
-    { title: "いきもの大図鑑 ディスプレイモデルコレクション 恐竜03", id: "BANDAI/ikimono_dispay/kyoryu03" },
-    { title: "いきもの大図鑑プレミアム ヘラクレス", id: "BANDAI/ikimono_premium/hercules" },
+    { title: "いきもの大図鑑アドバンス スズメバチ02", id: "BANDAI/ikimono_advance/suzumebachi02_advance" },
+    { title: "いきもの大図鑑ディスプレイモデルコレクション 恐竜03", id: "BANDAI/ikimono_dispay/kyoryu03" },
+    { title: "いきもの大図鑑プレミアム ヤシガニ", id: "BANDAI/ikimono_premium/yashigani" },
+    { title: "いきもの大図鑑ミニコレクション 古代魚", id: "BANDAI/ikimono_mini/kodaigyo" }
   ] },
   { name: "スタジオソータ", english: "STUDIO SOTA", href: "/makers/SO-TA/SO-TA/", pickups: [
     { title: "アニマリエコレクション ジャクソンカメレオン", id: "SO-TA/jacksonschameleon" },
     { title: "1/1 オニタマオヤモリ＆アルマジロトカゲ", id: "SO-TA/onitamaoyamori" },
+    { title: "1/1 ゴライアスオオツノハナムグリ", id: "SO-TA/goliathus" },
     { title: "1/1 オオヒラタクワガタ", id: "SO-TA/oohiratakuwagata" }
   ] },
   { name: "エポック社", english: "EPOCH", href: "/makers/epoch/epoch/", pickups: [
     { title: "地球生命紀行 クジラ", id: "epoch/kuzira" },
     { title: "地球生命紀行 シーラカンス＆水族館の仲間たち", id: "epoch/coelacanth" },
-    { title: "カプセルコレクション 恐竜ヘッド", id: "epoch/kyoryuhead" }
+    { title: "地球生命紀行 生きた化石", id: "epoch/ikitakaseki" },
+    { title: "地球生命紀行 蟹・海老。Part3", id: "epoch/kaniebi3" }
   ] },
   { name: "その他", english: "OTHER MAKERS", href: "/makers/etc/etc/", pickups: [
-    { title: "メーカー別ピックアップ" },
-    { title: "気になるタイトル" }, { title: "新着フィギュア" }
+    { title: "ご当地解剖図鑑", id: "kitanclub/gotochi" },
+    { title: "アクアワールド SHARKS 1st", id: "FOR/AQUAWORLD_sharks1" },
+    { title: "トリムスジャパン ピラルク", id: "TRIMSJAPAN/pirarucu" },
+    { title: "グリフォン ヴェロキラプトル", id: "GRIFFON/Velociraptor" }
   ] }
 ];
 ---
@@ -75,7 +85,9 @@ const makers: Maker[] = [
           </header>
           <div class="maker-pickup-grid">
             {maker.pickups.map((pickup) => {
-              const entry = pickup.id ? titleEntries.get(normalizeId(pickup.id)) : undefined;
+              const entry = pickup.id
+                ? titleEntries.get(normalizeId(pickup.id)) ?? figureEntries.get(normalizeId(pickup.id))
+                : undefined;
               const image = pickup.imageSourceId
                 ? resolveFigureImage(pickup.imageSourceId, pickup.image)
                 : entry
@@ -85,7 +97,7 @@ const makers: Maker[] = [
                 <>
                   {image ? <img src={image} alt="" loading="lazy" /> : <div class="maker-pickup-placeholder">{maker.name}</div>}
                   <span class="maker-pickup-caption">
-                    <strong>{entry?.data.title ?? pickup.title}</strong>
+                    <strong>{pickup.title}</strong>
                   </span>
                   <span class="maker-pickup-arrow">›</span>
                 </>
@@ -103,6 +115,5 @@ const makers: Maker[] = [
         </section>
       ))}
     </div>
-    <p class="maker-directory-note">※ 掲載するタイトルは、サイトの内容に合わせて後から自由に差し替えられます。</p>
   </div>
 </BaseLayout>
