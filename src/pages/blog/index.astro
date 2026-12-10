@@ -39,6 +39,27 @@ const categories = [...new Set(items.map((item) => item.data.category))];
         <input id="blog-search" type="search" placeholder="記事を検索…" autocomplete="off" />
       </label>
 
+      <div class="blog-filter-row">
+        <label class="filter-select">
+          <span>カテゴリー</span>
+          <select id="blog-category-select">
+            <option value="all">すべて</option>
+            {categories.map((category) => (
+              <option value={category}>{categoryLabels[category] ?? category}</option>
+            ))}
+          </select>
+        </label>
+        <label class="filter-select">
+          <span>年別アーカイブ</span>
+          <select id="blog-year-select">
+            <option value="all">すべての年</option>
+            {years.map((year) => (
+              <option value={year}>{year}年</option>
+            ))}
+          </select>
+        </label>
+      </div>
+
       <section class="filter-section">
         <h2>カテゴリー</h2>
         <div class="filter-list">
@@ -123,6 +144,8 @@ const categories = [...new Set(items.map((item) => item.data.category))];
   const yearButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("button[data-year]"));
   const search = document.querySelector<HTMLInputElement>("#blog-search");
   const sort = document.querySelector<HTMLSelectElement>("#blog-sort");
+  const categorySelect = document.querySelector<HTMLSelectElement>("#blog-category-select");
+  const yearSelect = document.querySelector<HTMLSelectElement>("#blog-year-select");
   const list = document.querySelector<HTMLElement>("#blog-list");
   const count = document.querySelector<HTMLElement>("#blog-count");
   const empty = document.querySelector<HTMLElement>("#blog-empty");
@@ -157,14 +180,28 @@ const categories = [...new Set(items.map((item) => item.data.category))];
   buttons.forEach((button) => button.addEventListener("click", () => {
     activeCategory = button.dataset.category ?? "all";
     buttons.forEach((b) => b.classList.toggle("is-active", b === button));
+    if (categorySelect) categorySelect.value = activeCategory;
     render();
   }));
+
+  categorySelect?.addEventListener("change", () => {
+    activeCategory = categorySelect.value;
+    buttons.forEach((b) => b.classList.toggle("is-active", b.dataset.category === activeCategory));
+    render();
+  });
 
   yearButtons.forEach((button) => button.addEventListener("click", () => {
     activeYear = button.dataset.year ?? "all";
     yearButtons.forEach((b) => b.classList.toggle("is-active", b === button && activeYear !== "all"));
+    if (yearSelect) yearSelect.value = activeYear;
     render();
   }));
+
+  yearSelect?.addEventListener("change", () => {
+    activeYear = yearSelect.value;
+    yearButtons.forEach((b) => b.classList.toggle("is-active", b.dataset.year === activeYear && activeYear !== "all"));
+    render();
+  });
 
   search?.addEventListener("input", render);
   sort?.addEventListener("change", render);
