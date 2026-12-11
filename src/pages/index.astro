@@ -49,7 +49,7 @@ const recentPosts = (await getCollection("blog"))
         <span></span>
         <h2>{heading}</h2>
       </div>
-      <div class:list={["home-figure-grid", { "home-figure-grid--recent": recent }]}>
+      <div class:list={["home-figure-grid", "home-figure-grid--recent", { "home-figure-grid--featured": !recent }]}>
         {items.map((item) => {
           const image = resolveFigureImage(
             item.id,
@@ -66,13 +66,9 @@ const recentPosts = (await getCollection("blog"))
                 : item.data.titleEyebrow ?? "-";
           return (
             <a class="home-figure-card" href={siteUrl(`/figures/${normalizeId(item.id)}/`)}>
-              {recent ? (
-                <span class="home-figure-media">
-                  {image ? <img src={image} alt="" loading="lazy" /> : <span class="home-figure-placeholder">FIGURE</span>}
-                </span>
-              ) : (
-                image ? <img src={image} alt="" loading="lazy" /> : <span class="home-figure-placeholder">FIGURE</span>
-              )}
+              <span class="home-figure-media">
+                {image ? <img src={image} alt="" loading="lazy" /> : <span class="home-figure-placeholder">FIGURE</span>}
+              </span>
               <span class="home-figure-badge">NEW</span>
               <span class="home-figure-caption">
                 <strong>{item.data.title}</strong>
