@@ -2,6 +2,8 @@
 title: "小学館 チョコエッグ百科BOX2"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/chocoegg_hyakka1
 titleId: kaiyodo/animatales/chocoegg_hyakka2
 kind: series
 maker: "海洋堂"

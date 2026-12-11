@@ -3,6 +3,9 @@ title: "チョコエッグ 日本の動物コレクション第4弾"
 shortTitle: "チョコエッグ 日本の動物4"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_jap3
+  - kaiyodo/animatales/anima_jap5
 titleId: kaiyodo/animatales/anima_jap4
 kind: series
 maker: "海洋堂"

@@ -4,6 +4,9 @@ title1: 日本の動物コレクション IV
 title2: 四国/最後の清流の郷
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_japIII
+  - kaiyodo/animatales/anima_japV
 kind: series
 maker: "海洋堂"
 series:

@@ -4,6 +4,9 @@ title1: 日本の動物コレクション VII
 title2: 八重山諸島/ヤマネコの島
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_japVI
+  - kaiyodo/animatales/anima_japVIII
 kind: series
 maker: "海洋堂"
 series:

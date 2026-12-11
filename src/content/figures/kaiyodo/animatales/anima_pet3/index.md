@@ -3,6 +3,9 @@ title: "チョコQ アニマテイルズ ペット動物3"
 shortTitle: "チョコQ ペット動物3"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_pet2
+  - kaiyodo/animatales/anima_pet4
 titleId: kaiyodo/animatales/anima_pet3
 kind: series
 maker: "海洋堂"

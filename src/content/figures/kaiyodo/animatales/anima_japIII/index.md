@@ -4,6 +4,9 @@ title1: 日本の動物コレクション III
 title2: 東京/巨大都市と離島
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_japII
+  - kaiyodo/animatales/anima_japIV
 kind: series
 maker: "海洋堂"
 series:

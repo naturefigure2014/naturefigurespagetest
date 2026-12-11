@@ -3,6 +3,9 @@ title: "チョコQ アニマテイルズ 日本の動物8"
 shortTitle: "チョコQ 日本の動物8"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_jap7
+  - kaiyodo/animatales/anima_jap9
 titleId: kaiyodo/animatales/anima_jap8
 kind: series
 maker: "海洋堂"
