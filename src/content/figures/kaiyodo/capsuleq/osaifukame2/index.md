@@ -2,6 +2,9 @@
 title: "福を呼ぶ お財布亀 Vol.2"
 description: ""
 contentType: title
+genre:
+  - animals
+  - culture
 kind: series
 maker: "海洋堂"
 series:

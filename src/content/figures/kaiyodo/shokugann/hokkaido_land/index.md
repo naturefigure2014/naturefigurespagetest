@@ -21,7 +21,7 @@ price: "470円"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

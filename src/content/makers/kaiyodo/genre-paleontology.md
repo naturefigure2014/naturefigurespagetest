@@ -14,5 +14,5 @@ seriesSections:
     # titleIdsを指定すると、その順番で表示できます。
     # 未指定の場合は、genre: paleontology を持つTITLEを自動表示します。
     titleIds: []
-    maxTitles: 100
+    maxTitles: 500
 ---

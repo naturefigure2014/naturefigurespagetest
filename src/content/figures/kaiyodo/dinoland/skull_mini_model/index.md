@@ -2,6 +2,8 @@
 title: "海洋堂 DINOLAND 頭骨ミニモデル"
 description: ""
 contentType: title
+genre:
+  - paleontology
 kind: series
 maker: "海洋堂"
 series:

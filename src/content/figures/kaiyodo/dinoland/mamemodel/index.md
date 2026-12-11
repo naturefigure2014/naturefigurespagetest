@@ -20,7 +20,7 @@ price: "980円（完成品・当時価格）販売開始：‘９３年"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

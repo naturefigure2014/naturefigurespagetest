@@ -2,6 +2,9 @@
 title: "お財布蛙"
 description: ""
 contentType: title
+genre:
+  - animals
+  - culture
 kind: series
 maker: "海洋堂"
 series:

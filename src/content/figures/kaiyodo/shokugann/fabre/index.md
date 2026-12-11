@@ -21,7 +21,7 @@ price: "-"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

@@ -15,7 +15,7 @@ price: "950円 出版社：平凡社 木村義志・著"
 species: "複数種"
 speciesGroup: "その他/未分類"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

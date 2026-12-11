@@ -2,6 +2,8 @@
 title: "海洋堂カプセルQ イモコレ！５"
 description: ""
 contentType: title
+genre:
+  - animals
 kind: series
 maker: "海洋堂"
 series:

@@ -27,7 +27,7 @@ speciesEntries:
   - species: "プロトケラトプス"
     speciesGroup: "角竜類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

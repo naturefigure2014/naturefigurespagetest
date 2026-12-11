@@ -20,7 +20,7 @@ price: "420円 販売者：東武タワースカイツリー（株）"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 freetag:

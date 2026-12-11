@@ -21,7 +21,8 @@ price: "200円 販売場所：新江ノ島水族館"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
+  - aquatic
 tags:
   - "-"
 freetag:

@@ -30,7 +30,7 @@ speciesEntries:
   - species: "ステゴサウルス"
     speciesGroup: "装盾類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

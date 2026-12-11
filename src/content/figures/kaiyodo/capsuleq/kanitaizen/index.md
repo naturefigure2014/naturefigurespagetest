@@ -2,6 +2,9 @@
 title: "日本カニ大全"
 description: ""
 contentType: title
+genre:
+  - animals
+  - aquatic
 kind: series
 maker: "海洋堂"
 series:

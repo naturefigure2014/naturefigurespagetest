@@ -49,7 +49,7 @@ speciesEntries:
   - species: "アウストラロピテクス"
     speciesGroup: "その他古生物"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

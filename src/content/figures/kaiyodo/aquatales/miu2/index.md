@@ -29,7 +29,8 @@ price: "-"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
+  - aquatic
 tags:
   - "-"
 freetag:

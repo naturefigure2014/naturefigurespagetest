@@ -26,7 +26,7 @@ price: "-"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

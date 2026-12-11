@@ -16,7 +16,7 @@ freetag:
   - label: "可動加工"
     value: "大津敦哉"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 figureTopImage: "img/giraffa021.jpg"

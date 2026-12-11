@@ -28,7 +28,7 @@ price: "-"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 coverImage: "img/reddata009.jpg"

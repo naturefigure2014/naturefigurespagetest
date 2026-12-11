@@ -22,7 +22,7 @@ price: "-"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 coverImage: "003/dino2shitaziki1.jpg"

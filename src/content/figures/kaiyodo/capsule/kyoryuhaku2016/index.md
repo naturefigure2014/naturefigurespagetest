@@ -17,7 +17,7 @@ price: "500円 造形制作：海洋堂 造形総指揮：松村しのぶ"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

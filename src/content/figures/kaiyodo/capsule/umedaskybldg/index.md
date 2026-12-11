@@ -17,7 +17,7 @@ price: "400円 企画制作：海洋堂"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 freetag:

@@ -2,6 +2,9 @@
 title: "開運！お財布亀"
 description: ""
 contentType: title
+genre:
+  - animals
+  - culture
 kind: series
 maker: "海洋堂"
 series:

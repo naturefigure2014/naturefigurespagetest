@@ -22,7 +22,7 @@ speciesEntries:
   - species: "ユティランヌス・フアリ"
     speciesGroup: "獣脚類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

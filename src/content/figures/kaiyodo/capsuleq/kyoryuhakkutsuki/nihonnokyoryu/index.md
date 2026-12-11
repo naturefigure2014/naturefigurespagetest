@@ -27,7 +27,7 @@ speciesEntries:
   - species: "マチカネワニ"
     speciesGroup: "古生物/古代の爬虫類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

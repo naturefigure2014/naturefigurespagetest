@@ -2,6 +2,8 @@
 title: "有毒危険動物大全 -おそろしくも美しい世界の有毒生物たち-"
 description: ""
 contentType: title
+genre:
+  - animals
 kind: series
 maker: "海洋堂"
 series:

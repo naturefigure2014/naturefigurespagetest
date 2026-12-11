@@ -37,7 +37,7 @@ price: "500円"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 coverImage: "img/mcr1_050.jpg"

@@ -26,7 +26,7 @@ price: "-"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 coverImage: "img/mankan022.jpg"

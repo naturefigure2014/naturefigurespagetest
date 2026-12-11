@@ -16,7 +16,7 @@ price: "-"
 species: "武将"
 speciesGroup: "その他の動物"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 freetag:

@@ -17,7 +17,7 @@ price: "-"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 coverImage: "img/sekaino001.jpg"

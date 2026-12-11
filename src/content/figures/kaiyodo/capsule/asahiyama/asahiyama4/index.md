@@ -19,7 +19,7 @@ price: "400円→500円 造形総指揮：松村しのぶ"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

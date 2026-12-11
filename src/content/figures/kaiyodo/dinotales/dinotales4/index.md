@@ -50,7 +50,7 @@ speciesEntries:
   - species: "ナウマンゾウ"
     speciesGroup: "その他古生物"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

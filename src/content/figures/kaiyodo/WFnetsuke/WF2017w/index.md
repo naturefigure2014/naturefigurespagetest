@@ -18,7 +18,7 @@ price: "3,000円"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 coverImage: "img/kaiyodo_netsuke_WF2017W.jpg"

@@ -82,7 +82,7 @@ speciesEntries:
   - species: "ティラノサウルス"
     speciesGroup: "獣脚類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

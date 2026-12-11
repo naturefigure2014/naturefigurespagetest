@@ -20,7 +20,7 @@ price: "5,500円"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

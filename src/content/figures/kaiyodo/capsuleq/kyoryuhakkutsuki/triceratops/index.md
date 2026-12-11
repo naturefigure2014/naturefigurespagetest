@@ -24,7 +24,7 @@ speciesEntries:
   - species: "トリケラトプス"
     speciesGroup: "角竜類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

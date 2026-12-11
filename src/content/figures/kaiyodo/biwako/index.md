@@ -18,7 +18,8 @@ sculptor: "松村しのぶ"
 releaseStart: "2005?"
 price: "840円"
 genre:
-  - "-"
+  - animals
+  - culture
 tags:
   - "-"
 coverImage: "img/biwako001.jpg"
