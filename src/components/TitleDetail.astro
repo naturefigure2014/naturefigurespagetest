@@ -300,8 +300,8 @@ const resourceSections = [
           ))}
           <dt>収録数</dt><dd>{lineup.length}種類</dd>
         </dl>
-        {entry.data.tags.length > 0 && (
-          <div class="tag-list">{entry.data.tags.map((tag) => <span>{tag}</span>)}</div>
+        {entry.data.tags.filter((tag) => shownValue(tag)).length > 0 && (
+          <div class="tag-list">{entry.data.tags.filter((tag) => shownValue(tag)).map((tag) => <span>{tag}</span>)}</div>
         )}
       </section>
       )}

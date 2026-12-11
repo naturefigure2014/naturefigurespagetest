@@ -446,9 +446,9 @@ const resourceSections = [
           {shownValue(entry.data.executiveProducer) && <><dt>製作総指揮</dt><dd>{entry.data.executiveProducer}</dd></>}
         </dl>
 
-        {entry.data.tags.length > 0 && (
+        {entry.data.tags.filter((tag) => shownValue(tag)).length > 0 && (
           <div class="tag-list">
-            {entry.data.tags.map((tag) => <span>{tag}</span>)}
+            {entry.data.tags.filter((tag) => shownValue(tag)).map((tag) => <span>{tag}</span>)}
           </div>
         )}
       </section>
