@@ -2,6 +2,8 @@
 title: "「クジラ2。」"
 description: ""
 contentType: title
+relatedTitles:
+  - epoch/kuzira
 titleId: epoch/kuzira2
 kind: series
 maker: "エポック社"

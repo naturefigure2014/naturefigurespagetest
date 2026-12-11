@@ -2,6 +2,8 @@
 title: "原色海水魚図鑑I"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/kaisuigyo2
 titleId: yujin/kaisuigyo1
 kind: series
 maker: "ユージン"

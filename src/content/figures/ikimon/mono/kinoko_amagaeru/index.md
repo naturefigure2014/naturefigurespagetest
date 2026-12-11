@@ -3,6 +3,8 @@ title: "キノコとアマガエル"
 titleSubtitle: "ボールチェーン＆フィギュアマスコット"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/kinoko_amagaeru2
 titleId: ikimon/mono/kinoko_amagaeru
 kind: series
 maker: "いきもん"

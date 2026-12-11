@@ -3,6 +3,8 @@ date: 2026-08-28
 title: "くわがた11"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ikimono/kuwagata10
 titleId: BANDAI/ikimono/kuwagata11
 kind: series
 maker: "バンダイ"

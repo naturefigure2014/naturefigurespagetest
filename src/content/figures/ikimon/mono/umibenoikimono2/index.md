@@ -2,6 +2,8 @@
 title: "うみべのいきもの2"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/umibenoikimono
 titleId: ikimon/mono/umibenoikimono2
 kind: series
 maker: "いきもん"

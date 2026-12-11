@@ -2,6 +2,8 @@
 title: "「クジラ。」 フィギュアコレクション"
 description: ""
 contentType: title
+relatedTitles:
+  - epoch/kuzira2
 titleId: epoch/kuzira
 kind: series
 maker: "エポック社"

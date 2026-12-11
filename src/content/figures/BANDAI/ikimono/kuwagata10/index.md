@@ -2,6 +2,9 @@
 title: "くわがた10"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ikimono/kuwagata09
+  - BANDAI/ikimono/kuwagata11
 titleId: BANDAI/ikimono/kuwagata10
 kind: series
 maker: "バンダイ"

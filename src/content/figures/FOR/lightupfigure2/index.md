@@ -2,6 +2,8 @@
 title: "ライトアップフィギュア SEASON2"
 description: ""
 contentType: title
+relatedTitles:
+  - FOR/lightupfigure
 titleId: FOR/lightupfigure2
 kind: series
 maker: "フォー・コーポレーション"

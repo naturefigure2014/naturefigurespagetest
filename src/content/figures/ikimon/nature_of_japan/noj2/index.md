@@ -2,6 +2,9 @@
 title: "Nature of Japan（ネイチャー オブ ジャパン）日本のいきもの02"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/nature_of_japan/noj1
+  - ikimon/nature_of_japan/noj3
 titleId: ikimon/nature_of_japan/noj2
 kind: series
 maker: "いきもん"

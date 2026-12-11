@@ -2,6 +2,8 @@
 title: "蟹・海老。"
 description: ""
 contentType: title
+relatedTitles:
+  - epoch/kaniebi3
 titleId: epoch/kaniebi1
 kind: series
 maker: "エポック社"

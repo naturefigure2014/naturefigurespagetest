@@ -2,6 +2,9 @@
 title: "昆虫02"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ikimono_mini/konchu01
+  - BANDAI/ikimono_mini/konchu03
 titleId: BANDAI/ikimono_mini/konchu02
 kind: series
 maker: "バンダイ"

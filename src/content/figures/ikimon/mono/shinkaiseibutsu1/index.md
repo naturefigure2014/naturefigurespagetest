@@ -3,6 +3,8 @@ title: "深海生物"
 titleSubtitle: "ボールチェーン＆マグネット"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/shinkaiseibutsu2
 titleId: ikimon/mono/shinkaiseibutsu1
 kind: series
 maker: "いきもん"

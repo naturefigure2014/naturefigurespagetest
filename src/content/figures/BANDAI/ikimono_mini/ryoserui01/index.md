@@ -2,6 +2,8 @@
 title: "両生類01"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ikimono_mini/ryoserui02
 titleId: BANDAI/ikimono_mini/ryoserui01
 kind: series
 maker: "バンダイ"

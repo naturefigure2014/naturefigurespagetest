@@ -2,6 +2,8 @@
 title: "ユージン こどもの事典 人体解剖図鑑 / 原色人体解剖図鑑 完全版"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/jintaikaibo2
 titleId: yujin/jintaikaibo1
 kind: series
 maker: "ユージン"

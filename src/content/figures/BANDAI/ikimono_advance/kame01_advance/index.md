@@ -2,6 +2,8 @@
 title: "カメ01"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ikimono_advance/kame02_advance
 titleId: BANDAI/ikimono_advance/kame01_advance
 kind: series
 maker: "バンダイ"
