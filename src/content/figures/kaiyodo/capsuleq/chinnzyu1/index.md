@@ -17,7 +17,9 @@ executiveProducer: 松村しのぶ
 releaseStart: "2015.07"
 price: "300円"
 coverImage: "img/chinju1_017.jpg"
-collectionImage: "img/chinju1_009.jpg"
+collectionImage: "001/chinju1_009.jpg"
+relatedTitles:
+  - kaiyodo/capsuleq/chinnzyu2
 resources:
   guide:
     image: "img/chinju1book.jpg"

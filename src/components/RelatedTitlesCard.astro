@@ -1,0 +1,26 @@
+---
+interface RelatedTitleItem {
+  href: string;
+  image?: string;
+  title: string;
+  small?: string;
+}
+
+const { items } = Astro.props as { items: RelatedTitleItem[] };
+---
+
+{items.length > 0 && (
+  <section class="sidebar-card related-card">
+    <h2>関連するタイトル</h2>
+    {items.map((item) => (
+      <a class="related-item" href={item.href}>
+        {item.image ? <img src={item.image} alt="" /> : <span class="related-placeholder">TITLE</span>}
+        <span>
+          <strong>{item.title}</strong>
+          {item.small && <small>{item.small}</small>}
+        </span>
+        <b>›</b>
+      </a>
+    ))}
+  </section>
+)}
