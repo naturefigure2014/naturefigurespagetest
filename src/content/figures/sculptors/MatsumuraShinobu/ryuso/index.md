@@ -1,5 +1,6 @@
 ---
 title: "龍祖"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

@@ -1,5 +1,6 @@
 ---
 title: "ディプロドクス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

@@ -1,5 +1,6 @@
 ---
 title: "バロサウルスVSアロサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

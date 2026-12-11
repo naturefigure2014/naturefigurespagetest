@@ -1,5 +1,6 @@
 ---
 title: "河童"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

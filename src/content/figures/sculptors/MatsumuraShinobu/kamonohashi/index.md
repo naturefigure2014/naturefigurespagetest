@@ -1,5 +1,6 @@
 ---
 title: "カモノハシ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

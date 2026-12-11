@@ -1,5 +1,6 @@
 ---
 title: "猫とドラゴン"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

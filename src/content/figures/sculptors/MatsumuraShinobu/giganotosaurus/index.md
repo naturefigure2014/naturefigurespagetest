@@ -1,5 +1,6 @@
 ---
 title: "ギガノトサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

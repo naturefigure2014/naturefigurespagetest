@@ -1,5 +1,6 @@
 ---
 title: "トリケラトプス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

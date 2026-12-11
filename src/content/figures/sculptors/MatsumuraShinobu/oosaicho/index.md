@@ -1,5 +1,6 @@
 ---
 title: "オオサイチョウ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

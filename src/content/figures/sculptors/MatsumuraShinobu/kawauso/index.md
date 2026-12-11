@@ -1,5 +1,6 @@
 ---
 title: "？"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

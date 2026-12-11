@@ -1,5 +1,6 @@
 ---
 title: "カルノタウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

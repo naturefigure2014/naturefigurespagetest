@@ -1,5 +1,6 @@
 ---
 title: "ディノニクス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

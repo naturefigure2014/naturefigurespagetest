@@ -1,5 +1,6 @@
 ---
 title: "オオアリクイ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

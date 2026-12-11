@@ -1,5 +1,6 @@
 ---
 title: "始祖鳥"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

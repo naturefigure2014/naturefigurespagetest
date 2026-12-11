@@ -1,5 +1,6 @@
 ---
 title: "エラスモサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

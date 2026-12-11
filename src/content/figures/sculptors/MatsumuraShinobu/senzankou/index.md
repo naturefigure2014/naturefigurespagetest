@@ -1,5 +1,6 @@
 ---
 title: "センザンコウ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

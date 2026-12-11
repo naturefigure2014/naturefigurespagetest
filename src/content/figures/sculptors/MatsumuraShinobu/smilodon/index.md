@@ -1,5 +1,6 @@
 ---
 title: "スミロドン"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

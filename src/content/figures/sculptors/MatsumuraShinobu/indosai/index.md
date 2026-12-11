@@ -1,5 +1,6 @@
 ---
 title: "インドサイ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

@@ -1,5 +1,6 @@
 ---
 title: "プテラノドン"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

@@ -1,5 +1,6 @@
 ---
 title: "セマルハコガメ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

@@ -1,5 +1,6 @@
 ---
 title: "ティラノサウルス(Bタイプ)"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

@@ -1,5 +1,6 @@
 ---
 title: "カマラサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

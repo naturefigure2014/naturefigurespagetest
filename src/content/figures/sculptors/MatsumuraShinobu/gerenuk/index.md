@@ -1,5 +1,6 @@
 ---
 title: "ゲレヌク"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"
