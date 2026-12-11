@@ -19,7 +19,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2017.09"
 price: "400円"
 coverImage: "img/kitte016.jpg"
-collectionImage: "img/kitte009.jpg"
+collectionImage: "001/kitte009.jpg"
 resources:
   guide:
     image: "img/kittebook1.jpg"

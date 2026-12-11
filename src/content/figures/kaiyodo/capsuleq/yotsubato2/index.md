@@ -20,7 +20,7 @@ figureIds:
 releaseStart: "2013.03"
 price: "400円"
 coverImage: "img/yotsubatoshirokuro2_014.jpg"
-collectionImage: "img/yotsubatoshirokuro2_001.jpg"
+collectionImage: "001/yotsubatoshirokuro2_001.jpg"
 topics:
   - title: "ミニブック"
     images:

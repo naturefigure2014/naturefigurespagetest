@@ -18,7 +18,7 @@ figureIds:
 releaseStart: "2020.11"
 price: "400円"
 coverImage: "img/kumokore019.jpg"
-collectionImage: "img/kumokore001.jpg"
+collectionImage: "001/kumokore001.jpg"
 topics:
   - title: "ミニブック"
     images:

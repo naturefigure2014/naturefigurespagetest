@@ -20,7 +20,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2022.07"
 price: "500円"
 coverImage: "img/wakeatte028.jpg"
-collectionImage: "img/wakeatte009.jpg"
+collectionImage: "001/wakeatte009.jpg"
 resources:
   guide:
     image: "img/wakeattebook1.jpg"

@@ -24,7 +24,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2014.06"
 price: "300円"
 coverImage: "img/yudoku045.jpg"
-collectionImage: "img/yudoku014.jpg"
+collectionImage: "img/yudoku045.jpg"
 resources:
   guide:
     image: "img/yudokukikenbook.jpg"

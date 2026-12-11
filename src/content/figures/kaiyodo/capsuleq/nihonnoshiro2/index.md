@@ -20,7 +20,7 @@ figureIds:
 releaseStart: "2017.08"
 price: "400円"
 coverImage: "img/nihonnoshiro2_013.jpg"
-collectionImage: "img/nihonnoshiro2_011.jpg"
+collectionImage: "001/nihonnoshiro2_011.jpg"
 ---
 
 ### 概要

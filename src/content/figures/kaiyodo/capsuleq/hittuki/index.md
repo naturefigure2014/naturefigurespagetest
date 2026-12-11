@@ -20,7 +20,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2016.09"
 price: "300円"
 coverImage: "img/hittuki021.jpg"
-collectionImage: "img/hittuki017.jpg"
+collectionImage: "001/hittuki017.jpg"
 resources:
   guide:
     image: "img/hittukibook.jpg"

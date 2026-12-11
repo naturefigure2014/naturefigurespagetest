@@ -23,7 +23,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2014.05"
 price: "300円"
 coverImage: "img/imokore2_030.jpg"
-collectionImage: "img/imokore2_001.jpg"
+collectionImage: "001/imokore2_001.jpg"
 ---
 
 ### 概要

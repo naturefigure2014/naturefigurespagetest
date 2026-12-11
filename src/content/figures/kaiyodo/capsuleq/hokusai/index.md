@@ -18,7 +18,7 @@ figureIds:
 releaseStart: "2017.12"
 price: "400円"
 coverImage: "img/hokusai013.jpg"
-collectionImage: "img/hokusai001.jpg"
+collectionImage: "001/hokusai001.jpg"
 ---
 
 ■概要<br />

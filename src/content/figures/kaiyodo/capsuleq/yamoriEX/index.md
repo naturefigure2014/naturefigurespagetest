@@ -22,7 +22,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2025.01"
 price: "400円"
 coverImage: "img/yamoritEX029.jpg"
-collectionImage: "img/yamoriEX006.jpg"
+collectionImage: "001/yamoriEX006.jpg"
 resources:
   guide:
     image: "img/yamoriEXbook2.jpg"

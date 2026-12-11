@@ -19,7 +19,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2020.02"
 price: "400円"
 coverImage: "img/kabuto025.jpg"
-collectionImage: "img/kabuto001.jpg"
+collectionImage: "001/kabuto001.jpg"
 resources:
   guide:
     image: "img/kabutobook.jpg"

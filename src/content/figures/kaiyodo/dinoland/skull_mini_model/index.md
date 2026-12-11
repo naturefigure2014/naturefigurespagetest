@@ -14,8 +14,8 @@ figureIds:
   - kaiyodo/dinoland/skull_mini_model/002
   - kaiyodo/dinoland/skull_mini_model/003
   - kaiyodo/dinoland/skull_mini_model/004
-coverImage: "img/skull_tyranno004.jpg"
-collectionImage: "img/skull_tyranno004.jpg"
+coverImage: "001/skull_tyranno004.jpg"
+collectionImage: "001/skull_tyranno004.jpg"
 ---
 
 原型制作：山崎　繁<br />

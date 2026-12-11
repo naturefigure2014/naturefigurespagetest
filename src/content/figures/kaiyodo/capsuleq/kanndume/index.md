@@ -9,8 +9,8 @@ series:
 seriesName: カプセルQミュージアム
 figureIds:
   - kaiyodo/capsuleq/kanndume/001
-coverImage: "img/kanndume001.jpg"
-collectionImage: "img/kanndume001.jpg"
+coverImage: "001/kanndume001.jpg"
+collectionImage: "001/kanndume001.jpg"
 ---
 
 カプセルQ初期シリーズのカプセルには、「天使のフィギュア」が入っていました。<br />

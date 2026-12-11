@@ -21,7 +21,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2020.11"
 price: "400円"
 coverImage: "img/kopanda2_021.jpg"
-collectionImage: "img/kopanda2_001.jpg"
+collectionImage: "001/kopanda2_001.jpg"
 ---
 
 ■概要<br />

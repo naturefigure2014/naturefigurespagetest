@@ -18,8 +18,8 @@ genre:
   - culture
 tags:
   - "-"
-coverImage: "img/umanosuke002.jpg"
-collectionImage: "img/umanosuke002.jpg"
+coverImage: "001/umanosuke002.jpg"
+collectionImage: "001/umanosuke002.jpg"
 resources:
   package:
     image: "blog/img2021_07_12/blog20210820417.jpg"

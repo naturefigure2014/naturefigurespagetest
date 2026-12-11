@@ -21,7 +21,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2017.05"
 price: "400円"
 coverImage: "img/hukurou3_030.jpg"
-collectionImage: "img/hukurou3_016.jpg"
+collectionImage: "001/hukurou3_016.jpg"
 resources:
   displayPop:
     image: "img/hukurou3DP1.jpg"
