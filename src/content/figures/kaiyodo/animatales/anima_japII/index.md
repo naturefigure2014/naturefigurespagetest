@@ -4,6 +4,9 @@ title1: 日本の動物コレクション II
 title2: 沖縄奄美/やんばるの森
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_japI
+  - kaiyodo/animatales/anima_japIII
 kind: series
 maker: "海洋堂"
 series:

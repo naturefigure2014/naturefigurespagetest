@@ -4,6 +4,9 @@ title1: 日本の動物コレクション VI
 title2: 北海道/蝦夷地の哺乳類
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_japV
+  - kaiyodo/animatales/anima_japVII
 kind: series
 maker: "海洋堂"
 series:

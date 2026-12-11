@@ -4,6 +4,9 @@ title1: 日本の動物コレクション V
 title2: 琵琶湖/母なる古代湖
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_japIV
+  - kaiyodo/animatales/anima_japVI
 kind: series
 maker: "海洋堂"
 series:

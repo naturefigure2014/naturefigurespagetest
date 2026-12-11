@@ -3,6 +3,8 @@ title: "チョコエッグ 日本の動物コレクション第1弾"
 shortTitle: "チョコエッグ 日本の動物1"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_jap2
 titleId: kaiyodo/animatales/anima_jap1
 kind: series
 maker: "海洋堂"

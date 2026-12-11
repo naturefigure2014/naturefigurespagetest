@@ -4,6 +4,8 @@ title1: 日本の動物コレクション I
 title2: 東北/北限のサル
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_japII
 kind: series
 maker: "海洋堂"
 series:
