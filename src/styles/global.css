@@ -672,9 +672,7 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
       "capsule"
       "package"
       "sales-location"
-      "related-post"
-      "related"
-      "back";
+      "related-post";
   }
   .title-sidebar { position: static; }
   .title-main, .title-sidebar { display: contents; }
@@ -689,8 +687,9 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
   .title-main > .title-resource-package { grid-area: package; }
   .title-main > .title-resource-sales-location { grid-area: sales-location; }
   .title-main > .title-related-post-section { grid-area: related-post; }
-  .title-sidebar > :not(.title-basic-card) { grid-area: related; }
-  .title-sidebar > .back-link { grid-area: back; }
+  .title-sidebar > .related-card { grid-column: 1; grid-row: 1000; }
+  .title-sidebar > .related-titles-card { grid-row: 1001; }
+  .title-sidebar > .back-link { grid-column: 1; grid-row: 1002; }
   .title-section, .title-description { margin-top: 1px; }
   .title-collection-photo { margin-bottom: 1px; }
   .title-sidebar > .related-card { margin-top: 1px; }
