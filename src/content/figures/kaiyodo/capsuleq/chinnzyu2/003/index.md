@@ -7,6 +7,7 @@ figureId: "003"
 species: "コアリクイ"
 speciesGroup: "異節類"
 maker: "海洋堂"
+sculptor: "菅谷 中"
 figureTopImage: "chinnzyu2_019.jpg"
 coverImage: "chinnzyu2_019.jpg"
 topics:

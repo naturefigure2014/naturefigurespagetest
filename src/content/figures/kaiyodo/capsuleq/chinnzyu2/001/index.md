@@ -7,6 +7,7 @@ figureId: "001"
 species: "ミーアキャット"
 speciesGroup: "食肉類"
 maker: "海洋堂"
+sculptor: "山本聖士"
 figureTopImage: "chinnzyu2_013.jpg"
 coverImage: "chinnzyu2_013.jpg"
 topics:

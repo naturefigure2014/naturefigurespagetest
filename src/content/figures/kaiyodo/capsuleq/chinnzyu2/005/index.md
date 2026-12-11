@@ -7,6 +7,7 @@ figureId: "005"
 species: "ジャイアントパンダ"
 speciesGroup: "食肉類"
 maker: "海洋堂"
+sculptor: "松村しのぶ"
 figureTopImage: "chinnzyu2_007.jpg"
 coverImage: "chinnzyu2_007.jpg"
 topics:
