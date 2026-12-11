@@ -98,6 +98,7 @@ h2 { margin-top: 2.5rem; }
 .home-figure-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
 .home-blog-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
 .home-figure-grid--recent { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.home-figure-grid--featured { grid-template-columns: minmax(0, 1fr); }
 .home-figure-card, .home-blog-card {
   position: relative; display: block; overflow: hidden;
   border: 1px solid #dfe8e4; border-radius: 10px; background: #fff; text-decoration: none; color: inherit;
@@ -141,7 +142,7 @@ h2 { margin-top: 2.5rem; }
   min-width: 0; margin: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
 }
 .home-blog-card { display: grid; grid-template-columns: 40% minmax(0, 1fr); }
-.home-blog-media { position: relative; grid-column: 1; grid-row: 1; overflow: hidden; aspect-ratio: 4 / 3; }
+.home-blog-media { position: relative; grid-column: 1; grid-row: 1; min-height: 95px; overflow: hidden; }
 .home-blog-media > img, .home-blog-media > .home-blog-placeholder {
   position: absolute; inset: 0; width: 100%; height: 100%; min-width: 0; aspect-ratio: auto; object-fit: cover;
 }
@@ -183,6 +184,7 @@ h2 { margin-top: 2.5rem; }
   .home-figure-grid--recent .home-figure-caption time { line-height: 1.25; }
   .home-blog-grid { grid-template-columns: minmax(0, 1fr); gap: 6px; }
   .home-blog-card { grid-template-columns: 35% minmax(0, 1fr); }
+  .home-blog-media { min-height: 70px; }
   .home-blog-body { gap: 1px; padding: 4px 12px; }
   .home-blog-body strong, .home-blog-body time { line-height: 1.25; }
 }
