@@ -2,6 +2,8 @@
 title: "日本水族館立体生物図録別巻 ジェリーフィッシュアクアリウム"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/zuroku/zuroku6
 titleId: kaiyodo/aquatales/zuroku/zuroku_ex
 kind: series
 maker: "海洋堂"

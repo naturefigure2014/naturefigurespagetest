@@ -2,6 +2,8 @@
 title: "海洋堂高知 ジャイアント・ダイナソー カプセルフィギュア"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/GiantDinosaurs_SpecialFigureBOX
 titleId: kaiyodo/capsule/GiantDinosaurs
 kind: series
 maker: "ニュートラルコーポレーション"

@@ -4,6 +4,7 @@ shortTitle: "新江ノ島水族館立体生物図録1"
 description: ""
 contentType: title
 relatedTitles:
+  - kaiyodo/aquatales/enosui/hukkoku
   - kaiyodo/aquatales/enosui/enosui2
 titleId: kaiyodo/aquatales/enosui/enosui1
 kind: series

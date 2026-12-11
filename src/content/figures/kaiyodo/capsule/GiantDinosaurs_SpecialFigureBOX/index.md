@@ -2,6 +2,8 @@
 title: "ジャイアント・ダイナソー カプセルフィギュア\"ブロンズカラー版\"スペシャルフィギュアボックス"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/GiantDinosaurs
 titleId: kaiyodo/capsule/GiantDinosaurs_SpecialFigureBOX
 kind: series
 maker: "ニュートラルコーポレーション"

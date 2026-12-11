@@ -4,6 +4,7 @@ shortTitle: "ワイルド・ラッシュ2 南アメリカ・アマゾン編"
 description: ""
 contentType: title
 relatedTitles:
+  - kaiyodo/capsuleq/WILDRUSH2_mitoso
   - kaiyodo/capsuleq/WILDRUSH1
   - kaiyodo/capsuleq/WILDRUSH3
 kind: series

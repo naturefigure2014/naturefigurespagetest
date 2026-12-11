@@ -4,6 +4,8 @@ shortTitle: "チョコラザウルス 第1弾"
 description: ""
 contentType: title
 relatedTitles:
+  - kaiyodo/dinotales/dinotales1_sp
+  - kaiyodo/dinotales/dinotales1_ver2
   - kaiyodo/dinotales/dinotales2
 titleId: kaiyodo/dinotales/dinotales1
 kind: series
