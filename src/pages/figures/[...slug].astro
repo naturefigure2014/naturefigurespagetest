@@ -191,8 +191,11 @@ const titleSeriesNames = rawSeriesName
   ? (Array.isArray(rawSeriesName) ? rawSeriesName : [rawSeriesName])
   : [];
 const hasTitleId = Boolean(entry.data.titleId);
+const shownValue = (value: string | undefined) =>
+  value && value !== "-" ? value : undefined;
 const freeTags = [...new Map(
   [...(title?.data.freetag ?? []), ...entry.data.freetag]
+    .filter((tag) => shownValue(tag.value) && shownValue(tag.label))
     .map((tag) => [tag.label, tag] as const)
 ).values()];
 const hasCustomTitle = Boolean(title?.data.title1 || title?.data.title2);
@@ -417,14 +420,14 @@ const resourceSections = [
       <section class="sidebar-card basic-card">
         <h2 class="basic-heading">基本情報</h2>
         <dl class="info-list">
-          {(title?.data.salesPeriod ?? entry.data.salesPeriod) && (
+          {shownValue(title?.data.salesPeriod ?? entry.data.salesPeriod) && (
             <><dt>販売時期</dt><dd>{title?.data.salesPeriod ?? entry.data.salesPeriod}</dd></>
           )}
-          {(title?.data.releaseStart ?? entry.data.releaseStart) && (
+          {shownValue(title?.data.releaseStart ?? entry.data.releaseStart) && (
             <><dt>販売開始</dt><dd>{title?.data.releaseStart ?? entry.data.releaseStart}</dd></>
           )}
-          {(title?.data.price ?? entry.data.price) && <><dt>価格</dt><dd>{title?.data.price ?? entry.data.price}</dd></>}
-          {entry.data.sculptor && <><dt>原型制作</dt><dd>{entry.data.sculptor}</dd></>}
+          {shownValue(title?.data.price ?? entry.data.price) && <><dt>価格</dt><dd>{title?.data.price ?? entry.data.price}</dd></>}
+          {shownValue(entry.data.sculptor) && <><dt>原型制作</dt><dd>{entry.data.sculptor}</dd></>}
           {titleSeriesNames.length > 0 && (
             <>
               <dt>シリーズ名</dt>
@@ -440,7 +443,7 @@ const resourceSections = [
           {freeTags.map(({ label, value, url }) => (
             <><dt>{label}</dt><dd>{url ? <a class="freetag-link" href={url} target="_blank" rel="noopener noreferrer">{value}</a> : value}</dd></>
           ))}
-          {entry.data.executiveProducer && <><dt>製作総指揮</dt><dd>{entry.data.executiveProducer}</dd></>}
+          {shownValue(entry.data.executiveProducer) && <><dt>製作総指揮</dt><dd>{entry.data.executiveProducer}</dd></>}
         </dl>
 
         {entry.data.tags.length > 0 && (
