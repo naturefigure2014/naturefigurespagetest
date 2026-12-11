@@ -12,6 +12,7 @@ import { groupLineup, orderLineupByFigureIds } from "../lib/lineup-groups.mjs";
 import MakerCardBadges from "./MakerCardBadges.astro";
 import { makerBreadcrumbSegment } from "../lib/breadcrumb";
 import RelatedTitlesCard from "./RelatedTitlesCard.astro";
+import ShareBox from "./ShareBox.astro";
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
@@ -44,6 +45,21 @@ const makerSegment = makerBreadcrumbSegment(entry.id, entry.data.maker, figures)
 const backSegment = makerSegment?.href
   ? makerSegment
   : { label: "ホーム", href: siteUrl("/") };
+const ogImage = resolveFigureImage(
+  entry.id,
+  entry.data.coverImage ??
+    entry.data.collectionImage ??
+    entry.data.topics.flatMap((topic) => topic.images)[0]
+);
+const pageUrl = new URL(
+  siteUrl(`/figures/${normalizeContentId(entry.id)}/`),
+  Astro.site
+).href;
+const shareMakers = titleMakers.filter((name) => name !== "-");
+const shareText = entry.data.title +
+  (shareMakers.length > 0 ? `（${shareMakers.join("・")}）` : "");
+const xShareUrl = `https://x.com/intent/post?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(pageUrl)}`;
+const facebookShareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(pageUrl)}`;
 const hasCustomTitle = Boolean(entry.data.title1 || entry.data.title2);
 const relatedTitleItems = entry.data.relatedTitles
   .map((id) =>
@@ -89,7 +105,7 @@ const resourceSections = [
   ["販売場所", "sales-location", entry.data.resources.salesLocation]
 ] as const;
 ---
-<BaseLayout title={`${entry.data.title} | NATURE FIGURE`} description={entry.data.description}>
+<BaseLayout title={`${entry.data.title} | NATURE FIGURE`} description={entry.data.description} ogImage={ogImage} ogType="article">
   <div class="breadcrumb">
     <a href={siteUrl("/")}>ホーム</a>
     {makerSegment && <> / {makerSegment.href
@@ -317,6 +333,7 @@ const resourceSections = [
         </section>
       )}
       <RelatedTitlesCard items={relatedTitleItems} />
+      <ShareBox xShareUrl={xShareUrl} facebookShareUrl={facebookShareUrl} />
       <a class="back-link" href={backSegment.href}>←　{backSegment.label}に戻る</a>
     </aside>
   </div>

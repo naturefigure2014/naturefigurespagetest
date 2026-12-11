@@ -1,6 +1,7 @@
 ---
 import "../../styles/global.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
+import ShareBox from "../../components/ShareBox.astro";
 import { render } from "astro:content";
 import { getSortedCollection as getCollection } from "../../lib/content";
 import { resolveFigureImage } from "../../lib/figure-images";
@@ -568,14 +569,7 @@ const resourceSections = [
         </section>
       )}
 
-      <section class="share-box">
-        <h2>シェアする</h2>
-        <div class="share-buttons">
-          <a href={xShareUrl} target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">X</a>
-          <a href={facebookShareUrl} target="_blank" rel="noopener noreferrer" aria-label="Facebookでシェア">f</a>
-          <button type="button" aria-label="リンクをコピー" data-copy-url>🔗</button>
-        </div>
-      </section>
+      <ShareBox xShareUrl={xShareUrl} facebookShareUrl={facebookShareUrl} />
 
       <a class="back-link" href={backSegment.href}>←　{backSegment.label}に戻る</a>
     </aside>
@@ -587,18 +581,6 @@ const resourceSections = [
 </BaseLayout>
 
 <script>
-  document.querySelectorAll<HTMLButtonElement>("[data-copy-url]").forEach((button) => {
-    button.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(window.location.href);
-        button.textContent = "✓";
-        setTimeout(() => (button.textContent = "🔗"), 1200);
-      } catch {
-        // Clipboard API may be unavailable on local/non-secure contexts.
-      }
-    });
-  });
-
   const lightbox = document.querySelector<HTMLElement>("[data-image-lightbox]");
   const lightboxImage = document.querySelector<HTMLImageElement>("[data-lightbox-target]");
   const lightboxClose = document.querySelector<HTMLButtonElement>("[data-lightbox-close]");
