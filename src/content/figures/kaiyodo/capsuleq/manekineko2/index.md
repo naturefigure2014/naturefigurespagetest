@@ -20,7 +20,7 @@ figureIds:
 releaseStart: "2015.11"
 price: "300円"
 coverImage: "img/manekineko2_021.jpg"
-collectionImage: "img/manekineko2_009.jpg"
+collectionImage: "001/manekineko2_009.jpg"
 resources:
   displayPop:
     image: "img/manekineko2DP1.jpg"
