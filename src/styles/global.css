@@ -658,38 +658,27 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
 
 @media (max-width: 800px) {
   .title-layout {
-    display: grid;
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
     gap: 1px;
-    grid-template-areas:
-      "heading"
-      "collection-photo"
-      "basic"
-      "description"
-      "lineup"
-      "guide"
-      "display-pop"
-      "capsule"
-      "package"
-      "sales-location"
-      "related-post";
   }
   .title-sidebar { position: static; }
   .title-main, .title-sidebar { display: contents; }
-  .title-main > .title-heading { grid-area: heading; }
-  .title-main > .title-collection-photo { grid-area: collection-photo; }
-  .title-sidebar > .title-basic-card { grid-area: basic; }
-  .title-main > .title-description { grid-area: description; }
-  .title-main > .title-lineup { grid-area: lineup; }
-  .title-main > .title-resource-guide { grid-area: guide; }
-  .title-main > .title-resource-display-pop { grid-area: display-pop; }
-  .title-main > .title-resource-capsule { grid-area: capsule; }
-  .title-main > .title-resource-package { grid-area: package; }
-  .title-main > .title-resource-sales-location { grid-area: sales-location; }
-  .title-main > .title-related-post-section { grid-area: related-post; }
-  .title-sidebar > .related-card { grid-column: 1; grid-row: 1000; }
-  .title-sidebar > .related-titles-card { grid-row: 1001; }
-  .title-sidebar > .back-link { grid-column: 1; grid-row: 1002; }
+  .title-main > *, .title-sidebar > * { order: 50; }
+  .title-main > .title-heading { order: 1; }
+  .title-main > .title-collection-photo { order: 2; }
+  .title-sidebar > .title-basic-card { order: 3; }
+  .title-main > .title-description { order: 4; }
+  .title-main > .title-lineup { order: 5; }
+  .title-main > .title-resource-guide { order: 6; }
+  .title-main > .title-resource-display-pop { order: 7; }
+  .title-main > .title-resource-capsule { order: 8; }
+  .title-main > .title-resource-package { order: 9; }
+  .title-main > .title-resource-sales-location { order: 10; }
+  .title-main > .title-related-post-section { order: 11; }
+  .title-sidebar > .related-card { order: 90; }
+  .title-sidebar > .related-titles-card { order: 91; }
+  .title-sidebar > .back-link { order: 92; }
   .title-section, .title-description { margin-top: 1px; }
   .title-collection-photo { margin-bottom: 1px; }
   .title-sidebar > .related-card { margin-top: 1px; }
