@@ -27,7 +27,7 @@ export async function getStaticPaths() {
               normalizeId(entry.id).split("/").slice(0, 2).join("/")
           )
         : undefined;
-      const related = entry.data.relatedTitles
+      const related = [...entry.data.relatedTitles, ...entry.data.relatedFigures]
         .map((id) => entries.find((item) => normalizeId(item.id) === normalizeId(id)))
         .filter((item) => item !== undefined);
       const deps = [entry, ...children, ...related, ...(creator ? [creator] : [])].sort(

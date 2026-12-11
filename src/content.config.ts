@@ -98,6 +98,8 @@ const figures = defineCollection({
     workIds: z.array(z.string()).default([]),
     // 関連するタイトルとして表示するページID（contentType: figure も可、複数可）。
     relatedTitles: z.array(z.string()).default([]),
+    // 関連するフィギュアとして明示表示するページID（複数可）。未指定なら非表示。
+    relatedFigures: z.array(z.string()).default([]),
     topics: z.array(z.object({
       title: z.string(),
       images: z.array(z.union([z.string(), z.number()])).default([]),
