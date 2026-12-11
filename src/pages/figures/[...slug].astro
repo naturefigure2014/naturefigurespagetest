@@ -573,7 +573,7 @@ const resourceSections = [
         <div class="share-buttons">
           <a href={xShareUrl} target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">X</a>
           <a href={facebookShareUrl} target="_blank" rel="noopener noreferrer" aria-label="Facebookでシェア">f</a>
-          <button type="button" aria-label="リンクをコピー" data-copy-url>⛓</button>
+          <button type="button" aria-label="リンクをコピー" data-copy-url>🔗</button>
         </div>
       </section>
 
@@ -592,7 +592,7 @@ const resourceSections = [
       try {
         await navigator.clipboard.writeText(window.location.href);
         button.textContent = "✓";
-        setTimeout(() => (button.textContent = "⛓"), 1200);
+        setTimeout(() => (button.textContent = "🔗"), 1200);
       } catch {
         // Clipboard API may be unavailable on local/non-secure contexts.
       }
