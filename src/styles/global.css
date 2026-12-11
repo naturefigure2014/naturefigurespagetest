@@ -679,7 +679,8 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
   .title-main > .title-related-post-section { order: 11; }
   .title-sidebar > .related-card { order: 90; }
   .title-sidebar > .related-titles-card { order: 91; }
-  .title-sidebar > .back-link { order: 92; }
+  .title-sidebar > .share-box { order: 92; margin: 12px 2px 10px; }
+  .title-sidebar > .back-link { order: 93; }
   .title-section, .title-description { margin-top: 1px; }
   .title-collection-photo { margin-bottom: 1px; }
   .title-sidebar > .related-card { margin-top: 1px; }

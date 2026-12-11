@@ -3,8 +3,13 @@ import { siteUrl } from "../lib/site-url";
 
 const {
   title = "NATURE FIGURE | ネイチャーフィギュアのページ",
-  description = "ネイチャーフィギュアのページ"
+  description = "ネイチャーフィギュアのページ",
+  ogImage,
+  ogType = "website"
 } = Astro.props;
+const ogImageUrl = ogImage
+  ? (ogImage.startsWith("http") ? ogImage : new URL(ogImage, Astro.site).href)
+  : undefined;
 ---
 <!doctype html>
 <html lang="ja">
@@ -13,6 +18,12 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:url" content={Astro.url.href} />
+    {ogImageUrl && <meta property="og:image" content={ogImageUrl} />}
+    <meta name="twitter:card" content={ogImageUrl ? "summary_large_image" : "summary"} />
   </head>
   <body>
     <header class="site-header">
