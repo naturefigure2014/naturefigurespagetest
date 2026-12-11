@@ -18,6 +18,8 @@ releaseStart: "2016.06"
 price: "300円"
 coverImage: "img/chinnzyu2_020.jpg"
 collectionImage: "001/chinnzyu2_013.jpg"
+relatedTitles:
+  - kaiyodo/capsuleq/chinnzyu1
 resources:
   guide:
     image: "img/chinju2book.jpg"
