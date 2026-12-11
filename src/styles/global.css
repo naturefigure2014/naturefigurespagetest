@@ -187,6 +187,8 @@ h2 { margin-top: 2.5rem; }
   .home-blog-media { min-height: 70px; }
   .home-blog-body { gap: 1px; padding: 4px 12px; }
   .home-blog-body strong, .home-blog-body time { line-height: 1.25; }
+  .home-figure-grid > .home-figure-card:nth-child(n+6),
+  .home-blog-grid > .home-blog-card:nth-child(n+6) { display: none; }
 }
 
 /* SPECIES */
