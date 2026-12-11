@@ -177,6 +177,27 @@ const relatedTitleItems = entry.data.relatedTitles
     title: figure.data.title,
     small: makerNames(figure.data.maker).join("・")
   }));
+const ogImage = resolveFigureImage(
+  entry.id,
+  entry.data.coverImage ??
+    entry.data.collectionImage ??
+    entry.data.topics.flatMap((topic) => topic.images)[0]
+);
+const pageUrl = new URL(
+  siteUrl(`/figures/${normalizeContentId(entry.id)}/`),
+  Astro.site
+).href;
+const shareMakers = makerNames(entry.data.maker).filter((name) => name !== "-");
+const shareSpecies = getSpeciesEntries(entry.data)
+  .map((item) => item.species)
+  .filter((name) => name && name !== "-");
+const shareText = [
+  entry.data.title,
+  shareMakers.length > 0 ? `（${shareMakers.join("・")}）` : "",
+  shareSpecies.length > 0 ? ` ${shareSpecies.join("・")}` : ""
+].join("");
+const xShareUrl = `https://x.com/intent/post?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(pageUrl)}`;
+const facebookShareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(pageUrl)}`;
 const collectionPhoto = entry.data.figureTopImage
   ? resolveFigureImage(entry.id, entry.data.figureTopImage)
   : undefined;
@@ -208,7 +229,7 @@ const resourceSections = [
   ["販売場所", "sales-location", entry.data.resources.salesLocation]
 ] as const;
 ---
-<BaseLayout title={`${entry.data.title} | NATURE FIGURE`} description={entry.data.description}>
+<BaseLayout title={`${entry.data.title} | NATURE FIGURE`} description={entry.data.description} ogImage={ogImage} ogType="article">
   <div class="breadcrumb">
     <a href={siteUrl("/")}>ホーム</a>
     {makerSegment && <> / {makerSegment.href
@@ -550,8 +571,8 @@ const resourceSections = [
       <section class="share-box">
         <h2>シェアする</h2>
         <div class="share-buttons">
-          <a href="#" aria-label="X">X</a>
-          <a href="#" aria-label="Facebook">f</a>
+          <a href={xShareUrl} target="_blank" rel="noopener noreferrer" aria-label="Xでシェア">X</a>
+          <a href={facebookShareUrl} target="_blank" rel="noopener noreferrer" aria-label="Facebookでシェア">f</a>
           <button type="button" aria-label="リンクをコピー" data-copy-url>⛓</button>
         </div>
       </section>
