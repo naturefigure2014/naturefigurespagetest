@@ -152,6 +152,11 @@ const titleImage = title
 const collectionPhoto = entry.data.figureTopImage
   ? resolveFigureImage(entry.id, entry.data.figureTopImage)
   : undefined;
+const collectionImagePhoto =
+  entry.data.collectionImage &&
+  String(entry.data.collectionImage) !== String(entry.data.figureTopImage ?? "")
+    ? resolveFigureImage(entry.id, entry.data.collectionImage)
+    : undefined;
 
 const formatDate = (date: Date | "-" | undefined) =>
   date instanceof Date
@@ -271,6 +276,20 @@ const resourceSections = [
             aria-label={`${entry.data.title}の集合写真を拡大表示`}
           >
             <img src={collectionPhoto} alt={`${entry.data.title}の集合写真`} />
+          </a>
+        </div>
+      )}
+
+      {collectionImagePhoto && (
+        <div class="figure-group-photo">
+          <a
+            class="topic-image-link"
+            href={collectionImagePhoto}
+            data-lightbox-image={collectionImagePhoto}
+            data-lightbox-alt={`${entry.data.title}のコレクション画像`}
+            aria-label={`${entry.data.title}のコレクション画像を拡大表示`}
+          >
+            <img src={collectionImagePhoto} alt={`${entry.data.title}のコレクション画像`} />
           </a>
         </div>
       )}
