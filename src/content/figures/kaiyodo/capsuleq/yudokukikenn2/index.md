@@ -2,6 +2,8 @@
 title: "有毒危険動物大全2 おそろしくも美しい世界の有毒生物たち -第２集-"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/yudokukikenn
 genre:
   - animals
 kind: series

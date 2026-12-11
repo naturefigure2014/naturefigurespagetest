@@ -4,6 +4,8 @@ title1: "アクアテイルズ / ポリストーン版"
 title2: "【シリーズ１】"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/poly_aquatales2
 titleId: kaiyodo/poly_aquatales1
 kind: series
 maker: "海洋堂"

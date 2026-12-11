@@ -3,6 +3,9 @@ title: "WILD RUSH ワイルド・ラッシュ 真・世界動物誌 第2章 南�
 shortTitle: "ワイルド・ラッシュ2 南アメリカ・アマゾン編"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/WILDRUSH1
+  - kaiyodo/capsuleq/WILDRUSH3
 kind: series
 maker: "海洋堂"
 genre:

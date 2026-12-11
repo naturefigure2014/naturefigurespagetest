@@ -2,6 +2,9 @@
 title: "恐竜発掘記３ 恐竜発掘記プレシオサウルスの海"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/triceratops
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/hakuaki
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/plesiosaurus
 kind: series
 maker: "海洋堂"

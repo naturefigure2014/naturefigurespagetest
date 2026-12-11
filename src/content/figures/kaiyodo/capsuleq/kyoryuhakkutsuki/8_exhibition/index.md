@@ -2,6 +2,9 @@
 title: "恐竜発掘記８　恐竜造形大博覧会"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/7_cuttingedge
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/9_carnivore
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/8_exhibition
 kind: series
 maker: "海洋堂"

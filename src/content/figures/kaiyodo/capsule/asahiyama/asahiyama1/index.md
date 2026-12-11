@@ -3,6 +3,8 @@ title: "ASAHIYAMA Capsule ZOO Vol.1 旭山動物園ヴィネット"
 shortTitle: "旭山カプセルズー1 旭山動物園ヴィネット"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/asahiyama/asahiyama2
 titleId: kaiyodo/capsule/asahiyama/asahiyama1
 kind: series
 maker: "海洋堂"

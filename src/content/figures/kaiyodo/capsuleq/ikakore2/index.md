@@ -2,6 +2,8 @@
 title: "イカコレ！2 -絶品食材と深海の怪物-"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/ikakore
 kind: series
 maker: "海洋堂"
 genre:

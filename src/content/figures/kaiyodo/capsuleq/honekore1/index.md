@@ -2,6 +2,8 @@
 title: "ホネコレ！十二支動物頭骨根付 上巻【子～巳編】"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/honekore2
 kind: series
 maker: "海洋堂"
 genre:

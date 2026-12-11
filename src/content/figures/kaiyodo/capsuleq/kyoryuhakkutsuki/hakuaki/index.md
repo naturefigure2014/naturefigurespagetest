@@ -2,6 +2,9 @@
 title: "恐竜発掘記４ 白亜紀 -最強恐竜の時代-"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/plesiosaurus
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/nihonnokyoryu
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/hakuaki
 kind: series
 maker: "海洋堂"

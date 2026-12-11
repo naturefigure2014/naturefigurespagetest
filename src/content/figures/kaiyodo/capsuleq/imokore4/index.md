@@ -2,6 +2,9 @@
 title: "イモコレ！４"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/imokore2
+  - kaiyodo/capsuleq/imokore5
 genre:
   - animals
 kind: series

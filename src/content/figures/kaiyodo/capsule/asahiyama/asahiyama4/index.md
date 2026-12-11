@@ -3,6 +3,9 @@ title: "ASAHIYAMA Capsule ZOO Vol.4 スノードーム"
 shortTitle: "旭山カプセルズー4 スノードーム"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/asahiyama/asahiyama3
+  - kaiyodo/capsule/asahiyama/asahiyama5
 titleId: kaiyodo/capsule/asahiyama/asahiyama4
 kind: series
 maker: "海洋堂"

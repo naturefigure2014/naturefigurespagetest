@@ -2,6 +2,8 @@
 title: "カプセルQフロイライン よつばとしろとくろのどうぶつ フィギュアコレクション2"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/yotsubato1
 kind: series
 maker: "海洋堂"
 genre:

@@ -2,6 +2,9 @@
 title: "海洋堂カプセルQ 福をよぶ フクロウ大全2"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/hukurou
+  - kaiyodo/capsuleq/hukurou3
 kind: series
 maker: "海洋堂"
 genre:

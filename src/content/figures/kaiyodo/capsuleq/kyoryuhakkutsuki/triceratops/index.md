@@ -2,6 +2,9 @@
 title: "恐竜発掘記２ トリケラトプス"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/tyrannosaurus
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/plesiosaurus
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/triceratops
 kind: series
 maker: "海洋堂"

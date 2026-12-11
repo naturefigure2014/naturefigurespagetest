@@ -2,6 +2,9 @@
 title: "恐竜発掘記９　最大最強肉食恐竜編"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/8_exhibition
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/10_hunter
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/9_carnivore
 kind: series
 maker: "海洋堂"

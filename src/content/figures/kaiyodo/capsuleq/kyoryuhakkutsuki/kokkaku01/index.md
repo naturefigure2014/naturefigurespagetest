@@ -2,6 +2,9 @@
 title: "恐竜発掘記６ 恐竜全身骨格展示室 SHOWROOM＃０１"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/nihonnokyoryu
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/7_cuttingedge
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/kokkaku01
 kind: series
 maker: "海洋堂"

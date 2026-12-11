@@ -2,6 +2,9 @@
 title: "恐竜発掘記７　恐竜造形最前線"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/kokkaku01
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/8_exhibition
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/7_cuttingedge
 kind: series
 maker: "海洋堂"

@@ -2,6 +2,8 @@
 title: "福をよぶフクロウ大全"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/hukurou2
 kind: series
 maker: "海洋堂"
 genre:

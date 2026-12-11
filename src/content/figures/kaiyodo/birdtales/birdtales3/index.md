@@ -2,6 +2,8 @@
 title: "バードテイルズ3"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/birdtales/birdtales2
 titleId: kaiyodo/birdtales/birdtales3
 kind: series
 maker: "海洋堂"

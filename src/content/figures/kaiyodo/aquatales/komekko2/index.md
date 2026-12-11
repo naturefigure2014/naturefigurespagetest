@@ -2,6 +2,8 @@
 title: "黒潮コメッコ2 黒潮の魚たち"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/komekko1
 titleId: kaiyodo/aquatales/komekko2
 kind: series
 maker: "海洋堂"

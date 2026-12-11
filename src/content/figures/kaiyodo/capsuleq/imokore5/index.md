@@ -2,6 +2,8 @@
 title: "海洋堂カプセルQ イモコレ！５"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/imokore4
 genre:
   - animals
 kind: series

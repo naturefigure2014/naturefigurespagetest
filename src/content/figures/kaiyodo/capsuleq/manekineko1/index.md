@@ -2,6 +2,8 @@
 title: "福を招く まねきねこ大全"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/manekineko2
 kind: series
 maker: "海洋堂"
 genre:

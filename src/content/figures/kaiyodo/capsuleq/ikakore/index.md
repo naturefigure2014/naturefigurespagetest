@@ -2,6 +2,8 @@
 title: "イカコレ! ～イカストラップコレクション～"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/ikakore2
 kind: series
 maker: "海洋堂"
 genre:

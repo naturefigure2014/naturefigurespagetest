@@ -3,6 +3,9 @@ title: "WILD RUSH ワイルド・ラッシュ 真・世界動物誌 第3章 極�
 shortTitle: "ワイルド・ラッシュ3 極地・北極圏編"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/WILDRUSH2
+  - kaiyodo/capsuleq/WILDRUSH4
 kind: series
 maker: "海洋堂"
 genre:

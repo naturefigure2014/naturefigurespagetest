@@ -3,6 +3,8 @@ titleEyebrow: "ケンエレファント×海洋堂"
 title: "東海道フィギュアみやげ 第二弾"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Tokaido1
 titleId: kaiyodo/capsule/cap_miyage/Tokaido2
 kind: series
 maker: "海洋堂"

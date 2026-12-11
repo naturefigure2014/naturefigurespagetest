@@ -3,6 +3,9 @@ titleEyebrow: "ケンエレファント×海洋堂"
 title: "新千歳空港限定 北海道フィギュアみやげ Vol.3"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Hokkaido2
+  - kaiyodo/capsule/cap_miyage/Hokkaido4
 titleId: kaiyodo/capsule/cap_miyage/Hokkaido3
 kind: series
 maker: "海洋堂"
