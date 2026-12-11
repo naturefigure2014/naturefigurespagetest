@@ -2,6 +2,8 @@
 title: "日本ペット動物大全 第一集"
 description: ""
 contentType: title
+genre:
+  - animals
 kind: series
 maker: "海洋堂"
 series:

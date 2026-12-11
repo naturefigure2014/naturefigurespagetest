@@ -22,7 +22,7 @@ price: "300円 公式サイト（キャラクター紹介）"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 coverImage: "img/tosaben011.jpg"

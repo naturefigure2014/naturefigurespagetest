@@ -2,6 +2,9 @@
 title: "マグネット水族館 日本の食用魚"
 description: ""
 contentType: title
+genre:
+  - animals
+  - aquatic
 kind: series
 maker: "海洋堂"
 series:

@@ -17,7 +17,7 @@ price: "1000円"
 species: "フクイラプトル・フクイサウルス"
 speciesGroup: "その他古生物"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

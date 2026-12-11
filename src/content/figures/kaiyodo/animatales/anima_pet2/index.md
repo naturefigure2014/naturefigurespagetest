@@ -49,7 +49,7 @@ price: "-"
 species: "複数種"
 speciesGroup: "その他/未分類"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

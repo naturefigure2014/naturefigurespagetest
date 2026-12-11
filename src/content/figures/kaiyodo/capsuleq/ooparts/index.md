@@ -2,6 +2,8 @@
 title: "超古代の謎 オーパーツ"
 description: ""
 contentType: title
+genre:
+  - culture
 kind: series
 maker: "海洋堂"
 series:

@@ -19,7 +19,7 @@ price: "-"
 species: "セイスモサウルス"
 speciesGroup: "竜脚類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 coverImage: "004/wonfes003.jpg"

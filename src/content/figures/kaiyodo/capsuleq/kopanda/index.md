@@ -2,6 +2,8 @@
 title: "子パンダ日和"
 description: ""
 contentType: title
+genre:
+  - animals
 kind: series
 maker: "海洋堂"
 series:

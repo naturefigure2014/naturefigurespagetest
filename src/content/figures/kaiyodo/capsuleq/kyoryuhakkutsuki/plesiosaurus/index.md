@@ -26,7 +26,7 @@ speciesEntries:
   - species: "プレシオサウルス"
     speciesGroup: "古代の海生爬虫類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

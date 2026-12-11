@@ -14,7 +14,7 @@ price: "1,280円 発行：（株）大洋書房 発売：アクアハウス（�
 species: "複数種"
 speciesGroup: "その他/未分類"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

@@ -16,7 +16,7 @@ price: "950円"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

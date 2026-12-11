@@ -22,7 +22,7 @@ price: "500円"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 freetag:

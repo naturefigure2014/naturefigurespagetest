@@ -21,7 +21,7 @@ price: "400円 公式サイト： コチラ"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 freetag:

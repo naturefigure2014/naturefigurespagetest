@@ -2,6 +2,8 @@
 title: "海洋堂カプセルQキャラクターズ サンゴー劇場 1/35スケールモデル エゾノー・グラフィティ"
 description: ""
 contentType: title
+genre:
+  - culture
 kind: series
 maker: "海洋堂"
 series:

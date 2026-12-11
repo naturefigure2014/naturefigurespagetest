@@ -20,7 +20,7 @@ price: "300円 HLTのブログ"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 freetag:

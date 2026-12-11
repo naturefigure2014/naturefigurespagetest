@@ -2,6 +2,8 @@
 title: "クモコレ！"
 description: ""
 contentType: title
+genre:
+  - animals
 kind: series
 maker: "海洋堂"
 series:

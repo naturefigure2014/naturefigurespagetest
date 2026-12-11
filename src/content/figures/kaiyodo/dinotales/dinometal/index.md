@@ -14,7 +14,7 @@ seriesName: "ダイノテイルズ"
 releaseStart: "2003.02"
 price: "???"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 freetag:

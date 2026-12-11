@@ -19,7 +19,7 @@ species: "複数種"
 speciesGroup: "その他/未分類"
 salesPeriod: "2004.12.25-2005.01.10"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

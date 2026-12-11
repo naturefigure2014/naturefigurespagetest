@@ -15,7 +15,7 @@ price: "250円"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 coverImage: "img/glico4_005.jpg"

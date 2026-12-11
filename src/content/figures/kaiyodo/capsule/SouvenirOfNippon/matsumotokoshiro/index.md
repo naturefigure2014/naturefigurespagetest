@@ -18,7 +18,7 @@ price: "500円"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 coverImage: "img/matsumoto016.jpg"

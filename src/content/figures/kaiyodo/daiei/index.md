@@ -21,7 +21,7 @@ price: "330円 企画：海洋堂 販売：北陸製菓"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 freetag:

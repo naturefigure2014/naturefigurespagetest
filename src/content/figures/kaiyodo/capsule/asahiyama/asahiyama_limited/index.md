@@ -16,7 +16,7 @@ price: "200円 販売者：旭川振興公社 企画：旭川市/北陸製菓"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

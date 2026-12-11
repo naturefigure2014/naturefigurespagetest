@@ -19,7 +19,8 @@ price: "300円"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
+  - culture
 tags:
   - "-"
 coverImage: "img/shimanto_028.jpg"

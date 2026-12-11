@@ -18,7 +18,7 @@ price: "1000円"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 coverImage: "img/kyoryuhaku2005010.jpg"

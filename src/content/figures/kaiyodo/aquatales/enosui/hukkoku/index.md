@@ -23,7 +23,8 @@ price: "の高騰、そろそろ頭打ちになってくれませんかね。"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
+  - aquatic
 tags:
   - "-"
 freetag:

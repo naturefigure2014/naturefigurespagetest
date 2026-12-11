@@ -5,6 +5,7 @@ contentType: title
 kind: series
 maker: "海洋堂"
 genre:
+  - animals
   - aquatic
 series:
   - capsuleq

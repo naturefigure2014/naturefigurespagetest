@@ -19,7 +19,7 @@ price: "500円/550円 造形総指揮：松村しのぶ"
 species: "ライオン"
 speciesGroup: "食肉類"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

@@ -19,7 +19,7 @@ price: "3,200円(BOX版) 1,300円(通常版) 出版社：小学館"
 species: "複数種"
 speciesGroup: "その他/未分類"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

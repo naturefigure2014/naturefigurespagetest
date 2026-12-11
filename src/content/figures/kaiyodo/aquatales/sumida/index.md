@@ -21,7 +21,8 @@ price: "300円 企画造形製作：海洋堂 造形総指揮：松村しのぶ"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
+  - aquatic
 tags:
   - "-"
 freetag:

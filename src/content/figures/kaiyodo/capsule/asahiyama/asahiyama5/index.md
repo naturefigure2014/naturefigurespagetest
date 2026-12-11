@@ -20,7 +20,7 @@ price: "400円 造形企画製作：海洋堂"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 freetag:

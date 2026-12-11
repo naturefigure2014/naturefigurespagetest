@@ -16,7 +16,7 @@ price: "3,500円（ワンフェス価格）"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 coverImage: "img/netsukeWF2017S021.jpg"

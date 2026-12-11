@@ -21,7 +21,8 @@ price: "1900円"
 species: "-"
 speciesGroup: "松村しのぶ"
 genre:
-  - "-"
+  - animals
+  - aquatic
 tags:
   - "-"
 freetag:

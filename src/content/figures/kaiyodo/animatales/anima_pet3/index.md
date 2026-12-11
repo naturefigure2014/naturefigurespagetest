@@ -48,7 +48,7 @@ price: "-"
 species: "複数種"
 speciesGroup: "その他/未分類"
 genre:
-  - "-"
+  - animals
 tags:
   - "-"
 coverImage: "img/anima_pet3_060.jpg"

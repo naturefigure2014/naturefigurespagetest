@@ -28,7 +28,7 @@ speciesEntries:
   - species: "ブラキオサウルス"
     speciesGroup: "竜脚類"
 genre:
-  - "-"
+  - paleontology
 tags:
   - "-"
 coverImage: "img/dino2002ampm_002.jpg"

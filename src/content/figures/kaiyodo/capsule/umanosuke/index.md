@@ -15,7 +15,7 @@ price: "1,000円（の寄付で入手）"
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 coverImage: "img/umanosuke002.jpg"

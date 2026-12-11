@@ -2,6 +2,8 @@
 title: "実践ひっつき虫図鑑 ～部屋の壁の昆虫王国～"
 description: ""
 contentType: title
+genre:
+  - animals
 kind: series
 maker: "海洋堂"
 series:

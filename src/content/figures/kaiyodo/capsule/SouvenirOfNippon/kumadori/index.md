@@ -25,7 +25,7 @@ price: "300円 販売者：㈱ルミネアソシエーツ 造形企画制作：�
 species: "-"
 speciesGroup: "-"
 genre:
-  - "-"
+  - culture
 tags:
   - "-"
 freetag:

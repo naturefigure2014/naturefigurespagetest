@@ -16,7 +16,8 @@ price: "-"
 species: "オオサンショウウオ"
 speciesGroup: "イモリ・サンショウウオ類"
 genre:
-  - "-"
+  - animals
+  - culture
 tags:
   - "-"
 coverImage: "001/kappa_sansyouo001.jpg"

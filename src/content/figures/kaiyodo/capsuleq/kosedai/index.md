@@ -2,6 +2,8 @@
 title: "古生代-生命大爆発(ビッグバン)-"
 description: ""
 contentType: title
+genre:
+  - paleontology
 kind: series
 maker: "海洋堂"
 series:

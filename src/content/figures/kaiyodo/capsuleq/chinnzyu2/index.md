@@ -2,6 +2,8 @@
 title: "珍獣動物園2"
 description: ""
 contentType: title
+genre:
+  - animals
 kind: series
 maker: "海洋堂"
 series:
