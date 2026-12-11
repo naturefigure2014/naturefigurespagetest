@@ -1,5 +1,6 @@
 ---
 title: "カスモサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

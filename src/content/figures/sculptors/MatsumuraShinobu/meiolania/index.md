@@ -1,5 +1,6 @@
 ---
 title: "メイオラニア"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

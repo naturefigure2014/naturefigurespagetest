@@ -1,5 +1,6 @@
 ---
 title: "チンパンジー胸像"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

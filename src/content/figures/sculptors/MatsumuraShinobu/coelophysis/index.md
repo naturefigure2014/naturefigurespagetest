@@ -1,5 +1,6 @@
 ---
 title: "コエロフィシス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

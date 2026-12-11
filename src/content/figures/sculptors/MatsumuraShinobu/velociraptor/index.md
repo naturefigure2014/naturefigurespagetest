@@ -1,5 +1,6 @@
 ---
 title: "モンゴリアン・ヴェロキラプトル"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

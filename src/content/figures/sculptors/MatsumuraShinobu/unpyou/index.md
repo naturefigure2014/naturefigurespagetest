@@ -1,5 +1,6 @@
 ---
 title: "ウンピョウ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

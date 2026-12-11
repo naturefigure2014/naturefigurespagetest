@@ -1,5 +1,6 @@
 ---
 title: "マッコウクジラとダイオウイカ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

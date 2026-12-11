@@ -1,5 +1,6 @@
 ---
 title: "アロサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

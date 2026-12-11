@@ -1,5 +1,6 @@
 ---
 title: "エヴァンゲリオン初号機"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

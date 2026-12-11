@@ -1,5 +1,6 @@
 ---
 title: "リュウキュウヤマガメ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

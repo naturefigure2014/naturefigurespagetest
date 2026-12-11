@@ -1,5 +1,6 @@
 ---
 title: "雑木林の収穫祭"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

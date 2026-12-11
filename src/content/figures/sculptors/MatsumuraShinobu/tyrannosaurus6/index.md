@@ -1,5 +1,6 @@
 ---
 title: "ティラノサウルス(ブリアン画)"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

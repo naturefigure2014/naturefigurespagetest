@@ -1,5 +1,6 @@
 ---
 title: "シロクマ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

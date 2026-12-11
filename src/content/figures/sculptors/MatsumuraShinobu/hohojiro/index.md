@@ -1,5 +1,6 @@
 ---
 title: "魚>哺乳類"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

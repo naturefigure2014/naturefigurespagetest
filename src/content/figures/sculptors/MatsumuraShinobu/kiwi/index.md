@@ -1,5 +1,6 @@
 ---
 title: "キーウィ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

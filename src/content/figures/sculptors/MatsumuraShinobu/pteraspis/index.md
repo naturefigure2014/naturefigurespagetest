@@ -1,5 +1,6 @@
 ---
 title: "プテラスピス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

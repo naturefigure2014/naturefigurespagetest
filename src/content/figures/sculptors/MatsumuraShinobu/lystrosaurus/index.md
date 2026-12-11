@@ -1,5 +1,6 @@
 ---
 title: "リストロサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

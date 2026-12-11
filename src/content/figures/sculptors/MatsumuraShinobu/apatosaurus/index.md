@@ -1,5 +1,6 @@
 ---
 title: "アパトサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

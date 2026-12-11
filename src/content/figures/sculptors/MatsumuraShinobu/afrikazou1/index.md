@@ -1,5 +1,6 @@
 ---
 title: "アフリカゾウ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

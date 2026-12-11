@@ -1,5 +1,6 @@
 ---
 title: "ジャクソンカメレオン"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

@@ -1,5 +1,6 @@
 ---
 title: "ライオンとハイエナ"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

@@ -1,5 +1,6 @@
 ---
 title: "セイスモサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

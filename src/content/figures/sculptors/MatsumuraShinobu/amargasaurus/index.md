@@ -1,5 +1,6 @@
 ---
 title: "アマルガサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

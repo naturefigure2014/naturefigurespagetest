@@ -1,5 +1,6 @@
 ---
 title: "ティラノサウルス(座り)"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

@@ -1,5 +1,6 @@
 ---
 title: "メガテリウム"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

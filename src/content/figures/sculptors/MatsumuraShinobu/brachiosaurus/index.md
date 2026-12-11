@@ -1,5 +1,6 @@
 ---
 title: "ブラキオサウルス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"

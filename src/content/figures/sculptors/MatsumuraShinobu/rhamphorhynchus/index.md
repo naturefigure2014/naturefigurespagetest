@@ -1,5 +1,6 @@
 ---
 title: "ランフォリンクス"
+collectionStatus: "exibition"
 description: ""
 contentType: figure
 maker: "-"
