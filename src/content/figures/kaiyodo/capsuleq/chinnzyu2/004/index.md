@@ -7,6 +7,7 @@ figureId: "004"
 species: "ハシビロコウ"
 speciesGroup: "水鳥"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "chinnzyu2_004.jpg"
 coverImage: "chinnzyu2_004.jpg"
 topics:
