@@ -2,6 +2,8 @@
 title: "原色甲殻類エビ・カニ図鑑I + BOXシークレット"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/ebi_kani_kai
 titleId: yujin/ebi_kani
 kind: series
 maker: "ユージン"

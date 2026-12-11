@@ -3,6 +3,8 @@ titleEyebrow: "UHA味覚糖×ﾏｯｸｽﾌｧｸﾄﾘｰ"
 title: "コレクト倶楽部【古代文明編３】"
 description: ""
 contentType: title
+relatedTitles:
+  - UHA/collectclub/kodaibunmei2
 titleId: UHA/collectclub/kodaibunmei3
 kind: series
 maker: "-"

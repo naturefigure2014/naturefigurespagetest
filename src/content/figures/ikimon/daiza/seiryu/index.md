@@ -2,6 +2,9 @@
 title: "日本の清流"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/seiryu_zouhotokuso
+  - ikimon/daiza/seiryu_tokuso
 titleId: ikimon/daiza/seiryu
 kind: series
 maker: "奇譚クラブ"

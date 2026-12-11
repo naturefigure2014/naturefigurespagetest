@@ -2,6 +2,8 @@
 title: "日本のカメ 特装版"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/nihonn_kame
 titleId: ikimon/daiza/nihonn_kame_tokuso
 kind: series
 maker: "いきもん"

@@ -2,6 +2,8 @@
 title: "ユージン 原色鑑賞魚図鑑 I 【改訂増補版】"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/kannshogyo
 titleId: yujin/kannshogyo_kai
 kind: series
 maker: "ユージン"

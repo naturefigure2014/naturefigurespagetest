@@ -2,6 +2,9 @@
 title: "タカラトミーアーツ 立体カプセル百科事典 ハンティング・トロフィーⅡ"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/hunting1
+  - yujin/hunting3
 titleId: yujin/hunting2
 kind: series
 maker: "ユージン"

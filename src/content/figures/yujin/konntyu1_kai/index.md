@@ -2,6 +2,8 @@
 title: "原色日本昆虫図鑑I [改訂増補版]"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/konntyu1
 titleId: yujin/konntyu1_kai
 kind: series
 maker: "ユージン"

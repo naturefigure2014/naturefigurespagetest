@@ -2,6 +2,8 @@
 title: "日本のカエル 特装版"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/kaeru
 titleId: ikimon/daiza/kaeru_tokuso
 kind: series
 maker: "いきもん"

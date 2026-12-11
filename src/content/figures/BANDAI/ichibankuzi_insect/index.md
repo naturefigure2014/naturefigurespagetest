@@ -2,6 +2,8 @@
 title: "一番くじ 昆虫 LIFE with INSECT"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ichibankuzi_insect2
 titleId: BANDAI/ichibankuzi_insect
 kind: series
 maker: "BANDAI SPIRITS"

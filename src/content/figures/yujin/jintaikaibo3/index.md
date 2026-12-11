@@ -2,6 +2,8 @@
 title: "タカラトミーアーツ 立体カプセル百科事典 人体解剖図鑑Ⅲ"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/jintaikaibo2
 titleId: yujin/jintaikaibo3
 kind: series
 maker: "ユージン"

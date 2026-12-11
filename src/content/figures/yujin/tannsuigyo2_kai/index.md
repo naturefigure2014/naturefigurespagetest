@@ -2,6 +2,8 @@
 title: "原色淡水魚図鑑II 改訂版 ＋コレクションボックス限定品"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/tannsuigyo2
 titleId: yujin/tannsuigyo2_kai
 kind: series
 maker: "ユージン"

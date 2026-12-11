@@ -2,6 +2,8 @@
 title: "ART IN THE POCKET 森口修の猫 フィギュアマスコット ～新色～"
 description: ""
 contentType: title
+relatedTitles:
+  - kitanclub/ARTINTHEPOCKET/moriguchi
 titleId: kitanclub/ARTINTHEPOCKET/moriguchi_shin
 kind: series
 maker: "キタンクラブ"

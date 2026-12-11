@@ -2,6 +2,9 @@
 title: "原色日本昆虫図鑑II"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/konntyu1
+  - yujin/konntyu3
 titleId: yujin/konntyu2
 kind: series
 maker: "ユージン"

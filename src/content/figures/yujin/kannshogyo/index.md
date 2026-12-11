@@ -2,6 +2,8 @@
 title: "原色鑑賞魚図鑑 I"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/kannshogyo_kai
 titleId: yujin/kannshogyo
 kind: series
 maker: "ユージン"

@@ -2,6 +2,8 @@
 title: "フルタ チョコエッグ動物シリーズ第7弾 おもしろ動物編"
 description: ""
 contentType: title
+relatedTitles:
+  - furuta/chocoegg_omoshiro6
 titleId: furuta/chocoegg_omoshiro7
 kind: series
 maker: "フルタ"

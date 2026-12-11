@@ -2,6 +2,9 @@
 title: "恐竜02"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ikimono_dispay/kyoryu01
+  - BANDAI/ikimono_dispay/kyoryu03
 titleId: BANDAI/ikimono_dispay/kyoryu02
 kind: series
 maker: "バンダイ"

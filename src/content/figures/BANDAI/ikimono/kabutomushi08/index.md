@@ -2,6 +2,8 @@
 title: "かぶとむし08"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ikimono/kabutomushi09
 titleId: BANDAI/ikimono/kabutomushi08
 kind: series
 maker: "バンダイ"

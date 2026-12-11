@@ -2,6 +2,8 @@
 title: "蟹・海老。フィギュアコレクションPART3"
 description: ""
 contentType: title
+relatedTitles:
+  - epoch/kaniebi1
 titleId: epoch/kaniebi3
 kind: series
 maker: "エポック社ラクーン事業部"

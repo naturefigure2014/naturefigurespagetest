@@ -2,6 +2,8 @@
 title: "サワガニ マグネット＆ストラップ"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/sawagani_plus
 titleId: ikimon/mono/sawagani
 kind: series
 maker: "奇譚クラブ"

@@ -2,6 +2,8 @@
 title: "ヤドクガエル マグネット＆ストラップ1"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/yadoku2
 titleId: ikimon/mono/yadoku1
 kind: series
 maker: "奇譚クラブ、いきもん"

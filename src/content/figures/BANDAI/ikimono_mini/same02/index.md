@@ -2,6 +2,8 @@
 title: "サメ02"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ikimono_mini/same
 titleId: BANDAI/ikimono_mini/same02
 kind: series
 maker: "バンダイ"

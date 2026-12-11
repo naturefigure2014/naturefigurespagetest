@@ -2,6 +2,8 @@
 title: "古代魚02"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ikimono_mini/kodaigyo
 titleId: BANDAI/ikimono_mini/kodaigyo02
 kind: series
 maker: "バンダイ"

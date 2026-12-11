@@ -2,6 +2,8 @@
 title: "不思議生物大百科 深淵の放浪者 深海魚2"
 description: ""
 contentType: title
+relatedTitles:
+  - tta/shinnkaigyo1
 titleId: tta/shinnkaigyo2
 kind: series
 maker: "-"

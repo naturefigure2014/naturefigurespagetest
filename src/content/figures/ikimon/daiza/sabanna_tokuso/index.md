@@ -2,6 +2,8 @@
 title: "index"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/sabanna
 titleId: ikimon/daiza/sabanna_tokuso
 kind: series
 maker: "いきもん"

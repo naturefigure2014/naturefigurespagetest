@@ -2,6 +2,8 @@
 title: "原色甲殻類エビ・カニ図鑑I 【改訂増補版】"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/ebi_kani
 titleId: yujin/ebi_kani_kai
 kind: series
 maker: "タカラトミーアーツ"

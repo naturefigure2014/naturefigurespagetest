@@ -2,6 +2,8 @@
 title: "一番くじ 昆虫 世界の昆虫だいしゅうごう！"
 description: ""
 contentType: title
+relatedTitles:
+  - BANDAI/ichibankuzi_insect
 titleId: BANDAI/ichibankuzi_insect2
 kind: series
 maker: "BANDAI SPIRITS"

@@ -2,6 +2,8 @@
 title: "タカラトミーアーツ 立体カプセル百科事典 ハンティング・トロフィーⅢ / アニマルヘッドコレクション"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/hunting2
 titleId: yujin/hunting3
 kind: series
 maker: "ユージン"
