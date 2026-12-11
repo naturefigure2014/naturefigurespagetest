@@ -3,6 +3,8 @@ title: "サワガニ"
 titleSubtitle: "フィギュアマスコット"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/sawagani
 titleId: ikimon/mono/sawagani_plus
 kind: series
 maker: "いきもん"

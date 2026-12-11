@@ -2,6 +2,8 @@
 title: "日本のカエル"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/kaeru_tokuso
 titleId: ikimon/daiza/kaeru
 kind: series
 maker: "奇譚クラブ"

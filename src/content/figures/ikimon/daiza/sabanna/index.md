@@ -2,6 +2,9 @@
 title: "サバンナ"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/ougon
+  - ikimon/daiza/sabanna_tokuso
 titleId: ikimon/daiza/sabanna
 kind: series
 maker: "奇譚クラブ"

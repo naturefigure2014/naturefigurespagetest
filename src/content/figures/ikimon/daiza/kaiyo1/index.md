@@ -2,6 +2,9 @@
 title: "海洋I"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/ougon
+  - ikimon/daiza/kaiyo1_tokuso
 titleId: ikimon/daiza/kaiyo1
 kind: series
 maker: "奇譚クラブ"

@@ -2,6 +2,8 @@
 title: "立体カプセル百科事典 原色爬虫類カメ目図鑑"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/kame_kai
 titleId: yujin/kame_kai_sai
 kind: series
 maker: "ユージン"

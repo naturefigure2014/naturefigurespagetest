@@ -2,6 +2,8 @@
 title: "原色淡水魚図鑑I 改訂版"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/tannsuigyo1
 titleId: yujin/tannsuigyo1_kai
 kind: series
 maker: "ユージン"

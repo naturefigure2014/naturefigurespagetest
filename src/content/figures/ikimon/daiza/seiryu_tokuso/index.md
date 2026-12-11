@@ -2,6 +2,8 @@
 title: "日本の清流 特装版"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/seiryu
 titleId: ikimon/daiza/seiryu_tokuso
 kind: series
 maker: "いきもん"

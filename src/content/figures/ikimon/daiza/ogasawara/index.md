@@ -2,6 +2,8 @@
 title: "小笠原"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/ogasawara_tokuso
 titleId: ikimon/daiza/ogasawara
 kind: series
 maker: "奇譚クラブ"

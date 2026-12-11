@@ -2,6 +2,8 @@
 title: "小笠原 特装版"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/ogasawara
 titleId: ikimon/daiza/ogasawara_tokuso
 kind: series
 maker: "いきもん"

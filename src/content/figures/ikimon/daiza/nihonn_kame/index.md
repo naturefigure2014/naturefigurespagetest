@@ -2,6 +2,8 @@
 title: "日本のカメ"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/nihonn_kame_tokuso
 titleId: ikimon/daiza/nihonn_kame
 kind: series
 maker: "奇譚クラブ"

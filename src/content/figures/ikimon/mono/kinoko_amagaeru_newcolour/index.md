@@ -3,6 +3,8 @@ title: "キノコとアマガエル 新色"
 titleSubtitle: "ボールチェーン＆フィギュアマスコット"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/kinoko_amagaeru
 titleId: ikimon/mono/kinoko_amagaeru_newcolour
 kind: series
 maker: "いきもん"

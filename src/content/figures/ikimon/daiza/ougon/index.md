@@ -2,6 +2,9 @@
 title: "海洋I / サバンナ 黄金版"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/sabanna
+  - ikimon/daiza/kaiyo1
 titleId: ikimon/daiza/ougon
 kind: series
 maker: "いきもん"

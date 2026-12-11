@@ -2,6 +2,8 @@
 title: "ヤドクガエル The BEST"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/yadoku2
 titleId: ikimon/mono/yadoku_best
 kind: series
 maker: "いきもん"

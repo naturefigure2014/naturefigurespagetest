@@ -3,6 +3,7 @@ title: "原色日本昆虫図鑑I"
 description: ""
 contentType: title
 relatedTitles:
+  - yujin/konntyu1_kai
   - yujin/konntyu2
 titleId: yujin/konntyu1
 kind: series

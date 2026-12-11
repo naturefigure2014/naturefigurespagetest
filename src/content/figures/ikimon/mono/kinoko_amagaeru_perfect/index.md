@@ -2,6 +2,8 @@
 title: "キノコとアマガエル PERFECT COLOUR"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/kinoko_amagaeru
 titleId: ikimon/mono/kinoko_amagaeru_perfect
 kind: series
 maker: "いきもん"

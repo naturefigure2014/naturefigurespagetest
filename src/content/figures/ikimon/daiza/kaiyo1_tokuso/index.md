@@ -2,6 +2,8 @@
 title: "海洋1 特装版"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/kaiyo1
 titleId: ikimon/daiza/kaiyo1_tokuso
 kind: series
 maker: "いきもん"

@@ -2,6 +2,8 @@
 title: "原色爬虫類カメ目図鑑 [新改訂版]"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/kame_kai_sai
 titleId: yujin/kame_kai
 kind: series
 maker: "ユージン"
