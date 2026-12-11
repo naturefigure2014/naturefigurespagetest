@@ -2,6 +2,8 @@
 title: "恐竜発掘記10 最強ハンター列伝【白亜紀北米編】"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/9_carnivore
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/10_hunter
 kind: series
 maker: "海洋堂"

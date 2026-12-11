@@ -2,6 +2,8 @@
 title: "恐竜発掘記 ティラノサウルス"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/triceratops
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/tyrannosaurus
 kind: series
 maker: "海洋堂"

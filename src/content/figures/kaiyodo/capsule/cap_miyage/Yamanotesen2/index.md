@@ -3,6 +3,8 @@ titleEyebrow: "ケンエレファント×海洋堂"
 title: "山手線さんぽフィギュアみやげ 第２弾"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Yamanotesen
 titleId: kaiyodo/capsule/cap_miyage/Yamanotesen2
 kind: series
 maker: "海洋堂"

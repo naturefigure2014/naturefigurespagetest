@@ -3,6 +3,8 @@ titleEyebrow: "グリコ×海洋堂"
 title: "黒潮コメッコ1 黒潮の魚たち"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/komekko2
 titleId: kaiyodo/aquatales/komekko1
 kind: series
 maker: "海洋堂"

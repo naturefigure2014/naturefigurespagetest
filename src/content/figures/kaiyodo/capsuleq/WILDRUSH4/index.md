@@ -5,6 +5,8 @@ title1: "WILD RUSH ワイルド・ラッシュ　真・世界動物誌"
 title2: "第4章　アジア・熱帯編"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/WILDRUSH3
 kind: series
 maker: "海洋堂"
 genre:

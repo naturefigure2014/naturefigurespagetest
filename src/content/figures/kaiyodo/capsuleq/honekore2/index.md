@@ -2,6 +2,8 @@
 title: "ホネコレ！十二支動物頭骨根付 下巻【午～亥編】"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/honekore1
 kind: series
 maker: "海洋堂"
 genre:

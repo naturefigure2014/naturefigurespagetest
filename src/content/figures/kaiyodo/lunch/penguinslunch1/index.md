@@ -4,6 +4,8 @@ title: "ペンギンズランチビスケット ペンギンズフィギュア�
 shortTitle: "ペンギンズランチ1"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/lunch/penguinslunch2
 titleId: kaiyodo/lunch/penguinslunch1
 kind: series
 maker: "海洋堂"

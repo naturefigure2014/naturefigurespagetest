@@ -3,6 +3,9 @@ title: "恐竜模型図鑑 海洋堂C.C.ザウルス DINOTALES-5"
 shortTitle: "恐竜模型図鑑 C.C.ザウルス"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/dinotales/dinotales4
+  - kaiyodo/dinotales/dinotales6
 titleId: kaiyodo/dinotales/dinotales5
 kind: series
 maker: "海洋堂"

@@ -2,6 +2,9 @@
 title: "恐竜発掘記５ 日本の恐竜"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/hakuaki
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/kokkaku01
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/nihonnokyoryu
 kind: series
 maker: "海洋堂"

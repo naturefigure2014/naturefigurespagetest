@@ -3,6 +3,9 @@ titleEyebrow: "ケンエレファント×海洋堂"
 title: "みちのくフィギュアみやげ Vol.2"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Michinoku1
+  - kaiyodo/capsule/cap_miyage/Michinoku3
 titleId: kaiyodo/capsule/cap_miyage/Michinoku2
 kind: series
 maker: "海洋堂"

@@ -3,6 +3,9 @@ title: "ASAHIYAMA Capsule ZOO Vol.2 旭山動物園マグネット/ ASAHIYAMA Ma
 shortTitle: "旭山カプセルズー2 旭山動物園マグネット"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/asahiyama/asahiyama1
+  - kaiyodo/capsule/asahiyama/asahiyama3
 titleId: kaiyodo/capsule/asahiyama/asahiyama2
 kind: series
 maker: "海洋堂"

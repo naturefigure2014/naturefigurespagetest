@@ -2,6 +2,8 @@
 title: "ヤモリ大全I レオパードゲッコー"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/yamori2
 kind: series
 maker: "海洋堂"
 genre:

@@ -2,6 +2,8 @@
 title: "MIU深海生物フィギュアコレクション The Deep Sea Odyssey 1"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/miu2
 titleId: kaiyodo/aquatales/miu1
 kind: series
 maker: "海洋堂"

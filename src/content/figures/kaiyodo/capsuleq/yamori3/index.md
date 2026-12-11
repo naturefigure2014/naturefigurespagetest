@@ -2,6 +2,9 @@
 title: "ヤモリ大全3 人気ゲッコー入荷しました！"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/yamoriEX
+  - kaiyodo/capsuleq/yamori2
 kind: series
 maker: "海洋堂"
 genre:

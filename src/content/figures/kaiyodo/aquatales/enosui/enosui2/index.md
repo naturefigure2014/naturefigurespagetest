@@ -3,6 +3,8 @@ title: "新江ノ島水族館への誘い2 / 新江ノ島水族館立体生物�
 shortTitle: "新江ノ島水族館立体生物図録2"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/enosui/enosui1
 titleId: kaiyodo/aquatales/enosui/enosui2
 kind: series
 maker: "海洋堂"

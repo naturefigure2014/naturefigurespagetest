@@ -2,6 +2,8 @@
 title: "イモコレ！～イモムシストラップコレクション～"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/imokore2
 genre:
   - animals
 kind: series

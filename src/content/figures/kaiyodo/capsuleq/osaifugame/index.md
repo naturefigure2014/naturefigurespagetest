@@ -2,6 +2,8 @@
 title: "開運！お財布亀"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/osaifukame2
 genre:
   - animals
   - culture

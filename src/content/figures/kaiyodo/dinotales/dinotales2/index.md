@@ -3,6 +3,9 @@ title: "チョコラザウルス 恐竜・古代生物フィギュアコレク�
 shortTitle: "チョコラザウルス 第2弾"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/dinotales/dinotales1
+  - kaiyodo/dinotales/dinotales3
 titleId: kaiyodo/dinotales/dinotales2
 kind: series
 maker: "海洋堂"

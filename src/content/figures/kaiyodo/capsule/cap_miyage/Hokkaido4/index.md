@@ -3,6 +3,8 @@ titleEyebrow: "ケンエレファント×海洋堂"
 title: "北海道フィギュアみやげ Vol.4"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Hokkaido3
 titleId: kaiyodo/capsule/cap_miyage/Hokkaido4
 kind: series
 maker: "海洋堂"

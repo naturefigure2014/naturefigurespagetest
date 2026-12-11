@@ -2,6 +2,9 @@
 title: "日本水族館立体生物図録5"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/zuroku/zuroku4
+  - kaiyodo/aquatales/zuroku/zuroku6
 titleId: kaiyodo/aquatales/zuroku/zuroku5
 kind: series
 maker: "海洋堂"

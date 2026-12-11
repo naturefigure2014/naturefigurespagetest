@@ -2,6 +2,8 @@
 title: "海洋堂カプセルQフロイライン よつばとしろとくろのどうぶつ"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/yotsubato2
 kind: series
 maker: "海洋堂"
 genre:

@@ -2,6 +2,8 @@
 title: "お財布蛙２"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/osaifugaeru1
 genre:
   - animals
   - culture

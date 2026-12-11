@@ -3,6 +3,8 @@ titleEyebrow: "SAPPORO×ケンエレファント×海洋堂"
 title: "[フィギュア版]沖縄物産展（色替えバージョン）"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/bussanntenn/Okinawa
 titleId: kaiyodo/bussanntenn/Okinawa2
 kind: series
 maker: "海洋堂"

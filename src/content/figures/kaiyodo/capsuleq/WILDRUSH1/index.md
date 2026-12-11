@@ -3,6 +3,8 @@ title: "WILD RUSH ワイルド・ラッシュ 真・世界動物誌 第1章 ア�
 shortTitle: "ワイルド・ラッシュ1 アフリカ・サバンナ編"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/WILDRUSH2
 kind: series
 maker: "海洋堂"
 genre:

@@ -2,6 +2,8 @@
 title: "新江ノ島水族館立体生物図録【復刻版】"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/enosui/enosui1
 titleId: kaiyodo/aquatales/enosui/hukkoku
 kind: series
 maker: "海洋堂"

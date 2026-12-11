@@ -2,6 +2,8 @@
 title: "深海生物 （2017年版）"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai
 titleId: kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai2
 kind: series
 maker: "海洋堂"

@@ -2,6 +2,8 @@
 title: "福を呼ぶ お財布亀 Vol.2"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/osaifugame
 genre:
   - animals
   - culture

@@ -3,6 +3,9 @@ title: "恐竜模型図鑑 海洋堂 ダイノテイルズ6"
 shortTitle: "恐竜模型図鑑 ダイノテイルズ6"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/dinotales/dinotales5
+  - kaiyodo/dinotales/dinotales7
 titleId: kaiyodo/dinotales/dinotales6
 kind: series
 maker: "海洋堂"

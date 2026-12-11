@@ -2,6 +2,9 @@
 title: "ヤモリ大全2 クレステッドゲッコー"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/yamori1
+  - kaiyodo/capsuleq/yamori3
 kind: series
 maker: "海洋堂"
 genre:

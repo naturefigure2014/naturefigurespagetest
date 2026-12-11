@@ -2,6 +2,8 @@
 title: "子パンダ日和 SEASON2"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kopanda
 genre:
   - animals
 kind: series

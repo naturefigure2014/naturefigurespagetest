@@ -2,6 +2,8 @@
 title: "日本の城名鑑"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/nihonnoshiro2
 kind: series
 maker: "海洋堂"
 genre:

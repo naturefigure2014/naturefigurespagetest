@@ -2,6 +2,8 @@
 title: "日本の城名鑑 Vol.2 城郭と装飾"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/nihonnoshiro1
 kind: series
 maker: "海洋堂"
 genre:
