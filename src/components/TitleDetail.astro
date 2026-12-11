@@ -44,8 +44,6 @@ const makerSegment = makerBreadcrumbSegment(entry.id, entry.data.maker, figures)
 const backSegment = makerSegment?.href
   ? makerSegment
   : { label: "ホーム", href: siteUrl("/") };
-const shownValue = (value: string | undefined) =>
-  value && value !== "-" ? value : undefined;
 const hasCustomTitle = Boolean(entry.data.title1 || entry.data.title2);
 const relatedTitleItems = entry.data.relatedTitles
   .map((id) =>
@@ -285,23 +283,23 @@ const resourceSections = [
       <section class="sidebar-card basic-card title-basic-card">
         <h2 class="basic-heading">基本情報</h2>
         <dl class="info-list">
-          {shownValue(entry.data.salesPeriod) && <><dt>販売時期</dt><dd>{entry.data.salesPeriod}</dd></>}
-          {shownValue(entry.data.releaseStart) && <><dt>販売開始</dt><dd>{entry.data.releaseStart}</dd></>}
-          {shownValue(entry.data.price) && <><dt>価格</dt><dd>{entry.data.price}</dd></>}
-          {shownValue(entry.data.sculptor) && <><dt>原型制作</dt><dd>{entry.data.sculptor}</dd></>}
+          {entry.data.salesPeriod && <><dt>販売時期</dt><dd>{entry.data.salesPeriod}</dd></>}
+          {entry.data.releaseStart && <><dt>販売開始</dt><dd>{entry.data.releaseStart}</dd></>}
+          {entry.data.price && <><dt>価格</dt><dd>{entry.data.price}</dd></>}
+          {entry.data.sculptor && <><dt>原型制作</dt><dd>{entry.data.sculptor}</dd></>}
           {seriesNames.length > 0 && (
             <>
               <dt>シリーズ名</dt>
               <dd class="series-names">{seriesNames.map((name) => <span>{name}</span>)}</dd>
             </>
           )}
-          {entry.data.freetag.filter((tag) => shownValue(tag.value) && shownValue(tag.label)).map(({ label, value, url }) => (
+          {entry.data.freetag.map(({ label, value, url }) => (
             <><dt>{label}</dt><dd>{url ? <a class="freetag-link" href={url} target="_blank" rel="noopener noreferrer">{value}</a> : value}</dd></>
           ))}
           <dt>収録数</dt><dd>{lineup.length}種類</dd>
         </dl>
-        {entry.data.tags.filter((tag) => shownValue(tag)).length > 0 && (
-          <div class="tag-list">{entry.data.tags.filter((tag) => shownValue(tag)).map((tag) => <span>{tag}</span>)}</div>
+        {entry.data.tags.filter((tag) => tag !== "-").length > 0 && (
+          <div class="tag-list">{entry.data.tags.filter((tag) => tag !== "-").map((tag) => <span>{tag}</span>)}</div>
         )}
       </section>
       )}
