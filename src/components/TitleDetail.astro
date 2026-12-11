@@ -40,6 +40,10 @@ const lineupSections = groupLineup(
 );
 const titleMakers = makerNames(entry.data.maker);
 const makerSegment = makerBreadcrumbSegment(entry.id, entry.data.maker, figures);
+// ページ末尾の「戻る」はパンくずのひとつ前（メーカー段、なければホーム）へ。
+const backSegment = makerSegment?.href
+  ? makerSegment
+  : { label: "ホーム", href: siteUrl("/") };
 const hasCustomTitle = Boolean(entry.data.title1 || entry.data.title2);
 const relatedTitleItems = entry.data.relatedTitles
   .map((id) =>
@@ -313,7 +317,7 @@ const resourceSections = [
         </section>
       )}
       <RelatedTitlesCard items={relatedTitleItems} />
-      <a class="back-link" href={siteUrl("/titles/")}>←　一覧に戻る</a>
+      <a class="back-link" href={backSegment.href}>←　{backSegment.label}に戻る</a>
     </aside>
   </div>
 </BaseLayout>
