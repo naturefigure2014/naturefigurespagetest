@@ -108,6 +108,13 @@ const makerSegment = makerBreadcrumbSegment(
   figures
 );
 const showTitleSegment = Boolean(title && titleHref && !isCreatorPageId(title.id));
+// ページ末尾の「戻る」はパンくずのひとつ前（タイトル段→メーカー段→ホーム）へ。
+const backSegment =
+  showTitleSegment && title && titleHref
+    ? { label: title.data.title, href: titleHref }
+    : makerSegment?.href
+      ? makerSegment
+      : { label: "ホーム", href: siteUrl("/") };
 const relatedSpecies = entry.data.contentType === "figure"
   ? Array.from(new Set(
       getSpeciesEntries(entry.data)
@@ -549,7 +556,7 @@ const resourceSections = [
         </div>
       </section>
 
-      <a class="back-link" href={siteUrl("/figures/")}>←　一覧に戻る</a>
+      <a class="back-link" href={backSegment.href}>←　{backSegment.label}に戻る</a>
     </aside>
   </div>
   <div class="image-lightbox" data-image-lightbox hidden>
