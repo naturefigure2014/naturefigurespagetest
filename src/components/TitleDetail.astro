@@ -57,6 +57,22 @@ const relatedTitleItems = entry.data.relatedTitles
     title: figure.data.title,
     small: makerNames(figure.data.maker).join("・")
   }));
+const relatedFigureItems = entry.data.relatedFigures
+  .map((id) =>
+    figures.find((figure) => normalizeContentId(figure.id) === normalizeContentId(id))
+  )
+  .filter((figure) => figure !== undefined)
+  .map((figure) => ({
+    href: siteUrl(`/figures/${normalizeContentId(figure.id)}/`),
+    image: resolveFigureImage(
+      figure.id,
+      figure.data.coverImage ??
+        figure.data.collectionImage ??
+        figure.data.topics.flatMap((topic) => topic.images)[0]
+    ),
+    title: figure.data.title,
+    small: makerNames(figure.data.maker).join("・")
+  }));
 const collectionPhoto = entry.data.collectionImage
   ? resolveFigureImage(entry.id, entry.data.collectionImage)
   : undefined;
@@ -284,22 +300,18 @@ const resourceSections = [
       </section>
       )}
 
-      <section class="sidebar-card related-card">
-        <h2>関連するフィギュア</h2>
-        {lineup.slice(0, 3).map((figure) => {
-          const image = resolveFigureImage(
-            figure.id,
-            figure.data.coverImage ?? figure.data.topics.flatMap((topic) => topic.images)[0]
-          );
-          return (
-            <a class="related-item" href={siteUrl(`/figures/${figure.id.replace(/\/index(?:\.md)?$/, "")}/`)}>
-              {image ? <img src={image} alt="" /> : <span class="related-placeholder">FIGURE</span>}
-              <span><strong>{figure.data.title}</strong><small>{entry.data.title}</small></span>
+      {relatedFigureItems.length > 0 && (
+        <section class="sidebar-card related-card">
+          <h2>関連するフィギュア</h2>
+          {relatedFigureItems.map((item) => (
+            <a class="related-item" href={item.href}>
+              {item.image ? <img src={item.image} alt="" /> : <span class="related-placeholder">FIGURE</span>}
+              <span><strong>{item.title}</strong>{item.small && <small>{item.small}</small>}</span>
               <b>›</b>
             </a>
-          );
-        })}
-      </section>
+          ))}
+        </section>
+      )}
       <RelatedTitlesCard items={relatedTitleItems} />
       <a class="back-link" href={siteUrl("/titles/")}>←　一覧に戻る</a>
     </aside>
