@@ -106,7 +106,14 @@ const countForSpecies = (species: string) =>
       (entry) => entry.species === species && belongsToPage(entry)
     )
   ).length;
-const featured = speciesEntries.slice(0, 3);
+// 注目の種はフィギュア数が多い順のベスト3（同数は種名順）。
+const featured = [...speciesEntries]
+  .sort(
+    (a, b) =>
+      countForSpecies(b.species) - countForSpecies(a.species) ||
+      a.species.localeCompare(b.species, "ja")
+  )
+  .slice(0, 3);
 
 ---
 
