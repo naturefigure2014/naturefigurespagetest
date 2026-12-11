@@ -10,7 +10,7 @@ const { items } = Astro.props as { items: RelatedTitleItem[] };
 ---
 
 {items.length > 0 && (
-  <section class="sidebar-card related-card">
+  <section class="sidebar-card related-card related-titles-card">
     <h2>関連するタイトル</h2>
     {items.map((item) => (
       <a class="related-item" href={item.href}>
