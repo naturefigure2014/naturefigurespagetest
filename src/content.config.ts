@@ -96,6 +96,8 @@ const figures = defineCollection({
     // 画像は 1 / "001" / "001.jpg" / "/figures/.../001.jpg" のいずれでも指定可能。
     coverImage: z.union([z.string(), z.number()]).optional(),
     workIds: z.array(z.string()).default([]),
+    // 関連するタイトルとして表示するページID（contentType: figure も可、複数可）。
+    relatedTitles: z.array(z.string()).default([]),
     topics: z.array(z.object({
       title: z.string(),
       images: z.array(z.union([z.string(), z.number()])).default([]),

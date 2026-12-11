@@ -11,6 +11,7 @@ import { siteUrl } from "../lib/site-url";
 import { groupLineup, orderLineupByFigureIds } from "../lib/lineup-groups.mjs";
 import MakerCardBadges from "./MakerCardBadges.astro";
 import { makerBreadcrumbSegment } from "../lib/breadcrumb";
+import RelatedTitlesCard from "./RelatedTitlesCard.astro";
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
@@ -40,6 +41,22 @@ const lineupSections = groupLineup(
 const titleMakers = makerNames(entry.data.maker);
 const makerSegment = makerBreadcrumbSegment(entry.id, entry.data.maker, figures);
 const hasCustomTitle = Boolean(entry.data.title1 || entry.data.title2);
+const relatedTitleItems = entry.data.relatedTitles
+  .map((id) =>
+    figures.find((figure) => normalizeContentId(figure.id) === normalizeContentId(id))
+  )
+  .filter((figure) => figure !== undefined)
+  .map((figure) => ({
+    href: siteUrl(`/figures/${normalizeContentId(figure.id)}/`),
+    image: resolveFigureImage(
+      figure.id,
+      figure.data.coverImage ??
+        figure.data.collectionImage ??
+        figure.data.topics.flatMap((topic) => topic.images)[0]
+    ),
+    title: figure.data.title,
+    small: makerNames(figure.data.maker).join("・")
+  }));
 const collectionPhoto = entry.data.collectionImage
   ? resolveFigureImage(entry.id, entry.data.collectionImage)
   : undefined;
@@ -283,6 +300,7 @@ const resourceSections = [
           );
         })}
       </section>
+      <RelatedTitlesCard items={relatedTitleItems} />
       <a class="back-link" href={siteUrl("/titles/")}>←　一覧に戻る</a>
     </aside>
   </div>

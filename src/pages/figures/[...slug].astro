@@ -13,6 +13,7 @@ import { isTitleForFigure } from "../../lib/figure-title.mjs";
 import { cacheKeyFor } from "../../lib/cache-key.mjs";
 import { getSpeciesEntries, UNCLASSIFIED_GROUP } from "../../lib/species";
 import { makerBreadcrumbSegment, isCreatorPageId } from "../../lib/breadcrumb";
+import RelatedTitlesCard from "../../components/RelatedTitlesCard.astro";
 
 export async function getStaticPaths() {
   const entries = await getCollection("figures");
@@ -64,6 +65,10 @@ export async function getStaticPaths() {
           const figure = figureByNormalizedId.get(normalizeId(figureId));
           if (figure) addDep(figure);
         }
+      }
+      for (const relatedId of entry.data.relatedTitles) {
+        const related = figureByNormalizedId.get(normalizeId(relatedId));
+        if (related) addDep(related);
       }
       for (const workId of entry.data.workIds) {
         const work = worksByNormalizedId.get(normalizeId(workId));
@@ -149,6 +154,22 @@ const titleImage = title
   : (titleFigure
     ? resolveFigureImage(titleFigure.id, titleFigure.data.coverImage ?? titleFigure.data.topics.flatMap((topic) => topic.images)[0])
     : undefined);
+const relatedTitleItems = entry.data.relatedTitles
+  .map((id) =>
+    figures.find((figure) => normalizeContentId(figure.id) === normalizeContentId(id))
+  )
+  .filter((figure) => figure !== undefined)
+  .map((figure) => ({
+    href: siteUrl(`/figures/${normalizeContentId(figure.id)}/`),
+    image: resolveFigureImage(
+      figure.id,
+      figure.data.coverImage ??
+        figure.data.collectionImage ??
+        figure.data.topics.flatMap((topic) => topic.images)[0]
+    ),
+    title: figure.data.title,
+    small: makerNames(figure.data.maker).join("・")
+  }));
 const collectionPhoto = entry.data.figureTopImage
   ? resolveFigureImage(entry.id, entry.data.figureTopImage)
   : undefined;
@@ -452,19 +473,7 @@ const resourceSections = [
         </section>
       )}
 
-      {title && titleHref && (
-        <section class="sidebar-card related-card">
-          <h2>関連するタイトル</h2>
-          <a class="related-item" href={titleHref}>
-            {titleImage ? <img src={titleImage} alt="" /> : <span class="related-placeholder">TITLE</span>}
-            <span>
-              <strong>{title.data.title}</strong>
-              <small>{makerNames(title.data.maker).join("・")}</small>
-            </span>
-            <b>›</b>
-          </a>
-        </section>
-      )}
+      <RelatedTitlesCard items={relatedTitleItems} />
 
       {relatedFigures.length > 0 && (
         <section class="sidebar-card related-card">
