@@ -5,7 +5,7 @@ contentType: figure
 titleId: furuta/chocoegg_dino
 figureId: "011"
 maker: "フルタ"
-sculptor: "-"
+sculptor: "荒木一成"
 species: "プテラノドン"
 speciesGroup: "翼竜類"
 price: "-"
