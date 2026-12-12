@@ -20,7 +20,7 @@ figureIds:
 releaseStart: "2016.02"
 price: "400円"
 coverImage: "img/nihonnoshiro014.jpg"
-collectionImage: "001/nihonnoshiro006.jpg"
+collectionImage: "img/nihonnoshiro014.jpg"
 resources:
   guide:
     image: "img/nihonnoshirobook1.jpg"

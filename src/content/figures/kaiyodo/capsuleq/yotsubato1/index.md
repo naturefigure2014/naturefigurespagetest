@@ -20,7 +20,7 @@ figureIds:
 releaseStart: "2012.11"
 price: "400円"
 coverImage: "img/yotsubato1_006.jpg"
-collectionImage: "002/yotsubato1_004.jpg"
+collectionImage: "img/yotsubato1_006.jpg"
 ---
 
 ■概要<br />

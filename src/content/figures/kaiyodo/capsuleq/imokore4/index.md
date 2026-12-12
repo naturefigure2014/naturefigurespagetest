@@ -22,7 +22,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2020.07"
 price: "400円"
 coverImage: "img/imokore4_018.jpg"
-collectionImage: "001/imokore4_004.jpg"
+collectionImage: "img/imokore4_018.jpg"
 topics:
   - title: "ワンフェス"
     images: []

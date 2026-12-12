@@ -26,7 +26,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2014.03"
 price: "300円"
 coverImage: "img/sango016.jpg"
-collectionImage: "002/sango008.jpg"
+collectionImage: "img/sango016.jpg"
 resources:
   guide:
     image: "img/sangobookA1.jpg"

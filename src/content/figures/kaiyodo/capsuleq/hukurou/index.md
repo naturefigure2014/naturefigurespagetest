@@ -21,7 +21,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2014.10"
 price: "300円"
 coverImage: "img/hukuro022.jpg"
-collectionImage: "001/hukuro009.jpg"
+collectionImage: "img/hukuro022.jpg"
 ---
 
 ■概要<br />

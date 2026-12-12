@@ -18,7 +18,7 @@ figureIds:
 releaseStart: "2016.07"
 price: "300円"
 coverImage: "img/kabuki011.jpg"
-collectionImage: "001/kabuki009.jpg"
+collectionImage: "img/kabuki011.jpg"
 ---
 
 ■概要<br />

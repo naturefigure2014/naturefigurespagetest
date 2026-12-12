@@ -21,7 +21,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2023.08"
 price: "400円"
 coverImage: "img/imokore5_018.jpg"
-collectionImage: "001/imokore5_001.jpg"
+collectionImage: "img/imokore5_018.jpg"
 resources:
   guide:
     image: "img/imokore5_book1.jpg"

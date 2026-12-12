@@ -20,7 +20,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2014.04"
 price: "300円"
 coverImage: "img/micro016.jpg"
-collectionImage: "001/micro001.jpg"
+collectionImage: "img/micro016.jpg"
 resources:
   guide:
     image: "img/microbook1.jpg"

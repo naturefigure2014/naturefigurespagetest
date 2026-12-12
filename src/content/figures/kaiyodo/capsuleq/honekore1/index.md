@@ -22,7 +22,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2013.11"
 price: "300円"
 coverImage: "img/junishi1_019.jpg"
-collectionImage: "001/junishi1_013.jpg"
+collectionImage: "img/junishi1_019.jpg"
 resources:
   guide:
     image: "img/honekore1book.jpg"

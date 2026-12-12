@@ -19,7 +19,7 @@ figureIds:
 releaseStart: "2014.07"
 price: "400円"
 coverImage: "img/ezono014.jpg"
-collectionImage: "001/ezono001.jpg"
+collectionImage: "img/ezono014.jpg"
 resources:
   displayPop:
     image: "img/ezonoDP1.jpg"

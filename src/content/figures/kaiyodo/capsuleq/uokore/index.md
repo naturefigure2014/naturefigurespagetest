@@ -21,7 +21,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2013.04"
 price: "300円"
 coverImage: "img/uokore014.jpg"
-collectionImage: "001/uokore008.jpg"
+collectionImage: "img/uokore014.jpg"
 resources:
   guide:
     image: "img/uokorebook1.jpg"
