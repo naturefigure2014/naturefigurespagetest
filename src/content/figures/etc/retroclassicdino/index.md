@@ -34,6 +34,7 @@ freetag:
     value: "海洋堂"
   - label: "荒木先生のページ"
     value: "コチラ"
+    url: "http://dinomodel.cocolog-nifty.com/dinosaurs/2009/03/2002-e85e.html"
 coverImage: "img/retrodino026.jpg"
 collectionImage: "img/retrodino026.jpg"
 resources:
