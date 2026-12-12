@@ -1,5 +1,5 @@
 ---
-title: "index"
+title: "みずべのなかま"
 description: ""
 contentType: title
 titleId: tta/mizubenonakama
@@ -27,7 +27,9 @@ resources:
   guide:
     image: "img/mizubenonakama022.jpg"
     description: |
-      公式Twitterでは原型・塗装見本の写真がアップされました。 【新作先出し情報】脱皮！ 伸縮！お引越し！おなじみの生き物が遊べるフィギュアになりました。『みずべのなかま』全3種 1回300円で4月予定！※全種の画像は原型です。#ザリガニ #カメ #ペット #動物 #昆虫 #池 pic.twitter.com/DrdXrqnlB5— タカラトミーアーツ 【ガチャ企画部 公式】 (@Play_Gacha) 2019年1月31日
+      公式Twitterでは原型・塗装見本の写真がアップされました。
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">【新作先出し情報】<br>脱皮！ 伸縮！お引越し！おなじみの生き物が遊べるフィギュアになりました。『みずべのなかま』全3種 1回300円で4月予定！※全種の画像は原型です。<a href="https://twitter.com/hashtag/%E3%82%B6%E3%83%AA%E3%82%AC%E3%83%8B?src=hash&amp;ref_src=twsrc%5Etfw">#ザリガニ</a>　<a href="https://twitter.com/hashtag/%E3%82%AB%E3%83%A1?src=hash&amp;ref_src=twsrc%5Etfw">#カメ</a>　<a href="https://twitter.com/hashtag/%E3%83%9A%E3%83%83%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw">#ペット</a>　<a href="https://twitter.com/hashtag/%E5%8B%95%E7%89%A9?src=hash&amp;ref_src=twsrc%5Etfw">#動物</a>　<a href="https://twitter.com/hashtag/%E6%98%86%E8%99%AB?src=hash&amp;ref_src=twsrc%5Etfw">#昆虫</a>　<a href="https://twitter.com/hashtag/%E6%B1%A0?src=hash&amp;ref_src=twsrc%5Etfw">#池</a> <a href="https://t.co/DrdXrqnlB5">pic.twitter.com/DrdXrqnlB5</a></p>&mdash; タカラトミーアーツ 【ガチャ企画部 公式】 (@Play_Gacha) <a href="https://twitter.com/Play_Gacha/status/1090814428352733185?ref_src=twsrc%5Etfw">2019年1月31日</a></blockquote>
 ---
 
 【タカラトミーアーツ　みずべのなかま】<br />
