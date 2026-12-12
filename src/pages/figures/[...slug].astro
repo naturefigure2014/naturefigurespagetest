@@ -124,9 +124,16 @@ const relatedSpecies = entry.data.contentType === "figure"
     ))
   : [];
 const speciesImageFor = (species: string) => {
+  // 種カードと同じく speciesImagePriority が高いフィギュアを優先する（未指定は0、同点は最後のもの）。
   const figure = figures
     .filter((item) => item.data.contentType !== "title" && getSpeciesEntries(item.data).some((e) => e.species === species))
-    .at(-1);
+    .reduce<(typeof figures)[number] | undefined>(
+      (best, item) =>
+        !best || (item.data.speciesImagePriority ?? 0) >= (best.data.speciesImagePriority ?? 0)
+          ? item
+          : best,
+      undefined
+    );
   if (!figure) return undefined;
   return [figure.data.coverImage, ...figure.data.topics.flatMap((topic) => topic.images)]
     .map((image) => resolveFigureImage(figure.id, image))
