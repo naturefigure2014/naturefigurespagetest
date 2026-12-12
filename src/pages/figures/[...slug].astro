@@ -136,7 +136,8 @@ const relatedFigures = figures.filter(
   (figure) =>
     figure.data.contentType !== "title" &&
     (
-      normalizeContentId(figure.data.titleId ?? "") === normalizedTitleId ||
+      (normalizedTitleId !== "" &&
+        normalizeContentId(figure.data.titleId ?? "") === normalizedTitleId) ||
       (title?.data.figureIds.some(
         (figureId) => normalizeContentId(figureId) === normalizeContentId(figure.id)
       ) ?? false)
