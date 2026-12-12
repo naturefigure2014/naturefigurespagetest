@@ -5,7 +5,7 @@ contentType: figure
 titleId: furuta/chocoegg_dino
 figureId: "013"
 maker: "フルタ"
-sculptor: "-"
+sculptor: "荒木一成"
 species: "-"
 speciesGroup: "-"
 price: "-"

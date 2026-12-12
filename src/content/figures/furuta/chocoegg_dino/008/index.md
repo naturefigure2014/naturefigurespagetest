@@ -5,7 +5,7 @@ contentType: figure
 titleId: furuta/chocoegg_dino
 figureId: "008"
 maker: "フルタ"
-sculptor: "-"
+sculptor: "荒木一成"
 species: "イグアノドン"
 speciesGroup: "鳥脚類"
 price: "-"
