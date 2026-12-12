@@ -24,6 +24,8 @@ price: "300円"
 coverImage: "img/osaifukame017.jpg"
 collectionImage: "img/osaifukame017.jpg"
 resources:
+  guide:
+    image: "img/osaifugamebook.jpg"
   displayPop:
     image: "img/osaifukameDP1.jpg"
 ---

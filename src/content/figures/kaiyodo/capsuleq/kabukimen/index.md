@@ -19,6 +19,11 @@ releaseStart: "2016.07"
 price: "300円"
 coverImage: "img/kabuki011.jpg"
 collectionImage: "img/kabuki011.jpg"
+resources:
+  guide:
+    images:
+      - "img/kabukibook1.jpg"
+      - "img/kabukibook2.jpg"
 ---
 
 ■概要<br />

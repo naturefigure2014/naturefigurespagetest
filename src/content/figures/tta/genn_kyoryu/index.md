@@ -36,7 +36,9 @@ coverImage: "img/kyoryu025.jpg"
 collectionImage: "img/kyoryu025.jpg"
 resources:
   guide:
-    image: "img/kyoryubook.jpg"
+    images:
+      - "img/kyoryubook.jpg"
+      - "img/kyoryubook2.jpg"
     description: |
       恐竜博版はアンキオルニスもいます。
 ---

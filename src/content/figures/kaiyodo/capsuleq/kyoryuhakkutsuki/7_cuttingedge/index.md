@@ -40,7 +40,9 @@ coverImage: "img/kyoryu7_011.jpg"
 collectionImage: "img/kyoryu7_011.jpg"
 resources:
   guide:
-    image: "img/kyoryu7book1.jpg"
+    images:
+      - "img/kyoryu7book1.jpg"
+      - "img/kyoryu7book2.jpg"
     description: |
       しばらくカプセルQミュージアムのミニパンフには解説がありませんでしたが、今回は解説が復活しました。先月発売の仏像大全５のミニブックが大きくなっていたので、もしやと思いましたが、実現しました。「ミュージアム」の復活です。
   package:

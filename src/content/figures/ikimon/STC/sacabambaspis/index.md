@@ -26,6 +26,8 @@ freetag:
 coverImage: "img/sacabambaspis011.jpg"
 collectionImage: "img/sacabambaspis011.jpg"
 resources:
+  guide:
+    image: "img/sacabambaspisbook1.jpg"
   displayPop:
     image: "img/sacabambaspisDP.jpg"
     description: |

@@ -24,6 +24,8 @@ price: "300円"
 coverImage: "img/yamori2_015.jpg"
 collectionImage: "img/yamori2_015.jpg"
 resources:
+  guide:
+    image: "img/yamori2book.jpg"
   displayPop:
     image: "img/yamori2DP1.jpg"
 ---

@@ -39,6 +39,8 @@ freetag:
 coverImage: "img/AFCshinkai2_007.jpg"
 collectionImage: "img/AFCshinkai2_007.jpg"
 resources:
+  guide:
+    image: "img/AFCshinkai2book.jpg"
   displayPop:
     image: "img/AFCshinkai2_017.jpg"
     description: |

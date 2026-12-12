@@ -43,7 +43,9 @@ coverImage: "img/okinawa2_018.jpg"
 collectionImage: "img/okinawa2_018.jpg"
 resources:
   guide:
-    image: "img/okinawa2_book1.jpg"
+    images:
+      - "img/okinawa2_book1.jpg"
+      - "img/okinawa2_book2.jpg"
 ---
 
 ### 概要

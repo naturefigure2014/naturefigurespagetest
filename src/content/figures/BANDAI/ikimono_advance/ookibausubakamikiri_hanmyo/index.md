@@ -31,7 +31,9 @@ coverImage: "img/ookibausubakamikiri_hanmyo023.jpg"
 collectionImage: "img/ookibausubakamikiri_hanmyo023.jpg"
 resources:
   guide:
-    image: "img/ookibausubakamikiri_hanmyobook1.jpg"
+    images:
+      - "img/ookibausubakamikiri_hanmyobook1.jpg"
+      - "img/ookibausubakamikiri_hanmyobook2.jpg"
   displayPop:
     image: "img/ookibausubakamikiri_hanmyo027.jpg"
 ---

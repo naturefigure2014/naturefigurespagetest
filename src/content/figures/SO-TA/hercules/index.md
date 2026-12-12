@@ -24,7 +24,9 @@ coverImage: "img/hercules003.jpg"
 collectionImage: "img/hercules003.jpg"
 resources:
   guide:
-    image: "img/hercules_book1.jpg"
+    images:
+      - "img/hercules_book1.jpg"
+      - "img/hercules_book2.jpg"
     description: |
       〈#カプセルトイ 6月発売予定〉1/1ヘラクレスオオカブト 製作途中の画像です。特に注目してほしいのは胸角の形状。HirokA氏と話し合い何度も調整しました。目の周りも細部まで作り込んでいます。とにかく、かっこいいです。#ヘラクレスオオカブト #ヘラクレス #ガチャ #フィギュア pic.twitter.com/qZXSJYVnaV— 株式会社SO-TA (@SOTA170317) 2019年3月8日 【2019年6月発売・カプセルトイ】1/1ヘラクレスオオカブト発売イベントとしてフォトコンテストを開催します！最優秀賞はなんと！本物のヘラクレスオオカブトが貰えます！どしどしご応募ください！#SOTA #ガチャ #ヘラクレスオオカブト #ヘラクレスフォトコン #HirokA pic.twitter.com/HcxNgqTC5P— 株式会社SO-TA (@SOTA170317) 2019年6月28日
 ---

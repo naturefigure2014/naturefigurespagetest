@@ -27,6 +27,8 @@ freetag:
 coverImage: "img/kurage018.jpg"
 collectionImage: "img/kurage018.jpg"
 resources:
+  guide:
+    image: "img/kuragebook.jpg"
   displayPop:
     image: "img/kurageDP.jpg"
 ---

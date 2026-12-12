@@ -33,7 +33,9 @@ coverImage: "img/hiroshima013.jpg"
 collectionImage: "img/hiroshima013.jpg"
 resources:
   guide:
-    image: "img/hiroshimabook1.jpg"
+    images:
+      - "img/hiroshimabook1.jpg"
+      - "img/hiroshimabook2.jpg"
 ---
 
 ### 概要

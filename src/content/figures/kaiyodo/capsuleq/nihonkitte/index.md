@@ -22,7 +22,9 @@ coverImage: "img/kitte016.jpg"
 collectionImage: "img/kitte016.jpg"
 resources:
   guide:
-    image: "img/kittebook1.jpg"
+    images:
+      - "img/kittebook1.jpg"
+      - "img/kittebook2.jpg"
   displayPop:
     image: "img/kitte012.jpg"
 ---

@@ -48,7 +48,9 @@ coverImage: "img/omoshiro7_021.jpg"
 collectionImage: "img/omoshiro7_021.jpg"
 resources:
   guide:
-    image: "img/omoshiro7book1.jpg"
+    images:
+      - "img/omoshiro7book1.jpg"
+      - "img/omoshiro7book2.jpg"
     description: |
       「カモノハシ」が当たるスクラッチくじが同封されていました。 どういう経緯か分かりませんが、ラインナップ＋組み立て図だけのものも存在します。 シークレットまで写っているので、後期はこれに切り替わった？
 ---

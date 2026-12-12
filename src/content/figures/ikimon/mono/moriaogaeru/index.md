@@ -32,7 +32,10 @@ coverImage: "img/moriaogaeru056.jpg"
 collectionImage: "img/moriaogaeru056.jpg"
 resources:
   guide:
-    image: "img/moriaogaerubook1.jpg"
+    images:
+      - "img/moriaogaerubook1.jpg"
+      - "img/moriaogaerubook2.jpg"
+      - "img/moriaogaerubook3.jpg"
     description: |
       いつもと比べて縦幅は2倍。
 ---

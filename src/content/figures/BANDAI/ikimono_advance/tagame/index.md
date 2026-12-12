@@ -29,7 +29,9 @@ coverImage: "img/tagame024.jpg"
 collectionImage: "img/tagame024.jpg"
 resources:
   guide:
-    image: "img/tagamebook1.jpg"
+    images:
+      - "img/tagamebook1.jpg"
+      - "img/tagamebook2.jpg"
     description: |
       今回、初めてオンライン版とカプセル版の両方を入手しました。 解説書も違うのですね。
   displayPop:

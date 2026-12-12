@@ -28,7 +28,9 @@ coverImage: "img/hikigaeru023.jpg"
 collectionImage: "img/hikigaeru023.jpg"
 resources:
   guide:
-    image: "img/hikigaerubook1.jpg"
+    images:
+      - "img/hikigaerubook1.jpg"
+      - "img/hikigaerubook2.jpg"
   displayPop:
     image: "img/hikigaeru018.jpg"
   capsule:

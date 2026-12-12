@@ -24,6 +24,8 @@ price: "300円"
 coverImage: "img/manekineko2_021.jpg"
 collectionImage: "001/manekineko2_009.jpg"
 resources:
+  guide:
+    image: "img/manekineko2book.jpg"
   displayPop:
     image: "img/manekineko2DP1.jpg"
 ---

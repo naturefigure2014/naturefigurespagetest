@@ -25,7 +25,9 @@ coverImage: "img/hukurou2_022.jpg"
 collectionImage: "img/hukurou2_022.jpg"
 resources:
   guide:
-    image: "img/hukurou2book1.jpg"
+    images:
+      - "img/hukurou2book1.jpg"
+      - "img/hukurou2book2.jpg"
   displayPop:
     image: "img/hukurou2DP.jpg"
 ---

@@ -27,7 +27,9 @@ coverImage: "img/funkorogashi029.jpg"
 collectionImage: "img/funkorogashi029.jpg"
 resources:
   guide:
-    image: "img/funkorogashibook1.jpg"
+    images:
+      - "img/funkorogashibook1.jpg"
+      - "img/funkorogashibook2.jpg"
   displayPop:
     image: "img/funkorogashiDP.jpg"
   package:

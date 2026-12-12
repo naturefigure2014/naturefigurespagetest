@@ -34,7 +34,9 @@ coverImage: "img/sawaganiPlus050.jpg"
 collectionImage: "img/sawaganiPlus050.jpg"
 resources:
   guide:
-    image: "img/sawaganiPlusBook1.jpg"
+    images:
+      - "img/sawaganiPlusBook1.jpg"
+      - "img/sawaganiPlusBook2.jpg"
     description: |
       個別解説書付き。
   displayPop:

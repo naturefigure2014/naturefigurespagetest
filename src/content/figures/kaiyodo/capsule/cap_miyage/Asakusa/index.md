@@ -33,7 +33,9 @@ coverImage: "img/asakusa022.jpg"
 collectionImage: "img/asakusa022.jpg"
 resources:
   guide:
-    image: "img/asakusabook1.jpg"
+    images:
+      - "img/asakusabook1.jpg"
+      - "img/asakusabook2.jpg"
   displayPop:
     image: "img/asakusaDP1.jpg"
 ---

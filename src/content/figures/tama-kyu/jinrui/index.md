@@ -26,6 +26,8 @@ freetag:
 coverImage: "img/jinrui001.jpg"
 collectionImage: "img/jinrui001.jpg"
 resources:
+  guide:
+    image: "img/jinruibook.jpg"
   displayPop:
     image: "img/jinruiDP.jpg"
 ---

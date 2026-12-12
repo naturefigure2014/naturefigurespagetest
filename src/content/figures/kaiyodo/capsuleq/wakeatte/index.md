@@ -23,7 +23,9 @@ coverImage: "img/wakeatte028.jpg"
 collectionImage: "img/wakeatte028.jpg"
 resources:
   guide:
-    image: "img/wakeattebook1.jpg"
+    images:
+      - "img/wakeattebook1.jpg"
+      - "img/wakeattebook2.jpg"
 ---
 
 ■概要<br />

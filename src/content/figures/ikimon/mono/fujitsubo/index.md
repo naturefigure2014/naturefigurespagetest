@@ -49,7 +49,11 @@ coverImage: "img/fujitsubo076.jpg"
 collectionImage: "img/fujitsubo076.jpg"
 resources:
   guide:
-    image: "img/fujitsubobook1.jpg"
+    images:
+      - "img/fujitsubobook1.jpg"
+      - "img/fujitsubobook2.jpg"
+      - "img/fujitsubobook3.jpg"
+      - "img/fujitsubobook4.jpg"
     description: |
       復刻版(MONO+)のもの。
 ---

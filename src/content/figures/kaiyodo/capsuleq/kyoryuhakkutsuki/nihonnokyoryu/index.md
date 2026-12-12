@@ -41,6 +41,9 @@ freetag:
     url: "https://kaiyodo.co.jp/items/capsule/museum-dinosaurjapan-of-dinosaur/"
 coverImage: "img/nihonnokyoryu004.jpg"
 collectionImage: "img/nihonnokyoryu004.jpg"
+resources:
+  guide:
+    image: "img/nihonnokyoryubook.jpg"
 ---
 
 ### 概要

@@ -24,7 +24,9 @@ coverImage: "img/imokore5_018.jpg"
 collectionImage: "img/imokore5_018.jpg"
 resources:
   guide:
-    image: "img/imokore5_book1.jpg"
+    images:
+      - "img/imokore5_book1.jpg"
+      - "img/imokore5_book2.jpg"
   displayPop:
     image: "img/imokore5_DP.jpg"
 ---

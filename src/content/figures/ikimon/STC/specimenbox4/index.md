@@ -31,6 +31,10 @@ freetag:
 coverImage: "img/specimenbox4_015.jpg"
 collectionImage: "img/specimenbox4_015.jpg"
 resources:
+  guide:
+    images:
+      - "img/specimenbox4_book1.jpg"
+      - "img/specimenbox4_book2.jpg"
   package:
     image: "img/specimenbox4_014.jpg"
     description: |

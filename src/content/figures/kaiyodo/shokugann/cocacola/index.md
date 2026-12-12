@@ -35,7 +35,9 @@ coverImage: "img/cocacola035.jpg"
 collectionImage: "img/cocacola035.jpg"
 resources:
   guide:
-    image: "img/cocacolabook1.jpg"
+    images:
+      - "img/cocacolabook1.jpg"
+      - "img/cocacolabook2.jpg"
   package:
     image: "img/cocacolahako1.jpg"
 ---

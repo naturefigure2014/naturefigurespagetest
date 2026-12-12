@@ -24,7 +24,9 @@ coverImage: "img/uokore014.jpg"
 collectionImage: "img/uokore014.jpg"
 resources:
   guide:
-    image: "img/uokorebook1.jpg"
+    images:
+      - "img/uokorebook1.jpg"
+      - "img/uokorebook2.jpg"
 ---
 
 ■概要<br />

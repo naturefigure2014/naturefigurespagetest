@@ -21,6 +21,9 @@ releaseStart: "2017.08"
 price: "400円"
 coverImage: "img/nihonnoshiro2_013.jpg"
 collectionImage: "img/nihonnoshiro2_013.jpg"
+resources:
+  guide:
+    image: "img/nihonnoshiro2_book.jpg"
 ---
 
 ### 概要

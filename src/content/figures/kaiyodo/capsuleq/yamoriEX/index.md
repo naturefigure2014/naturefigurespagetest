@@ -25,7 +25,9 @@ coverImage: "img/yamoritEX029.jpg"
 collectionImage: "img/yamoritEX029.jpg"
 resources:
   guide:
-    image: "img/yamoriEXbook2.jpg"
+    images:
+      - "img/yamoriEXbook2.jpg"
+      - "img/yamoriEXbook1.jpg"
   displayPop:
     image: "img/yamoriEX028.jpg"
 topics:

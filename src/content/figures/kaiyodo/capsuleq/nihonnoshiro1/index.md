@@ -23,7 +23,9 @@ coverImage: "img/nihonnoshiro014.jpg"
 collectionImage: "img/nihonnoshiro014.jpg"
 resources:
   guide:
-    image: "img/nihonnoshirobook1.jpg"
+    images:
+      - "img/nihonnoshirobook1.jpg"
+      - "img/nihonnoshirobook2.jpg"
   displayPop:
     image: "img/nihonnoshiroDP.jpg"
 ---

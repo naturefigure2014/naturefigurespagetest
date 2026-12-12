@@ -34,7 +34,9 @@ coverImage: "img/fukuoka030.jpg"
 collectionImage: "img/fukuoka030.jpg"
 resources:
   guide:
-    image: "img/fukuokabook1.jpg"
+    images:
+      - "img/fukuokabook1.jpg"
+      - "img/fukuokabook2.jpg"
   displayPop:
     image: "img/fukuokaDP.jpg"
     description: |

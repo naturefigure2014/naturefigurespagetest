@@ -28,7 +28,9 @@ coverImage: "img/fukuragaeru018.jpg"
 collectionImage: "img/fukuragaeru018.jpg"
 resources:
   guide:
-    image: "img/fukuragaerubook1.jpg"
+    images:
+      - "img/fukuragaerubook1.jpg"
+      - "img/fukuragaerubook2.jpg"
   displayPop:
     image: "img/fukuragaeruDP.jpg"
 ---

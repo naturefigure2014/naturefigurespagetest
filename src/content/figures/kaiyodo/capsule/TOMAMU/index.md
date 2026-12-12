@@ -30,7 +30,9 @@ coverImage: "img/tomamu005.jpg"
 collectionImage: "img/tomamu005.jpg"
 resources:
   guide:
-    image: "img/tomamubook1.jpg"
+    images:
+      - "img/tomamubook1.jpg"
+      - "img/tomamubook2.jpg"
 ---
 
 ### 概要

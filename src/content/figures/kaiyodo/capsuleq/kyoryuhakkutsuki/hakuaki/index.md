@@ -40,7 +40,10 @@ coverImage: "img/hakuaki016.jpg"
 collectionImage: "img/hakuaki016.jpg"
 resources:
   guide:
-    image: "img/hakuakibook.jpg"
+    images:
+      - "img/hakuakibook.jpg"
+      - "img/hakuakibook3.jpg"
+      - "img/hakuakibook4.jpg"
 ---
 
 ### 概要

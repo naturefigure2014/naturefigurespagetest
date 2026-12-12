@@ -31,7 +31,9 @@ coverImage: "img/caucasus032.jpg"
 collectionImage: "img/caucasus032.jpg"
 resources:
   guide:
-    image: "img/caucasusbook1.jpg"
+    images:
+      - "img/caucasusbook1.jpg"
+      - "img/caucasusbook2.jpg"
 ---
 
 ### 概要

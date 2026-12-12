@@ -24,7 +24,9 @@ coverImage: "img/aibo022.jpg"
 collectionImage: "img/aibo022.jpg"
 resources:
   guide:
-    image: "img/aibobook1.jpg"
+    images:
+      - "img/aibobook1.jpg"
+      - "img/aibobook2.jpg"
   package:
     image: "img/aibohako.jpg"
 ---

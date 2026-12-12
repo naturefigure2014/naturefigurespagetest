@@ -36,7 +36,9 @@ coverImage: "img/ueno030.jpg"
 collectionImage: "img/ueno030.jpg"
 resources:
   guide:
-    image: "img/uenobook1.jpg"
+    images:
+      - "img/uenobook1.jpg"
+      - "img/uenobook2.jpg"
   displayPop:
     image: "img/uenoDP.jpg"
 ---

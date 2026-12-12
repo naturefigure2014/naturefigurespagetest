@@ -38,7 +38,9 @@ coverImage: "img/hokkaido4_001.jpg"
 collectionImage: "img/hokkaido4_001.jpg"
 resources:
   guide:
-    image: "img/hokkaido4book1.jpg"
+    images:
+      - "img/hokkaido4book1.jpg"
+      - "img/hokkaido4book2.jpg"
     description: |
       これまでの北海道フィギュアみやげシリーズの解説書と違い、A5サイズ。
 ---

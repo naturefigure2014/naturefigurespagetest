@@ -31,6 +31,11 @@ freetag:
 coverImage: "img/wagatenn_1_starter007.jpg"
 collectionImage: "img/wagatenn_1_starter007.jpg"
 resources:
+  guide:
+    images:
+      - "img/wagatenbook.jpg"
+      - "img/wagatenbook2.jpg"
+      - "img/wagatenbook3.jpg"
   package:
     image: "img/wagatenhukuro.jpg"
 ---

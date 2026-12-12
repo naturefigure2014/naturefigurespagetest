@@ -45,6 +45,10 @@ freetag:
 coverImage: "img/ouritsu2whiteAll.jpg"
 collectionImage: "img/ouritsu2whiteAll.jpg"
 resources:
+  guide:
+    images:
+      - "img/ouritsu2Wbook1.jpg"
+      - "img/ouritsu2Wbook2.jpg"
   package:
     image: "img/ouritsu2Whako.jpg"
     description: |

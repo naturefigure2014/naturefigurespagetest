@@ -37,7 +37,9 @@ coverImage: "img/yamanote2_024.jpg"
 collectionImage: "img/yamanote2_024.jpg"
 resources:
   guide:
-    image: "img/yamanote2book1.jpg"
+    images:
+      - "img/yamanote2book1.jpg"
+      - "img/yamanote2book2.jpg"
   displayPop:
     image: "img/yamanote2DP.jpg"
 ---

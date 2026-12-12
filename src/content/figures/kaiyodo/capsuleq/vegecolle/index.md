@@ -23,7 +23,9 @@ coverImage: "img/vege025.jpg"
 collectionImage: "001/vege001.jpg"
 resources:
   guide:
-    image: "img/vegebook1.jpg"
+    images:
+      - "img/vegebook1.jpg"
+      - "img/vegebook2.jpg"
 ---
 
 ■概要<br />

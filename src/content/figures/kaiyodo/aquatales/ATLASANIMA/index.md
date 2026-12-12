@@ -40,7 +40,9 @@ coverImage: "img/atlasanima028.jpg"
 collectionImage: "img/atlasanima028.jpg"
 resources:
   guide:
-    image: "img/atlasanimabook1.jpg"
+    images:
+      - "img/atlasanimabook1.jpg"
+      - "img/atlasanimabook2.jpg"
   capsule:
     image: "enosui/enosui2/img/enosui2cap.jpg"
 ---

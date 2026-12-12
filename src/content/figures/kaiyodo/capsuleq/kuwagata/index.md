@@ -24,7 +24,9 @@ coverImage: "img/kuwagata024.jpg"
 collectionImage: "img/kuwagata023.jpg"
 resources:
   guide:
-    image: "img/kuwagatabook1.jpg"
+    images:
+      - "img/kuwagatabook1.jpg"
+      - "img/kuwagatabook2.jpg"
 ---
 
 ### 概要

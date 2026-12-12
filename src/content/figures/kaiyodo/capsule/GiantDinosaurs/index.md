@@ -33,7 +33,9 @@ coverImage: "img/GiantDinosaurs038.jpg"
 collectionImage: "img/GiantDinosaurs038.jpg"
 resources:
   guide:
-    image: "img/GiantDinosaurs_book1.jpg"
+    images:
+      - "img/GiantDinosaurs_book1.jpg"
+      - "img/GiantDinosaurs_book2.jpg"
   displayPop:
     image: "blog/img2024_07_12/blog20241214_144.jpg"
   capsule:

@@ -41,6 +41,14 @@ freetag:
 coverImage: "img/osaka030.jpg"
 collectionImage: "img/osaka030.jpg"
 resources:
+  guide:
+    images:
+      - "img/osakabook11.jpg"
+      - "img/osakabook12.jpg"
+      - "img/osakabook21.jpg"
+      - "img/osakabook22.jpg"
+      - "img/osakabook31.jpg"
+      - "img/osakabook32.jpg"
   displayPop:
     image: "img/osakaDP3.jpg"
 ---

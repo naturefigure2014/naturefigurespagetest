@@ -22,7 +22,9 @@ coverImage: "001/glico4_005.jpg"
 collectionImage: "001/glico4_005.jpg"
 resources:
   guide:
-    image: "img/glico4_book1.jpg"
+    images:
+      - "img/glico4_book1.jpg"
+      - "img/glico4_book2.jpg"
   package:
     image: "img/glico4_pack1.jpg"
 ---

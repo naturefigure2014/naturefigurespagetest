@@ -26,7 +26,9 @@ coverImage: "img/kumamushi018.jpg"
 collectionImage: "img/kumamushi018.jpg"
 resources:
   guide:
-    image: "img/kumamushibook1.jpg"
+    images:
+      - "img/kumamushibook1.jpg"
+      - "img/kumamushibook2.jpg"
   displayPop:
     image: "img/kumamushiDP.jpg"
 topics:

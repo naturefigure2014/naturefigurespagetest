@@ -25,6 +25,8 @@ freetag:
 coverImage: "img/seiryu018.jpg"
 collectionImage: "img/seiryu018.jpg"
 resources:
+  guide:
+    image: "img/seiryubook.jpg"
   displayPop:
     image: "img/seiryuDP.jpg"
 ---

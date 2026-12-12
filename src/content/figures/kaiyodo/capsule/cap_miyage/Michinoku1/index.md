@@ -38,7 +38,9 @@ coverImage: "img/michinoku1_041.jpg"
 collectionImage: "img/michinoku1_041.jpg"
 resources:
   guide:
-    image: "img/michinoku1book1.jpg"
+    images:
+      - "img/michinoku1book1.jpg"
+      - "img/michinoku1book2.jpg"
 ---
 
 ### 概要

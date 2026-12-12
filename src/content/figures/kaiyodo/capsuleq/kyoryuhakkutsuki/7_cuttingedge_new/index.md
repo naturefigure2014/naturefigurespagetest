@@ -37,7 +37,9 @@ coverImage: "img/cuttingedge_new028.jpg"
 collectionImage: "img/cuttingedge_new028.jpg"
 resources:
   guide:
-    image: "img/cuttingedge_new_book1.jpg"
+    images:
+      - "img/cuttingedge_new_book1.jpg"
+      - "img/cuttingedge_new_book2.jpg"
   displayPop:
     image: "img/cuttingedge_new027.jpg"
 ---

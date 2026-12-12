@@ -26,7 +26,9 @@ coverImage: "img/onitama021.jpg"
 collectionImage: "img/onitama021.jpg"
 resources:
   guide:
-    image: "img/onitamabook1.jpg"
+    images:
+      - "img/onitamabook1.jpg"
+      - "img/onitamabook2.jpg"
   displayPop:
     image: "img/onitamaDP.jpg"
 ---

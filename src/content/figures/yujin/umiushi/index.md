@@ -30,6 +30,9 @@ freetag:
     url: "https://www.takaratomy-arts.co.jp/items/item.html?n=Y979668"
 coverImage: "img/umiushi007.jpg"
 collectionImage: "img/umiushi007.jpg"
+resources:
+  guide:
+    image: "img/umiushibook.jpg"
 ---
 
 ### 概要

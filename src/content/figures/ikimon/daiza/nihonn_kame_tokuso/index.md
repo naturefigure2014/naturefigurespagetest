@@ -36,7 +36,9 @@ coverImage: "img/nihonn_kame_tokuso039.jpg"
 collectionImage: "img/nihonn_kame_tokuso039.jpg"
 resources:
   guide:
-    image: "img/nihonn_kame_tokusobook1.jpg"
+    images:
+      - "img/nihonn_kame_tokusobook1.jpg"
+      - "img/nihonn_kame_tokusobook2.jpg"
   displayPop:
     image: "img/nihonn_kame_tokusoDP1.jpg"
 relatedPostEmbed: |

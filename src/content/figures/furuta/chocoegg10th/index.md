@@ -35,6 +35,9 @@ tags:
   - "-"
 coverImage: "img/choco10th_046.JPG"
 collectionImage: "img/choco10th_046.JPG"
+resources:
+  guide:
+    image: "img/chocoegg10thbook.jpg"
 ---
 
 ### 概要

@@ -26,7 +26,9 @@ coverImage: "img/osaifugaeru027.jpg"
 collectionImage: "img/osaifugaeru027.jpg"
 resources:
   guide:
-    image: "img/osaifugaerubook1.jpg"
+    images:
+      - "img/osaifugaerubook1.jpg"
+      - "img/osaifugaerubook2.jpg"
   displayPop:
     image: "img/osaifugaeruDP1.jpg"
 topics:

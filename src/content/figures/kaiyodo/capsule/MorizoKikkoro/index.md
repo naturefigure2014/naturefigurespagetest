@@ -31,6 +31,11 @@ freetag:
 coverImage: "img/morizo017.jpg"
 collectionImage: "img/morizo017.jpg"
 resources:
+  guide:
+    images:
+      - "img/morizobook1.jpg"
+      - "img/morizobook2.jpg"
+      - "img/morizobook3.jpg"
   package:
     image: "img/morizo020.jpg"
 ---

@@ -21,6 +21,8 @@ price: "400円"
 coverImage: "img/ezono014.jpg"
 collectionImage: "img/ezono014.jpg"
 resources:
+  guide:
+    image: "img/ezonobook.jpg"
   displayPop:
     image: "img/ezonoDP1.jpg"
 ---

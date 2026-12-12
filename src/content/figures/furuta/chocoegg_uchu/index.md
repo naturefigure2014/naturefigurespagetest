@@ -40,7 +40,9 @@ coverImage: "img/uchu019.jpg"
 collectionImage: "img/uchu019.jpg"
 resources:
   guide:
-    image: "img/uchubook1.jpg"
+    images:
+      - "img/uchubook1.jpg"
+      - "img/uchubook2.jpg"
   package:
     image: "img/uchu049.jpg"
 ---
