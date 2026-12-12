@@ -7,8 +7,8 @@ sculptor: "真島欽一（工房金竜）"
 seriesName: "-"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
-price: "8,800円 販売開始：201２年３月？"
-releaseStart: "201２.03"
+price: "8,800円"
+releaseStart: "2012.03"
 genre:
   - "-"
 tags:
