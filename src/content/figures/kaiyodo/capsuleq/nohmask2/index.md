@@ -19,7 +19,7 @@ figureIds:
 releaseStart: "2016.02"
 price: "300円"
 coverImage: "img/black_dummy.png"
-collectionImage: "img/black_dummy.png"
+collectionImage: "001/nohmask2_001.jpg"
 ---
 
 ■概要<br />
