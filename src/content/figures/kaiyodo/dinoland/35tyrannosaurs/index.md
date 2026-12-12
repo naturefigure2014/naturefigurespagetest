@@ -2,6 +2,7 @@
 title: "1/35 スケールソフトビニールキット ティラノサウルス -TYPEⅡ-"
 description: ""
 contentType: figure
+speciesImagePriority: 20
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
