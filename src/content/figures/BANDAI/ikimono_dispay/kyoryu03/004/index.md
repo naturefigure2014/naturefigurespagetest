@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_dispay/kyoryu03
 figureId: "004"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "竹内しんぜん"
 species: "プテラノドン"
 speciesGroup: "翼竜類"
 price: "1,000円"
