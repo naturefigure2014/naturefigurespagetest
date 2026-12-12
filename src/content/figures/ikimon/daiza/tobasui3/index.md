@@ -32,6 +32,11 @@ freetag:
     value: "コチラ"
 coverImage: "img/tobasui3_071.jpg"
 collectionImage: "img/tobasui3_071.jpg"
+resources:
+  guide:
+    images:
+      - "img/dobasuibook.jpg"
+      - "img/tobasui3040.jpg"
 ---
 
 ### 概要

@@ -91,6 +91,9 @@ freetag:
     value: "松村しのぶ"
 coverImage: "img/chocora2all1.jpg"
 collectionImage: "img/chocora2all1.jpg"
+resources:
+  guide:
+    image: "img/chocora2kaisetsu.jpg"
 ---
 
 ### 概要

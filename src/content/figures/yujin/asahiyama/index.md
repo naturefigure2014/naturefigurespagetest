@@ -27,7 +27,10 @@ coverImage: "img/genn304.jpg"
 collectionImage: "img/genn304.jpg"
 resources:
   guide:
-    image: "img/asahiyamabook1.jpg"
+    images:
+      - "img/asahiyamabook1.jpg"
+      - "img/asahiyamabook2.jpg"
+      - "img/asahiyamabook3.jpg"
 ---
 
 ### 概要

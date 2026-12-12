@@ -43,7 +43,9 @@ coverImage: "img/okinawa058.jpg"
 collectionImage: "img/okinawa058.jpg"
 resources:
   guide:
-    image: "img/okinawabook1.jpg"
+    images:
+      - "img/okinawabook1.jpg"
+      - "../img/okinawabook2.jpg"
   package:
     image: "img/okinawa005.jpg"
 ---

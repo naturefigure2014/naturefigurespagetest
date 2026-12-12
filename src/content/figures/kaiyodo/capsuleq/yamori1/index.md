@@ -25,7 +25,9 @@ coverImage: "img/yamori1_001.jpg"
 collectionImage: "img/yamori1_001.jpg"
 resources:
   guide:
-    image: "img/reopabook1.jpg"
+    images:
+      - "img/reopabook1.jpg"
+      - "img/reopabook2.jpg"
 ---
 
 ■概要<br />

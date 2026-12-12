@@ -41,7 +41,9 @@ coverImage: "img/michinoku028.jpg"
 collectionImage: "img/michinoku028.jpg"
 resources:
   guide:
-    image: "img/michinokubook2.jpg"
+    images:
+      - "img/michinokubook2.jpg"
+      - "../img/michinokubook1.jpg"
   package:
     image: "img/michinoku011.jpg"
     description: |

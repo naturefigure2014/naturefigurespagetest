@@ -33,7 +33,9 @@ coverImage: "img/deep_sea_life006.jpg"
 collectionImage: "img/deep_sea_life006.jpg"
 resources:
   guide:
-    image: "img/shinnkaiseibutsubook1.jpg"
+    images:
+      - "img/shinnkaiseibutsubook1.jpg"
+      - "img/shinnkaiseibutsubook2.jpg"
     description: |
       今回は個別解説書ではなく、初期のカプセルQミュージアムで見られたサイズの共通の解説書。
 ---

@@ -44,7 +44,9 @@ coverImage: "img/ougon013.jpg"
 collectionImage: "img/ougon013.jpg"
 resources:
   guide:
-    image: "img/ougonnbook.jpg"
+    images:
+      - "img/ougonnbook.jpg"
+      - "img/ougonnbook2.jpg"
   displayPop:
     image: "img/ougonDP1.jpg"
 relatedPostEmbed: |

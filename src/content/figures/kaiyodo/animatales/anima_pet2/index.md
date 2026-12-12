@@ -59,7 +59,9 @@ coverImage: "img/anima_pet2_001.jpg"
 collectionImage: "img/anima_pet2_001.jpg"
 resources:
   guide:
-    image: "img/pet2book1.jpg"
+    images:
+      - "img/pet2book1.jpg"
+      - "img/pet2book2.jpg"
   package:
     image: "img/pet2hako.jpg"
 topics:

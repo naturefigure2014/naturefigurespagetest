@@ -24,7 +24,9 @@ relatedTitles:
   - kaiyodo/capsuleq/chinnzyu2
 resources:
   guide:
-    image: "img/chinju1book.jpg"
+    images:
+      - "img/chinju1book.jpg"
+      - "img/chinju1book2.jpg"
   displayPop:
     image: "img/chinzyuDP1.jpg"
 ---

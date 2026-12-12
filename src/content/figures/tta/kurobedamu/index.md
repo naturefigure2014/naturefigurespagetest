@@ -30,7 +30,9 @@ coverImage: "img/kurobe001.jpg"
 collectionImage: "img/kurobe001.jpg"
 resources:
   guide:
-    image: "img/kurobebook.jpg"
+    images:
+      - "img/kurobebook.jpg"
+      - "img/kurobe015.jpg"
     description: |
       しっかりと解説書になっています。 ライチョウ以外はダムカード（小）が付属。
 ---

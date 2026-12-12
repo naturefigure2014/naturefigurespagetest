@@ -24,7 +24,9 @@ coverImage: "img/magnet009.jpg"
 collectionImage: "img/magnet004.jpg"
 resources:
   guide:
-    image: "img/magnetbook1.jpg"
+    images:
+      - "img/magnetbook1.jpg"
+      - "img/magnetbook2.jpg"
 ---
 
 ■概要<br />

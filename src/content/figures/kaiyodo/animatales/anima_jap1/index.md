@@ -49,7 +49,9 @@ coverImage: "img/anima_jap1_033.jpg"
 collectionImage: "img/anima_jap1_033.jpg"
 resources:
   guide:
-    image: "img/anima1book.jpg"
+    images:
+      - "img/anima1book.jpg"
+      - "img/anima1book2.jpg"
 topics:
   - title: "パッケージ(最初期)"
     images:

@@ -32,6 +32,9 @@ freetag:
     value: "佐藤純也"
 coverImage: "img/ogasawara101.jpg"
 collectionImage: "img/ogasawara101.jpg"
+resources:
+  guide:
+    image: "img/ogasawarabook.jpg"
 ---
 
 ### 概要

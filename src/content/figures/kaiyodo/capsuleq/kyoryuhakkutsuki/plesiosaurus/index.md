@@ -39,7 +39,9 @@ coverImage: "img/plesiosaurus012.jpg"
 collectionImage: "img/plesiosaurus012.jpg"
 resources:
   guide:
-    image: "img/presiobook1.jpg"
+    images:
+      - "img/presiobook1.jpg"
+      - "img/presiobook2.jpg"
 ---
 
 ### 概要

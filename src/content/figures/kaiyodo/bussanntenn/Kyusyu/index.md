@@ -39,7 +39,9 @@ coverImage: "img/kyusyu060.jpg"
 collectionImage: "img/kyusyu060.jpg"
 resources:
   guide:
-    image: "img/kyusyubook1.jpg"
+    images:
+      - "img/kyusyubook1.jpg"
+      - "../img/kyusyubook2.jpg"
 ---
 
 ### 概要

@@ -37,6 +37,9 @@ freetag:
     value: "奇譚クラブ"
 coverImage: "img/kaiyukan087.jpg"
 collectionImage: "img/kaiyukan087.jpg"
+resources:
+  guide:
+    image: "img/kaiyukanndaizabook.jpg"
 ---
 
 ### 概要

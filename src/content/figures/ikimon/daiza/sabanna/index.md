@@ -37,6 +37,9 @@ freetag:
     url: "https://naturetechnicolour.com/ntc_savanna/"
 coverImage: "img/sabanna082.jpg"
 collectionImage: "img/sabanna082.jpg"
+resources:
+  guide:
+    image: "img/sabannabook.jpg"
 ---
 
 ### 概要

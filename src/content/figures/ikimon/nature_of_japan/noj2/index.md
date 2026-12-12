@@ -34,6 +34,9 @@ freetag:
     value: "ネイチャーテクニカラー公式 、 特設サイト"
 coverImage: "img/noj2_092.jpg"
 collectionImage: "img/noj2_092.jpg"
+resources:
+  guide:
+    image: "img/noj2book.jpg"
 ---
 
 ### 概要
