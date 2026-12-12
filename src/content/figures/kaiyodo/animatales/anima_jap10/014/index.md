@@ -2,6 +2,7 @@
 title: "233a.アブラゼミ(幼虫)地中生活期"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap10
 figureId: "014"
 maker: "海洋堂"

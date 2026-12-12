@@ -2,6 +2,7 @@
 title: "オニオオハシ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/NTC500/ookinaoohashi
 figureId: "001"
 maker: "いきもん"

@@ -2,6 +2,7 @@
 title: "サワガニ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/nature_of_japan/noj2
 figureId: "007"
 maker: "いきもん"

@@ -2,6 +2,7 @@
 title: "ザトウクジラ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/kaiyo1
 figureId: "001"
 maker: "奇譚クラブ"

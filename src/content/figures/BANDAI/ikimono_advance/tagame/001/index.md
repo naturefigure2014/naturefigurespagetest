@@ -2,6 +2,7 @@
 title: "タガメ（ライトカラー）"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: BANDAI/ikimono_advance/tagame
 figureId: "001"
 maker: "バンダイ"

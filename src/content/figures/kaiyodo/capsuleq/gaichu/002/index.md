@@ -2,6 +2,7 @@
 title: "クロゴキブリ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsuleq/gaichu
 figureId: "002"
 species: "クロゴキブリ"

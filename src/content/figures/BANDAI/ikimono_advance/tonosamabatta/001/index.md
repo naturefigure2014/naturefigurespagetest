@@ -2,6 +2,7 @@
 title: "トノサマバッタ（緑色）"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: BANDAI/ikimono_advance/tonosamabatta
 figureId: "001"
 maker: "バンダイ"

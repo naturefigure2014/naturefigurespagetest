@@ -2,6 +2,7 @@
 title: "オオサンショウウオ (在来種)"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/aquatales/kyoto
 figureId: "001"
 maker: "海洋堂"

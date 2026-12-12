@@ -2,6 +2,7 @@
 title: "デスストーカー（オブトサソリ）"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsuleq/yudokukikenn
 figureId: "005"
 species: "デスストーカー"

@@ -2,6 +2,7 @@
 title: "ウロコフネタマガイ（汚スケ）"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/mono/shinkaiseibutsu1
 figureId: "007"
 maker: "いきもん"

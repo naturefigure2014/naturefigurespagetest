@@ -2,6 +2,7 @@
 title: "シーラカンス(幼魚)"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/poly_aquatales1
 figureId: "002"
 maker: "海洋堂"

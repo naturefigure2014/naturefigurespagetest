@@ -2,6 +2,7 @@
 title: "パラサウロロフス"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsule/kyoryuhaku2016
 figureId: "003"
 maker: "海洋堂"

@@ -2,6 +2,7 @@
 title: "アオウミウシ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/mono/umibenoikimono
 figureId: "001"
 maker: "いきもん"

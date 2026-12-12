@@ -2,6 +2,7 @@
 title: "二ホンアマガエル"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/kaeru
 figureId: "001"
 maker: "奇譚クラブ"

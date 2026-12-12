@@ -2,6 +2,7 @@
 title: "ギフチョウ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap1
 figureId: "006"
 maker: "海洋堂"

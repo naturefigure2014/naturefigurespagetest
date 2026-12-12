@@ -2,6 +2,7 @@
 title: "ゲンジボタル あか"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/mono/hotaru
 figureId: "001"
 maker: "キタンクラブ"

@@ -2,6 +2,7 @@
 title: "ムラサキウニ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/mono/kyokuhi
 figureId: "001"
 maker: "いきもん"

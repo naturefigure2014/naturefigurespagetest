@@ -2,6 +2,7 @@
 title: "カクレクマノミ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/kaiyo1
 figureId: "008"
 maker: "奇譚クラブ"

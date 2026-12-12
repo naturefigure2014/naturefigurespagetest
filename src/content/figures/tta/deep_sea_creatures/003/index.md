@@ -2,6 +2,7 @@
 title: "オオグチボヤ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: tta/deep_sea_creatures
 figureId: "003"
 maker: "タカラトミーアーツ"

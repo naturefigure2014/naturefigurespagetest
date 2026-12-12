@@ -2,6 +2,7 @@
 title: "シークレット"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/aquatales/enosui/hukkoku
 figureId: "009"
 maker: "海洋堂"

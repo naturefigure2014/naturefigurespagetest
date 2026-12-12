@@ -2,6 +2,7 @@
 title: "クエ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: yujin/kaisuigyo2
 figureId: "015"
 maker: "ユージン"

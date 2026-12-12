@@ -2,6 +2,7 @@
 title: "オウサマペンギン、ジェンツーペンギン"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/kaiyukann
 figureId: "005"
 maker: "海遊館"

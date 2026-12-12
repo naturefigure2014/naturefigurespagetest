@@ -2,6 +2,7 @@
 title: "カタマイマイ(ブラウン)"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/aquatales/sumida
 figureId: "002"
 maker: "海洋堂"

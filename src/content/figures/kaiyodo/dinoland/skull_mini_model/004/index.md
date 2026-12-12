@@ -2,6 +2,7 @@
 title: "パキケファロサウルス"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/dinoland/skull_mini_model
 figureId: "004"
 species: "パキケファロサウルス"

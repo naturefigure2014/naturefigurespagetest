@@ -2,6 +2,7 @@
 title: "ダイオウグソクムシ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/mono/gusoku
 figureId: "001"
 maker: "いきもん"

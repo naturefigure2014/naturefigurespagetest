@@ -2,6 +2,7 @@
 title: "ケツァルコアトルス"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/7_cuttingedge
 figureId: "005"
 maker: "海洋堂"

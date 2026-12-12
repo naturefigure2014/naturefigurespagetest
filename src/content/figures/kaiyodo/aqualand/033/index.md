@@ -3,6 +3,7 @@ collectionStatus: "notOwned"
 title: "クロマグロ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 seriesName: "水生動物モデルコレクション[アクアランド]"
 figureId: "AQS-033"
 maker: "海洋堂"

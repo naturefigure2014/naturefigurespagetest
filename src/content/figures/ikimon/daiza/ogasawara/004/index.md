@@ -2,6 +2,7 @@
 title: "ムラサキオカヤドカリ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/ogasawara
 figureId: "004"
 maker: "奇譚クラブ"

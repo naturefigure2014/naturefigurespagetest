@@ -2,6 +2,7 @@
 title: "ハダカデバネズミ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/sabanna
 figureId: "010"
 maker: "奇譚クラブ"

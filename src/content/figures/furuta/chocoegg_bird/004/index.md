@@ -2,6 +2,7 @@
 title: "アカゲラ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: furuta/chocoegg_bird
 figureId: "004"
 maker: "フルタ"

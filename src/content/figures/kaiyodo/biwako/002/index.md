@@ -2,6 +2,7 @@
 title: "オオクチバス"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/biwako
 figureId: "002"
 maker: "海洋堂"

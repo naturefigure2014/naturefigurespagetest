@@ -2,6 +2,7 @@
 title: "03.異常巻きアンモナイト・ニッポニデス"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsule/kokuritsu_capsule
 figureId: "003"
 maker: "海洋堂"

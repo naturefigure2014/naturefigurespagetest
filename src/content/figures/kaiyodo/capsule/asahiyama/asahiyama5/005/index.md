@@ -2,6 +2,7 @@
 title: "5.オジロワシ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsule/asahiyama/asahiyama5
 figureId: "005"
 maker: "海洋堂"

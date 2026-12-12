@@ -2,6 +2,7 @@
 title: "クマムシ（イメージカラー彩色/通常版）"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: tta/genn_kumamushi
 figureId: "001"
 maker: "タカラトミーアーツ"

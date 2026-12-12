@@ -2,6 +2,7 @@
 title: "SECRET. ユウゼン"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/ogasawara
 figureId: "008"
 maker: "奇譚クラブ"

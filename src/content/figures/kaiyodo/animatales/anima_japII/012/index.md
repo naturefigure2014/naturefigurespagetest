@@ -2,6 +2,7 @@
 title: "オキナワキムラグモ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_japII
 figureId: "012"
 maker: "海洋堂"

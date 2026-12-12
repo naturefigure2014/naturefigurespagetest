@@ -2,6 +2,7 @@
 title: "S07a.ツチノコ(Ⅱ)\"短胴\"関西型"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap10
 figureId: "021"
 maker: "海洋堂"

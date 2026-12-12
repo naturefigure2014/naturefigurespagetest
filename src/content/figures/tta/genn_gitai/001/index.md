@@ -2,6 +2,7 @@
 title: "オオコノハムシ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: tta/genn_gitai
 figureId: "001"
 maker: "タカラトミーアーツ"

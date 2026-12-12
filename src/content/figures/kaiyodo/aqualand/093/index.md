@@ -3,6 +3,7 @@ collectionStatus: "notOwned"
 title: "マガレイ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 seriesName: "水生動物モデルコレクション[アクアランド]"
 figureId: "AQS-093"
 maker: "海洋堂"

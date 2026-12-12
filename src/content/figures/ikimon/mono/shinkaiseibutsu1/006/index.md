@@ -2,6 +2,7 @@
 title: "ギガントキプリス"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/mono/shinkaiseibutsu1
 figureId: "006"
 maker: "いきもん"

@@ -2,6 +2,7 @@
 title: "アノマロカリス"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsule/seimeishinnka
 figureId: "001"
 maker: "海洋堂"

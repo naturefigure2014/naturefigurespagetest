@@ -2,6 +2,7 @@
 title: "ニホンヤモリ(捕食)"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/mono/tokage_yamori
 figureId: "001"
 maker: "奇譚クラブ"

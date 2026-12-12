@@ -2,6 +2,7 @@
 title: "アフリカゾウ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/sabanna
 figureId: "002"
 maker: "奇譚クラブ"

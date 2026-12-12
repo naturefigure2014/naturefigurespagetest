@@ -2,6 +2,7 @@
 title: "SP01.ムカシトカゲ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/dinotales/dinotales2
 figureId: "025"
 maker: "海洋堂"

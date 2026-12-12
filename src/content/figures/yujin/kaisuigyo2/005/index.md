@@ -2,6 +2,7 @@
 title: "ブリ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: yujin/kaisuigyo2
 figureId: "005"
 maker: "ユージン"

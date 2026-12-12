@@ -2,6 +2,7 @@
 title: "アユ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/seiryu
 figureId: "001"
 maker: "奇譚クラブ"

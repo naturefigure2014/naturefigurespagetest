@@ -2,6 +2,7 @@
 title: "ルリカケス"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap3
 figureId: "081"
 maker: "海洋堂"

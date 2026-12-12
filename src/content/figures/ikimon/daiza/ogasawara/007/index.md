@@ -2,6 +2,7 @@
 title: "メグロ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/ogasawara
 figureId: "007"
 maker: "奇譚クラブ"

@@ -2,6 +2,7 @@
 title: "下敷き"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/chocoegg_hansoku
 figureId: "002"
 maker: "海洋堂"

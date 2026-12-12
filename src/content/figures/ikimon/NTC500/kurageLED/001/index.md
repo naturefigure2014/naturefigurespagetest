@@ -2,6 +2,7 @@
 title: "パシフィックシーネットル"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/NTC500/kurageLED
 figureId: "001"
 maker: "-"
