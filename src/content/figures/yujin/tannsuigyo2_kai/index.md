@@ -1,5 +1,5 @@
 ---
-title: "原色淡水魚図鑑II 改訂版 ＋コレクションボックス限定品"
+title: "原色淡水魚図鑑II 改訂版"
 description: ""
 contentType: title
 relatedTitles:
@@ -43,8 +43,6 @@ collectionImage: "img/genn_tannsuigyo2_kai003.jpg"
 resources:
   guide:
     image: "img/tannsuigyo2kaibook.jpg"
-    description: |
-      ↓↓以下はボックス付属品↓↓
 ---
 
 販売開始時期：2005年10月　価格：100円　発売元：YUJIN<br />

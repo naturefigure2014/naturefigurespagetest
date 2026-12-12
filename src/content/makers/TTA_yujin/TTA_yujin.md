@@ -18,6 +18,7 @@ seriesSections:
       - yujin/tannsuigyo1_kai
       - yujin/tannsuigyo2
       - yujin/tannsuigyo2_kai
+      - yujin/tannsuigyo_BOX
       - yujin/kannshogyo
       - yujin/kannshogyo_kai
       - yujin/kaisuigyo1

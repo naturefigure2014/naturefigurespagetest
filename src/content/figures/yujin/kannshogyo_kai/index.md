@@ -1,5 +1,5 @@
 ---
-title: "ユージン 原色鑑賞魚図鑑 I 【改訂増補版】"
+title: "原色鑑賞魚図鑑 I 【改訂増補版】"
 description: ""
 contentType: title
 relatedTitles:
