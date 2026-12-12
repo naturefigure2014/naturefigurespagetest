@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_dispay/kyoryu02
 figureId: "003"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "竹内しんぜん"
 species: "スティラコサウルス"
 speciesGroup: "角竜類"
 price: "1,000円"
