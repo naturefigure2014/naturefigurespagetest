@@ -70,6 +70,12 @@ topics:
       - "img/matsumura003.jpg"
     comment: |
       作例。1枚目の塗装を参考にしました。
+  - title: ""
+    images:
+      - "img/matsumura003.jpg"
+      - "img/matsumura073.jpg"
+    comment: |
+      シリーズ ： DINOLAND スケール ： 1/35 販売形態 ： ソフビキット・完成品。 発見 ： フィギュアミュージアム黒壁(2016, 2) 発見 ： ホビー館四万十(2019, 7)
 ---
 
 ### 概要

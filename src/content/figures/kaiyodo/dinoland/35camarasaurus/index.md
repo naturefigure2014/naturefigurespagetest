@@ -50,6 +50,17 @@ topics:
   - title: ""
     images:
       - "img/camara021.jpg"
+  - title: ""
+    images:
+      - "img/matsumura057.jpg"
+      - "img/matsumura092.jpg"
+    comment: |
+      シリーズ ： DINOLAND スケール ： 1/35 販売形態 ： ソフビキット 左：フィギュアミュージアム黒壁(2016, 2) 右： GO!GO!海洋堂展（名古屋会場）(2019, 8)
+  - title: ""
+    images:
+      - "img/matsumura091.jpg"
+    comment: |
+      発見 ： ホビー館四万十(2019, 7)
 ---
 
 原型制作：松村しのぶ<br />

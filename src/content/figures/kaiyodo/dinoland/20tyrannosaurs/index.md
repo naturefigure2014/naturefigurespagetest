@@ -42,7 +42,56 @@ topics:
   - title: ソフビキット
     images:
       - "img/tyranno013.jpg"
+      - "img/tyranno014.jpg"
+      - "img/tyranno015.jpg"
+      - "img/tyranno001.jpg"
+      - "img/tyranno016.jpg"
+    comment: |
+      やはりデカイだけあって、解像度が高い。
+  - title: ""
+    images:
+      - "img/tyranno002.jpg"
+      - "img/tyranno003.jpg"
+      - "img/tyranno004.jpg"
+    comment: |
+      口の中はキット版でないとじっくり見ることができません。
+  - title: ""
+    images:
+      - "img/tyranno005.jpg"
+      - "img/tyranno006.jpg"
+      - "img/tyranno007.jpg"
+      - "img/tyranno008.jpg"
+      - "img/tyranno009.jpg"
+      - "img/tyranno010.jpg"
+  - title: ""
+    images:
+      - "img/tyranno011.jpg"
+      - "img/tyranno012.jpg"
+    comment: |
+      箱。オークションの画像を見てみると、丸型の「DINOLAND」シールがあったりなかったり（コイツはない）。
+  - title: ""
+    images:
+      - "img/tyrannobook2.jpg"
+    comment: |
+      組み立て図。
+  - title: ""
+    images:
+      - "img/tyrannobook1_s.jpg"
+    comment: |
+      組み立て方も書いてあります。
+  - title: ""
+    images:
+      - "img/matsumura013.jpg"
+    comment: |
+      シリーズ ： DINOLAND スケール ： 1/20 販売形態 ： ソフトビニールキット フィギュアミュージアム黒壁(2016, 2)にて発見。 こちらはバランスが悪いらしく、再販されるのはBタイプのものばかりです。
 ---
 ### 概要
 DINOLANDで1/20スケールのティラノサウルスは2タイプあり、こちらは「Aタイプ」と呼ばれています。DINOLAND発足当初からあった初期ラインナップのひとつ。
-ポーズの都合上、立ちが悪い（自立しないわけではない）ため、後に出た「Bタイプ」は逆に棒立ちにすることで安定感を増しています。「Bタイプ」が2001年、2012年に再販された一方、こちらが再販されなかったのはそんな事情があったのでしょう。
+ポーズの都合上、立ちが悪い（自立しないわけではない）ため、後に出た「[Bタイプ](../20tyrannosaurs_B/)」は逆に棒立ちにすることで安定感を増しています。「Bタイプ」が2001年、2012年に再販された一方、こちらが再販されなかったのはそんな事情があったのでしょう。
+
+### 関連
+
+- [1/20 ティラノサウルス(B)](../20tyrannosaurs_B/)
+- [1/35 ティラノサウルス](../35tyrannosaursType1/)
+- [1/35 ティラノサウルス -TYPE2-](../35tyrannosaurs/)
+- [DGK ティラノサウルス](../../DGK/Tyrannosaurs/)

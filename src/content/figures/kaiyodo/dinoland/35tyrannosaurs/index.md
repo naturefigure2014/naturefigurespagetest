@@ -88,6 +88,18 @@ topics:
       - "img/matsumura075.jpg"
     comment: |
       各地のミュージアムで撮影。
+  - title: ""
+    images:
+      - "img/go_out122.jpg"
+      - "img/matsumura035.jpg"
+    comment: |
+      シリーズ ： DINOLAND スケール ： 1/35 販売形態 ： ソフトビニールキット 発見 ： 海洋堂フィギュアワールド(2015, 名古屋) DINOLANDの終盤に発売されました。上の1/35スケールのものの後継作的な立ち位置でしょうか。
+  - title: ""
+    images:
+      - "img/matsumura075.jpg"
+      - "img/matsumura002.jpg"
+    comment: |
+      発見 ： ホビー館四万十(2019, 7)発見 ： フィギュアミュージアム黒壁(2016, 2)
 ---
 
 ### 概要

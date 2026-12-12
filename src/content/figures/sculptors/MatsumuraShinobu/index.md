@@ -31,10 +31,7 @@ figureIds:
   - sculptors/MatsumuraShinobu/semaruhakogame
   - sculptors/MatsumuraShinobu/jackson-chameleon
   - sculptors/MatsumuraShinobu/oo-suzumebachi
-  - sculptors/MatsumuraShinobu/tyrannosaurus1
-  - sculptors/MatsumuraShinobu/tyrannosaurus2
-  - sculptors/MatsumuraShinobu/tyrannosaurus3
-  - sculptors/MatsumuraShinobu/tyrannosaurus4
+  - kaiyodo/dinoland/35tyrannosaursType1
   - sculptors/MatsumuraShinobu/tyrannosaurus5
   - sculptors/MatsumuraShinobu/tyrannosaurus6
   - sculptors/MatsumuraShinobu/allosaurus
@@ -50,10 +47,7 @@ figureIds:
   - sculptors/MatsumuraShinobu/amargasaurus
   - sculptors/MatsumuraShinobu/diplodocus
   - sculptors/MatsumuraShinobu/seismosaurus
-  - sculptors/MatsumuraShinobu/camarasaurus
-  - sculptors/MatsumuraShinobu/triceratops1
   - sculptors/MatsumuraShinobu/triceratops2
-  - sculptors/MatsumuraShinobu/chasmosaurus
   - sculptors/MatsumuraShinobu/maiasaura
   - sculptors/MatsumuraShinobu/pteranodon
   - sculptors/MatsumuraShinobu/rhamphorhynchus
@@ -71,6 +65,7 @@ coverImage: "afrikazou2/matsumura016.jpg"
 collectionImage: "afrikazou2/matsumura016.jpg"
 lineupImages:
   kaiyodo/MegaSofubiAdvance/MSA-007AfricanElephant: "afrikazou1/go_out119.jpg"
+  kaiyodo/dinoland/35tyrannosaursType1: "../../kaiyodo/dinoland/35tyrannosaursType1/img/blog20190721_047.jpg"
 lineupGroups:
   - title: "現生動物編"
     figureIds:
@@ -101,10 +96,7 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/oo-suzumebachi
   - title: "恐竜・古代生物・その他編"
     figureIds:
-      - sculptors/MatsumuraShinobu/tyrannosaurus1
-      - sculptors/MatsumuraShinobu/tyrannosaurus2
-      - sculptors/MatsumuraShinobu/tyrannosaurus3
-      - sculptors/MatsumuraShinobu/tyrannosaurus4
+      - kaiyodo/dinoland/35tyrannosaursType1
       - sculptors/MatsumuraShinobu/tyrannosaurus5
       - sculptors/MatsumuraShinobu/tyrannosaurus6
       - sculptors/MatsumuraShinobu/allosaurus
@@ -120,10 +112,7 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/amargasaurus
       - sculptors/MatsumuraShinobu/diplodocus
       - sculptors/MatsumuraShinobu/seismosaurus
-      - sculptors/MatsumuraShinobu/camarasaurus
-      - sculptors/MatsumuraShinobu/triceratops1
       - sculptors/MatsumuraShinobu/triceratops2
-      - sculptors/MatsumuraShinobu/chasmosaurus
       - sculptors/MatsumuraShinobu/maiasaura
       - sculptors/MatsumuraShinobu/pteranodon
       - sculptors/MatsumuraShinobu/rhamphorhynchus
