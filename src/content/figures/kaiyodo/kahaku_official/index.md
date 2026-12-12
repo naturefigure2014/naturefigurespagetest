@@ -26,7 +26,9 @@ coverImage: "img/kahaku031.jpg"
 collectionImage: "img/kahaku031.jpg"
 resources:
   guide:
-    image: "img/kahaku_book2.jpg"
+    images:
+      - "img/kahaku_book2.jpg"
+      - "img/kahaku_book1.jpg"
 ---
 
 ■概要<br />

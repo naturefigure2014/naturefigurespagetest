@@ -65,7 +65,9 @@ coverImage: "img/dino4_011.jpg"
 collectionImage: "img/dino4_011.jpg"
 resources:
   guide:
-    image: "img/chocora4kaisetsu.jpg"
+    images:
+      - "img/chocora4kaisetsu.jpg"
+      - "img/chocora4book.jpg"
     description: |
       前回に引き続き横長のサイズ。
   package:

@@ -35,7 +35,9 @@ coverImage: "img/reddata009.jpg"
 collectionImage: "img/reddata009.jpg"
 resources:
   guide:
-    image: "img/RDAbook1.jpg"
+    images:
+      - "img/RDAbook1.jpg"
+      - "img/RDAbook2.jpg"
     description: |
       解説書は2タイプ確認済み。 1. 薄い紙に印刷されたタイプ。組立図は別の厚い紙に印刷されていました。 2. 厚い紙に組立図とともに印刷されているタイプ。 裏面には解説。
   package:

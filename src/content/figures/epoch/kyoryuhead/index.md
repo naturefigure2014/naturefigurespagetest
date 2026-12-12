@@ -25,6 +25,9 @@ freetag:
     url: "https://epoch.jp/rc/capsule/products/?detail=kyoryuhead"
 coverImage: "img/kyoryuhead014.jpg"
 collectionImage: "img/kyoryuhead014.jpg"
+resources:
+  guide:
+    image: "img/kyoryuheadbook.jpg"
 ---
 
 販売開始時期：2019年5月　発売元：エポック社　公式サイト：<a href="https://epoch.jp/rc/capsule/products/?detail=kyoryuhead">コチラ</a><br />

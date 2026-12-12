@@ -36,7 +36,9 @@ coverImage: "img/kuwagata10_042.jpg"
 collectionImage: "img/kuwagata10_042.jpg"
 resources:
   guide:
-    image: "img/kuwagata10book1.jpg"
+    images:
+      - "img/kuwagata10book1.jpg"
+      - "img/kuwagata10book2.jpg"
   displayPop:
     image: "img/kuwagata10_041.jpg"
 relatedPostEmbed: |

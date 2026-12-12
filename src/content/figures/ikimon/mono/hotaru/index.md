@@ -37,6 +37,8 @@ freetag:
 coverImage: "img/hotaru019.jpg"
 collectionImage: "img/hotaru019.jpg"
 resources:
+  guide:
+    image: "img/hotarubook.jpg"
   displayPop:
     image: "img/hotaruDP.jpg"
     description: |

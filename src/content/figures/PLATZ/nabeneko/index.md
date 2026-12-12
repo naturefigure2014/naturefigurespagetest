@@ -24,6 +24,8 @@ freetag:
 coverImage: "img/nabeneko018.jpg"
 collectionImage: "img/nabeneko018.jpg"
 resources:
+  guide:
+    image: "img/nabenekobook.jpg"
   displayPop:
     image: "img/nabeneko016.jpg"
     description: |

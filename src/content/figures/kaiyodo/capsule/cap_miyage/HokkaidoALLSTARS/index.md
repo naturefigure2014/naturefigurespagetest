@@ -38,7 +38,10 @@ coverImage: "img/hokkaidoAS008.jpg"
 collectionImage: "img/hokkaidoAS008.jpg"
 resources:
   guide:
-    image: "img/hokkaidoASbook1.jpg"
+    images:
+      - "img/hokkaidoASbook1.jpg"
+      - "img/hokkaidoASbook2.jpg"
+      - "img/hokkaidoASbook3.jpg"
     description: |
       解説書の裏側は2種類。 GLAY以外の英文解説/GLAYの解説。 当然、後者はGLAYフィギュアにのみ付属。
   displayPop:

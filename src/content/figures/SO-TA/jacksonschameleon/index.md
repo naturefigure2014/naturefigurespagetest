@@ -28,7 +28,9 @@ coverImage: "img/jacksonschameleon024.jpg"
 collectionImage: "img/jacksonschameleon024.jpg"
 resources:
   guide:
-    image: "img/jacksonschameleonbook1.jpg"
+    images:
+      - "img/jacksonschameleonbook1.jpg"
+      - "img/jacksonschameleonbook2.jpg"
   displayPop:
     image: "img/jacksonschameleon023.jpg"
   package:

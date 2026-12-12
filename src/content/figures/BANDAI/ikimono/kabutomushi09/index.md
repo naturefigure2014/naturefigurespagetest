@@ -35,7 +35,9 @@ coverImage: "img/kabutomushi09_021.jpg"
 collectionImage: "img/kabutomushi09_021.jpg"
 resources:
   guide:
-    image: "img/kabutomushi09book1.jpg"
+    images:
+      - "img/kabutomushi09book1.jpg"
+      - "img/kabutomushi09book2.jpg"
   displayPop:
     image: "img/kabutomushi09_020.jpg"
 ---

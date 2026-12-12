@@ -31,7 +31,9 @@ coverImage: "img/amagaeru_kai012.jpg"
 collectionImage: "img/amagaeru_kai012.jpg"
 resources:
   guide:
-    image: "img/amagaerubook2.jpg"
+    images:
+      - "img/amagaerubook2.jpg"
+      - "img/amagaerubook1.jpg"
     description: |
       ↑奇譚版：「震災復興支援商品」あり、通し番号は18 ↑いきもん版：通し番号は3
   displayPop:

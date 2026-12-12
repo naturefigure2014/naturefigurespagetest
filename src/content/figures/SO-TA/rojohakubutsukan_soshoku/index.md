@@ -24,6 +24,10 @@ freetag: []
 coverImage: "img/rojohakubutsukan_soshoku023.jpg"
 collectionImage: "img/rojohakubutsukan_soshoku023.jpg"
 resources:
+  guide:
+    images:
+      - "img/rojohakubutsukanbook1.jpg"
+      - "img/rojohakubutsukanbook2.jpg"
   displayPop:
     image: "img/rojohakubutsukan_soshoku022.jpg"
 relatedPostEmbed: |

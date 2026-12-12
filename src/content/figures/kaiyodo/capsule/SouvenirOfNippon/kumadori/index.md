@@ -44,7 +44,9 @@ coverImage: "img/kumadori024.jpg"
 collectionImage: "img/kumadori024.jpg"
 resources:
   guide:
-    image: "img/kumadoribook1.jpg"
+    images:
+      - "img/kumadoribook1.jpg"
+      - "img/kumadoribook2.jpg"
     description: |
       ↑間違って弁慶と鯰隈が入れ替わっています。
   displayPop:

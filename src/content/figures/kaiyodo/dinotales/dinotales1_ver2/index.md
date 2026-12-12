@@ -94,7 +94,9 @@ coverImage: "img/dino1ver2_048.jpg"
 collectionImage: "img/dino1ver2_048.jpg"
 resources:
   guide:
-    image: "img/chocora1ver2kaisetsu.jpg"
+    images:
+      - "img/chocora1ver2kaisetsu.jpg"
+      - "img/chocora1ver2book.jpg"
     description: |
       第1弾と色違い。第2弾よりもくすんだ青色。
   package:

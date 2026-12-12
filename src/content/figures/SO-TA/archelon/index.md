@@ -27,6 +27,10 @@ freetag:
 coverImage: "img/archelon025.jpg"
 collectionImage: "img/archelon025.jpg"
 resources:
+  guide:
+    images:
+      - "img/archelon02book1.jpg"
+      - "img/archelon02book2.jpg"
   displayPop:
     image: "img/archelon024.jpg"
     description: |

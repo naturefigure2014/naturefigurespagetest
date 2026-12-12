@@ -37,7 +37,9 @@ coverImage: "img/seiryu_zouhotokuso033.jpg"
 collectionImage: "img/seiryu_zouhotokuso033.jpg"
 resources:
   guide:
-    image: "img/seiryu_zouhotokusobook1.jpg"
+    images:
+      - "img/seiryu_zouhotokusobook1.jpg"
+      - "img/seiryu_zouhotokusobook2.jpg"
     description: |
       一部は「特装版」と共通の文章もありますが、新作と言ってよいでしょう。
   displayPop:

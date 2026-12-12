@@ -32,7 +32,9 @@ coverImage: "img/lion050.jpg"
 collectionImage: "img/lion050.jpg"
 resources:
   guide:
-    image: "img/lionbook1.jpg"
+    images:
+      - "img/lionbook1.jpg"
+      - "img/lionbook2.jpg"
     description: |
       個別解説書。裏側は組み立て図。 カプセル版とボックス版で、お問い合わせ先以外は共通。
   displayPop:

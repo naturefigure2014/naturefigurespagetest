@@ -25,6 +25,9 @@ tags:
   - "-"
 coverImage: "img/hunting034.jpg"
 collectionImage: "img/hunting034.jpg"
+resources:
+  guide:
+    image: "img/huntingbook.jpg"
 ---
 
 ### 概要

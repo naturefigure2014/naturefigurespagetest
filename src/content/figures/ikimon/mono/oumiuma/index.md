@@ -35,7 +35,9 @@ coverImage: "img/oumiuma012.jpg"
 collectionImage: "img/oumiuma012.jpg"
 resources:
   guide:
-    image: "img/oumiumabook1.jpg"
+    images:
+      - "img/oumiumabook1.jpg"
+      - "img/oumiumabook2.jpg"
     description: |
       全種で共通でした。
   displayPop:

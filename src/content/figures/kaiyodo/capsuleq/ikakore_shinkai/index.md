@@ -26,6 +26,9 @@ topics:
   - title: "カプセル"
     images:
       - "ikakore_shinkai014.jpg"
+resources:
+  guide:
+    image: "img/ikakore_shinkaibook.jpg"
 ---
 
 ### 概要

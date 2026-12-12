@@ -97,7 +97,10 @@ coverImage: "img/dino3_067.jpg"
 collectionImage: "img/dino3_067.jpg"
 resources:
   guide:
-    image: "img/chocora3kaisetsu.jpg"
+    images:
+      - "img/chocora3kaisetsu.jpg"
+      - "img/dinotales3book1.jpg"
+      - "img/dinotales3book2.jpg"
     description: |
       今回から横長のシールに。応募シールもなくなりました。
   package:

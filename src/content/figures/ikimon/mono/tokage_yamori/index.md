@@ -33,7 +33,10 @@ coverImage: "img/tokage_yamori066.jpg"
 collectionImage: "img/tokage_yamori066.jpg"
 resources:
   guide:
-    image: "img/tokageyamoribook2.jpg"
+    images:
+      - "img/tokageyamoribook2.jpg"
+      - "img/tokageyamoribook1.jpg"
+      - "img/tokageyamoribook3.jpg"
     description: |
       上からマグスト、フィギュア、マグスト(いきもん)
   displayPop:

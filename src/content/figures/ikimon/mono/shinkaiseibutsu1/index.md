@@ -41,7 +41,10 @@ coverImage: "img/shinkai010.jpg"
 collectionImage: "img/shinkai010.jpg"
 resources:
   guide:
-    image: "img/shinkai1book1.jpg"
+    images:
+      - "img/shinkai1book1.jpg"
+      - "img/shinkai1book2.jpg"
+      - "img/shinkai1book3.jpg"
     description: |
       初版には間違いがあるので注意です。
 ---

@@ -27,6 +27,8 @@ freetag:
 coverImage: "img/togyo009.jpg"
 collectionImage: "img/togyo009.jpg"
 resources:
+  guide:
+    image: "img/togyobook.jpg"
   displayPop:
     image: "img/togyoDP.jpg"
 ---

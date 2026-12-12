@@ -29,7 +29,10 @@ coverImage: "img/sango016.jpg"
 collectionImage: "img/sango016.jpg"
 resources:
   guide:
-    image: "img/sangobookA1.jpg"
+    images:
+      - "img/sangobookA1.jpg"
+      - "img/sangobookA2.jpg"
+      - "img/sangobookB1.jpg"
 ---
 
 ### 概要

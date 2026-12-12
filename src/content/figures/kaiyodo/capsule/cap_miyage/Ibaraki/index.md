@@ -35,7 +35,9 @@ coverImage: "img/ibaraki025.jpg"
 collectionImage: "img/ibaraki025.jpg"
 resources:
   guide:
-    image: "img/ibarakibook1.jpg"
+    images:
+      - "img/ibarakibook1.jpg"
+      - "img/ibarakibook2.jpg"
 ---
 
 ### 概要

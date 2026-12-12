@@ -36,7 +36,9 @@ coverImage: "img/kaeru_tokuso040.jpg"
 collectionImage: "img/kaeru_tokuso040.jpg"
 resources:
   guide:
-    image: "img/kaeru_tokusobook1.jpg"
+    images:
+      - "img/kaeru_tokusobook1.jpg"
+      - "img/kaeru_tokusobook2.jpg"
   displayPop:
     image: "img/kaeru_tokusoDP.jpg"
 relatedPostEmbed: |

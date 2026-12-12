@@ -30,7 +30,9 @@ coverImage: "img/ookamakiri_shoryobatta031.jpg"
 collectionImage: "img/ookamakiri_shoryobatta031.jpg"
 resources:
   guide:
-    image: "img/ookamakiri_shoryobattabook1.jpg"
+    images:
+      - "img/ookamakiri_shoryobattabook1.jpg"
+      - "img/ookamakiri_shoryobattabook2.jpg"
 ---
 
 ### 概要

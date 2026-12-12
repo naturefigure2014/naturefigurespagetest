@@ -35,6 +35,8 @@ freetag:
 coverImage: "img/shinnkai019.jpg"
 collectionImage: "img/shinnkai019.jpg"
 resources:
+  guide:
+    image: "img/shinnkaibook.jpg"
   displayPop:
     image: "img/AFCshinnkaiDP.jpg"
   capsule:

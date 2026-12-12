@@ -37,7 +37,9 @@ coverImage: "img/michinoku3_024.jpg"
 collectionImage: "img/michinoku3_024.jpg"
 resources:
   guide:
-    image: "img/michinoku3book1.jpg"
+    images:
+      - "img/michinoku3book1.jpg"
+      - "img/michinoku3book2.jpg"
   displayPop:
     image: "img/michinoku3DP.jpg"
 ---

@@ -27,6 +27,8 @@ freetag:
 coverImage: "img/churaumi023.jpg"
 collectionImage: "img/churaumi023.jpg"
 resources:
+  guide:
+    image: "img/churaumibook.jpg"
   displayPop:
     image: "blog/img2023_07_12/blog20230811_215.jpg"
 ---

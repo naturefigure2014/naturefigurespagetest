@@ -32,7 +32,9 @@ coverImage: "img/tanemaru019.jpg"
 collectionImage: "img/tanemaru019.jpg"
 resources:
   guide:
-    image: "img/tanemarubook1.jpg"
+    images:
+      - "img/tanemarubook1.jpg"
+      - "img/tanemarubook2.jpg"
   capsule:
     image: "img/tanemaru005.jpg"
     description: |

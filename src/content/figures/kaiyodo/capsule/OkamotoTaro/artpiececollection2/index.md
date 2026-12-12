@@ -39,7 +39,13 @@ coverImage: "img/TaroAPC2_016.jpg"
 collectionImage: "img/TaroAPC2_016.jpg"
 resources:
   guide:
-    image: "img/Taro2011book1.jpg"
+    images:
+      - "img/Taro2011book1.jpg"
+      - "img/Taro2011book2.jpg"
+      - "img/Taro2013book1.jpg"
+      - "img/Taro2013book2.jpg"
+      - "img/Taro2017book1.jpg"
+      - "img/Taro2017book2.jpg"
     description: |
       2013年版 2017年版
   displayPop:

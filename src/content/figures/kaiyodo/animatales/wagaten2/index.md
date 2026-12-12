@@ -42,7 +42,10 @@ coverImage: "img/wagatenn_2_039.jpg"
 collectionImage: "img/wagatenn_2_039.jpg"
 resources:
   guide:
-    image: "img/wagaten2kaisetsu.jpg"
+    images:
+      - "img/wagaten2kaisetsu.jpg"
+      - "img/wagaten2book.jpg"
+      - "img/wagaten2book2.jpg"
     description: |
       個別解説書はいつもと違うサイズ。
 topics:

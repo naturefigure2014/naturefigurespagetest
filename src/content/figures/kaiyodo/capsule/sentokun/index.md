@@ -36,7 +36,9 @@ coverImage: "img/sento012.jpg"
 collectionImage: "img/sento012.jpg"
 resources:
   guide:
-    image: "img/sentobook1.jpg"
+    images:
+      - "img/sentobook1.jpg"
+      - "img/sentobook2.jpg"
 ---
 
 ### 概要

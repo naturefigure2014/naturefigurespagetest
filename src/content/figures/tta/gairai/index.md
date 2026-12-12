@@ -23,6 +23,9 @@ tags:
   - "-"
 coverImage: "img/gairai001.jpg"
 collectionImage: "img/gairai001.jpg"
+resources:
+  guide:
+    image: "img/gairaibook.jpg"
 ---
 
 販売開始時期：2010年9月　価格：200円<br />

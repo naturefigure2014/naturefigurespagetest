@@ -31,6 +31,8 @@ freetag:
 coverImage: "img/kujira028.jpg"
 collectionImage: "img/kujira028.jpg"
 resources:
+  guide:
+    image: "img/kujirabook.jpg"
   displayPop:
     image: "img/kujiraDP.jpg"
 ---

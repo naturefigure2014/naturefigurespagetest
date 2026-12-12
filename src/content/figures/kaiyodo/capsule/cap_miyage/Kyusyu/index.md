@@ -36,7 +36,9 @@ coverImage: "img/kyusyu030.jpg"
 collectionImage: "img/kyusyu030.jpg"
 resources:
   guide:
-    image: "img/kyusyubook1.jpg"
+    images:
+      - "img/kyusyubook1.jpg"
+      - "img/kyusyubook2.jpg"
   displayPop:
     image: "img/kyusyuDP.jpg"
 ---

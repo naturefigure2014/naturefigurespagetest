@@ -23,6 +23,9 @@ releaseStart: "2017.02"
 price: "400円"
 coverImage: "img/ikakore2_015.jpg"
 collectionImage: "img/ikakore2_015.jpg"
+resources:
+  guide:
+    image: "img/ikakore2book.jpg"
 ---
 
 ■概要<br />

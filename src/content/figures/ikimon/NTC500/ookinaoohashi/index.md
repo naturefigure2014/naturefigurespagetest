@@ -28,7 +28,9 @@ coverImage: "img/ookinaoohashi_header.jpg"
 collectionImage: "img/ookinaoohashi_header.jpg"
 resources:
   guide:
-    image: "img/ookinaoohashibook1.jpg"
+    images:
+      - "img/ookinaoohashibook1.jpg"
+      - "img/ookinaoohashibook2.jpg"
   displayPop:
     image: "img/ookinaoohashiDP1.jpg"
 relatedPostEmbed: |

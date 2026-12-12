@@ -28,6 +28,8 @@ freetag:
 coverImage: "img/tonbo038.jpg"
 collectionImage: "img/tonbo038.jpg"
 resources:
+  guide:
+    image: "img/tonbobook.jpg"
   displayPop:
     image: "img/tonboDP.jpg"
 topics:

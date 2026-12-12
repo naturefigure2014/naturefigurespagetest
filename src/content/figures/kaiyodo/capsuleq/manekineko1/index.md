@@ -25,7 +25,9 @@ coverImage: "img/manekineko1_019.jpg"
 collectionImage: "002/manekineko1_015.jpg"
 resources:
   guide:
-    image: "img/manekineko1book1.jpg"
+    images:
+      - "img/manekineko1book1.jpg"
+      - "img/manekineko1book2.jpg"
   displayPop:
     image: "img/manekineko1DP1.jpg"
 ---

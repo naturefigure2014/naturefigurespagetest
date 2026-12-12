@@ -35,6 +35,9 @@ freetag:
     value: "佐藤純也"
 coverImage: "img/yadokuBEST015.jpg"
 collectionImage: "img/yadokuBEST015.jpg"
+resources:
+  guide:
+    image: "img/yadokuBESTbook.jpg"
 ---
 
 販売開始：2020年1月　価格：300円<br />

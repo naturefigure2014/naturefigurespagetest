@@ -27,7 +27,9 @@ coverImage: "img/pet1_030.jpg"
 collectionImage: "img/pet1_030.jpg"
 resources:
   guide:
-    image: "img/pet1book1.jpg"
+    images:
+      - "img/pet1book1.jpg"
+      - "img/pet1book2.jpg"
   displayPop:
     image: "img/pet1DP.jpg"
 ---

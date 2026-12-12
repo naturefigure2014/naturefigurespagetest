@@ -34,7 +34,10 @@ coverImage: "img/dino2019_044.jpg"
 collectionImage: "img/dino2019_044.jpg"
 resources:
   guide:
-    image: "img/kyoryuhaku2019book1.jpg"
+    images:
+      - "img/kyoryuhaku2019book1.jpg"
+      - "img/kyoryuhaku2019book2.jpg"
+      - "img/mosa_book.jpg"
     description: |
       きちんと解説が載ったミニブック。これこそ国立研究機関公式のガチャ。
   capsule:

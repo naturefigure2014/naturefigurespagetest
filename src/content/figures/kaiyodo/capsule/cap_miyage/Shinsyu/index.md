@@ -34,7 +34,9 @@ coverImage: "img/shinsyu030.jpg"
 collectionImage: "img/shinsyu030.jpg"
 resources:
   guide:
-    image: "img/shinsyubook1.jpg"
+    images:
+      - "img/shinsyubook1.jpg"
+      - "img/shinsyubook2.jpg"
   displayPop:
     image: "img/shinsyuDP.jpg"
   capsule:

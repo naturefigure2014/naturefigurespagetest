@@ -37,7 +37,9 @@ coverImage: "img/tokaido1_021.jpg"
 collectionImage: "img/tokaido1_021.jpg"
 resources:
   guide:
-    image: "img/tokaido1book1.jpg"
+    images:
+      - "img/tokaido1book1.jpg"
+      - "img/tokaido1book2.jpg"
 ---
 
 ### 概要

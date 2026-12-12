@@ -23,6 +23,8 @@ price: "400円"
 coverImage: "img/hukurou3_030.jpg"
 collectionImage: "img/hukurou3_030.jpg"
 resources:
+  guide:
+    image: "img/hukurou3book.jpg"
   displayPop:
     image: "img/hukurou3DP1.jpg"
 ---

@@ -35,7 +35,9 @@ coverImage: "img/tokyo025.jpg"
 collectionImage: "img/tokyo025.jpg"
 resources:
   guide:
-    image: "img/tokyobook1.jpg"
+    images:
+      - "img/tokyobook1.jpg"
+      - "img/tokyobook2.jpg"
     description: |
       裏面にはモリナガ・ヨウ氏のイラストあり。
   displayPop:

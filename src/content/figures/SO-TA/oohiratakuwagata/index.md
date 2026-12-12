@@ -33,7 +33,9 @@ coverImage: "img/oohiratakuwagata029.jpg"
 collectionImage: "img/oohiratakuwagata029.jpg"
 resources:
   guide:
-    image: "img/oohiratakuwagatabook1.jpg"
+    images:
+      - "img/oohiratakuwagatabook1.jpg"
+      - "img/oohiratakuwagatabook2.jpg"
   displayPop:
     image: "img/oohiratakuwagataDP.jpg"
 relatedPostEmbed: |

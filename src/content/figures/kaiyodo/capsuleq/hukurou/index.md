@@ -22,6 +22,12 @@ releaseStart: "2014.10"
 price: "300円"
 coverImage: "img/hukuro022.jpg"
 collectionImage: "img/hukuro022.jpg"
+resources:
+  guide:
+    images:
+      - "img/hukurobook.jpg"
+      - "img/hukurobook2_1.jpg"
+      - "img/hukurobook2_2.jpg"
 ---
 
 ■概要<br />

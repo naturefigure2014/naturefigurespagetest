@@ -33,7 +33,9 @@ coverImage: "img/kyoryuhaku2023_024.jpg"
 collectionImage: "img/kyoryuhaku2023_024.jpg"
 resources:
   guide:
-    image: "img/kyoryuhaku2023book1.jpg"
+    images:
+      - "img/kyoryuhaku2023book1.jpg"
+      - "img/kyoryuhaku2023book2.jpg"
     description: |
       さすがオフィシャルガチャ。 解説も細かい。
   displayPop:

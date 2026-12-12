@@ -27,7 +27,9 @@ coverImage: "001/kodaibunmei3_002.jpg"
 collectionImage: "001/kodaibunmei3_002.jpg"
 resources:
   guide:
-    image: "img/kodaibunmei3book1.jpg"
+    images:
+      - "img/kodaibunmei3book1.jpg"
+      - "img/kodaibunmei3book2.jpg"
 ---
 
 ### 概要

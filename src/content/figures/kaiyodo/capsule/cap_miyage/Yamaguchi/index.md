@@ -36,7 +36,9 @@ coverImage: "img/yamaguchi027.jpg"
 collectionImage: "img/yamaguchi027.jpg"
 resources:
   guide:
-    image: "img/yamaguchibook1.jpg"
+    images:
+      - "img/yamaguchibook1.jpg"
+      - "img/yamaguchibook2.jpg"
   package:
     image: "img/yamaguchi023.jpg"
 ---

@@ -42,7 +42,9 @@ coverImage: "img/nihonno2019_053.jpg"
 collectionImage: "img/nihonno2019_053.jpg"
 resources:
   guide:
-    image: "img/nihonno2019_book1.jpg"
+    images:
+      - "img/nihonno2019_book1.jpg"
+      - "img/nihonno2019_book2.jpg"
     description: |
       前回と同じデザイン。 原型師の記載も今回は無し。
   displayPop:

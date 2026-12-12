@@ -23,6 +23,9 @@ releaseStart: "2017.01"
 price: "300円"
 coverImage: "img/yamori3_012.jpg"
 collectionImage: "img/yamori3_012.jpg"
+resources:
+  guide:
+    image: "img/yamori3book.jpg"
 ---
 
 ■概要<br />

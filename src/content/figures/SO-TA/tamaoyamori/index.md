@@ -28,7 +28,9 @@ coverImage: "img/tamao033.jpg"
 collectionImage: "img/tamao033.jpg"
 resources:
   guide:
-    image: "img/tamaobook1.jpg"
+    images:
+      - "img/tamaobook1.jpg"
+      - "img/tamaobook2.jpg"
   displayPop:
     image: "img/tamao032.jpg"
   package:

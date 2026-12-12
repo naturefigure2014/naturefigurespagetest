@@ -31,6 +31,10 @@ freetag:
 coverImage: "img/koseibutsu032.jpg"
 collectionImage: "img/koseibutsu032.jpg"
 resources:
+  guide:
+    images:
+      - "img/koseibutsubook1.jpg"
+      - "img/koseibutsubook2.jpg"
   displayPop:
     image: "img/koseibutsuDP.jpg"
 relatedPostEmbed: |

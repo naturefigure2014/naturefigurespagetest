@@ -32,7 +32,9 @@ coverImage: "img/kame02_advance023.jpg"
 collectionImage: "img/kame02_advance023.jpg"
 resources:
   guide:
-    image: "img/kame02_advancebook1.jpg"
+    images:
+      - "img/kame02_advancebook1.jpg"
+      - "img/kame02_advancebook2.jpg"
   displayPop:
     image: "img/kame02_advance024.jpg"
 ---

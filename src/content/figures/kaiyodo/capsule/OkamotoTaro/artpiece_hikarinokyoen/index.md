@@ -34,7 +34,10 @@ coverImage: "img/TaroQhikari020.jpg"
 collectionImage: "img/TaroQhikari020.jpg"
 resources:
   guide:
-    image: "img/TaroQhikaribook1.jpg"
+    images:
+      - "img/TaroQhikaribook1.jpg"
+      - "img/TaroQhikaribook2.jpg"
+      - "img/TaroQhikaribook3.jpg"
 ---
 
 ### 概要

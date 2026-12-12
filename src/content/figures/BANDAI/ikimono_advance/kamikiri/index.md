@@ -29,6 +29,8 @@ freetag:
 coverImage: "img/kamikiri026.jpg"
 collectionImage: "img/kamikiri026.jpg"
 resources:
+  guide:
+    image: "img/kamikiribook.jpg"
   displayPop:
     image: "img/kamikiriDP.jpg"
 ---

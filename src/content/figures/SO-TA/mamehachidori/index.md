@@ -25,7 +25,9 @@ coverImage: "img/mamehachidori015.jpg"
 collectionImage: "img/mamehachidori015.jpg"
 resources:
   guide:
-    image: "img/mamehachidoribook1.jpg"
+    images:
+      - "img/mamehachidoribook1.jpg"
+      - "img/mamehachidoribook2.jpg"
 ---
 
 ### 概要

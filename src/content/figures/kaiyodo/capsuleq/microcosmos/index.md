@@ -23,7 +23,9 @@ coverImage: "img/micro016.jpg"
 collectionImage: "img/micro016.jpg"
 resources:
   guide:
-    image: "img/microbook1.jpg"
+    images:
+      - "img/microbook1.jpg"
+      - "img/microbook2.jpg"
   displayPop:
     image: "img/microDP1.jpg"
 ---

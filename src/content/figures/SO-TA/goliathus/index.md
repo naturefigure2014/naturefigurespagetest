@@ -25,6 +25,10 @@ freetag:
 coverImage: "img/goliathus042.jpg"
 collectionImage: "img/goliathus042.jpg"
 resources:
+  guide:
+    images:
+      - "img/goliathusbook1.jpg"
+      - "img/goliathusbook2.jpg"
   displayPop:
     image: "img/goliathus030.jpg"
 ---

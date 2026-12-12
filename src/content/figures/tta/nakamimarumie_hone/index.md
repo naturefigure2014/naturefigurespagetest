@@ -26,7 +26,9 @@ coverImage: "img/nakami_hone013.jpg"
 collectionImage: "img/nakami_hone013.jpg"
 resources:
   guide:
-    image: "img/nakami_honebook1.jpg"
+    images:
+      - "img/nakami_honebook1.jpg"
+      - "img/nakami_honebook2.jpg"
 ---
 
 ### 概要

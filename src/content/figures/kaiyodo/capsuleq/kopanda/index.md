@@ -24,6 +24,9 @@ releaseStart: "2016.08"
 price: "300円"
 coverImage: "img/panda010.jpg"
 collectionImage: "img/panda010.jpg"
+resources:
+  guide:
+    image: "img/kopandabook.jpg"
 ---
 
 ### 概要

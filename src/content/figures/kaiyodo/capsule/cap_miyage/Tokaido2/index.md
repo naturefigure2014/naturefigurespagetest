@@ -37,7 +37,9 @@ coverImage: "img/tokaido2_026.jpg"
 collectionImage: "img/tokaido2_026.jpg"
 resources:
   guide:
-    image: "img/tokaido2book1.jpg"
+    images:
+      - "img/tokaido2book1.jpg"
+      - "img/tokaido2book2.jpg"
   displayPop:
     image: "img/toukaido2DP.jpg"
   capsule:

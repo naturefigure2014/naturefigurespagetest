@@ -37,7 +37,9 @@ coverImage: "img/yamanote1_016.jpg"
 collectionImage: "img/yamanote1_016.jpg"
 resources:
   guide:
-    image: "img/yamanotebook1.jpg"
+    images:
+      - "img/yamanotebook1.jpg"
+      - "img/yamanotebook2.jpg"
     description: |
       フィギュアみやげシリーズとしては数少ない、個別解説書が付属。
 ---

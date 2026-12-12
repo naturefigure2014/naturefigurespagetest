@@ -28,6 +28,10 @@ freetag:
 coverImage: "img/ookinaieamegaeru024.jpg"
 collectionImage: "img/ookinaieamegaeru024.jpg"
 resources:
+  guide:
+    images:
+      - "img/ookinaieamegaerubook1.jpg"
+      - "img/ookinaieamegaerubook2.jpg"
   displayPop:
     image: "img/ookinaieamegaeru023.jpg"
 relatedPostEmbed: |

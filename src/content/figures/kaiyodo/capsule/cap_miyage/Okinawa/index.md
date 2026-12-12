@@ -42,6 +42,12 @@ freetag:
 coverImage: "img/okinawa042.jpg"
 collectionImage: "img/okinawa042.jpg"
 resources:
+  guide:
+    images:
+      - "img/okinawabook2_1.jpg"
+      - "img/okinawabook2_2.jpg"
+      - "img/okinawabook3_1.jpg"
+      - "img/okinawabook3_2.jpg"
   displayPop:
     image: "img/okinawaDP3.jpg"
 topics:
