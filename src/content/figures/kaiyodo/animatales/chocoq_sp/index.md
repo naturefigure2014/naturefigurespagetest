@@ -2,6 +2,8 @@
 title: "チョコQ日本の動物 スペシャルエディション"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/chocoq_takashimaya
 titleId: kaiyodo/animatales/chocoq_sp
 kind: series
 maker: "海洋堂"

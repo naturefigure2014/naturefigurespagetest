@@ -5,6 +5,7 @@ title2: 日本アルプス／雷鳥の棲む岳
 description: ""
 contentType: title
 relatedTitles:
+  - kaiyodo/animatales/anima_japEX
   - kaiyodo/animatales/anima_japVII
 kind: series
 maker: "海洋堂"
