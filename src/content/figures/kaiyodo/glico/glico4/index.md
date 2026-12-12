@@ -18,8 +18,8 @@ genre:
   - culture
 tags:
   - "-"
-coverImage: "img/glico4_005.jpg"
-collectionImage: "img/glico4_005.jpg"
+coverImage: "001/glico4_005.jpg"
+collectionImage: "001/glico4_005.jpg"
 resources:
   guide:
     image: "img/glico4_book1.jpg"

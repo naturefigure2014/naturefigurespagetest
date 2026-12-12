@@ -19,7 +19,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2015.01"
 price: "300円"
 coverImage: "img/gaichu022.jpg"
-collectionImage: "img/gaichu010.jpg"
+collectionImage: "img/gaichu022.jpg"
 resources:
   guide:
     image: "img/gaichubook1.jpg"

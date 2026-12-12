@@ -23,7 +23,7 @@ figureIds:
 releaseStart: "2016.08"
 price: "300円"
 coverImage: "img/panda010.jpg"
-collectionImage: "img/panda008.jpg"
+collectionImage: "img/panda010.jpg"
 ---
 
 ### 概要

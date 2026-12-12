@@ -25,7 +25,7 @@ freetag:
   - label: "製造"
     value: "海洋堂"
 coverImage: "img/rekishieiketsu014.jpg"
-collectionImage: "img/rekishieiketsu010.jpg"
+collectionImage: "img/rekishieiketsu014.jpg"
 ---
 
 ### 概要

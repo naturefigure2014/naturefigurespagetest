@@ -23,7 +23,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2015.01"
 price: "300円"
 coverImage: "img/osaifugaeru027.jpg"
-collectionImage: "img/osaifugaeru014.jpg"
+collectionImage: "img/osaifugaeru027.jpg"
 resources:
   guide:
     image: "img/osaifugaerubook1.jpg"

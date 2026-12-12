@@ -22,7 +22,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2013.09"
 price: "300円"
 coverImage: "img/imokore1_028.jpg"
-collectionImage: "img/imokore1_001.jpg"
+collectionImage: "img/imokore1_028.jpg"
 resources:
   guide:
     image: "img/imokorebook1.jpg"

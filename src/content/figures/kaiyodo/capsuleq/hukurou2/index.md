@@ -22,7 +22,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2015.10"
 price: "300円"
 coverImage: "img/hukurou2_022.jpg"
-collectionImage: "img/hukurou2_012.jpg"
+collectionImage: "img/hukurou2_022.jpg"
 resources:
   guide:
     image: "img/hukurou2book1.jpg"

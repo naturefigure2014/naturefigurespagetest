@@ -21,7 +21,7 @@ figureIds:
 releaseStart: "2013.05"
 price: "300円"
 coverImage: "img/ikakore015.jpg"
-collectionImage: "img/surumeika001.jpg"
+collectionImage: "img/ikakore015.jpg"
 topics:
   - title: "解説書/ディスプレイポップ"
     images:

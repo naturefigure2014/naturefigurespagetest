@@ -17,7 +17,7 @@ figureIds:
 releaseStart: "2023.05"
 price: "500円"
 coverImage: "img/yonshin019.jpg"
-collectionImage: "img/yonshin001.jpg"
+collectionImage: "img/yonshin019.jpg"
 resources:
   displayPop:
     image: "img/yonshinDP.jpg"

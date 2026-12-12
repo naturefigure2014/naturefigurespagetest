@@ -23,7 +23,7 @@ executiveProducer: 松村しのぶ
 releaseStart: "2020.01"
 price: "300円"
 coverImage: "img/osaflo2_023.jpg"
-collectionImage: "img/osaflo2_003.jpg"
+collectionImage: "img/osaflo2_023.jpg"
 topics:
   - title: "ペイントマスター（？）展示"
     images: []
