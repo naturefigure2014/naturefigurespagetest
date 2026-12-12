@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_dispay/kyoryu03
 figureId: "003"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "竹内しんぜん"
 speciesEntries:
   - species: "アロサウルス"
     speciesGroup: "獣脚類"
