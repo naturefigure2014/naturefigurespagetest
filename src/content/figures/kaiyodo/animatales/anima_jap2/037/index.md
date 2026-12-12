@@ -2,6 +2,7 @@
 title: "カブトガニ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap2
 figureId: "037"
 maker: "海洋堂"

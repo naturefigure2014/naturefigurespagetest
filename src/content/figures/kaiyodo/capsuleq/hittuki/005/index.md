@@ -2,6 +2,7 @@
 title: "イエバエ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsuleq/hittuki
 figureId: "005"
 species: "イエバエ"

@@ -2,6 +2,7 @@
 title: "ズール・クルリヴァスタトル"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsule/kyoryuhaku2023
 figureId: "001"
 maker: "海洋堂"

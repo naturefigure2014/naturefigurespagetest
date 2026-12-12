@@ -2,6 +2,7 @@
 title: "K09.ヨウスコウアリゲーター(ふ化)"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/chocoq_amazing
 figureId: "012"
 maker: "海洋堂"

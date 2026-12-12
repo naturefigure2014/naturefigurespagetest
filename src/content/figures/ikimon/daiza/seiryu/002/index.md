@@ -2,6 +2,7 @@
 title: "ニッコウイワナ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/seiryu
 figureId: "002"
 maker: "奇譚クラブ"

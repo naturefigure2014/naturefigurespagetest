@@ -2,6 +2,7 @@
 title: "ワカケホンセイインコ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap6
 figureId: "158"
 maker: "海洋堂"

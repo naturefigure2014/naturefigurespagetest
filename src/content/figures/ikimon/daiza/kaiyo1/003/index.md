@@ -2,6 +2,7 @@
 title: "ジンベエザメ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/kaiyo1
 figureId: "003"
 maker: "奇譚クラブ"

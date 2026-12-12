@@ -2,6 +2,7 @@
 title: "ダイオウイカ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/daiouika
 figureId: "001"
 maker: "-"

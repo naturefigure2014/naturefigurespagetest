@@ -2,6 +2,7 @@
 title: "ジュゴン"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: Qualia/tobasui
 figureId: "001"
 maker: "Qualia"

@@ -2,6 +2,7 @@
 title: "オニヤンマ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap3
 figureId: "088"
 maker: "海洋堂"

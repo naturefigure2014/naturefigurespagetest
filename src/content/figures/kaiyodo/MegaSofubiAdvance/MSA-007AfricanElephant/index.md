@@ -2,6 +2,7 @@
 title: "アフリカゾウ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 figureId: "MSA-007"
 maker: "海洋堂"
 sculptor: "松村しのぶ 塗装設計：古田悟郎"

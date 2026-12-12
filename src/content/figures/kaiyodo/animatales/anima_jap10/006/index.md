@@ -2,6 +2,7 @@
 title: "228a.カンムリワシ(成鳥)"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap10
 figureId: "006"
 maker: "海洋堂"

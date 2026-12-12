@@ -2,6 +2,7 @@
 title: "QMN9. シークレット 人魚"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_japEX
 figureId: "007"
 maker: "海洋堂"

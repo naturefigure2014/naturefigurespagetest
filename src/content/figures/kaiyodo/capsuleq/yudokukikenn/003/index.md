@@ -2,6 +2,7 @@
 title: "トビズムカデ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsuleq/yudokukikenn
 figureId: "003"
 species: ""

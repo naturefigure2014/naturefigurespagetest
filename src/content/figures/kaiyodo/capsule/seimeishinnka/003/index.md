@@ -2,6 +2,7 @@
 title: "イクチオステガ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsule/seimeishinnka
 figureId: "003"
 maker: "海洋堂"

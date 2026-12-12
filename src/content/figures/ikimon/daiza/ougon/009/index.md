@@ -2,6 +2,7 @@
 title: "アミメキリン"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/ougon
 figureId: "009"
 maker: "いきもん"

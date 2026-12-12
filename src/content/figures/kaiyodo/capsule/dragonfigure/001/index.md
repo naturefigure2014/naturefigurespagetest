@@ -2,6 +2,7 @@
 title: "レッド"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsule/dragonfigure
 figureId: "001"
 maker: "海洋堂"

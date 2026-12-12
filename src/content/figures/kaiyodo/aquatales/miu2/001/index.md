@@ -2,6 +2,7 @@
 title: "ハオリムシ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/aquatales/miu2
 figureId: "001"
 maker: "海洋堂"

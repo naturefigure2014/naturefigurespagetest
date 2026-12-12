@@ -2,6 +2,7 @@
 title: "チンアナゴ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/MOVE/chinanago
 figureId: "001"
 maker: "いきもん"

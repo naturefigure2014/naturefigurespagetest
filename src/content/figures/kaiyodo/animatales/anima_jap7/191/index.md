@@ -2,6 +2,7 @@
 title: "オオスズメバチ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap7
 figureId: "191"
 maker: "海洋堂"

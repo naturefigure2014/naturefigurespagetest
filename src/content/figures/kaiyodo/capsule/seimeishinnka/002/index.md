@@ -2,6 +2,7 @@
 title: "ダンクルオステウス(頭骨)"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsule/seimeishinnka
 figureId: "002"
 maker: "海洋堂"

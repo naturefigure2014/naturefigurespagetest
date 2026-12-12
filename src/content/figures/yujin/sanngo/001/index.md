@@ -2,6 +2,7 @@
 title: "イボハダハナヤサイサンゴ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: yujin/sanngo
 figureId: "001"
 maker: "ユージン"

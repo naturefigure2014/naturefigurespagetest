@@ -2,6 +2,7 @@
 title: "オオサンショウウオ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/kaiyukann
 figureId: "001"
 maker: "海遊館"

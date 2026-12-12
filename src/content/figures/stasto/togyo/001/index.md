@@ -2,6 +2,7 @@
 title: "青黄"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: stasto/togyo
 figureId: "001"
 maker: "stasto"

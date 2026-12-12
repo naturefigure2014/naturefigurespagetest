@@ -2,6 +2,7 @@
 title: "フタバスズキリュウ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/koseibutsu
 figureId: "007"
 maker: "いきもん"

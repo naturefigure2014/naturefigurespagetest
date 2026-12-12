@@ -2,6 +2,7 @@
 title: "ティラノサウルス（焦茶化石色）"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/koseibutsu
 figureId: "003"
 maker: "いきもん"

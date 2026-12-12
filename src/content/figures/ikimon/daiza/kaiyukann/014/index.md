@@ -2,6 +2,7 @@
 title: "タカアシガニ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/kaiyukann
 figureId: "014"
 maker: "海遊館"

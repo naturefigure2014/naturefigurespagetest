@@ -2,6 +2,7 @@
 title: "コツメカワウソ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/kaiyukann
 figureId: "002"
 maker: "海遊館"

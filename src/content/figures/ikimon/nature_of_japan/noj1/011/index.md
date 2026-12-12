@@ -2,6 +2,7 @@
 title: "マガキ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/nature_of_japan/noj1
 figureId: "011"
 maker: "いきもん"

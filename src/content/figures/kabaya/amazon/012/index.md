@@ -2,6 +2,7 @@
 title: "ハチドリ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kabaya/amazon
 figureId: "012"
 maker: "カバヤ"

@@ -2,6 +2,7 @@
 title: "オオアリクイ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kabaya/amazon
 figureId: "016"
 maker: "カバヤ"

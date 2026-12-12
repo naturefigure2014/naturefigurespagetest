@@ -39,10 +39,16 @@ const imageFor = (figure: (typeof figures)[number]) =>
 const speciesHref = (species: string) => siteUrl(`/species/species/${encodeURIComponent(species)}/`);
 type SpeciesCardEntry = { figure: (typeof figures)[number]; species: string };
 const speciesCards = new Map<string, SpeciesCardEntry>();
+// 種カードの画像は speciesImagePriority が高いフィギュアを優先する（未指定は0、同点は最後のもの）。
+const priorityOf = (figure: (typeof figures)[number]) =>
+  figure.data.speciesImagePriority ?? 0;
 for (const figure of figures) {
   for (const entry of getSpeciesEntries(figure.data)) {
     if (belongsToPage(entry)) {
-      speciesCards.set(entry.species, { figure, species: entry.species });
+      const current = speciesCards.get(entry.species);
+      if (!current || priorityOf(figure) >= priorityOf(current.figure)) {
+        speciesCards.set(entry.species, { figure, species: entry.species });
+      }
     }
   }
 }

@@ -2,6 +2,7 @@
 title: "グラントシマウマ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/sabanna
 figureId: "006"
 maker: "奇譚クラブ"

@@ -2,6 +2,7 @@
 title: "メンダコ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/mono/shinkaiseibutsu2
 figureId: "005"
 maker: "いきもん"

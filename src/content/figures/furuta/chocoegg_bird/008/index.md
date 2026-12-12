@@ -2,6 +2,7 @@
 title: "カワセミ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: furuta/chocoegg_bird
 figureId: "008"
 maker: "フルタ"

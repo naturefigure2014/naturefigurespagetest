@@ -2,6 +2,7 @@
 title: "トリケラトプス"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/koseibutsu
 figureId: "005"
 maker: "いきもん"

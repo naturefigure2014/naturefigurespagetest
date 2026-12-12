@@ -2,6 +2,7 @@
 title: "パタゴティタン（復元モデル） グレー"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsule/GiantDinosaurs
 figureId: "001"
 maker: "ニュートラルコーポレーション"

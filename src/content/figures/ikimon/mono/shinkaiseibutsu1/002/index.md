@@ -2,6 +2,7 @@
 title: "シーラカンス"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/mono/shinkaiseibutsu1
 figureId: "002"
 maker: "いきもん"

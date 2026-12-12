@@ -2,6 +2,7 @@
 title: "ヨツユビハリネズミ 立ちVer. (通常カラー)"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsuleq/fushigipet
 figureId: "001"
 species: "ヨツユビハリネズミ"

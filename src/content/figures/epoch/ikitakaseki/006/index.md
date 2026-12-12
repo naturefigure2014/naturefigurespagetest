@@ -2,6 +2,7 @@
 title: "オウムガイ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: epoch/ikitakaseki
 figureId: "006"
 maker: "エポック社"

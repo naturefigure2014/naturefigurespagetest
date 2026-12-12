@@ -3,6 +3,7 @@ collectionStatus: "notOwned"
 title: "メカジキ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 seriesName: "水生動物モデルコレクション[アクアランド]"
 figureId: "AQM-052"
 maker: "海洋堂"

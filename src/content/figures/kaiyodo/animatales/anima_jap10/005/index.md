@@ -2,6 +2,7 @@
 title: "サンコウチョウ(♂)"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap10
 figureId: "005"
 maker: "海洋堂"

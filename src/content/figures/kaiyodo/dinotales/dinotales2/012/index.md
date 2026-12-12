@@ -2,6 +2,7 @@
 title: "始祖鳥"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/dinotales/dinotales2
 figureId: "012"
 maker: "海洋堂"

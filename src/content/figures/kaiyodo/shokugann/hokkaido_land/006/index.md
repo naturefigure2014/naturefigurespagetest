@@ -2,6 +2,7 @@
 title: "△ 6.クリオネ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/shokugann/hokkaido_land
 figureId: "006"
 maker: "海洋堂"

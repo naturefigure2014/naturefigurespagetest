@@ -2,6 +2,7 @@
 title: "ネアンデルタール人(頭骨)"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/capsule/seimeishinnka
 figureId: "005"
 maker: "海洋堂"

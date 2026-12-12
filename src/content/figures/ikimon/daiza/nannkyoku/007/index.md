@@ -2,6 +2,7 @@
 title: "オオトウゾクカモメ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/daiza/nannkyoku
 figureId: "007"
 maker: "奇譚クラブ"

@@ -2,6 +2,7 @@
 title: "カモノハシ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: ikimon/NTC400/Australia
 figureId: "005"
 maker: "いきもん"

@@ -2,6 +2,7 @@
 title: "K15.ハッピー"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/chocoq_amazing
 figureId: "022"
 maker: "海洋堂"

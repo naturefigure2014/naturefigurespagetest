@@ -2,6 +2,7 @@
 title: "クサフグ"
 description: ""
 contentType: figure
+speciesImagePriority: 10
 titleId: kaiyodo/animatales/anima_jap4
 figureId: "113"
 maker: "海洋堂"
