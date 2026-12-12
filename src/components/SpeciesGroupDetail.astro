@@ -3,7 +3,7 @@ import "../styles/global.css";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getSortedCollection as getCollection } from "../lib/content";
 import { resolveFigureImage } from "../lib/figure-images";
-import { getSpeciesEntries, getSpeciesSubdivisions } from "../lib/species";
+import { getDesignatedSpeciesImageFigureIds, getSpeciesEntries, getSpeciesSubdivisions } from "../lib/species";
 import { siteUrl } from "../lib/site-url";
 
 interface Props {
@@ -39,10 +39,19 @@ const imageFor = (figure: (typeof figures)[number]) =>
 const speciesHref = (species: string) => siteUrl(`/species/species/${encodeURIComponent(species)}/`);
 type SpeciesCardEntry = { figure: (typeof figures)[number]; species: string };
 const speciesCards = new Map<string, SpeciesCardEntry>();
+// 種カードの画像は speciesImagePriority が高いフィギュアを優先する。
+// カテゴリ・グループカードに指定済みのフィギュアは優先度1として扱う。
+const designatedFigureIds = getDesignatedSpeciesImageFigureIds();
+const priorityOf = (figure: (typeof figures)[number]) =>
+  figure.data.speciesImagePriority ??
+  (designatedFigureIds.has(figure.id.replace(/\/index(?:\.md)?$/, "")) ? 1 : 0);
 for (const figure of figures) {
   for (const entry of getSpeciesEntries(figure.data)) {
     if (belongsToPage(entry)) {
-      speciesCards.set(entry.species, { figure, species: entry.species });
+      const current = speciesCards.get(entry.species);
+      if (!current || priorityOf(figure) >= priorityOf(current.figure)) {
+        speciesCards.set(entry.species, { figure, species: entry.species });
+      }
     }
   }
 }

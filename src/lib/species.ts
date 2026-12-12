@@ -84,6 +84,20 @@ export const getSpeciesSubdivisions = (group: string): SpeciesSubdivision[] =>
 
 export const getSpeciesTaxonomy = () => loadSpeciesConfig().taxonomy ?? {};
 
+/** カテゴリ・グループカード用に指定済みのフィギュアID一覧（種カードの画像指定にも使う）。 */
+export const getDesignatedSpeciesImageFigureIds = (): Set<string> => {
+  const ids = new Set<string>();
+  for (const group of Object.values(getSpeciesGroups())) {
+    if (group.imageFigureId) ids.add(group.imageFigureId);
+  }
+  const walk = (node: SpeciesTaxonomyNode) => {
+    if (node.imageFigureId) ids.add(node.imageFigureId);
+    for (const child of Object.values(node.categories ?? {})) walk(child);
+  };
+  for (const node of Object.values(getSpeciesTaxonomy())) walk(node);
+  return ids;
+};
+
 export const getSpeciesTaxonomyPathSegment = (name: string) => name.replace(/\//g, "／");
 
 export const getSpeciesTaxonomyGroups = (node: SpeciesTaxonomyNode): string[] => {
