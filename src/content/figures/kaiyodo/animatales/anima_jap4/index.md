@@ -53,7 +53,9 @@ coverImage: "img/anima_jap4_018.jpg"
 collectionImage: "img/anima_jap4_018.jpg"
 resources:
   guide:
-    image: "img/anima4book1.jpg"
+    images:
+      - "img/anima4book1.jpg"
+      - "img/anima4book2.jpg"
     description: |
       キャンペーン告知あり・なし "ボクサームササビ"に注目。
   package:

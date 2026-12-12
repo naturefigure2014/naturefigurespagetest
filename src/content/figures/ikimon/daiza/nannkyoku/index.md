@@ -30,6 +30,9 @@ freetag:
     url: "https://naturetechnicolour.com/ntc_nankyoku/"
 coverImage: "img/nannkyoku072.jpg"
 collectionImage: "img/nannkyoku072.jpg"
+resources:
+  guide:
+    image: "img/nannkyokubook.jpg"
 ---
 
 ### 概要

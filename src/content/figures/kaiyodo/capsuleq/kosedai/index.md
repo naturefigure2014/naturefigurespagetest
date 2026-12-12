@@ -22,7 +22,9 @@ coverImage: "img/kosedai020.jpg"
 collectionImage: "img/kosedai020.jpg"
 resources:
   guide:
-    image: "img/kosedaibook1.jpg"
+    images:
+      - "img/kosedaibook1.jpg"
+      - "img/kosedaibook2.jpg"
   displayPop:
     image: "img/koseidaiDP1.jpg"
 ---

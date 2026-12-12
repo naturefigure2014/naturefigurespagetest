@@ -34,7 +34,9 @@ coverImage: "img/nightaqua024.jpg"
 collectionImage: "img/nightaqua024.jpg"
 resources:
   guide:
-    image: "img/nightaquabook1.jpg"
+    images:
+      - "img/nightaquabook1.jpg"
+      - "img/nightbook.jpg"
   package:
     image: "img/nightaqua037.jpg"
 ---

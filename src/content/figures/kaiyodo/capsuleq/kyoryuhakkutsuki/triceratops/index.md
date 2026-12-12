@@ -39,7 +39,9 @@ coverImage: "img/triceratops012.jpg"
 collectionImage: "img/triceratops012.jpg"
 resources:
   guide:
-    image: "img/tryserabook1.jpg"
+    images:
+      - "img/tryserabook1.jpg"
+      - "img/tryserabook2.jpg"
 ---
 
 ### 概要

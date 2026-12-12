@@ -40,7 +40,9 @@ coverImage: "img/chugokushikoku013.jpg"
 collectionImage: "img/chugokushikoku013.jpg"
 resources:
   guide:
-    image: "img/chugokubook1.jpg"
+    images:
+      - "img/chugokubook1.jpg"
+      - "../img/chugokubook2.jpg"
   package:
     image: "img/chugokuhako.jpg"
 ---

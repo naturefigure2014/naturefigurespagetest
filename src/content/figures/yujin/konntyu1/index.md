@@ -36,6 +36,11 @@ freetag:
     value: "佐藤純也"
 coverImage: "img/konntyu1_102.jpg"
 collectionImage: "img/konntyu1_102.jpg"
+resources:
+  guide:
+    images:
+      - "img/konnchu1book1.jpg"
+      - "img/konnchu1book2.jpg"
 ---
 
 ### 概要

@@ -45,7 +45,9 @@ coverImage: "img/zuroku1043.jpg"
 collectionImage: "img/zuroku1043.jpg"
 resources:
   guide:
-    image: "img/zuroku1book.jpg"
+    images:
+      - "img/zuroku1book.jpg"
+      - "img/zuroku1aquatoto.jpg"
     description: |
       解説書にフィギュア・成体の写真、解説、原型師名、フィギュアのスケールと情報が盛りだくさん。 さらに水族館の説明のチラシも入っていました。現在２ヶ所のものを所持。
   displayPop:

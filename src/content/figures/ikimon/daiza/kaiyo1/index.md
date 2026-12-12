@@ -34,7 +34,9 @@ coverImage: "img/kaiyo1_073.jpg"
 collectionImage: "img/kaiyo1_073.jpg"
 resources:
   guide:
-    image: "img/kaiyobook2.jpg"
+    images:
+      - "img/kaiyobook2.jpg"
+      - "img/kaiyo1book.jpg"
     description: |
       南極、そして北極が掲載されている点に注目。
 ---

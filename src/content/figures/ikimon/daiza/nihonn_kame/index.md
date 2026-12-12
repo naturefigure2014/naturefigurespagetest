@@ -33,6 +33,9 @@ freetag:
     value: "佐藤純也"
 coverImage: "img/nihonn_kame101.jpg"
 collectionImage: "img/nihonn_kame101.jpg"
+resources:
+  guide:
+    image: "img/nihonnnokamebook.jpg"
 ---
 
 ### 概要

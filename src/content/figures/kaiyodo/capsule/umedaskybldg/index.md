@@ -34,7 +34,9 @@ coverImage: "img/umeda029.jpg"
 collectionImage: "img/umeda029.jpg"
 resources:
   guide:
-    image: "img/umedabook1.jpg"
+    images:
+      - "img/umedabook1.jpg"
+      - "img/umedabook.png"
     description: |
       どうやら途中で改訂されたようで、説明文が微妙に異なる２種類を確認済み。
   displayPop:

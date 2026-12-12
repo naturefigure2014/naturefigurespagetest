@@ -22,7 +22,9 @@ coverImage: "img/gaichu022.jpg"
 collectionImage: "img/gaichu022.jpg"
 resources:
   guide:
-    image: "img/gaichubook1.jpg"
+    images:
+      - "img/gaichubook1.jpg"
+      - "img/gaichubook2.jpg"
   displayPop:
     image: "img/gaichuDP.jpg"
 ---

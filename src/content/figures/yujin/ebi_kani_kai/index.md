@@ -30,7 +30,11 @@ coverImage: "img/genn_ebikani_kai022.jpg"
 collectionImage: "img/genn_ebikani_kai022.jpg"
 resources:
   guide:
-    image: "img/ebikaikaibook.jpg"
+    images:
+      - "img/ebikaikaibook.jpg"
+      - "img/genn_ebikani_kai039.jpg"
+      - "img/genn_ebikani_kai040.jpg"
+      - "img/genn_ebikani_kai041.jpg"
     description: |
       ↓↓ 以下比較(右が改訂増補版) ↓↓ ラインナップの初版と改訂増補版で共通のものは、ほぼ同じ解説書ですが、アメリカザリガニだけ背景が変更されています。新規ラインナップのものの背景は除外されたものの背景をそのまま使用しています。
 ---

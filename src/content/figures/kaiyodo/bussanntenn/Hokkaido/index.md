@@ -40,7 +40,9 @@ coverImage: "img/hokkaido050.jpg"
 collectionImage: "img/hokkaido050.jpg"
 resources:
   guide:
-    image: "img/hokkaidobook2.jpg"
+    images:
+      - "img/hokkaidobook2.jpg"
+      - "../img/hokkaidobook1.jpg"
 ---
 
 ### 概要

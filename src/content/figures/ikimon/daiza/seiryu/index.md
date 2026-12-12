@@ -37,6 +37,9 @@ freetag:
     url: "https://naturetechnicolour.com/ntc_22/"
 coverImage: "img/seiryu_046.jpg"
 collectionImage: "img/seiryu_046.jpg"
+resources:
+  guide:
+    image: "img/seiryubook.jpg"
 ---
 
 ### 概要
