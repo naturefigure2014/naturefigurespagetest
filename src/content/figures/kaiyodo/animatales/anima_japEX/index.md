@@ -4,6 +4,8 @@ title1: 日本の動物コレクション 別巻
 title2: 外来生物/新たな仲間たち
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_japVIII
 kind: series
 maker: "海洋堂"
 series:

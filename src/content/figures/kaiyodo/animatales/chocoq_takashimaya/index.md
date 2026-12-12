@@ -2,6 +2,8 @@
 title: "チョコQ日本の動物8 アメリカザリガニ(青色変異個体) 「進め海洋堂」付録版"
 description: ""
 contentType: figure
+relatedTitles:
+  - kaiyodo/animatales/chocoq_sp
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 seriesName: "アニマテイルズ"
