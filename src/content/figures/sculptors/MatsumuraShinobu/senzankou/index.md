@@ -1,5 +1,6 @@
 ---
 title: "センザンコウ"
+titleEyebrow: "真・世界動物誌 第34回掲載作品"
 collectionStatus: "exibition"
 description: ""
 contentType: figure

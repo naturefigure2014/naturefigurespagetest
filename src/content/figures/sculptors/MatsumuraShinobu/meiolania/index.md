@@ -1,5 +1,6 @@
 ---
 title: "メイオラニア"
+titleEyebrow: "真・世界動物誌 第56回掲載作品"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
