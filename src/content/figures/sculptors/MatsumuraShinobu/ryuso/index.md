@@ -5,7 +5,7 @@ description: ""
 contentType: figure
 maker: "-"
 sculptor: "松村しのぶ"
-species: "-"
+species: "龍"
 speciesGroup: "-"
 price: "-"
 releaseStart: "-"

@@ -16,7 +16,7 @@ genre:
 tags:
   - "-"
 figureTopImage: "shimanto_005.jpg"
-coverImage: "shimanto_005.jpg"
+coverImage: "shimanto_colorVer003.jpg"
 topics:
   - title: ""
     images:

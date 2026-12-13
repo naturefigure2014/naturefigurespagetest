@@ -1,5 +1,6 @@
 ---
-title: "海洋堂かっぱ館限定 老河伯 未塗装レジンキャストキット"
+title: "老河伯 未塗装レジンキャストキット"
+titleEyebrow: "海洋堂かっぱ館限定"
 description: ""
 contentType: figure
 maker: "海洋堂"
