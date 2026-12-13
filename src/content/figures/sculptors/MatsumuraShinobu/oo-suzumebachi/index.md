@@ -3,6 +3,7 @@ title: "雑木林の収穫祭"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
+titleId: sculptors/MatsumuraShinobu
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 price: "-"
