@@ -5,7 +5,7 @@ description: ""
 contentType: figure
 maker: "-"
 sculptor: "松村しのぶ"
-species: "レッドドラゴン"
+species: "ドラゴン"
 speciesGroup: "-"
 price: "-"
 releaseStart: "-"

@@ -5,7 +5,7 @@ description: ""
 contentType: figure
 maker: "-"
 sculptor: "松村しのぶ"
-species: "カワウソ"
+species: "ニホンカワウソ"
 speciesGroup: "-"
 price: "-"
 releaseStart: "-"
