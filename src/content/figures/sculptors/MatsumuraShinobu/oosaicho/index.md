@@ -1,5 +1,6 @@
 ---
 title: "オオサイチョウ"
+titleEyebrow: "真・世界動物誌 第13回掲載作品"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
