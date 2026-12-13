@@ -40,6 +40,10 @@ collectionImage: "img/kaiyukan087.jpg"
 resources:
   guide:
     image: "img/kaiyukanndaizabook.jpg"
+  capsule:
+    images:
+      - "img/capsule006.jpg"
+      - "img/capsule005.jpg"
 ---
 
 ### 概要

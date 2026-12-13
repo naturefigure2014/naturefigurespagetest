@@ -40,11 +40,15 @@ resources:
     description: |
       どうやら途中で改訂されたようで、説明文が微妙に異なる２種類を確認済み。
   displayPop:
-    image: "img/umeda026.jpg"
+    images:
+      - "img/umeda026.jpg"
+      - "img/umeda025.jpg"
     description: |
       梅田スカイビルの売店にて販売中。
   capsule:
-    image: "img/umeda022.jpg"
+    images:
+      - "img/umeda022.jpg"
+      - "img/umeda021.jpg"
 ---
 
 ### 概要

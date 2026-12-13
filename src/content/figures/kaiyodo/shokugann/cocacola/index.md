@@ -39,7 +39,9 @@ resources:
       - "img/cocacolabook1.jpg"
       - "img/cocacolabook2.jpg"
   package:
-    image: "img/cocacolahako1.jpg"
+    images:
+      - "img/cocacolahako1.jpg"
+      - "img/cocacolahako2.jpg"
 ---
 
 ### 概要

@@ -43,6 +43,10 @@ resources:
     image: "img/umiushi039.jpg"
     description: |
       MONO+では個別解説書付き。
+  displayPop:
+    images:
+      - "img/umiushi040.jpg"
+      - "img/umiushi041.jpg"
 relatedPostEmbed: |
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">クラフト・キリコ作のはこれらのウミウシです^ - ^<br />製品上がりも良くてお気に入り💕 <a href="https://t.co/9u6Ql06QKe">pic.twitter.com/9u6Ql06QKe</a></p>— クラフト・キリコ (@kyrico1) <a href="https://twitter.com/kyrico1/status/770150711518597120?ref_src=twsrc%5Etfw">August 29, 2016</a></blockquote> <script async="" src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">水中写真は難しい <a href="https://t.co/h6SFW9T0cG">pic.twitter.com/h6SFW9T0cG</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1856559892188016660?ref_src=twsrc%5Etfw">November 13, 2024</a></blockquote>

@@ -36,7 +36,17 @@ resources:
   guide:
     image: "img/TLbook.jpg"
   capsule:
-    image: "img/TL011.jpg"
+    images:
+      - "img/TL011.jpg"
+      - "img/TL012.jpg"
+  salesLocation:
+    images:
+      - "img/TL006.jpg"
+      - "img/TL005.jpg"
+      - "img/TL001.jpg"
+      - "img/TL003.jpg"
+      - "img/TL004.jpg"
+      - "img/TL007.jpg"
 topics:
   - title: "解説書（初版）"
     images:

@@ -35,6 +35,14 @@ collectionImage: "img/ogasawara101.jpg"
 resources:
   guide:
     image: "img/ogasawarabook.jpg"
+  displayPop:
+    images:
+      - "img/ogasawaraDP.jpg"
+      - "img/ogasawara048.jpg"
+      - "img/ogasawara049.jpg"
+      - "img/ogasawaraDP2.jpg"
+      - "img/ogasawara050.jpg"
+      - "img/ogasawara102.jpg"
 ---
 
 ### 概要

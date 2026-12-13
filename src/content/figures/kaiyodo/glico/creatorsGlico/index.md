@@ -27,7 +27,11 @@ coverImage: "img/creatorsglico014.jpg"
 collectionImage: "img/creatorsglico014.jpg"
 resources:
   package:
-    image: "img/creatorsglico006.jpg"
+    images:
+      - "img/creatorsglico006.jpg"
+      - "img/creatorsglico007.jpg"
+      - "img/creatorsglico008.jpg"
+      - "img/creatorsglico009.jpg"
     description: |
       従来、グリコと言えばおもちゃの箱とキャラメルの箱が分かれていましたが、本作は一体型となっています。 そして従来のグリコよりも幅が広い。 右側は以前、海洋堂とコラボした時のパッケージ（おもちゃ部分）。
 ---

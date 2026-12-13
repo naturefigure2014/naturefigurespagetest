@@ -41,7 +41,9 @@ resources:
     description: |
       裏面にはモリナガ・ヨウ氏のイラストあり。
   displayPop:
-    image: "img/tokyoDP.jpg"
+    images:
+      - "img/tokyoDP.jpg"
+      - "img/tokyoDP2.jpg"
     description: |
       片方のDPもモリナガ・ヨウ氏のイラストを使用。
 ---

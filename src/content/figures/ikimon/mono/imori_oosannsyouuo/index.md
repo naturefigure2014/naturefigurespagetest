@@ -32,7 +32,9 @@ resources:
   guide:
     image: "img/imoribook.jpg"
   displayPop:
-    image: "img/oosannsyouoDP.jpg"
+    images:
+      - "img/oosannsyouoDP.jpg"
+      - "img/oosannsyouoDP2.jpg"
 ---
 
 販売開始時期：2015年12月　価格：300円　<br />

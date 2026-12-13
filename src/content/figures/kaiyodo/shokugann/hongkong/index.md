@@ -37,7 +37,9 @@ resources:
   guide:
     image: "img/hongkongbook.jpg"
   package:
-    image: "img/hongkong006.jpg"
+    images:
+      - "img/hongkong006.jpg"
+      - "img/hongkong007.jpg"
 ---
 
 ### 概要

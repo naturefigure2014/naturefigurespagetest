@@ -46,7 +46,9 @@ resources:
     description: |
       会場限定３種を気持ち大きく表示。
   capsule:
-    image: "img/AFCshinkai2_005.jpg"
+    images:
+      - "img/AFCshinkai2_005.jpg"
+      - "img/AFCshinkai2_006.jpg"
     description: |
       前作とほとんど変わらないデザインのカプセル。ほとんど「日本の水族館」では見られない生き物たちなのに・・・。
 ---

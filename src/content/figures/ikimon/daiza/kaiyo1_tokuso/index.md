@@ -33,7 +33,9 @@ coverImage: "img/kaiyo1_tokuso039.jpg"
 collectionImage: "img/kaiyo1_tokuso039.jpg"
 resources:
   displayPop:
-    image: "img/kaiyo1_tokuso038.jpg"
+    images:
+      - "img/kaiyo1_tokuso038.jpg"
+      - "img/kaiyo1_tokuso042.jpg"
     description: |
       南極と海洋1が同じ売り場にある・・・。 感慨深い。
 relatedPostEmbed: |

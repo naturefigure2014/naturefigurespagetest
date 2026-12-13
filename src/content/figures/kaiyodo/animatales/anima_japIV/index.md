@@ -41,7 +41,9 @@ resources:
   guide:
     image: "img/capqanima4kaisetsu.jpg"
   displayPop:
-    image: "img/capqanima4dp1.jpg"
+    images:
+      - "img/capqanima4dp1.jpg"
+      - "img/capqanima4dp2.jpg"
 ---
 
 【海洋堂カプセルQミュージアム　日本の動物コレクション　４：四国/最後の清流の郷】<br />

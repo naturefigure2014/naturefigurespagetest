@@ -43,7 +43,9 @@ resources:
   displayPop:
     image: "img/toukaido2DP.jpg"
   capsule:
-    image: "img/tokaido2_024.jpg"
+    images:
+      - "img/tokaido2_024.jpg"
+      - "img/tokaido2_025.jpg"
 ---
 
 ### 概要

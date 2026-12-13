@@ -40,7 +40,9 @@ resources:
   displayPop:
     image: "img/AFCshinnkaiDP.jpg"
   capsule:
-    image: "img/shinnkai001.jpg"
+    images:
+      - "img/shinnkai001.jpg"
+      - "img/shinnkai002.jpg"
     description: |
       急に書体を変えてきたのは前回の「深海生物」との差別化でしょうか。名前変えればよかったのに。
 ---

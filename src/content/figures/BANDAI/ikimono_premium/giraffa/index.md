@@ -24,7 +24,12 @@ figureTopImage: "img/giraffa028.jpg"
 coverImage: "img/giraffa028.jpg"
 resources:
   package:
-    image: "img/giraffa017.jpg"
+    images:
+      - "img/giraffa017.jpg"
+      - "img/giraffa020.jpg"
+      - "img/giraffa019.jpg"
+      - "img/giraffa021.jpg"
+      - "img/giraffa022.jpg"
 topics:
   - title: ""
     images:

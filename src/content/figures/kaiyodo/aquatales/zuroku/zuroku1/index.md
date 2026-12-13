@@ -55,7 +55,9 @@ resources:
     description: |
       アクアトト岐阜で回してきました。
   capsule:
-    image: "img/capsule003.jpg"
+    images:
+      - "img/capsule003.jpg"
+      - "img/capsule004.jpg"
 ---
 
 ### 概要

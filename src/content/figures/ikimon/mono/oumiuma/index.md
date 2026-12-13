@@ -41,7 +41,9 @@ resources:
     description: |
       全種で共通でした。
   displayPop:
-    image: "img/oumiuma002.jpg"
+    images:
+      - "img/oumiuma002.jpg"
+      - "img/oumiuma003.jpg"
 ---
 
 ### 概要

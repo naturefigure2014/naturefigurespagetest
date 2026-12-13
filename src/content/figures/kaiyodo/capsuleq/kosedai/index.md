@@ -26,7 +26,9 @@ resources:
       - "img/kosedaibook1.jpg"
       - "img/kosedaibook2.jpg"
   displayPop:
-    image: "img/koseidaiDP1.jpg"
+    images:
+      - "img/koseidaiDP1.jpg"
+      - "img/koseidaiDP2.jpg"
 ---
 
 ■概要<br />

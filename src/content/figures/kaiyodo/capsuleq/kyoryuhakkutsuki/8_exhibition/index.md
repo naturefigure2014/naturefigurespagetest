@@ -43,7 +43,11 @@ resources:
     description: |
       「全種にヴィネット風ベースが付属！」、いまさら感が・・・。というか自立できないのばかりですし・・・。
   package:
-    image: "img/exhibition_miniQ004.jpg"
+    images:
+      - "img/exhibition_miniQ004.jpg"
+      - "img/exhibition_miniQ001.jpg"
+      - "img/exhibition_miniQ005.jpg"
+      - "img/exhibition_miniQ006.jpg"
     description: |
       解説書と同じデザインのパッケージ。前回はカプセル版には入っていた解説書がminiQ版には入っていませんでしたが、今回は同梱されています。 ちなみにカプセルQ版とminiQ版の解説書は微妙に違っている点があります。 カプセルQ版：「《商品に関するお問い合わせ》」 miniQ版：「《miniQ お問い合わせ》」 電話番号も違います。
 ---

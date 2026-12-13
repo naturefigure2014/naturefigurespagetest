@@ -39,7 +39,10 @@ resources:
     description: |
       まさか個別解説書とは思っていませんでした。
   capsule:
-    image: "img/higashiyama021.jpg"
+    images:
+      - "img/higashiyama021.jpg"
+      - "img/higashiyama022.jpg"
+      - "img/higashiyama023.jpg"
 ---
 
 販売開始時期：2016年10月15日　価格：400円　造形総指揮：松村しのぶ<br />

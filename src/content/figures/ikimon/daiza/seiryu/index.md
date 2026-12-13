@@ -40,6 +40,9 @@ collectionImage: "img/seiryu_046.jpg"
 resources:
   guide:
     image: "img/seiryubook.jpg"
+  displayPop:
+    images:
+      - "img/seiryu_DP.jpg"
 ---
 
 ### 概要

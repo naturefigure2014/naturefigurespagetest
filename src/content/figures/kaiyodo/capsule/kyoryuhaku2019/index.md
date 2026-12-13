@@ -41,7 +41,10 @@ resources:
     description: |
       きちんと解説が載ったミニブック。これこそ国立研究機関公式のガチャ。
   capsule:
-    image: "img/dino2019_018.jpg"
+    images:
+      - "img/dino2019_018.jpg"
+      - "img/dino2019_017.jpg"
+      - "img/dino2019_016.jpg"
     description: |
       カラー印刷な点も良い。
 ---

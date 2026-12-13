@@ -42,6 +42,12 @@ tags:
   - "-"
 coverImage: "img/mcr1_050.jpg"
 collectionImage: "img/mcr1_050.jpg"
+resources:
+  package:
+    images:
+      - "img/mcr1_049.jpg"
+      - "img/mcr1_047.jpg"
+      - "img/mcr1_048.jpg"
 ---
 
 [DGK micro ANIMAL -ミクロアニマル-]<br />

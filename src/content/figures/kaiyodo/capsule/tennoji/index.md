@@ -34,7 +34,10 @@ coverImage: "img/tennoji001.jpg"
 collectionImage: "img/tennoji001.jpg"
 resources:
   capsule:
-    image: "img/tennoji022.jpg"
+    images:
+      - "img/tennoji022.jpg"
+      - "img/tennoji020.jpg"
+      - "img/tennoji021.jpg"
     description: |
       黄緑色のカプセルにカラー印刷の帯。
 ---

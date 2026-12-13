@@ -24,7 +24,11 @@ figureTopImage: "img/pantherchameleon_header.jpg"
 coverImage: "img/pantherchameleon_header.jpg"
 resources:
   package:
-    image: "img/pantherchameleon013.jpg"
+    images:
+      - "img/pantherchameleon013.jpg"
+      - "img/pantherchameleon014.jpg"
+      - "img/pantherchameleon015.jpg"
+      - "img/pantherchameleon016.jpg"
 topics:
   - title: ""
     images:

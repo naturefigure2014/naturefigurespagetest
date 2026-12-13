@@ -33,6 +33,10 @@ tags:
 freetag: []
 coverImage: "img/glicoOsaka070.jpg"
 collectionImage: "img/glicoOsaka070.jpg"
+resources:
+  package:
+    images:
+      - "img/glicoOsaka067.jpg"
 ---
 
 ### 概要

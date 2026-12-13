@@ -31,7 +31,10 @@ topics:
 collectionImage: "img/senzanko001.jpg"
 resources:
   package:
-    image: "img/senzanko007.jpg"
+    images:
+      - "img/senzanko007.jpg"
+      - "img/senzanko008.jpg"
+      - "img/senzanko009.jpg"
     description: |
       パッケージは食玩のデザインに合わせています。
 ---

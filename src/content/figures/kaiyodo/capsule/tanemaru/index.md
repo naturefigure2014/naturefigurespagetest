@@ -36,7 +36,9 @@ resources:
       - "img/tanemarubook1.jpg"
       - "img/tanemarubook2.jpg"
   capsule:
-    image: "img/tanemaru005.jpg"
+    images:
+      - "img/tanemaru005.jpg"
+      - "img/tanemaru018.jpg"
     description: |
       ベンダー販売ではなかったため、バーコード付きの帯でした。 カプセルには誤飲時の窒息防止のため、割と大きな穴が空いていました（右）。 そのため、サーチし放題だったようです。 途中からシールが貼られて対策されています（左）。
 ---

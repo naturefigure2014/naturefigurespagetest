@@ -27,7 +27,9 @@ resources:
   guide:
     image: "img/yamori2book.jpg"
   displayPop:
-    image: "img/yamori2DP1.jpg"
+    images:
+      - "img/yamori2DP1.jpg"
+      - "img/yamori2DP2.jpg"
 ---
 
 ■概要<br />

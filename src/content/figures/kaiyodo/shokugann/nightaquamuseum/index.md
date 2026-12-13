@@ -38,7 +38,9 @@ resources:
       - "img/nightaquabook1.jpg"
       - "img/nightbook.jpg"
   package:
-    image: "img/nightaqua037.jpg"
+    images:
+      - "img/nightaqua037.jpg"
+      - "img/nightaqua038.jpg"
 ---
 
 ### 概要

@@ -31,7 +31,10 @@ coverImage: "img/inochidama021.jpg"
 collectionImage: "img/inochidama021.jpg"
 resources:
   package:
-    image: "img/inochidama014.jpg"
+    images:
+      - "img/inochidama014.jpg"
+      - "img/inochidama015.jpg"
+      - "img/inochidama016.jpg"
 ---
 
 ### 概要

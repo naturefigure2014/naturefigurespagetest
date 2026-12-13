@@ -27,7 +27,9 @@ resources:
       - "img/microbook1.jpg"
       - "img/microbook2.jpg"
   displayPop:
-    image: "img/microDP1.jpg"
+    images:
+      - "img/microDP1.jpg"
+      - "img/microDP2.jpg"
 ---
 
 ■概要<br />

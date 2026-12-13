@@ -40,7 +40,9 @@ resources:
   guide:
     image: "img/miu1kaisetsu.jpg"
   package:
-    image: "img/shinnkaitannsahukuro2.jpg"
+    images:
+      - "img/shinnkaitannsahukuro2.jpg"
+      - "img/shinnkaitannsahukuro1.jpg"
 ---
 
 ### 概要

@@ -26,7 +26,11 @@ figureTopImage: "img/nilecrocodile_lightcolor024.jpg"
 coverImage: "img/nilecrocodile_lightcolor024.jpg"
 resources:
   package:
-    image: "img/nilecrocodile_lightcolor019.jpg"
+    images:
+      - "img/nilecrocodile_lightcolor019.jpg"
+      - "img/nilecrocodile_lightcolor021.jpg"
+      - "img/nilecrocodile_lightcolor022.jpg"
+      - "img/nilecrocodile_lightcolor020.jpg"
     description: |
       「プレミアム」と違い、フタが外せる仕様になっています。 製品説明はパッケージと同じサイズの厚紙に印刷されて入っています。
 topics:

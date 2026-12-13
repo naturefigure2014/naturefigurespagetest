@@ -25,7 +25,10 @@ figureTopImage: "img/Raymond016.jpg"
 coverImage: "img/Raymond016.jpg"
 resources:
   package:
-    image: "img/Raymond011.jpg"
+    images:
+      - "img/Raymond011.jpg"
+      - "img/Raymond012.jpg"
+      - "img/Raymond013.jpg"
 topics:
   - title: ""
     images:

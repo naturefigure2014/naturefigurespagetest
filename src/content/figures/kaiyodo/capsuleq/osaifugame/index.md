@@ -27,7 +27,9 @@ resources:
   guide:
     image: "img/osaifugamebook.jpg"
   displayPop:
-    image: "img/osaifukameDP1.jpg"
+    images:
+      - "img/osaifukameDP1.jpg"
+      - "img/osaifukameDP2.jpg"
 ---
 
 ■概要<br />

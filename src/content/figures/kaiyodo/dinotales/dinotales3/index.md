@@ -104,7 +104,10 @@ resources:
     description: |
       今回から横長のシールに。応募シールもなくなりました。
   package:
-    image: "img/chocora3hako.jpg"
+    images:
+      - "img/chocora3hako.jpg"
+      - "img/dino3pack1.jpg"
+      - "img/dino3pack2.jpg"
 ---
 
 ### 概要

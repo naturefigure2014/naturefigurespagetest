@@ -30,7 +30,13 @@ coverImage: "img/gakibonkei_023.jpg"
 collectionImage: "img/gakibonkei_023.jpg"
 resources:
   package:
-    image: "img/gakibonkei_017.jpg"
+    images:
+      - "img/gakibonkei_017.jpg"
+      - "img/gakibonkei_018.jpg"
+      - "img/gakibonkei_019.jpg"
+      - "img/gakibonkei_020.jpg"
+      - "img/gakibonkei_021.jpg"
+      - "img/gakibonkei_022.jpg"
     description: |
       1BOXでそろいました（髑髏と蜥蜴がダブり）。 1BOXでコンプ確定なら今後も楽ですね。
 ---

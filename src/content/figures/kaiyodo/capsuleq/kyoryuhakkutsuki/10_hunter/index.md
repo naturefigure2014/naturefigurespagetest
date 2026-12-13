@@ -46,7 +46,9 @@ resources:
     description: |
       カプセルQ版（上）とBOX版（下）。 電話番号が違う他、印刷の色味が若干違う。
   displayPop:
-    image: "img/hunterDP1.jpg"
+    images:
+      - "img/hunterDP1.jpg"
+      - "img/hunterDP2.jpg"
 ---
 
 ### 概要

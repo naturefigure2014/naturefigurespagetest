@@ -13,6 +13,9 @@ figureTopImage: 'img/dromaeosaurus_vignette001.jpg'
 coverImage: 'img/dromaeosaurus_vignette001.jpg'
 resources:
   package:
+    images:
+      - "img/dromaeosaurus_vignette010.jpg"
+      - "img/dromaeosaurus_vignette011.jpg"
     image: 'img/dromaeosaurus_vignette009.jpg'
 topics:
   - title: '塗装前'

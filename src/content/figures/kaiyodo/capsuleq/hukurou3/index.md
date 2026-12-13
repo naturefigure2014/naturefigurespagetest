@@ -26,7 +26,9 @@ resources:
   guide:
     image: "img/hukurou3book.jpg"
   displayPop:
-    image: "img/hukurou3DP1.jpg"
+    images:
+      - "img/hukurou3DP1.jpg"
+      - "img/hukurou3DP2.jpg"
 ---
 
 ### 概要

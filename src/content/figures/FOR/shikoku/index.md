@@ -29,7 +29,9 @@ resources:
   guide:
     image: "img/shikokubook.jpg"
   capsule:
-    image: "img/shikoku013.jpg"
+    images:
+      - "img/shikoku013.jpg"
+      - "img/shikoku014.jpg"
     description: |
       カプセル恐竜フィギュアと同じく、大きめな帯。
 ---

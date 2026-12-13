@@ -44,7 +44,10 @@ resources:
       - "img/uchubook1.jpg"
       - "img/uchubook2.jpg"
   package:
-    image: "img/uchu049.jpg"
+    images:
+      - "img/uchu049.jpg"
+      - "img/uchu050.jpg"
+      - "img/uchu051.jpg"
 ---
 
 ### 概要

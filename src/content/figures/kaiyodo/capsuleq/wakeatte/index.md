@@ -26,6 +26,14 @@ resources:
     images:
       - "img/wakeattebook1.jpg"
       - "img/wakeattebook2.jpg"
+  package:
+    images:
+      - "img/wakeatte025.jpg"
+      - "img/wakeatte026.jpg"
+      - "img/wakeatte027.jpg"
+      - "img/wakeatte022.jpg"
+      - "img/wakeatte023.jpg"
+      - "img/wakeatte024.jpg"
 ---
 
 ■概要<br />

@@ -34,6 +34,10 @@ collectionImage: "img/noj3_076.jpg"
 resources:
   guide:
     image: "img/noj3book.jpg"
+  displayPop:
+    images:
+      - "img/noj3_075.jpg"
+      - "img/noj3DP2.jpg"
 ---
 
 ### 概要
