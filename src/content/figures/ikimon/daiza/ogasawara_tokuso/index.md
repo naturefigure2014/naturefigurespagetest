@@ -37,6 +37,10 @@ resources:
   displayPop:
     images:
       - "img/ogasawara_tokuso038.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ゼロタイム同時多発指示出してたので今日は本当に疲れた...大掃除が終わらない <a href="https://t.co/hIhz2W6WFK">pic.twitter.com/hIhz2W6WFK</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1871196509804662827?ref_src=twsrc%5Etfw">December 23, 2024</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">復ッ活ッ！！<br><br>ネイチャーテクニカラー小笠原復活ッッ！！<br><br>特装版で復活ッッ！！<br><br>ネイチャーテクニカラー小笠原復活ッッ！！<br><br>今週末5月24・25日の「島じまん2025」弊社いきもんブースにて「超先行発売」いたします（広報2号） <a href="https://t.co/Xpbz9NMUxw">https://t.co/Xpbz9NMUxw</a> <a href="https://t.co/a3UUJT70Gx">pic.twitter.com/a3UUJT70Gx</a></p>&mdash; ネイチャーテクニカラー いきもん公式 (@NTC_ikimon) <a href="https://twitter.com/NTC_ikimon/status/1925157463281832427?ref_src=twsrc%5Etfw">May 21, 2025</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

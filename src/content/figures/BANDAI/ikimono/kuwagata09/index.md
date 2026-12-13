@@ -43,6 +43,13 @@ resources:
     image: "img/kuwagata09_book.jpg"
   displayPop:
     image: "img/kuwagata09_DP.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">バンダイのかぶとむしを1個回してみた。<br>去年のクワガタはサイズが中途半端で、出来の良いおもちゃ感が拭えなかった。<br>今回のヘラクレスに関しては原寸に近いサイズのせいか、やたらリアル。脚の可動を無くしたのも良い。<br>あと何気にレアカラーだこれ。 <a href="https://t.co/Bv7uMe323p">pic.twitter.com/Bv7uMe323p</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1421409336719331329?ref_src=twsrc%5Etfw">July 31, 2021</a></blockquote>
+  <blockquote class="twitter-tweet" data-conversation="none"><p lang="ja" dir="ltr">くわがたも１回まわしてみる。<br>カブトと同じく、脚の可動部がなくなったのでシャープな造形に。<br>去年のよりだいぶよい。 <a href="https://t.co/aN7MLq3e4n">pic.twitter.com/aN7MLq3e4n</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1426880535633096706?ref_src=twsrc%5Etfw">August 15, 2021</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">バンダイのクワガタ3を回してみる。<br>オオクワガタが欲しかったけど、ノコギリもカッコいい。<br>味気ないので塗装したいところ。 <a href="https://t.co/eZ7a1bzBFw">pic.twitter.com/eZ7a1bzBFw</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1490227367691751428?ref_src=twsrc%5Etfw">February 6, 2022</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">いきもの大図鑑のクワガタ05を一回。<br>安定した出来栄えですが、ちょっとマンネリ感出てきたかも。そういう意味ではハンミョウが欲しかったかな。 <a href="https://t.co/bqPYHFP9yD">pic.twitter.com/bqPYHFP9yD</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1624550503479902208?ref_src=twsrc%5Etfw">February 11, 2023</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">いきもの大図鑑くわがた08を1回だけ購入。<br>チリクワガタをゲット。<br>バンダイすごいなぁ。 <a href="https://t.co/IAO1bF3DAR">pic.twitter.com/IAO1bF3DAR</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1819716256146293175?ref_src=twsrc%5Etfw">August 3, 2024</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

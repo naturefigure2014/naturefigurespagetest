@@ -40,6 +40,13 @@ resources:
   displayPop:
     images:
       - "img/tobasui3_079.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">鳥羽水族館では水族館限定フィギュアを発売中です！遊びに行った際にはぜひチェックを〜！『鳥羽水族館 立体フィギュアコレクション3』全8種 1回300円 <a href="http://t.co/f4egadpa3q">pic.twitter.com/f4egadpa3q</a></p>&mdash; ネイチャーテクニカラー いきもん公式 (@NTC_ikimon) <a href="https://twitter.com/NTC_ikimon/status/441155229854072832?ref_src=twsrc%5Etfw">March 5, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">打ち合わせのため鳥羽水族館にやって参りました！館内には至るところにオリジナルガチャが設置されております。 <a href="http://t.co/0etHtPyHFo">pic.twitter.com/0etHtPyHFo</a></p>&mdash; ネイチャーテクニカラー いきもん公式 (@NTC_ikimon) <a href="https://twitter.com/NTC_ikimon/status/515409485087526912?ref_src=twsrc%5Etfw">September 26, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">いろんな作業を同時進行してるのしんどいです。眠い。。鳥羽POPとプレパラート入稿物は今週末。骨格プレートデコは来週月曜。スケーリーも月曜。南極の入稿物も月曜まで。ちなみに明日夜から福島入りして金曜＆日曜は水質調査。やれやれだぜ。 <a href="http://t.co/mPA6FIze6l">pic.twitter.com/mPA6FIze6l</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/474223898385334272?ref_src=twsrc%5Etfw">June 4, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">先週からというかGW前から鳥羽水族館のPOPをいじっているのだけどまだまとまらない。他の売り場では出来ないデザインにチャレンジしてるのでとんでもない作業量なんや。ウーやんすまん。にしても笹野邸の照明暗すぎる。色がわからん。何とかせい！ <a href="http://t.co/0ACgOeKL0K">pic.twitter.com/0ACgOeKL0K</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/472367604007309312?ref_src=twsrc%5Etfw">May 30, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">初版で鬼のようなアソートだったニシキエビは再販版ではかなり出やすくなったようです。15回で3つもでました。それでも、ミノカサゴ、ニシキエビ、珊瑚の海はレア枠のようで、クマノミやジュゴンはゴロゴロ出ました。</p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/599526982263574529?ref_src=twsrc%5Etfw">May 16, 2015</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

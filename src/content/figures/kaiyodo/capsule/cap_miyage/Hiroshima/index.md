@@ -36,6 +36,10 @@ resources:
     images:
       - "img/hiroshimabook1.jpg"
       - "img/hiroshimabook2.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">告知③<br>最後に、今秋・広島県限定発売「広島フィギュアみやげ」！<br>ラインナップ<br>・この世界の片隅に<br>・もみじ饅頭（根付付き）<br>・原爆ドーム<br>・お好み焼きとオタフクソース<br>・厳島神社の大鳥居<br><br>残りは午後にアップ予定！<a href="https://twitter.com/hashtag/wf2017s?src=hash&amp;ref_src=twsrc%5Etfw">#wf2017s</a> <a href="https://t.co/q5IIMR9DNt">pic.twitter.com/q5IIMR9DNt</a></p>&mdash; フィギュアみやげ【公式】 (@figuremiyage) <a href="https://twitter.com/figuremiyage/status/891483940371824640?ref_src=twsrc%5Etfw">July 30, 2017</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【ワンフェスレポ】皆様暑い中ワンフェスお疲れ様でした〜NEW『京都フィギュアみやげシーズン２(９月発売)』ラインナップに金閣寺＆銀閣寺が加わります！そして新たに『中四国フィギュアみやげ』も絶賛制作中。一際大きな鷹の爪団吉田くんも…お楽しみに！ <a href="https://twitter.com/hashtag/%E3%83%95%E3%82%A3%E3%82%AE%E3%83%A5%E3%82%A2%E3%81%BF%E3%82%84%E3%81%92?src=hash&amp;ref_src=twsrc%5Etfw">#フィギュアみやげ</a> <a href="https://twitter.com/hashtag/%E3%82%AC%E3%83%81%E3%83%A3?src=hash&amp;ref_src=twsrc%5Etfw">#ガチャ</a> <a href="https://twitter.com/hashtag/%E3%83%AF%E3%83%B3%E3%83%95%E3%82%A7%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw">#ワンフェス</a> <a href="https://t.co/tTOKnDzX7P">pic.twitter.com/tTOKnDzX7P</a></p>&mdash; フィギュアみやげ【公式】 (@figuremiyage) <a href="https://twitter.com/figuremiyage/status/1024152206474338309?ref_src=twsrc%5Etfw">July 31, 2018</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

@@ -33,6 +33,9 @@ resources:
       - "img/mira017.jpg"
     description: |
       カラー印刷の帯が目立つカプセル。カプセルはテーマカラーに合わせて、上下で色が違うのです。
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">国立科学博物館で絶賛開催中の特別展ミイラ<br><br>オフィシャルカプセルフィギュア大人気のため売り切れが生じたりしましたが航空便にて緊急輸入してただいま再発売中です <a href="https://t.co/LKwRk7h61q">pic.twitter.com/LKwRk7h61q</a></p>&mdash; 宮脇修一 海洋堂センム (@sennmusann) <a href="https://twitter.com/sennmusann/status/1194840397656125440?ref_src=twsrc%5Etfw">November 14, 2019</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 【特別展 ミイラ 「永遠の命」を求めて　オフィシャルカプセルフィギュア】<br />

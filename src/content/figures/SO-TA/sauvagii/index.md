@@ -34,6 +34,10 @@ resources:
     image: "img/sauvagiiDP.jpg"
     description: |
       よく見るとアメフクラガエルは土を被ってますね。
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ガチャ版1/1アメフクラガエル＆ソバージュネコメガエル<br><br>ペイントの再現度が非常に高く、驚かされます！<br>カプセルも緑色！<br><br> <a href="https://twitter.com/hashtag/SO%E3%83%BCTA?src=hash&amp;ref_src=twsrc%5Etfw">#SOーTA</a> <a href="https://t.co/Fvu3vL86Uu">https://t.co/Fvu3vL86Uu</a> <a href="https://t.co/csRZhAwSlM">pic.twitter.com/csRZhAwSlM</a></p>&mdash; 蟹蟲修造(生物部 宮口) (@731mm88) <a href="https://twitter.com/731mm88/status/1534155736262946816?ref_src=twsrc%5Etfw">June 7, 2022</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">箱玩版1/1アメフクラガエル＆ソバージュネコメガエル<br><br>こちらは塗装版の色違いがラインナップされており、ガチャ版よりも薄めなカラーになってます！<br>又、ガチャ版共にラインナップされている蓄光版は光ります！（画像はイメージです。）<br>どうぞ宜しくお願いします！<a href="https://twitter.com/hashtag/SO%E3%83%BCTA?src=hash&amp;ref_src=twsrc%5Etfw">#SOーTA</a> <a href="https://t.co/Fvu3vL86Uu">https://t.co/Fvu3vL86Uu</a> <a href="https://t.co/rhn6zdJinN">pic.twitter.com/rhn6zdJinN</a></p>&mdash; 蟹蟲修造(生物部 宮口) (@731mm88) <a href="https://twitter.com/731mm88/status/1534156755269079041?ref_src=twsrc%5Etfw">June 7, 2022</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

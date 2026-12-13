@@ -43,6 +43,11 @@ resources:
   displayPop:
     images:
       - "img/seiryu_DP.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">日本の清流、なかなかヤマトイワナとアマゴが出ない。ニッコウイワナとヤマメは2つ以上でてるのに…</p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/492317046516891648?ref_src=twsrc%5Etfw">July 24, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">フォロワーさんにご協力いただき、ついに日本の清流フルコンプ！丸一年近くかかりました。 <a href="http://t.co/gaR91X8iid">pic.twitter.com/gaR91X8iid</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/505583861137289216?ref_src=twsrc%5Etfw">August 30, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">なんちゃって日本の清流 <a href="http://t.co/glMgAfY7Gh">pic.twitter.com/glMgAfY7Gh</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/523158439594184704?ref_src=twsrc%5Etfw">October 17, 2014</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

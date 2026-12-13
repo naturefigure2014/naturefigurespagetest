@@ -32,6 +32,10 @@ resources:
     image: "img/osanshouobook.jpg"
   displayPop:
     image: "img/osanshouoDP.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">そんなわけでぼちぼち全国のガチャコーナーにて入荷し始めたようです。<br>原型担当いてしました。<br>よかったら回してみてくださいまし。<br>僕も見つけ次第やります。 <a href="https://t.co/R0P9gTy1tX">https://t.co/R0P9gTy1tX</a></p>&mdash; 守亜（もりあ） (@Aquanaizer) <a href="https://twitter.com/Aquanaizer/status/1658818146927779846?ref_src=twsrc%5Etfw">May 17, 2023</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">2列になった上顎の歯は当然として、鼻の穴の出口（？）まで作ってるの少し偉くない？まあそんなの誰にも評価してもらえないけどねえ。 <a href="https://t.co/8zEiE5Tg3o">https://t.co/8zEiE5Tg3o</a></p>&mdash; 守亜（もりあ） (@Aquanaizer) <a href="https://twitter.com/Aquanaizer/status/1662786119745024000?ref_src=twsrc%5Etfw">May 28, 2023</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要
