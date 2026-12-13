@@ -3,7 +3,7 @@ title: "プテラスピス"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "プテラスピス"
 speciesGroup: "古代魚類"

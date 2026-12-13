@@ -3,7 +3,7 @@ title: "モンゴリアン・ヴェロキラプトル"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ヴェロキラプトル"
 speciesGroup: "獣脚類"
