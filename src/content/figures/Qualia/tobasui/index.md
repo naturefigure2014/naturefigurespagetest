@@ -24,6 +24,11 @@ collectionImage: "img/tobasui013.jpg"
 resources:
   guide:
     image: "img/tobasuibook.jpg"
+  salesLocation:
+    images:
+      - "img/tobasui014.jpg"
+      - "img/tobasui015.jpg"
+      - "img/tobasui016.jpg"
 ---
 
 【Qualia JOIN Collection TOBA AQUARIUM 鳥羽水族館】<br />

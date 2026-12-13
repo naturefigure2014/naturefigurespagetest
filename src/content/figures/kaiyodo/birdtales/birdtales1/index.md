@@ -41,7 +41,9 @@ resources:
     description: |
       鳥の解説のほかに卵の実寸大の大きさもわかります。
   package:
-    image: "img/bird1pack1.jpg"
+    images:
+      - "img/bird1pack1.jpg"
+      - "img/bird1pack2.jpg"
 ---
 
 ### 概要

@@ -22,8 +22,6 @@ genre:
 tags:
   - "-"
 freetag:
-  - label: "原型"
-    value: "竹内しんぜん"
   - label: "公式サイト"
     value: "コチラ"
     url: "https://gashapon.jp/dangomushi/special/dmc_dinosaur02/"

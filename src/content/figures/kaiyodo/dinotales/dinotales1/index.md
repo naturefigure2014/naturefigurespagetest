@@ -53,6 +53,15 @@ freetag:
     value: "松村しのぶ"
 coverImage: "img/dino1_083.jpg"
 collectionImage: "img/dino1_083.jpg"
+resources:
+  package:
+    images:
+      - "img/dino1_084.jpg"
+      - "img/dino1_087.jpg"
+      - "img/dino1_088.jpg"
+      - "img/dino1_086.jpg"
+      - "img/dino1_120.jpg"
+      - "img/dino1_119.jpg"
 ---
 
 ### 概要

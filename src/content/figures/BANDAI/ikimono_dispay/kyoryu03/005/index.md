@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_dispay/kyoryu03
 figureId: "005"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "竹内しんぜん"
 species: "シティパティ"
 price: "1,000円"
 releaseStart: "2025.01"

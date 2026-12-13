@@ -23,7 +23,10 @@ resources:
   guide:
     image: "img/himenezumibook.jpg"
   package:
-    image: "img/parco005.jpg"
+    images:
+      - "img/parco005.jpg"
+      - "img/parco006.jpg"
+      - "img/parco001.jpg"
     description: |
       未開封のものを譲っていただきました。おそらくヒメネズミは入っていないでしょう。賞味期限は02年01月。食べたら死にます。
 topics:

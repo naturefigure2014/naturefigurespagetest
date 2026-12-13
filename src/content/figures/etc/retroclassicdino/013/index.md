@@ -5,7 +5,7 @@ contentType: figure
 titleId: etc/retroclassicdino
 figureId: "013"
 maker: "海洋堂"
-sculptor: "荒木一成 製作協力：海洋堂"
+sculptor: "荒木一成"
 species: "イグアノドン"
 speciesGroup: "鳥脚類"
 price: "300円"

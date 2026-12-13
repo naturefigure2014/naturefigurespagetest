@@ -30,7 +30,9 @@ resources:
       - "img/osaifugaerubook1.jpg"
       - "img/osaifugaerubook2.jpg"
   displayPop:
-    image: "img/osaifugaeruDP1.jpg"
+    images:
+      - "img/osaifugaeruDP1.jpg"
+      - "img/osaifugaeruDP2.jpg"
 topics:
   - title: "巾着"
     images:

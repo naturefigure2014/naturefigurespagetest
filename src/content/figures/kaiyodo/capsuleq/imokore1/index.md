@@ -29,7 +29,9 @@ resources:
       - "img/imokorebook1.jpg"
       - "img/imokorebook2.jpg"
   displayPop:
-    image: "img/imokoreDP1.jpg"
+    images:
+      - "img/imokoreDP1.jpg"
+      - "img/imokoreDP2.jpg"
 ---
 
 ■概要<br />

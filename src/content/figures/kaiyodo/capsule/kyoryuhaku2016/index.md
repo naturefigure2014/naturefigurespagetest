@@ -37,7 +37,9 @@ resources:
     description: |
       詳しい解説は図録を買って読みましょうということかね。
   capsule:
-    image: "img/kyoryu2016013.jpg"
+    images:
+      - "img/kyoryu2016013.jpg"
+      - "img/kyoryu2016014.jpg"
 ---
 
 ### 概要

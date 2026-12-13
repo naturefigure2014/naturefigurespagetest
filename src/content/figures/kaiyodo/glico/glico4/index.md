@@ -26,7 +26,9 @@ resources:
       - "img/glico4_book1.jpg"
       - "img/glico4_book2.jpg"
   package:
-    image: "img/glico4_pack1.jpg"
+    images:
+      - "img/glico4_pack1.jpg"
+      - "img/glico4_pack2.jpg"
 ---
 
 ### 概要

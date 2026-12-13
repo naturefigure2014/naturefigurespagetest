@@ -29,7 +29,12 @@ coverImage: "img/TaroMP023.jpg"
 collectionImage: "img/TaroMP023.jpg"
 resources:
   package:
-    image: "img/TaroMP018.jpg"
+    images:
+      - "img/TaroMP018.jpg"
+      - "img/TaroMP019.jpg"
+      - "img/TaroMP020.jpg"
+      - "img/TaroMP021.jpg"
+      - "img/TaroMP022.jpg"
 ---
 
 ### 概要

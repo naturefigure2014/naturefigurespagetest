@@ -25,7 +25,9 @@ resources:
   guide:
     image: "img/egyptbook.jpg"
   displayPop:
-    image: "img/egyptDP1.jpg"
+    images:
+      - "img/egyptDP1.jpg"
+      - "img/egyptDP2.jpg"
 ---
 
 ■概要<br />

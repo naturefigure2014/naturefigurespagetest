@@ -37,6 +37,9 @@ resources:
     images:
       - "img/dobasuibook.jpg"
       - "img/tobasui3040.jpg"
+  displayPop:
+    images:
+      - "img/tobasui3_079.jpg"
 ---
 
 ### 概要

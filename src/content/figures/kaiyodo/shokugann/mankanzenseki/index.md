@@ -35,7 +35,9 @@ resources:
   guide:
     image: "img/mankanbook.jpg"
   package:
-    image: "img/mankanpac1.jpg"
+    images:
+      - "img/mankanpac1.jpg"
+      - "img/mankanpac2.jpg"
 ---
 
 ### 概要

@@ -28,6 +28,9 @@ resources:
       - "img/hukurobook.jpg"
       - "img/hukurobook2_1.jpg"
       - "img/hukurobook2_2.jpg"
+  displayPop:
+    images:
+      - "img/hukuroDP2.jpg"
 ---
 
 ■概要<br />

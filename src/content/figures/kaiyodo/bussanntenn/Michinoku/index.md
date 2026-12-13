@@ -45,7 +45,9 @@ resources:
       - "img/michinokubook2.jpg"
       - "../img/michinokubook1.jpg"
   package:
-    image: "img/michinoku011.jpg"
+    images:
+      - "img/michinoku011.jpg"
+      - "img/michinoku012.jpg"
     description: |
       ビールの上に取り付けられていました。
 ---

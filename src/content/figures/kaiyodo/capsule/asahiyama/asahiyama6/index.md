@@ -42,7 +42,9 @@ resources:
   displayPop:
     image: "img/asahiyama6_012.jpg"
   capsule:
-    image: "img/asahiyama6cap001.jpg"
+    images:
+      - "img/asahiyama6cap001.jpg"
+      - "img/asahiyama6cap002.jpg"
 ---
 
 ### 概要

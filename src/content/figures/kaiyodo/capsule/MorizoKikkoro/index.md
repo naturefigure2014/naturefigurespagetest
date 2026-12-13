@@ -37,7 +37,10 @@ resources:
       - "img/morizobook2.jpg"
       - "img/morizobook3.jpg"
   package:
-    image: "img/morizo020.jpg"
+    images:
+      - "img/morizo020.jpg"
+      - "img/morizo021.jpg"
+      - "img/morizo022.jpg"
 ---
 
 ### 概要

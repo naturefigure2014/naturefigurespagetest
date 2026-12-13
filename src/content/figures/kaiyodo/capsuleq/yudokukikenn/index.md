@@ -29,7 +29,10 @@ resources:
   guide:
     image: "img/yudokukikenbook.jpg"
   displayPop:
-    image: "img/yudokukikenDP1.jpg"
+    images:
+      - "img/yudokukikenDP1.jpg"
+      - "img/yudokukikenDP2.jpg"
+      - "img/yudoku044.jpg"
 ---
 
 ### ■概要

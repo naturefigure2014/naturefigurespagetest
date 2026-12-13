@@ -5,7 +5,7 @@ contentType: figure
 titleId: Qualia/kyoryuzukan
 figureId: "005"
 maker: "Qualia"
-sculptor: "-"
+sculptor: "タナカ(C.SModel Design)"
 species: "カルノタウルス"
 speciesGroup: "獣脚類"
 price: "400円 公式サイト： コチラ"

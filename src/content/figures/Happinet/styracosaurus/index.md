@@ -18,7 +18,12 @@ figureTopImage: "img/styracosaurus020.jpg"
 coverImage: "img/styracosaurus020.jpg"
 resources:
   package:
-    image: "img/styracosaurus015.jpg"
+    images:
+      - "img/styracosaurus015.jpg"
+      - "img/styracosaurus016.jpg"
+      - "img/styracosaurus017.jpg"
+      - "img/styracosaurus018.jpg"
+      - "img/styracosaurus019.jpg"
     description: |
       細かな説明などない、潔いシンプルなパッケージ。 針金でガチガチに固定されていました。
 topics:

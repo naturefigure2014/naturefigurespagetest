@@ -33,7 +33,13 @@ resources:
   displayPop:
     image: "img/funkorogashiDP.jpg"
   package:
-    image: "img/funkorogashi023.jpg"
+    images:
+      - "img/funkorogashi023.jpg"
+      - "img/funkorogashi024.jpg"
+      - "img/funkorogashi025.jpg"
+      - "img/funkorogashi026.jpg"
+      - "img/funkorogashi027.jpg"
+      - "img/funkorogashi028.jpg"
     description: |
       今回、初めてBOX購入しました。 公式から1BOX購入で全種そろう旨が宣言されているので安心です。
 ---

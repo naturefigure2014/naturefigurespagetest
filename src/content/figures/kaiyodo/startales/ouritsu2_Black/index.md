@@ -48,7 +48,9 @@ resources:
       - "img/ouritsu2Bbook1.jpg"
       - "img/ouritsu2Bbook2.jpg"
   package:
-    image: "img/ouritsu2Bhako.jpg"
+    images:
+      - "img/ouritsu2Bhako.jpg"
+      - "img/ouritsu2Bhako2s.jpg"
     description: |
       ミール宇宙ステーションを使用したクールなデザイン。 底面にも側面同様に地球表面がプリントされていました。
 ---

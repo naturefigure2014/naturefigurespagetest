@@ -40,7 +40,11 @@ resources:
       - "img/yamaguchibook1.jpg"
       - "img/yamaguchibook2.jpg"
   package:
-    image: "img/yamaguchi023.jpg"
+    images:
+      - "img/yamaguchi023.jpg"
+      - "img/yamaguchi024.jpg"
+      - "img/yamaguchi025.jpg"
+      - "img/yamaguchi026.jpg"
 ---
 
 ### 概要

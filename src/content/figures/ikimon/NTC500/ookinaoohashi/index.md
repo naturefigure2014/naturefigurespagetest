@@ -32,7 +32,9 @@ resources:
       - "img/ookinaoohashibook1.jpg"
       - "img/ookinaoohashibook2.jpg"
   displayPop:
-    image: "img/ookinaoohashiDP1.jpg"
+    images:
+      - "img/ookinaoohashiDP1.jpg"
+      - "img/ookinaoohashiDP2.jpg"
 relatedPostEmbed: |
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">怖いか？オニハシにかける異常な愛情が <a href="https://t.co/mnVxv61dm7">pic.twitter.com/mnVxv61dm7</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1808334295360233871?ref_src=twsrc%5Etfw">July 3, 2024</a></blockquote> <script async="" src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">集合写真は仕掛け作らないと無理だなこれ <a href="https://t.co/ey9oz7fQIF">pic.twitter.com/ey9oz7fQIF</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1809534822802682168?ref_src=twsrc%5Etfw">July 6, 2024</a></blockquote>

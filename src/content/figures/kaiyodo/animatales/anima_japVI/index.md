@@ -41,7 +41,9 @@ resources:
   guide:
     image: "img/capqanima6kaisetsu.jpg"
   displayPop:
-    image: "img/DP6_2.jpg"
+    images:
+      - "img/DP6_2.jpg"
+      - "img/DP6_1.jpg"
 ---
 
 販売開始時期：2014年6月　価格：300円　造形企画製作：海洋堂　原型製作：松村しのぶ<br />

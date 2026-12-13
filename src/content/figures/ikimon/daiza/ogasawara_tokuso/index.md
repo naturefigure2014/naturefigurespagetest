@@ -33,6 +33,10 @@ freetag:
     url: "https://naturetechnicolour.com/ntc_ogasawarasp/"
 coverImage: "img/ogasawara_tokuso39.jpg"
 collectionImage: "img/ogasawara_tokuso39.jpg"
+resources:
+  displayPop:
+    images:
+      - "img/ogasawara_tokuso038.jpg"
 ---
 
 ### 概要

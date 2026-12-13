@@ -26,6 +26,11 @@ collectionImage: "img/kaiyodo_netsuke_WF2017W.jpg"
 resources:
   package:
     image: "img/netsukepack.jpg"
+  salesLocation:
+    images:
+      - "img/kaiyodo_netsuke_WF2017W001.jpg"
+      - "img/kaiyodo_netsuke_WF2017W002.jpg"
+      - "img/kawauso_toukotsu001.jpg"
 ---
 
 ### 概要

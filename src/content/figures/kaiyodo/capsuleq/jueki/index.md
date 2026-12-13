@@ -35,7 +35,9 @@ resources:
   guide:
     image: "img/juekibook.jpg"
   displayPop:
-    image: "img/zyuekiDP.jpg"
+    images:
+      - "img/zyuekiDP.jpg"
+      - "img/zyuekiDP2.jpg"
 ---
 
 ### 概要

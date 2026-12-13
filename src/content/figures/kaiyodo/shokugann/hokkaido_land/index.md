@@ -43,9 +43,14 @@ resources:
   guide:
     image: "img/hokkaidolandbook.jpg"
   package:
-    image: "img/hokkaidoland.jpg"
+    images:
+      - "img/hokkaidoland.jpg"
+      - "img/hokkaidolandhako2.jpg"
     description: |
       上のパッケージの中にフィギュアとビスケットが入っていました。 フィギュアはさらに箱に入っており、中身の番号が印刷されています。
+  displayPop:
+    images:
+      - "img/hokkaido_land069.jpg"
 ---
 
 ### 概要

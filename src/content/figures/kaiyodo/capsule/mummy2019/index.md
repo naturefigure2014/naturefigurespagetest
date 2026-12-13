@@ -27,7 +27,10 @@ coverImage: "img/mira020.jpg"
 collectionImage: "img/mira020.jpg"
 resources:
   capsule:
-    image: "img/mira019.jpg"
+    images:
+      - "img/mira019.jpg"
+      - "img/mira016.jpg"
+      - "img/mira017.jpg"
     description: |
       カラー印刷の帯が目立つカプセル。カプセルはテーマカラーに合わせて、上下で色が違うのです。
 ---

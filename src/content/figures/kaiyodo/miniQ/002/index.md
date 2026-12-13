@@ -27,7 +27,10 @@ coverImage: "img/miniQ2_009.jpg"
 collectionImage: "img/miniQ2_009.jpg"
 resources:
   package:
-    image: "img/miniQ2_009.jpg"
+    images:
+      - "img/miniQ2_009.jpg"
+      - "img/miniQ2_010.jpg"
+      - "img/miniQ2_011.jpg"
     description: |
       ポリストーンではないので中の見えるパッケージ。 「数ある海洋堂カプセルフィギュアシリーズの中から造形的に秀逸なアイテムをチョイスし、クォリティ本位でリペイントしたミニフィギュアシリーズ。・・・海洋堂製ミニフィギュアのスタンダードクォリティをお楽しみください。」 やはり最初に販売されたものは基本以下のクオリティだったんですね。 ジオラマ風の台紙付き。
 ---

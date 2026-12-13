@@ -34,7 +34,12 @@ resources:
   displayPop:
     image: "img/tamao032.jpg"
   package:
-    image: "img/tamao029.jpg"
+    images:
+      - "img/tamao029.jpg"
+      - "img/tamao027.jpg"
+      - "img/tamao028.jpg"
+      - "img/tamao030.jpg"
+      - "img/tamao031.jpg"
 ---
 
 ### 概要

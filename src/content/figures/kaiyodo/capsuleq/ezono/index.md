@@ -24,7 +24,9 @@ resources:
   guide:
     image: "img/ezonobook.jpg"
   displayPop:
-    image: "img/ezonoDP1.jpg"
+    images:
+      - "img/ezonoDP1.jpg"
+      - "img/ezonoDP2.jpg"
 ---
 
 ■概要<br />

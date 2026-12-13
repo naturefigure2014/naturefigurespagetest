@@ -43,7 +43,10 @@ coverImage: "img/komekko1_002.jpg"
 collectionImage: "img/komekko1_002.jpg"
 resources:
   package:
-    image: "img/komekko1hako.jpg"
+    images:
+      - "img/komekko1hako.jpg"
+      - "img/komekko1_040.jpg"
+      - "img/komekko1_041.jpg"
     description: |
       ホビー館四万十で撮影。 1弾、2弾、沖縄限定、海遊館限定。
 ---

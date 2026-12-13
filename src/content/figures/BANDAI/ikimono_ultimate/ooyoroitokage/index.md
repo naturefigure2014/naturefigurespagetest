@@ -28,7 +28,11 @@ figureTopImage: "img/ooyoroitokage_header.jpg"
 coverImage: "img/ooyoroitokage_header.jpg"
 resources:
   package:
-    image: "img/ooyoroitokage017.jpg"
+    images:
+      - "img/ooyoroitokage017.jpg"
+      - "img/ooyoroitokage016.jpg"
+      - "img/ooyoroitokage019.jpg"
+      - "img/ooyoroitokage018.jpg"
     description: |
       「アルティメット」特有の、フタが外せる仕様のパッケージ。
 topics:

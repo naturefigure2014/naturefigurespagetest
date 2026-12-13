@@ -32,9 +32,13 @@ resources:
       - "img/hikigaerubook1.jpg"
       - "img/hikigaerubook2.jpg"
   displayPop:
-    image: "img/hikigaeru018.jpg"
+    images:
+      - "img/hikigaeru018.jpg"
+      - "img/hikigaeru019.jpg"
   capsule:
-    image: "img/hikigaeru021.jpg"
+    images:
+      - "img/hikigaeru021.jpg"
+      - "img/hikigaeru020.jpg"
     description: |
       いつのまにか「いきもん」のロゴ入りのカプセルになっていました。 カプセルカラーは体色と合ったものになっています。 なんとなく、この飾り方がしっくりきますね。
 relatedPostEmbed: |

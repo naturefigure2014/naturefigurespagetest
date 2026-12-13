@@ -5,7 +5,7 @@ contentType: figure
 titleId: Qualia/kyoryuzukan
 figureId: "001"
 maker: "Qualia"
-sculptor: "-"
+sculptor: "ツキムラ(C.SModel Design)"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 price: "400円 公式サイト： コチラ"

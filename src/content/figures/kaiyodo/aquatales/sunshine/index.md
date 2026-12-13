@@ -38,7 +38,12 @@ resources:
   guide:
     image: "img/sunshinekaisetsu.jpg"
   capsule:
-    image: "img/sunshine003.jpg"
+    images:
+      - "img/sunshine003.jpg"
+      - "img/sunshine004.jpg"
+  salesLocation:
+    images:
+      - "img/sunshineDP.jpg"
 ---
 
 ### 概要
