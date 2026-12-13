@@ -42,6 +42,10 @@ resources:
       - "img/funkorogashi028.jpg"
     description: |
       今回、初めてBOX購入しました。 公式から1BOX購入で全種そろう旨が宣言されているので安心です。
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">以前もツイートしたんですが、「 アニマリエコレクション 1/1フンコロガシ 」のエンシフェルは「 BRUTUS 珍奇昆虫 」の表紙に抜擢されたものと同個体がモチーフとなっています。<br>なので、似ているのは当然というか似てなきゃダメなんです。 <a href="https://t.co/mfUMbAuQL4">pic.twitter.com/mfUMbAuQL4</a></p>&mdash; Keiki FUKUI 福井敬貴 7/22〜8/6 INSECTS (@fukuinsect) <a href="https://twitter.com/fukuinsect/status/1554744784056553472?ref_src=twsrc%5Etfw">August 3, 2022</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">モチーフ個体は脚や触角が殆ど欠損しているので、リーフレットの個体は石彫家の佐藤正和重孝さんに標本をお借りして撮影させていただきました。<br>この個体はアルゼンチン産であるためか、少し色味の雰囲気が違いますね。 <a href="https://t.co/btVwyOcuM4">pic.twitter.com/btVwyOcuM4</a></p>&mdash; Keiki FUKUI 福井敬貴 7/22〜8/6 INSECTS (@fukuinsect) <a href="https://twitter.com/fukuinsect/status/1554747347124359168?ref_src=twsrc%5Etfw">August 3, 2022</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

@@ -39,6 +39,11 @@ resources:
     image: "img/samebook.jpg"
   displayPop:
     image: "img/same027.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">いきもの大図鑑サメシリーズうちにも届きました。<br>今回はワニグチツノザメを作れたことと、全種そうなのですが特にホホジロザメの微妙な色合いを僕の希望どおりで通してくれたことが嬉しいシリーズになっています。よかったら全国のガチャコーナーにてどうぞ。 <a href="https://t.co/u5DSt9T8WX">pic.twitter.com/u5DSt9T8WX</a></p>&mdash; 守亜（もりあ） (@Aquanaizer) <a href="https://twitter.com/Aquanaizer/status/1648558147806666752?ref_src=twsrc%5Etfw">April 19, 2023</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ところで少し興がのったのでワニグチツノザメの反応を検索してみたらハズレと大当たりに分かれていてやはり面白かった。どんなものでもダブっちゃったらハズレか？って思うだろうけれども。<br>たぶん初立体化なのでは？こういうの入ってるのは面白いと思う。定番あってこそのイレギュラーではあるが。</p>&mdash; 守亜（もりあ） (@Aquanaizer) <a href="https://twitter.com/Aquanaizer/status/1648922725677961223?ref_src=twsrc%5Etfw">April 20, 2023</a></blockquote>
+  <blockquote class="twitter-tweet" data-conversation="none"><p lang="ja" dir="ltr">誤解無きよう記しておきますがラインナップを決めているのは僕ではないです。<br>ただ「次はこのシリーズで、」と連絡がきた際に僕のほうから「こんなのいますけど？」みたいな提案をすることがある、というくらい。<br>今回はそこにワニグチツノザメを忍ばせたのですが採用になるとは僕も思いませんでした。</p>&mdash; 守亜（もりあ） (@Aquanaizer) <a href="https://twitter.com/Aquanaizer/status/1648924232305512448?ref_src=twsrc%5Etfw">April 20, 2023</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

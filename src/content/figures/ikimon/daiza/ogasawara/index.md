@@ -43,6 +43,10 @@ resources:
       - "img/ogasawaraDP2.jpg"
       - "img/ogasawara050.jpg"
       - "img/ogasawara102.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">現在の進捗。モリアオガエルも微妙にまだ。2/2までに終わるのか終わらないのか。。 <a href="http://t.co/npE7WAcm">pic.twitter.com/npE7WAcm</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/296432247924486145?ref_src=twsrc%5Etfw">January 30, 2013</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">年末年始のハンズイベントで「ネイチャーテクニカラー小笠原」のテストショットを発売するかも。本来6月発売予定なので実現したら超絶先行販売。本来は金型チェック用に成型するものなので世の中に出ないもの。。はたして売れるのだろうか。 <a href="http://t.co/ED5WTQ4O">pic.twitter.com/ED5WTQ4O</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/277046485714075648?ref_src=twsrc%5Etfw">December 7, 2012</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

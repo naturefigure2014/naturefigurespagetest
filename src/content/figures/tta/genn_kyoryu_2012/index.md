@@ -39,6 +39,10 @@ resources:
     image: "img/dnkgdm2012book.jpg"
     description: |
       いつもの原色図鑑のものと同じ。
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">限定フィギュア全6種類+シークレット1種類 1回300円 全部集められるかな?? <a href="http://t.co/RNN1xrZ4">pic.twitter.com/RNN1xrZ4</a></p>&mdash; 恐竜王国2012 (@dinokingdom2012) <a href="https://twitter.com/dinokingdom2012/status/226490045450842112?ref_src=twsrc%5Etfw">July 21, 2012</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">なんと！まぁ(゜ロ゜; <a href="http://t.co/165zU4X8">pic.twitter.com/165zU4X8</a></p>&mdash; 恐竜王国2012 (@dinokingdom2012) <a href="https://twitter.com/dinokingdom2012/status/236012998035116032?ref_src=twsrc%5Etfw">August 16, 2012</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

@@ -61,6 +61,8 @@ relatedPostEmbed: |
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">アカメ入れて良かった。もっともっと売れて欲しい^_^</p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1839662271158706603?ref_src=twsrc%5Etfw">September 27, 2024</a></blockquote>
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">あと...アユ2匹ってことは工場側の感覚的にはコスト2倍という事なんだよね</p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1839662685895774604?ref_src=twsrc%5Etfw">September 27, 2024</a></blockquote>
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">これも、またまた増補特装版で再度発売！<br />監修で研究所名も出てます！<br />是非お手元に！ <a href="https://t.co/U5wUt4tsMq">https://t.co/U5wUt4tsMq</a></p>— もしかめ (@mosikamesan) <a href="https://twitter.com/mosikamesan/status/1838545072817909869?ref_src=twsrc%5Etfw">September 24, 2024</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">このガチャガチャ見れば見るほどすごい。<br>ヤマメの背鰭約14軟条、腹鰭約10軟条、尻鰭約13軟条、胸鰭約14軟条の再現、更には側線鱗数約130枚に対しフィギュアには約135枚。（私調べ）完全再現と言っても過言ではない。<br>監修、制作者、企画者の並々ならぬ熱量が伝わる。 <a href="https://t.co/0Qt29Jtat4">pic.twitter.com/0Qt29Jtat4</a></p>&mdash; おきひと (@oki2418) <a href="https://twitter.com/oki2418/status/1840390800753950809?ref_src=twsrc%5Etfw">September 29, 2024</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">「完全再現と言っても過言ではない」 緻密な造形の魚フィギュアのカプセルトイに釣り師からも感動の声 <a href="https://t.co/nRfGSYaEQ6">https://t.co/nRfGSYaEQ6</a> <a href="https://twitter.com/itm_nlab?ref_src=twsrc%5Etfw">@itm_nlab</a></p>&mdash; ねとらぼ (@itm_nlab) <a href="https://twitter.com/itm_nlab/status/1843816138977038555?ref_src=twsrc%5Etfw">October 9, 2024</a></blockquote>
 ---
 
 ### 概要

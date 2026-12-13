@@ -27,6 +27,9 @@ resources:
       - "img/kittebook2.jpg"
   displayPop:
     image: "img/kitte012.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">海洋堂のカプセルＱミュージアム「日本切手立体図録」は、切手の博物館をはじめ全国のカプセル販売機で販売中です。人気の切手5種類が、立体化されました。 <a href="https://t.co/IBDiOydAYQ">pic.twitter.com/IBDiOydAYQ</a></p>&mdash; 公益財団法人 日本郵趣協会 (@kitteclub) <a href="https://twitter.com/kitteclub/status/922658699386093568?ref_src=twsrc%5Etfw">October 24, 2017</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

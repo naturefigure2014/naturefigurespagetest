@@ -35,6 +35,11 @@ collectionImage: "img/satoyama056.jpg"
 resources:
   guide:
     image: "img/satoyamabook.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">打合せならまだ時間作れるのだけど、送りだとどうしても開封する前に他作業を優先してしまうのです。。本当すみません。仕事してないわけではなく、むしろ仕事しすぎで毎日寝る前と起きた後は気持ち悪い...。お口直しに未公開デコとか原型あげときます。頭痛くて吐く。まだロシアの飛行機取ってない。 <a href="https://t.co/v5y1WafMdQ">pic.twitter.com/v5y1WafMdQ</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1006489390246387713?ref_src=twsrc%5Etfw">June 12, 2018</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">小さすぎて全然ピントがあわないカワイイ( ^ω^ ) <a href="https://t.co/qYB4gJTrKq">pic.twitter.com/qYB4gJTrKq</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1165034043613700097?ref_src=twsrc%5Etfw">August 23, 2019</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">この子達はもう少しで商品化出来そうです。長かった。。 <a href="https://t.co/MbZ1w3rRYW">pic.twitter.com/MbZ1w3rRYW</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1262687254041866240?ref_src=twsrc%5Etfw">May 19, 2020</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

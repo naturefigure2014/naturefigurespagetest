@@ -34,6 +34,9 @@ resources:
     image: "img/kodaigyobook.jpg"
   displayPop:
     image: "img/kodaigyoDP.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet" data-conversation="none"><p lang="ja" dir="ltr">聞かれる前に言っておきますか。<br>シーラカンスの台座にいる魚はシーラカンスの生息する海域にいるハダカハオコゼ属の未記載種です。<br>※画像は僕が彩色したデコマス状態のものなので商品版はも少し塗装がゆるいようです。 <a href="https://t.co/v4Z1r0tHZi">pic.twitter.com/v4Z1r0tHZi</a></p>&mdash; 守亜（もりあ） (@Aquanaizer) <a href="https://twitter.com/Aquanaizer/status/1580165613938360320?ref_src=twsrc%5Etfw">October 12, 2022</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

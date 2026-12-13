@@ -38,6 +38,9 @@ resources:
     image: "img/tochigibook.jpg"
   displayPop:
     image: "img/tochigiDP.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【速報③】<br>こちらも2017年夏（予定）、栃木・埼玉JR駅限定「栃木フィギュアみやげ」こちらも発売決定です！<br>おなじみ「レモン牛乳」や、日光江戸村様監修の忍者、那須アルパカ牧場様監修のアルパカも。世界初？！あしかがフラワーパーク様の藤棚も公式フィギュア化！！<a href="https://twitter.com/hashtag/wf2017w?src=hash&amp;ref_src=twsrc%5Etfw">#wf2017w</a> <a href="https://t.co/Ht8c9eiwgr">pic.twitter.com/Ht8c9eiwgr</a></p>&mdash; フィギュアみやげ【公式】 (@figuremiyage) <a href="https://twitter.com/figuremiyage/status/833191458102353921?ref_src=twsrc%5Etfw">February 19, 2017</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

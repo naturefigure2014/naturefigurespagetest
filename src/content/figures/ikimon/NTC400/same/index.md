@@ -37,6 +37,9 @@ resources:
     image: "img/sameDP1.jpg"
     description: |
       NTCおなじみの白地デザイン。 ジンベエザメのタンポ修正が久しぶりに発狂レベルでしんどい。。 pic.twitter.com/ntJmHL1mNH— 佐藤純也🌻💙💛🌻 (@indiana1974) May 14, 2019 リリースまで３年以上かかったようですね。
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ジンベエザメのタンポ修正が久しぶりに発狂レベルでしんどい。。 <a href="https://t.co/ntJmHL1mNH">pic.twitter.com/ntJmHL1mNH</a></p>&mdash; 佐藤純也🌻💙💛🌻 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1128121304895201280?ref_src=twsrc%5Etfw">May 14, 2019</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

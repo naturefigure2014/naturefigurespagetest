@@ -37,6 +37,10 @@ topics:
       - "img/kumamushi017.jpg"
     comment: |
       ものすごいパーツ数。 直感的に組み立てるのは不可能で、解説書をよく読みましょう。 よく読んでも、前後がよくわからないパーツがいくつかあるので注意です。 ４個組み立てるのはなかなか大変。
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【新商品のお知らせ】<br><br>最強微生物「クマムシ」の可動フィギュアをガチャで開発中です…！<br><br>何と、驚異の<br>＼ 原寸対比10,000％✨ ／<br><br>少しだけ原型をお見せしますね。<br><br>2023年5月発売予定です。<br>続報をお楽しみに🌱 <a href="https://t.co/UJ95Jx2qTW">pic.twitter.com/UJ95Jx2qTW</a></p>&mdash; タカラトミーアーツ公式 (@tartsPR) <a href="https://twitter.com/tartsPR/status/1620692175028617217?ref_src=twsrc%5Etfw">February 1, 2023</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">お待たせしました。<br>以前少しお知らせした「クマムシ」のガチャが5月下旬に発売されます❣<br><br>『原色図鑑シリーズ番外編 クマムシ』<br>全4種／1回400円<br><br>＼原寸対比は10,000％✨ ／<br><br>胴体・手足を動かして様々なポージングをとることもできちゃいます☺<a href="https://t.co/AmYnvsAvmq">https://t.co/AmYnvsAvmq</a><a href="https://twitter.com/hashtag/%E3%82%AF%E3%83%9E%E3%83%A0%E3%82%B7?src=hash&amp;ref_src=twsrc%5Etfw">#クマムシ</a> <a href="https://t.co/R1KSPMTo1m">pic.twitter.com/R1KSPMTo1m</a></p>&mdash; タカラトミーアーツ公式 (@tartsPR) <a href="https://twitter.com/tartsPR/status/1650708711776862208?ref_src=twsrc%5Etfw">April 25, 2023</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要
