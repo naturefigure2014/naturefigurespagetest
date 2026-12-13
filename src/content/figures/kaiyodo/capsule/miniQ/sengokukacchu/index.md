@@ -27,7 +27,9 @@ coverImage: "img/kacchu017.jpg"
 collectionImage: "img/kacchu017.jpg"
 resources:
   package:
-    image: "img/kacchuhako1.jpg"
+    images:
+      - "img/kacchuhako1.jpg"
+      - "img/kacchuhako2.jpg"
 ---
 
 ### 概要

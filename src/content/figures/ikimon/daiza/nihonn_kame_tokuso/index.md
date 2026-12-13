@@ -40,7 +40,9 @@ resources:
       - "img/nihonn_kame_tokusobook1.jpg"
       - "img/nihonn_kame_tokusobook2.jpg"
   displayPop:
-    image: "img/nihonn_kame_tokusoDP1.jpg"
+    images:
+      - "img/nihonn_kame_tokusoDP1.jpg"
+      - "img/nihonn_kame_tokusoDP2.jpg"
 relatedPostEmbed: |
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">こっちもちょっとやった。眠い <a href="https://t.co/Xn9YF8niIK">pic.twitter.com/Xn9YF8niIK</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1758469628559602134?ref_src=twsrc%5Etfw">February 16, 2024</a></blockquote> <script async="" src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">全力で格闘したけどDHLには間に合わなかった... <a href="https://t.co/26F0x2hrf5">pic.twitter.com/26F0x2hrf5</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1760633515601953043?ref_src=twsrc%5Etfw">February 22, 2024</a></blockquote> <script async="" src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>

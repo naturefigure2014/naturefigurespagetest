@@ -36,7 +36,9 @@ resources:
   guide:
     image: "img/sumidakaisetsu.jpg"
   capsule:
-    image: "img/sumida006.jpg"
+    images:
+      - "img/sumida006.jpg"
+      - "img/sumida007.jpg"
 ---
 
 ### 概要

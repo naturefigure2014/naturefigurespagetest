@@ -35,7 +35,9 @@ resources:
   displayPop:
     image: "img/ageha016.jpg"
   capsule:
-    image: "img/ageha014.jpg"
+    images:
+      - "img/ageha014.jpg"
+      - "img/ageha015.jpg"
     description: |
       カプセルにギチギチの大きめサイズ。 コスモスの梱包がすごく丁寧。
 ---

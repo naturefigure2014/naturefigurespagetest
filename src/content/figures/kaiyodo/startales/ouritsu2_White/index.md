@@ -50,7 +50,9 @@ resources:
       - "img/ouritsu2Wbook1.jpg"
       - "img/ouritsu2Wbook2.jpg"
   package:
-    image: "img/ouritsu2Whako.jpg"
+    images:
+      - "img/ouritsu2Whako.jpg"
+      - "img/ouritsu2Whako10s.jpg"
     description: |
       エドワード・H・ホワイト宇宙飛行士が描かれたパッケージ。タイトルは箔押し仕様で高級感があります。 モリナガ・ヨウ氏のイラストをふんだんに使ったパッケージ。
 ---

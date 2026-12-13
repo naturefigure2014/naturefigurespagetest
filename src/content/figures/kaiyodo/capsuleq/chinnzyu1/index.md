@@ -28,7 +28,9 @@ resources:
       - "img/chinju1book.jpg"
       - "img/chinju1book2.jpg"
   displayPop:
-    image: "img/chinzyuDP1.jpg"
+    images:
+      - "img/chinzyuDP1.jpg"
+      - "img/chinzyuDP2.jpg"
 ---
 
 ■概要<br />

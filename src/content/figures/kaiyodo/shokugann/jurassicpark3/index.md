@@ -36,7 +36,9 @@ coverImage: "img/jp3_032.jpg"
 collectionImage: "img/jp3_032.jpg"
 resources:
   package:
-    image: "img/JP3pac1.jpg"
+    images:
+      - "img/JP3pac1.jpg"
+      - "img/JP3pac2.jpg"
 ---
 
 ### 概要

@@ -26,7 +26,13 @@ figureTopImage: "img/yashigani019.jpg"
 coverImage: "img/yashigani019.jpg"
 resources:
   package:
-    image: "img/yashigani015.jpg"
+    images:
+      - "img/yashigani015.jpg"
+      - "img/yashigani016.jpg"
+      - "img/yashigani018.jpg"
+      - "img/yashigani017.jpg"
+      - "img/yashigani012.jpg"
+      - "img/yashigani011.jpg"
     description: |
       いつものごとく、パッケージに解説が大きく・細かく印刷されています。 今回はスタンドは付属しません。本体のみ。 だんだん箱がデカくなっている・・・。
 topics:

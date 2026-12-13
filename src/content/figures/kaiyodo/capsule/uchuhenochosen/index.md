@@ -33,7 +33,9 @@ resources:
   guide:
     image: "img/space2014book.jpg"
   capsule:
-    image: "img/space2014_016.jpg"
+    images:
+      - "img/space2014_016.jpg"
+      - "img/space2014_017.jpg"
 ---
 
 ### 概要

@@ -30,7 +30,11 @@ resources:
     description: |
       映り込みにより、撮影失敗。 現在、福井恐竜博物館様、マザー牧場様、のんほいパーク様でお取り扱い中の恐竜ガチャの原型を製作いたしました。ティラノサウルス、プレシオサウルス、ラプトル、トリケラトプス、モササウルスというラインナップ。各施設に行かれる方は是非チェックして頂ければ幸いでございます。 pic.twitter.com/bcXA07fEOh— ウラジミール・Ｓ・ソロヴィヨフ (@torigoyajirou) August 26, 2019 ティラノサウルスは最近では羽毛フサフサ説もありますが、今回は割とスタンダードな感じに。どっしりとした重量感を出しました。 pic.twitter.com/EYOFiVGuaK— ウラジミール・Ｓ・ソロヴィヨフ (@torigoyajirou) August 26, 2019 プレシオサウルスはオサガメを意識して原型を製作しました。水中で軽やかに身をひるがえす様子を表現しております。 pic.twitter.com/Vj9dqprIW3— ウラジミール・Ｓ・ソロヴィヨフ (@torigoyajirou) August 26, 2019 ラプトルは快活にシャーッとした感じで。この細かい指を複製してくださったメーカーさんに感謝です。 pic.twitter.com/JkuuBRkkVd— ウラジミール・Ｓ・ソロヴィヨフ (@torigoyajirou) August 26, 2019 トリケラトプスも重厚感出しています。キュッと収まったポーズが可愛くもあったり？ｗ pic.twitter.com/qhJJx6bb14— ウラジミール・Ｓ・ソロヴィヨフ (@torigoyajirou) August 26, 2019 そして、最近人気急上昇中のモササウルス。昔ながらのワニっぽい復元ではなく、今時風にクジラっぽく製作しました。近縁であるオオトカゲ感もかなり取り入れつつ。グイっと曲がった時に出る背中の筋肉が原型製作者的にお気に入りです。 pic.twitter.com/cyj6DemXED— ウラジミール・Ｓ・ソロヴィヨフ (@torigoyajirou) August 26, 2019
   capsule:
-    image: "img/capdino001.jpg"
+    images:
+      - "img/capdino001.jpg"
+      - "img/capdino002.jpg"
+      - "img/capdino003.jpg"
+      - "img/capdino004.jpg"
     description: |
       かなり大きなカプセル。帯もデカい。 ライトアップフィギュアでは紙製のカプセルでしたが、今回はタカトミ他でよく見かけるタイプのカプセル。「FOR」の刻印があります。
 ---

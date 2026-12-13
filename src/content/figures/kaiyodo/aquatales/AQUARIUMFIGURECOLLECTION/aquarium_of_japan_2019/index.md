@@ -52,9 +52,14 @@ resources:
     description: |
       このご時勢でこのラインナップ数は結構すごい。
   capsule:
-    image: "img/nihonno2019_009.jpg"
+    images:
+      - "img/nihonno2019_009.jpg"
+      - "img/nihonno2019_010.jpg"
     description: |
       前回は白カプセルで中が見づらかったですが、今回は開けなくても中が分かります。
+  salesLocation:
+    images:
+      - "img/nihonno2019_054.jpg"
 ---
 
 ### 概要

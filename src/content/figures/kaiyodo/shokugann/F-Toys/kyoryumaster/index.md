@@ -32,7 +32,13 @@ coverImage: "img/kyoryumaster039.jpg"
 collectionImage: "img/kyoryumaster039.jpg"
 resources:
   package:
-    image: "img/kyoryumaster034.jpg"
+    images:
+      - "img/kyoryumaster034.jpg"
+      - "img/kyoryumaster035.jpg"
+      - "img/kyoryumaster036.jpg"
+      - "img/kyoryumaster043.jpg"
+      - "img/kyoryumaster037.jpg"
+      - "img/kyoryumaster038.jpg"
     description: |
       パッケージ画像はカプセルQのものの転用ですね。 海洋堂のminiQとの大きな違いである、ブリスターケースつき。 １０個入りパッケージは手前から①②・・・⑤となっていたので、他の箱もそうなっているはず。
 ---

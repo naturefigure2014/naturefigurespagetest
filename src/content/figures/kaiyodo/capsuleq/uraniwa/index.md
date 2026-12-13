@@ -32,7 +32,9 @@ resources:
   guide:
     image: "img/uraniwabook.jpg"
   displayPop:
-    image: "img/uraniwaDP1.jpg"
+    images:
+      - "img/uraniwaDP1.jpg"
+      - "img/uraniwaDP2.jpg"
 ---
 
 ### 概要

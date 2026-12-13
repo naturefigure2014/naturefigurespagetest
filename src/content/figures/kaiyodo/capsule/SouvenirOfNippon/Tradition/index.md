@@ -33,7 +33,9 @@ coverImage: "img/tradition026.jpg"
 collectionImage: "img/tradition026.jpg"
 resources:
   package:
-    image: "img/tradition024.jpg"
+    images:
+      - "img/tradition024.jpg"
+      - "img/tradition025.jpg"
 topics:
   - title: "解説書（2回目）"
     images:

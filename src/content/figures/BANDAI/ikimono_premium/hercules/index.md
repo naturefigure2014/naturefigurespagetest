@@ -24,7 +24,15 @@ figureTopImage: "img/hercules022.JPG"
 coverImage: "img/hercules022.JPG"
 resources:
   package:
-    image: "img/hercules007.jpg"
+    images:
+      - "img/hercules007.jpg"
+      - "img/hercules008.jpg"
+      - "img/hercules009.jpg"
+      - "img/hercules010.jpg"
+      - "img/hercules003.jpg"
+      - "img/hercules004.jpg"
+      - "img/hercules005.jpg"
+      - "img/hercules006.jpg"
     description: |
       今回もモノクロなデザイン。 いたるところに解説が記載してあります。
 topics:

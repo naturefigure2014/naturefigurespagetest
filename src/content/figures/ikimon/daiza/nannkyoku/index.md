@@ -33,6 +33,10 @@ collectionImage: "img/nannkyoku072.jpg"
 resources:
   guide:
     image: "img/nannkyokubook.jpg"
+  displayPop:
+    images:
+      - "img/nannkyokuDP1.jpg"
+      - "img/nannkyokuDP2.jpg"
 ---
 
 ### 概要

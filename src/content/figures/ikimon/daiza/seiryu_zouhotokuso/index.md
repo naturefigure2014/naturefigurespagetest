@@ -43,7 +43,11 @@ resources:
     description: |
       一部は「特装版」と共通の文章もありますが、新作と言ってよいでしょう。
   displayPop:
-    image: "img/seiryu_zouhotokusoDP2.jpg"
+    images:
+      - "img/seiryu_zouhotokusoDP2.jpg"
+      - "img/seiryu_zouhotokuso029.jpg"
+      - "img/seiryu_zouhotokuso030.jpg"
+      - "img/seiryu_zouhotokuso031.jpg"
     description: |
       以下は「アクアトトぎふ」のガチャ売り場。 淡水魚水族館で、再びこれが売られるのはアツい。
 relatedPostEmbed: |

@@ -31,7 +31,9 @@ resources:
   guide:
     image: "img/lightup2_023.jpg"
   capsule:
-    image: "img/lightup2_015.jpg"
+    images:
+      - "img/lightup2_015.jpg"
+      - "img/lightup2_016.jpg"
     description: |
       環境にやさしい紙製のカプセル。頑張れば頭頂部の穴から中をのぞけるが、みっともないのでやめましょう。
 ---

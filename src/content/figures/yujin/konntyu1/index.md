@@ -41,6 +41,9 @@ resources:
     images:
       - "img/konnchu1book1.jpg"
       - "img/konnchu1book2.jpg"
+  displayPop:
+    images:
+      - "img/konchu1DP.jpg"
 ---
 
 ### 概要

@@ -56,6 +56,10 @@ resources:
       - "img/fujitsubobook4.jpg"
     description: |
       復刻版(MONO+)のもの。
+  displayPop:
+    images:
+      - "img/fujitsubo078.jpg"
+      - "img/fujitsubo079.jpg"
 ---
 
 ### 概要

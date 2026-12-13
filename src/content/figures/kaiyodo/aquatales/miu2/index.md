@@ -44,7 +44,9 @@ resources:
   guide:
     image: "img/miu2kaisetsu.jpg"
   package:
-    image: "img/shinnkaitannsahukuhukuro1.jpg"
+    images:
+      - "img/shinnkaitannsahukuhukuro1.jpg"
+      - "img/shinnkaitannsahukuhukuro2.jpg"
     description: |
       上記書籍の通販で入手できた蓄光版セット。 折り目無しの解説書９枚も入っています。 最初の「AQUATALES」である点に注目。
 topics:

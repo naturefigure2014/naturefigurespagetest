@@ -43,7 +43,10 @@ resources:
     description: |
       四角タイプですね。 2019年は丸型でした。 東京会場はどうだったんだろう。
   capsule:
-    image: "img/kyoryuhaku2023_036.jpg"
+    images:
+      - "img/kyoryuhaku2023_036.jpg"
+      - "img/kyoryuhaku2023_038.jpg"
+      - "img/kyoryuhaku2023_037.jpg"
     description: |
       カプセルは恐竜博2019で黄色1色でしたが、特別展「ミイラ」(2019)のときは2カラーでした。 そして今回も２カラー。
 ---

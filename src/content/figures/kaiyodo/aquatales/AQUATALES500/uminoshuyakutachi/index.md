@@ -34,9 +34,13 @@ resources:
   guide:
     image: "img/umino_book.jpg"
   displayPop:
-    image: "img/umino026.jpg"
+    images:
+      - "img/umino026.jpg"
+      - "img/uminoDP2.jpg"
   capsule:
-    image: "img/umino001.jpg"
+    images:
+      - "img/umino001.jpg"
+      - "img/umino002.jpg"
     description: |
       透明球体カプセル。日本の水族館シリーズはやや楕円でしたが、やはりコチラのほうが良い。なんとなく。 帯もフルカラー印刷でバーコード付き。フィギュアは完全ブラインドの袋に入っているのでそのうちベンダーではなくおみやげ屋の店頭に並ぶかもしれませんね。
 ---

@@ -43,7 +43,10 @@ coverImage: "img/ouritsu_all.jpg"
 collectionImage: "img/ouritsu_all.jpg"
 resources:
   package:
-    image: "img/ouritsu_hako.jpg"
+    images:
+      - "img/ouritsu_hako.jpg"
+      - "img/ouritsu1_005.jpg"
+      - "img/ouritsu1_004.jpg"
     description: |
       月を背景にしたクールなデザイン。小学生時代にアピタのお菓子売り場でこれを発見した衝撃は今でも覚えています。 台紙には美しい写真と宇宙の公式付き。
 ---

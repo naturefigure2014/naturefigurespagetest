@@ -40,7 +40,15 @@ resources:
   displayPop:
     image: "img/lion029.jpg"
   package:
-    image: "img/lion009.jpg"
+    images:
+      - "img/lion009.jpg"
+      - "img/lion010.jpg"
+      - "img/lion011.jpg"
+      - "img/lion012.jpg"
+      - "img/lion013.jpg"
+      - "img/lion001.jpg"
+      - "img/lion002.jpg"
+      - "img/lion003.jpg"
     description: |
       美しいパッケージイラストと組み立て図は、アーティストの古賀学さんによるもの。 裏側にはキラキラのホロ加工シールが貼られています。 箱を開けると側面の「ARTPLA」の文字に遊びがあったり、中がクリーム色の印刷になっていたりと、なかなか手の込んだ作りになっています。 miniQシリーズと同じく、箱で買ったら５種類そろいました。
 ---

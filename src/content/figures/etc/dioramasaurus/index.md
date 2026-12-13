@@ -24,7 +24,12 @@ coverImage: "img/dioramasaurus010.jpg"
 collectionImage: "img/dioramasaurus010.jpg"
 resources:
   package:
-    image: "img/dioramasaurus007.jpg"
+    images:
+      - "img/dioramasaurus007.jpg"
+      - "img/dioramasaurus006.jpg"
+      - "img/dioramasaurus005.jpg"
+      - "img/dioramasaurus008.jpg"
+      - "img/dioramasaurus009.jpg"
     description: |
       外からフィギュアが見えるようになっています。
 ---

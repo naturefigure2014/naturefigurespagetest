@@ -33,7 +33,9 @@ resources:
   guide:
     image: "img/koukogakubook1.jpg"
   capsule:
-    image: "img/touhaku_cap.jpg"
+    images:
+      - "img/touhaku_cap.jpg"
+      - "img/touhaku_all.jpg"
 ---
 
 ### 概要

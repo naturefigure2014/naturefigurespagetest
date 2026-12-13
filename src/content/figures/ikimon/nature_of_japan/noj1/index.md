@@ -40,6 +40,12 @@ resources:
     images:
       - "img/noj1book.jpg"
       - "img/noj1_094.jpg"
+  displayPop:
+    images:
+      - "img/NoJ1DP.jpg"
+  package:
+    images:
+      - "img/noj1hako.jpg"
 ---
 
 ### 概要

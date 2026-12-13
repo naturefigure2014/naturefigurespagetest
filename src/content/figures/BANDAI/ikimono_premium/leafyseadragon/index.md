@@ -24,7 +24,13 @@ figureTopImage: "img/leafyseadragon001.jpg"
 coverImage: "img/leafyseadragon001.jpg"
 resources:
   package:
-    image: "img/leafyseadragon016.jpg"
+    images:
+      - "img/leafyseadragon016.jpg"
+      - "img/leafyseadragon018.jpg"
+      - "img/leafyseadragon017.jpg"
+      - "img/leafyseadragon019.jpg"
+      - "img/leafyseadragon020.jpg"
+      - "img/leafyseadragon021.jpg"
     description: |
       マッドな質感の、高級感のあるパッケージ。 金文字は箔押しになっており、ブルー版だとメタリックブルーのようです。 箱の耳（？）は大き目になっており、解説が記載されています。 通販のみでの販売のため、輸送箱は一般的な段ボールではなく、商品名が記載された専用箱でした。 この裏側に配送の伝票が貼られていました。
 topics:

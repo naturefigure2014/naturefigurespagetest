@@ -33,7 +33,16 @@ coverImage: "img/daiei036.jpg"
 collectionImage: "img/daiei036.jpg"
 resources:
   package:
-    image: "img/daiei001.jpg"
+    images:
+      - "img/daiei001.jpg"
+      - "img/daiei002.jpg"
+      - "img/daiei035.jpg"
+      - "img/daiei037.jpg"
+      - "img/daiei_sp008.jpg"
+      - "img/daiei_sp009.jpg"
+      - "img/daiei_sp010.jpg"
+      - "img/daiei_sp011.jpg"
+      - "img/daiei_sp012.jpg"
     description: |
       ブラインドパッケージの中にはフィギュアがデザインされたパッケージ。パッケージや解説は英文ですが、ふたを開けた側面には日本語の解説があります。 ポリストーン製フィギュアの破損対策がなされた梱包は、とても300円台の食玩とは思えません。 捨ててしまったので、ミュージアムで撮影。 左が黒台座版のパッケージ。 裏側の実物写真もカラーになっています。 日本語のバーコードシールが貼られているので、2006年に特別展で販売されたものであることが分かります。 開封方式が最も大きな違い。 台座が違うため、梱包材の形も違います。
 ---

@@ -74,7 +74,9 @@ resources:
     description: |
       今までのシールタイプではなく、正方形の紙に変更。AカラーとBカラーで解説書の色が違います。
   package:
-    image: "img/dinotales5pacA.jpg"
+    images:
+      - "img/dinotales5pacA.jpg"
+      - "img/dinotales5pacB.jpg"
     description: |
       今回からは今までの三角の箱ではなく、ドリンクのおまけとして袋タイプのパッケージ。今回も「C.C."S"AURUSU」で「C.C."ザ"ウルス」と読みます。
 ---

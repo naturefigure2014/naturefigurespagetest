@@ -29,7 +29,9 @@ resources:
       - "img/manekineko1book1.jpg"
       - "img/manekineko1book2.jpg"
   displayPop:
-    image: "img/manekineko1DP1.jpg"
+    images:
+      - "img/manekineko1DP1.jpg"
+      - "img/manekineko1DP2.jpg"
 ---
 
 ■概要<br />

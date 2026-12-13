@@ -23,7 +23,12 @@ coverImage: "img/netsukeWF2017S021.jpg"
 collectionImage: "img/netsukeWF2017S021.jpg"
 resources:
   package:
-    image: "img/akamehako.jpg"
+    images:
+      - "img/akamehako.jpg"
+      - "img/kappa002.jpg"
+  salesLocation:
+    images:
+      - "img/netsukeWF2017S019.jpg"
 ---
 
 ### 概要

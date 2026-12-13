@@ -38,7 +38,10 @@ resources:
     description: |
       裏面のおすすめ施設のご紹介もフィギュアごとに異なっています。
   capsule:
-    image: "img/kumamoto001.jpg"
+    images:
+      - "img/kumamoto001.jpg"
+      - "img/kumamoto002.jpg"
+      - "img/kumamoto003.jpg"
 ---
 
 ### 概要

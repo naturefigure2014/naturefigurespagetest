@@ -37,7 +37,9 @@ resources:
   guide:
     image: "img/capqanima9kaisetsu.jpg"
   displayPop:
-    image: "img/DPEX_1.jpg"
+    images:
+      - "img/DPEX_1.jpg"
+      - "img/DPEX_2.jpg"
 ---
 
 販売開始時期：2015年3月　価格：300円　造形企画制作：海洋堂　原型制作：松村しのぶ<br />
