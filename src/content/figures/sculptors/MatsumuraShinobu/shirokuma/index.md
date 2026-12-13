@@ -3,7 +3,7 @@ title: "シロクマ"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ホッキョクグマ"
 speciesGroup: "食肉類"

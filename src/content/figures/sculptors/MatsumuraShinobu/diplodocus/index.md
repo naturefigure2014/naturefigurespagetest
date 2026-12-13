@@ -3,7 +3,7 @@ title: "ディプロドクス"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ディプロドクス"
 speciesGroup: "竜脚類"

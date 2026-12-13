@@ -3,7 +3,7 @@ title: "メイオラニア"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "メイオラニア"
 speciesGroup: "古生物/古代の爬虫類"

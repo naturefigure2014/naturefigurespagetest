@@ -3,7 +3,7 @@ title: "クロサイ"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "クロサイ"
 speciesGroup: "奇蹄類"
