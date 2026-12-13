@@ -6,6 +6,8 @@ contentType: figure
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "-"
+themes:
+  - "エヴァンゲリオン"
 speciesGroup: "-"
 price: "-"
 releaseStart: "-"

@@ -19,7 +19,7 @@ genre:
 tags:
   - "-"
 figureTopImage: "shimanto_011.jpg"
-coverImage: "shimanto_011.jpg"
+coverImage: "oosannsyouo_shimannto006.jpg"
 topics:
   - title: ""
     images:
