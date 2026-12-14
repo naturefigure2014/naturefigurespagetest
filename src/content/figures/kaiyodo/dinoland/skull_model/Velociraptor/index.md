@@ -68,6 +68,7 @@ topics:
       おなじく山崎さんによるラプトルの全身骨格と。 ラプトルの頭骨と全身骨格がある稀有な一般家庭である。
   - title: ""
     images:
+      - "img/Velociraptor.jpg"
       - "img/Velociraptor018.jpg"
       - "img/Velociraptor020.jpg"
       - "img/Velociraptor021.jpg"
