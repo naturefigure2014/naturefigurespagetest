@@ -8,7 +8,7 @@ maker: "ユージン"
 sculptor: "木本 諒"
 themes:
   - "骨格"
-price: "200円 製作協力：株式会社京都科学、株式会社ニッシン"
+price: "200円"
 releaseStart: "2005.12"
 genre:
   - "-"

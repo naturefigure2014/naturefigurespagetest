@@ -28,6 +28,10 @@ collectionImage: "img/sharks1_018.jpg"
 resources:
   guide:
     image: "img/sharks1_book.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">アクアワールド大洗水族館限定フィギュアは、こんな感じで販売してます🦈全5種は揃って、だぶりもいくつかあるのですが、つい、買ってします😅今日は、シロワニ、クロヘリメジロ、トラザメでした🦈シュモクザメをあと２〜3尾ほしいので、今度、またやります👍🦈 <a href="https://t.co/b0NgGhoyDY">pic.twitter.com/b0NgGhoyDY</a></p>&mdash; hammerhead shark (@shark01402445) <a href="https://twitter.com/shark01402445/status/1411227001508089858?ref_src=twsrc%5Etfw">July 3, 2021</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">帰宅してアクアワールド大洗監修のサメガチャを開封。<br>10連の結果はシロワニもメジロザメも無し。<br>造形も彩色も高品質なのですが、水族館一推しのシロワニは欲しかった…<br>まぁサメのミニチュアは多くても困る事はないので、こいつらは某キャンペーンに出して爆死の憂さを晴らしましょうかね。 <a href="https://t.co/qCak1JjpHO">pic.twitter.com/qCak1JjpHO</a></p>&mdash; Gata (@Gatalion) <a href="https://twitter.com/Gatalion/status/1459156817989169161?ref_src=twsrc%5Etfw">November 12, 2021</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

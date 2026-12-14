@@ -30,6 +30,10 @@ collectionImage: "img/Australia022.jpg"
 resources:
   displayPop:
     image: "img/AustraliaDP.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">コアラちゃんのかわいさとタスマニアデビルちゃんの無邪気さ。そしてウォンバットのこのポーズを！香港のDennisのサジ加減で年内にはお届けしたいと思います。きっちり試算してないけど純利益の50%くらいはオーストラリアに寄付するつもり。 <a href="https://t.co/cah6UvQvEs">pic.twitter.com/cah6UvQvEs</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1232321187247607809?ref_src=twsrc%5Etfw">February 25, 2020</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">コアラもウォンバットも良いのですがカンガルーやカモノハシも良いのです。ですが一番良いのはウォンバットです。大切なことなので繰り返して言いますが今商品で一番良いのはウォンバットです。ウォンバットの右手！かわええ。。Dennis頼むよ何とか夏前に発売したい。 <a href="https://t.co/BNrrtk9rxx">pic.twitter.com/BNrrtk9rxx</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1232328308856983552?ref_src=twsrc%5Etfw">February 25, 2020</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

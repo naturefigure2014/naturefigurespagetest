@@ -3,9 +3,12 @@ title: "エヴァンゲリオン初号機"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+titleId: sculptors/MatsumuraShinobu
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "-"
+themes:
+  - "エヴァンゲリオン"
 speciesGroup: "-"
 price: "-"
 releaseStart: "-"

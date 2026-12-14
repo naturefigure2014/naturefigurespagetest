@@ -37,6 +37,14 @@ resources:
     images:
       - "img/nannkyokuDP1.jpg"
       - "img/nannkyokuDP2.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">常に遊び第一で段取り組むので、いつも地獄のような進行スケジュールになってまう。。今日中にこいつやっつけ、木曜までにJAPANのデコUP、南極のデザインラフUP、メンダコのデザインラフUP。あ、深海の立体ラフも作るんだった。。 <a href="http://t.co/Nz7AquCR3V">pic.twitter.com/Nz7AquCR3V</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/442588819850661888?ref_src=twsrc%5Etfw">March 9, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">シャチのマスク全然なおってねえじゃねえかよ(激怒)。タンポ確認だけのつもりで来たのだけど、次から次へ駄目なマスク型持ってくるから片っ端からマスター作り直さなきゃいけなくて(全部俺が作る感じで)未だ休憩が取れない。。 <a href="http://t.co/9Z1UGTiSQN">pic.twitter.com/9Z1UGTiSQN</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/445820930132938752?ref_src=twsrc%5Etfw">March 18, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ううう。ヒョウアザラシでだいたい40版くらいある。腰痛くなってきた。。今まで一番地獄だったのはアミメキリンとミシシッピアカミミガメ。。。あー、細かい作業が好きな弟子が欲しいな。そんな奴はいないだろうけどさ。 <a href="http://t.co/4ioVeyo35W">pic.twitter.com/4ioVeyo35W</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/449937699047096320?ref_src=twsrc%5Etfw">March 29, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">再びシャチのマスク修正。もう3度目の再ペイント。タンポは修正指示がそのままデータになるのでまだいいけれど、マスクは中国の職人さんがマスターに合わせながら切ってくるもんだから、本当にいい加減。雑。全然違うもんだからゲンナリする。。 <a href="http://t.co/jw85qbBX8M">pic.twitter.com/jw85qbBX8M</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/450525268134735872?ref_src=twsrc%5Etfw">March 31, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">これがタンポ版の修正作業。世の中にあふれるNTC商品のほとんどは、僕が手作業で修正指示を書き→工場でサンプルを作り→再びそれを見ながら修正指示を作り→工場でサンプルを作り。それを僕が気に入るサンプルが出来るまで延々と繰り返すのです。 <a href="http://t.co/U8QnV8kpWC">pic.twitter.com/U8QnV8kpWC</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/449935373766893568?ref_src=twsrc%5Etfw">March 29, 2014</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">修羅場。未だひとつとして承認出来てない。というか未だにひとつも完成品が出て来ない。。。毎回こうなる。どうしよう今回。。 <a href="http://t.co/ETqdochEk7">pic.twitter.com/ETqdochEk7</a></p>&mdash; 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/458070038788857856?ref_src=twsrc%5Etfw">April 21, 2014</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

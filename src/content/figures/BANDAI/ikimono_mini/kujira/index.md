@@ -27,6 +27,10 @@ collectionImage: "img/kujira026.jpg"
 resources:
   displayPop:
     image: "img/kujiraDP.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">あ、そんなわけで、この夏発売のいきもの大図鑑クジラの原型を担当いたしました。シロナガスクジラは作っていて、（こんなに大きく作っていいの？）って思いながらおっかなびっくり仕上げました。 a href="https://t.co/NcywYRJkGf">pic.twitter.com/NcywYRJkGf</a></p>&mdash; 守亜（もりあ） (@Aquanaizer) <a href="https://twitter.com/Aquanaizer/status/1663892329294614528?ref_src=twsrc%5Etfw">May 31, 2023</a></blockquote>
+  <blockquote class="twitter-tweet" data-conversation="none"><p lang="ja" dir="ltr">僕が原型担当したフェバリット社のバショウカジキとクロマグロ（2020年発売）。クジラの台座はここからのアイデアの流用。<br><br>とは言え、クジラ類に台座をつけるとすれば水や波をイメージしたものになるのは自然なことだと思う。岩ではストランディングを連想させ不吉な感じになるからね。 <a href="https://t.co/LjZEa1r1gc">pic.twitter.com/LjZEa1r1gc</a></p>&mdash; 守亜（もりあ） (@Aquanaizer) <a href="https://twitter.com/Aquanaizer/status/1663891136384204802?ref_src=twsrc%5Etfw">May 31, 2023</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

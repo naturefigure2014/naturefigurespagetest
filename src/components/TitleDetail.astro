@@ -188,6 +188,7 @@ const resourceSections = [
                     {image ? <img src={image} alt={figure.data.title} loading="lazy" /> : <span class="lineup-placeholder">{formatFigureId(figure.data.figureId)}</span>}
                     {image && figure.data.collectionStatus === "exibition" && <MakerCardBadges collectionStatus={figure.data.collectionStatus} />}
                     <span class="lineup-caption">
+                      {entry.data.lineupShowEyebrow && figure.data.titleEyebrow && <small class="lineup-eyebrow">{figure.data.titleEyebrow}</small>}
                       <em>{formatFigureId(figure.data.figureId)}</em>
                       <strong>{figure.data.title}</strong>
                     </span>

@@ -49,6 +49,9 @@ resources:
       - "img/kyoryuhaku2023_037.jpg"
     description: |
       カプセルは恐竜博2019で黄色1色でしたが、特別展「ミイラ」(2019)のときは2カラーでした。 そして今回も２カラー。
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【完売のお知らせ📢】<a href="https://twitter.com/hashtag/%E6%81%90%E7%AB%9C%E5%8D%9A2023?src=hash&amp;ref_src=twsrc%5Etfw">#恐竜博2023</a> 特設ショップで販売していた「恐竜博2023オフィシャルカプセルフィギュア」は、好評につき完売しました。7月27日(木)現在、再入荷は予定しておりません。 <a href="https://t.co/YLt6kPijfW">https://t.co/YLt6kPijfW</a></p>&mdash; 恐竜博2023【公式】 (@dinoexpo2023) <a href="https://twitter.com/dinoexpo2023/status/1684393698849886208?ref_src=twsrc%5Etfw">July 27, 2023</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

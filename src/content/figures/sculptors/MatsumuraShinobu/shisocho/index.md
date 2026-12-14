@@ -3,7 +3,8 @@ title: "始祖鳥"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+titleId: sculptors/MatsumuraShinobu
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "始祖鳥"
 speciesGroup: "古代の鳥類"

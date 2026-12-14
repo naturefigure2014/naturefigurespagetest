@@ -3,7 +3,8 @@ title: "ランフォリンクス"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+titleId: sculptors/MatsumuraShinobu
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ランフォリンクス"
 speciesGroup: "翼竜類"

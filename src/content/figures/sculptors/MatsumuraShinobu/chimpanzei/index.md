@@ -3,7 +3,8 @@ title: "チンパンジー胸像"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+titleId: sculptors/MatsumuraShinobu
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "チンパンジー"
 speciesGroup: "霊長類"

@@ -3,7 +3,8 @@ title: "オオアリクイ"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+titleId: sculptors/MatsumuraShinobu
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "オオアリクイ"
 speciesGroup: "その他哺乳類"

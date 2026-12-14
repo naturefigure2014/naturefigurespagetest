@@ -4,6 +4,10 @@ title: "ブラキオサウルス"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
+<<<<<<< HEAD:src/content/figures/kaiyodo/dinoland/brachiosaurus/index.md
+=======
+titleId: sculptors/MatsumuraShinobu
+>>>>>>> fcefd6b1a0be9355a51eb19ae959bc2952f5f017:src/content/figures/sculptors/MatsumuraShinobu/brachiosaurus/index.md
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ブラキオサウルス"

@@ -49,6 +49,9 @@ resources:
     images:
       - "img/hunterDP1.jpg"
       - "img/hunterDP2.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">海洋堂の新作恐竜ガチャ、7月発売予定！( ・`ω・´)9 <a href="https://t.co/KgMTX73PNF">pic.twitter.com/KgMTX73PNF</a></p>&mdash; 田中順也@古生物のしたたかな生き方 (@tanituki) <a href="https://twitter.com/tanituki/status/1490214433770991618?ref_src=twsrc%5Etfw">February 6, 2022</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

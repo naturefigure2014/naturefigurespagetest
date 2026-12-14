@@ -8,7 +8,7 @@ maker: "SO-TA"
 sculptor: "-"
 species: "クロガネタマオシコガネ"
 speciesGroup: "その他の甲虫類"
-price: "500円 監修：福井敬貴"
+price: "500円"
 releaseStart: "2022.07"
 genre:
   - "-"

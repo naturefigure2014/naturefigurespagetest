@@ -18,7 +18,7 @@ figureIds:
 executiveProducer: "-"
 seriesName: "-"
 releaseStart: "2007.04"
-price: "300円 監修：国立科学博物館"
+price: "300円"
 species: "-"
 speciesGroup: "-"
 genre:

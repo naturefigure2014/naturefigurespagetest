@@ -3,7 +3,8 @@ title: "アマルガサウルス"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+titleId: sculptors/MatsumuraShinobu
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "アマルガサウルス"
 speciesGroup: "竜脚類"

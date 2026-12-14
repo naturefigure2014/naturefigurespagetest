@@ -3,7 +3,8 @@ title: "アロサウルス"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+titleId: sculptors/MatsumuraShinobu
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "アロサウルス"
 speciesGroup: "獣脚類"

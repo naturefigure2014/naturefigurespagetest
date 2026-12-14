@@ -3,9 +3,10 @@ title: "龍祖"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+titleId: sculptors/MatsumuraShinobu
+maker: "海洋堂"
 sculptor: "松村しのぶ"
-species: "-"
+species: "龍"
 speciesGroup: "-"
 price: "-"
 releaseStart: "-"

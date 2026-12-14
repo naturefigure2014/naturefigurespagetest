@@ -34,6 +34,10 @@ resources:
     image: "img/tonosamabattabook.jpg"
   displayPop:
     image: "img/tonosamabattaDP.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">トノサマバッタが発表されましたね。<br>彩色見本はもっと頑張ったのですが（ホントはすごく見せたい）、量産するとこんな感じですか・・・でも製品になるとイーカンジになる場合もあるので！<br><br>オレも見つけたら回してみます。 <a href="https://t.co/R9U2yj2KA9">pic.twitter.com/R9U2yj2KA9</a></p>&mdash; C.S.Model Design (@CSModelDesign) <a href="https://twitter.com/CSModelDesign/status/1656613673589424129?ref_src=twsrc%5Etfw">May 11, 2023</a></blockquote>
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">これの何が大変だったかというと、まず赤緑色弱なオレは緑とか茶色の見分けがつき難いってのと、翅の模様です。<br>翅は2回は塗り直したしそこから3回くらい修正したかもです。<br>翅の模様、凸部分に模様の色が付いていて凹部分は透明なんですよ。<br>そのように塗装したけど製品で再現されているかどうか。 <a href="https://t.co/Z74qLJtnYj">pic.twitter.com/Z74qLJtnYj</a></p>&mdash; C.S.Model Design (@CSModelDesign) <a href="https://twitter.com/CSModelDesign/status/1658298603272802304?ref_src=twsrc%5Etfw">May 16, 2023</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ### 概要

@@ -18,7 +18,7 @@ figureIds:
   - ikimon/STC/jintaimoke2/010
 seriesName: "-"
 releaseStart: "2014.07"
-price: "300円 企画総指揮：佐藤純也 製作協力：株式会社京都科学"
+price: "300円"
 species: "-"
 genre:
   - "-"
@@ -41,6 +41,9 @@ freetag:
     url: "https://naturetechnicolour.com/stc_04/"
 coverImage: "img/jintaimokei2_017.jpg"
 collectionImage: "img/jintaimokei2_017.jpg"
+relatedPostEmbed: |
+  <blockquote class="twitter-tweet"><p lang="ja" dir="ltr">番外編 SCIENCE TECHNICOLOR 人体模型ストラップ1<br>とりあえず買ってみたけどこれは集めないかな <a href="http://t.co/tpIwK1oIfX">pic.twitter.com/tpIwK1oIfX</a></p>&mdash; いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/491968034999779329?ref_src=twsrc%5Etfw">July 23, 2014</a></blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 ---
 
 ●第１弾<br />

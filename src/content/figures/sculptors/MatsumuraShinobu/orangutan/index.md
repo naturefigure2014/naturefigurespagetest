@@ -1,9 +1,11 @@
 ---
 title: "オラウータン"
+titleEyebrow: "真・世界動物誌 第22回掲載作品"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+titleId: sculptors/MatsumuraShinobu
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "オランウータン"
 speciesGroup: "霊長類"

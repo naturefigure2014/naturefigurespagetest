@@ -7,7 +7,7 @@ figureId: "007"
 maker: "ユージン"
 sculptor: "-"
 species: "ウマ"
-price: "百園 監修：奥山秀輝 協力：宮島町立宮島水族館"
+price: "百園"
 releaseStart: "2003.01"
 genre:
   - "-"

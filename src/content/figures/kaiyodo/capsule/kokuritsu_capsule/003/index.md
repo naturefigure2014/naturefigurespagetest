@@ -10,7 +10,7 @@ sculptor: "田熊勝夫"
 executiveProducer: "-"
 species: "ニッポニテス"
 speciesGroup: "古代のアンモナイト類"
-price: "300円 監修：国立科学博物館"
+price: "300円"
 releaseStart: "2007.04"
 genre:
   - "-"
