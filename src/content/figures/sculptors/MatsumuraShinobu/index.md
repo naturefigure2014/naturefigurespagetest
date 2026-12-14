@@ -65,7 +65,6 @@ coverImage: "afrikazou2/matsumura016.jpg"
 collectionImage: "afrikazou2/matsumura016.jpg"
 lineupImages:
   kaiyodo/MegaSofubiAdvance/MSA-007AfricanElephant: "afrikazou1/go_out119.jpg"
-  kaiyodo/dinoland/35tyrannosaursType1: "../../kaiyodo/dinoland/35tyrannosaursType1/img/blog20190721_047.jpg"
 lineupGroups:
   - title: "現生動物編"
     figureIds:
@@ -96,7 +95,6 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/oo-suzumebachi
   - title: "恐竜・古代生物・その他編"
     figureIds:
-      - kaiyodo/dinoland/35tyrannosaursType1
       - sculptors/MatsumuraShinobu/tyrannosaurus5
       - sculptors/MatsumuraShinobu/tyrannosaurus6
       - sculptors/MatsumuraShinobu/allosaurus
