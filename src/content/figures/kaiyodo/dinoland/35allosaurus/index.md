@@ -34,7 +34,6 @@ topics:
       - "img/allosaurus006.jpg"
       - "img/allosaurus007.jpg"
       - "img/allosaurus003.jpg"
-      - "img/kinoshita002.jpg"
     comment: |
       すらっとした胴体と四肢。自立できないため、スタンドが付属していました。 こんな感じになります。
   - title: ""

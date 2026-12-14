@@ -55,18 +55,15 @@ topics:
       - "img/styracosaurus005.jpg"
       - "img/styracosaurus006.jpg"
       - "img/styracosaurus007.jpg"
-      - "img/araki029.jpg"
+      - "../../../sculptors/ArakiKazunari/015/araki029.jpg"
     comment: |
       フィギュアミュージアム黒壁で見たもの。
   - title: ""
     images:
-      - "img/20200419_002.jpg"
-      - "img/20200419_001.jpg"
     comment: |
       下地を塗った状態。
   - title: ""
     images:
-      - "img/20200419_006.jpg"
       - "img/styracosaurus022.jpg"
     comment: |
       エアブラシを使って塗り重ねます。スミ入れ前の状態。 スミ入れをしないという選択肢もありましたが、ウロコを引き立てたかったので今回はスミ入れをしました。

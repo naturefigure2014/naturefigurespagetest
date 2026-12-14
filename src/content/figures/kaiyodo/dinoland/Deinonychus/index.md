@@ -70,8 +70,8 @@ topics:
       ワンフェス時と5,000円も違うじゃん！って言いたくなるけどイベント価格ですし・・・。
   - title: ""
     images:
-      - "img/matsumura049.jpg"
-      - "img/matsumura008.jpg"
+      - "../../../sculptors/MatsumuraShinobu/deinonychus/matsumura049.jpg"
+      - "../../../sculptors/MatsumuraShinobu/deinonychus/matsumura008.jpg"
     comment: |
       海洋堂フィギュアワールド(2015, 名古屋)、フィギュアミュージアム黒壁(2016, 2)で発見したものたち。
   - title: ""
@@ -86,7 +86,7 @@ topics:
       ９８年のHJには完成品が広告に載っていました。 時代の違いもありますが、量産品となると値段が一気に下がりますね。 シロナガスクジラの値段にも驚きですが。
   - title: ""
     images:
-      - "img/matsumura072.jpg"
+      - "../velociraptor/matsumura072.jpg"
     comment: |
       ドロマエオサウルス科つながりで、同じく松村さんのヴェロキラプトル（９１年）。 「DINOLAND」シリーズでキット化されており、死ぬまでに欲しいキットのひとつ。 今回のディノニクスを含む、９０年代後半の海洋堂恐竜フィギュアは「DINOLAND」として販売されていないようです。 途中でブランド消滅したのかな。
   - title: ""
