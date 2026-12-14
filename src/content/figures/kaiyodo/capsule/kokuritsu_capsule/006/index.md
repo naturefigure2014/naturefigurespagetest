@@ -9,7 +9,7 @@ sculptor: "松本栄一郎"
 executiveProducer: "-"
 species: "秋田犬"
 speciesGroup: "食肉類"
-price: "300円 監修：国立科学博物館"
+price: "300円"
 releaseStart: "2007.04"
 genre:
   - "-"

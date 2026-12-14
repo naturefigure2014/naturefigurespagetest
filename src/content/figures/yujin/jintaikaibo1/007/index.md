@@ -8,7 +8,7 @@ maker: "ユージン"
 sculptor: "-"
 themes:
   - "内臓"
-price: "200円 製作協力：株式会社京都科学"
+price: "200円"
 releaseStart: "2004.05"
 genre:
   - "-"

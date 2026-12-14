@@ -8,7 +8,7 @@ maker: "ユージン"
 sculptor: "松石 翠"
 themes:
   - "その他人体"
-price: "200円 製作協力：株式会社京都科学、株式会社ニッシン"
+price: "200円"
 releaseStart: "2005.12"
 genre:
   - "-"

@@ -8,7 +8,7 @@ maker: "ユージン"
 sculptor: "木本 諒（EXPO）"
 themes:
   - "筋肉"
-price: "300円 製作協力：株式会社京都科学"
+price: "300円"
 releaseStart: "2008.11"
 genre:
   - "-"

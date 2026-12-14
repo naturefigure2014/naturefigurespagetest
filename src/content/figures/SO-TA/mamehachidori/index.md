@@ -12,7 +12,7 @@ figureIds:
   - SO-TA/mamehachidori/004
 seriesName: "-"
 releaseStart: "2022.03"
-price: "500円 原型・監修：玩具箱"
+price: "500円"
 species: "-"
 genre:
   - "-"

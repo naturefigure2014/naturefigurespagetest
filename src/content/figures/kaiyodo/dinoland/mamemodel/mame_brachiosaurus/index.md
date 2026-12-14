@@ -8,8 +8,8 @@ sculptor: "松村しのぶ"
 executiveProducer: "-"
 species: "ブラキオサウルス"
 speciesGroup: "竜脚類"
-price: "980円（完成品・当時価格）販売開始：‘９３年"
-releaseStart: "-"
+price: "980円（完成品・当時価格）"
+releaseStart: "1993"
 genre:
   - "-"
 tags:

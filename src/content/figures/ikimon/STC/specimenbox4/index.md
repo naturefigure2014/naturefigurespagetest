@@ -16,7 +16,7 @@ figureIds:
   - ikimon/STC/specimenbox4/008
 seriesName: "-"
 releaseStart: "2025.05"
-price: "500円 企画総指揮：佐藤純也"
+price: "500円"
 species: "-"
 genre:
   - "-"

@@ -19,7 +19,7 @@ figureIds:
   - yujin/jintaikaibo2/008
 seriesName: "原色図鑑シリーズ"
 releaseStart: "2005.12"
-price: "200円 製作協力：株式会社京都科学、株式会社ニッシン"
+price: "200円"
 species: "-"
 genre:
   - "-"

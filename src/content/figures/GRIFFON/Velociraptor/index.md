@@ -7,7 +7,7 @@ sculptor: "山崎 繁"
 seriesName: "-"
 species: "ヴェロキラプトル"
 speciesGroup: "獣脚類"
-price: "8,800円 販売開始：2011年8月？"
+price: "8,800円"
 releaseStart: "2011.08"
 genre:
   - "-"

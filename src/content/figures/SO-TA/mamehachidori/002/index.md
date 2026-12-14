@@ -8,7 +8,7 @@ maker: "SO-TA"
 sculptor: "-"
 species: "マメハチドリ"
 speciesGroup: "ハチドリ類"
-price: "500円 原型・監修：玩具箱"
+price: "500円"
 releaseStart: "2022.03"
 genre:
   - "-"

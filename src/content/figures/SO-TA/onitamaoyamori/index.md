@@ -13,7 +13,7 @@ figureIds:
   - SO-TA/onitamaoyamori/005
 seriesName: "-"
 releaseStart: "2021.06"
-price: "500円 原型・監修：蟹蟲修造"
+price: "500円"
 species: "-"
 genre:
   - "-"
