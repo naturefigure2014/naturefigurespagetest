@@ -258,7 +258,7 @@ const resourceSections = [
                 <p class="figure-context">
                   {entryMakers.map((maker) => <span class:list={["eyebrow", "maker-badge", makerBadgeClass(maker)]}>{maker}</span>)}
                   {titleSeriesNames[0] && <span class="figure-title-context">{titleSeriesNames[0]}</span>}
-                  {entry.data.titleEyebrow && <span class="title-eyebrow">{entry.data.titleEyebrow}</span>}
+                  {title.data.titleEyebrow && <span class="title-eyebrow">{title.data.titleEyebrow}</span>}
                 </p>
                 <div class="figure-series-title" aria-label={hasCustomTitle
                   ? [title.data.title1, title.data.title2].filter(Boolean).join(" ")
@@ -280,16 +280,14 @@ const resourceSections = [
                 <div class="figure-title-banner">
                   <p class="figure-context">
                     {entryMakers.map((maker) => <span class:list={["eyebrow", "maker-badge", makerBadgeClass(maker)]}>{maker}</span>)}
-                    <span class="figure-title-context">{ownSeriesName}</span>
-                    {entry.data.titleEyebrow && <span class="title-eyebrow">{entry.data.titleEyebrow}</span>}
+<span class="figure-title-context">{ownSeriesName}</span>
                   </p>
                 </div>
               )
               : hasTitleId
                 ? (
                 <p class="figure-context">
-                  {entryMakers.map((maker) => <span class:list={["eyebrow", "maker-badge", makerBadgeClass(maker)]}>{maker}</span>)}
-                  {entry.data.titleEyebrow && <span class="title-eyebrow">{entry.data.titleEyebrow}</span>}
+{entryMakers.map((maker) => <span class:list={["eyebrow", "maker-badge", makerBadgeClass(maker)]}>{maker}</span>)}
                 </p>
               )
                 : (
@@ -308,6 +306,7 @@ const resourceSections = [
                 )}
           {hasTitleId && (
             <h1>
+              {entry.data.titleEyebrow && <span class="figure-own-eyebrow">{entry.data.titleEyebrow}</span>}
               {figureId && <span class="figure-id-label">{figureId}</span>}
               <span class="figure-name">{entry.data.title}</span>
             </h1>

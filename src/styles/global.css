@@ -373,6 +373,7 @@ body:has(.detail-style) { background: #f8faf8; }
 .figure-layout.detail-style .figure-standalone-title-banner h1::before { display: none; }
 .figure-layout.detail-style .figure-id-label { display: inline-block; margin-right: .25em; padding: 3px 6px; border-radius: 3px; background: #2c7a55; color: #fff; font-size: .64em; font-weight: 700; line-height: 1.2; vertical-align: middle; white-space: nowrap; }
 .figure-layout.detail-style .single-lineup-title-banner .figure-id-label { border: 1px solid rgba(255,255,255,.55); background: rgba(255,255,255,.16); }
+.figure-layout.detail-style .figure-own-eyebrow { display: block; font-size: .55em; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
 .figure-layout.detail-style .figure-name { overflow-wrap: anywhere; font-size: inherit; font-weight: 700; line-height: 1.25; vertical-align: middle; }
 .figure-layout.detail-style .figure-group-photo,
 .title-layout.detail-style .title-collection-photo { margin-bottom: var(--detail-block-gap); }
