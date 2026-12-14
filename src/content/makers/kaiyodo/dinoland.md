@@ -42,6 +42,10 @@ seriesSections:
     - sculptors/ArakiKazunari/009
     - sculptors/ArakiKazunari/027
     - sculptors/ArakiKazunari/028
+    - kaiyodo/dinoland/apatosaurus
+    - kaiyodo/dinoland/amargasaurus
+    - kaiyodo/dinoland/diplodocus
+    - kaiyodo/dinoland/meiolania
     
   - name: 100mm恐竜シリーズ(初期)
     format: コレクション
@@ -85,12 +89,6 @@ seriesSections:
     - kaiyodo/dinoland/mamemodel/mame_anchiceratops
     - kaiyodo/dinoland/mamemodel/toki_triceratops
     - kaiyodo/dinoland/mamemodel/toki_brontosaurus
-  - name: 展示作品
-    titleIds:
-    - kaiyodo/dinoland/apatosaurus
-    - kaiyodo/dinoland/amargasaurus
-    - kaiyodo/dinoland/diplodocus
-    - kaiyodo/dinoland/meiolania
 ---
 ### 概要
 「恐竜は地球の遺産であり、人類の憧憬である」（1990年のカタログより）
