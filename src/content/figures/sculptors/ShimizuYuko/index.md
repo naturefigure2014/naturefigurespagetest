@@ -2,6 +2,7 @@
 title: "清水ゆう子さんの作品"
 description: ""
 contentType: title
+lineupShowEyebrow: true
 titleId: sculptors/ShimizuYuko
 kind: collection
 sculptor: "清水ゆう子"

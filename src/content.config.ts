@@ -59,6 +59,7 @@ const figures = defineCollection({
     figureIds: z.array(z.string()).default([]),
     lineupHeading: z.string().optional(),
     lineupLayout: z.enum(["large"]).optional(),
+    lineupShowEyebrow: z.boolean().optional(),
     lineupImages: z.record(z.union([z.string(), z.number()])).default({}),
     lineupGroups: z.array(z.object({
       title: z.string().default(""),
