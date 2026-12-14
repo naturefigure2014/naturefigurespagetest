@@ -19,6 +19,10 @@ seriesSections:
     - kaiyodo/dinoland/brachiosaurus
     - kaiyodo/dinoland/elasmosaurus
     - kaiyodo/dinoland/styracosaurus
+    - sculptors/ArakiKazunari/012
+    - sculptors/ArakiKazunari/007
+    - sculptors/ArakiKazunari/018
+    - sculptors/ArakiKazunari/022
   - name:  1/35 スケールソフビキット
     format: コレクション
     titleIds:
@@ -35,6 +39,9 @@ seriesSections:
     - kaiyodo/dinoland/barosaurus-allosaurus
     - kaiyodo/dinoland/Deinonychus
     - kaiyodo/dinoland/velociraptor
+    - sculptors/ArakiKazunari/009
+    - sculptors/ArakiKazunari/027
+    - sculptors/ArakiKazunari/028
     
   - name: 100mm恐竜シリーズ(初期)
     format: コレクション
