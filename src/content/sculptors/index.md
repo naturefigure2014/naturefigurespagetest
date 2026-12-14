@@ -4,6 +4,9 @@ description: クリエイターやディーラーが手がけたフィギュア�
 creators:
   - name: アクアプラント
     href: /figures/sculptors/aquaplant/
+  - name: 荒木一成
+    href: /figures/sculptors/ArakiKazunari/
+    figureFolder: sculptors/ArakiKazunari
   - name: INOOKA MODELS
     href: /figures/sculptors/inoka/
   - name: オルドビス造形工房

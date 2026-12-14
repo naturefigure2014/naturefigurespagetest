@@ -2818,6 +2818,7 @@ groups:
   獣脚類:
     imageFigureId: ikimon/daiza/koseibutsu/003
     species:
+      - "コンプソグナトゥス"
       - "グアンロン"
       - "ビスタヒエヴェルソル"
       - "ズケンティラヌス"
@@ -2948,6 +2949,8 @@ groups:
       - "プラテオサウルス"
       - "ブロントサウルス"
       - "オピストコエリカウティア"
+      - "サルタサウルス"
+      - "マメンチサウルス"
   鳥脚類:
     imageFigureId: kaiyodo/capsule/kyoryuhaku2016/003
     species:
@@ -2964,6 +2967,9 @@ groups:
   角竜類:
     imageFigureId: ikimon/daiza/koseibutsu/005
     species:
+      - "セントロサウルス"
+      - "トロサウルス"
+      - "パキリノサウルス"
       - "ペンタケラトプス"
       - "シノケラトプス"
       - "アンキケラトプス"
@@ -2980,6 +2986,9 @@ groups:
   装盾類:
     imageFigureId: kaiyodo/capsule/kyoryuhaku2023/001
     species:
+      - "エウオプロケファルス"
+      - "ケントロサウルス"
+      - "ウエルホサウルス"
       - "タルキア"
       - "アンキロサウルス"
       - "サイカニア"
@@ -2993,6 +3002,8 @@ groups:
     imageFigureId: kaiyodo/dinoland/skull_mini_model/004
     species:
       - "パキケファロサウルス"
+      - "ステゴケラス"
+      - "ホマロケファレ"
   翼竜類:
     imageFigureId: kaiyodo/capsuleq/kyoryuhakkutsuki/7_cuttingedge/005
     species:
@@ -3005,6 +3016,7 @@ groups:
   古代の海生爬虫類:
     imageFigureId: ikimon/daiza/koseibutsu/007
     species:
+      - "アルケロン"
       - "ワカヤマソウリュウ"
       - "アーケロン"
       - "イクチオサウルス"

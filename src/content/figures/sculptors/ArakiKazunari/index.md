@@ -1,0 +1,52 @@
+---
+title: "荒木一成さんの作品"
+description: ""
+contentType: title
+titleId: sculptors/ArakiKazunari
+kind: series
+maker: "海洋堂"
+figureIds:
+  - sculptors/ArakiKazunari/001
+  - sculptors/ArakiKazunari/002
+  - sculptors/ArakiKazunari/003
+  - sculptors/ArakiKazunari/004
+  - sculptors/ArakiKazunari/005
+  - sculptors/ArakiKazunari/006
+  - sculptors/ArakiKazunari/007
+  - sculptors/ArakiKazunari/008
+  - sculptors/ArakiKazunari/009
+  - sculptors/ArakiKazunari/010
+  - sculptors/ArakiKazunari/011
+  - sculptors/ArakiKazunari/012
+  - sculptors/ArakiKazunari/013
+  - sculptors/ArakiKazunari/014
+  - sculptors/ArakiKazunari/015
+  - sculptors/ArakiKazunari/016
+  - sculptors/ArakiKazunari/017
+  - sculptors/ArakiKazunari/018
+  - sculptors/ArakiKazunari/019
+  - sculptors/ArakiKazunari/020
+  - sculptors/ArakiKazunari/021
+  - sculptors/ArakiKazunari/022
+  - sculptors/ArakiKazunari/023
+  - sculptors/ArakiKazunari/024
+  - sculptors/ArakiKazunari/025
+  - sculptors/ArakiKazunari/026
+  - sculptors/ArakiKazunari/027
+  - sculptors/ArakiKazunari/028
+executiveProducer: "-"
+seriesName: "-"
+releaseStart: "-"
+price: "-"
+species: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+coverImage: "001/araki011.jpg"
+collectionImage: "001/araki011.jpg"
+---
+
+恐竜模型の第一人者のひとり、荒木一成さん。国内の多くの博物館に展示してある復元模型の製作を担当されています。かつてのガレージキット黎明期、荒木先生の登場により恐竜ガレージキットの水準は一気に上がったといわれています(<a href="https://ja.wikipedia.org/wiki/原型師">Wikipediaにものっています</a>)。海洋堂のガレージキット「DINOSOURS」「DINOLAND」の多くの原型を担当し、「モデルグラフィックス」では16年にもわたる連載を担当されていました。<br />
+小学生だった自分は荒木先生が原型を担当したダイノモデルズやチョコラザウルス(荒木氏はトリケラトプスとイグアノドンを担当)を手に入れ、もう子供だまし造形のおもちゃでは満足できなくなりました。松村さんと並び、自分のフィギュア収集のきっかけになった方と言っても過言ではないでしょう。<br />
+作品の多くは荒木氏のホームページ「<a href="http://dinosaurs.art.coocan.jp/">荒木一成の恐竜模型の世界</a>」などで見ることができますのでそちらも参照のこと。<br />
