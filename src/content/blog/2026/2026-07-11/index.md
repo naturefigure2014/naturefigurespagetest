@@ -3,7 +3,7 @@ title: "さらば海洋堂ホビーランド"
 date: 2026-07-11
 category: note
 legacyPath: "/blog/blog20260711.html"
-coverImage: "/images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d045e501abb2.webp"
+coverImage: "/images/blog/8d77994c1dbe29b7787e957d945d551ea00d9ff22998452c2dd6a941cb1c6f3d.webp"
 ---
 
 <table style="width: 100%">
@@ -33,8 +33,8 @@ coverImage: "/images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d0
 </tr></tbody></table>
 <table style="width: 100%">
 <tbody><tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_181.jpg">
-<img height="283" src="../../../images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d045e501abb2.webp" width="378" alt="さらば海洋堂ホビーランド"></a></td><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210703_003.jpg">
+<img height="283" src="../../../images/blog/8d77994c1dbe29b7787e957d945d551ea00d9ff22998452c2dd6a941cb1c6f3d.webp" width="378" alt="さらば海洋堂ホビーランド"></a></td><td>
 <a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_015.jpg"><img height="283" src="../../../images/blog/dc6d48c3ad170bc1ceda55b37a14421b75bf0952c7186a1f55c659f276a6b23e.webp" width="378" alt="さらば海洋堂ホビーランド"></a></td></tr>
 </tbody></table>
 <table style="width: 100%">

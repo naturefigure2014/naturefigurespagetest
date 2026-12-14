@@ -3,7 +3,7 @@ title: "古田悟郎のいきもの展 ナゴヤレプタイルズワールド20
 date: 2026-08-11
 category: note
 legacyPath: "/blog/blog20260811.html"
-coverImage: "/images/blog/4e90098854984c3a105d35f915d5cef636144f283a58f398a031ded513714007.webp"
+coverImage: "/images/blog/284a3f5bad390643d19b49c38d00acd50ff526f1c88924b86ab9d563ae727a0f.webp"
 ---
 
 <table style="width: 100%">
@@ -20,7 +20,7 @@ coverImage: "/images/blog/4e90098854984c3a105d35f915d5cef636144f283a58f398a031de
 </td></tr>
 </tbody></table>
 <table style="width: 100%">
-<tbody><tr><td style="width:65%" class="blog_left"><span class="font_small">2016/09/24<br></span><a href="../../2016/2016-09-24/">ナゴヤレプタイルズワールド2016</a></td>		<td class="blog_right"><img src="../../../images/blog/4e90098854984c3a105d35f915d5cef636144f283a58f398a031ded513714007.webp" width="100" alt="古田悟郎のいきもの展 ナゴヤレプタイルズワールド2026"></td></tr>
+<tbody><tr><td style="width:65%" class="blog_left"><span class="font_small">2016/09/24<br></span><a href="../../2016/2016-09-24/">ナゴヤレプタイルズワールド2016</a></td>		<td class="blog_right"><img src="../../../images/blog/284a3f5bad390643d19b49c38d00acd50ff526f1c88924b86ab9d563ae727a0f.webp" width="100" alt="古田悟郎のいきもの展 ナゴヤレプタイルズワールド2026"></td></tr>
 <tr><td style="width:65%" class="blog_left"><span class="font_small">2020/12/26</span><br><a href="../../2020/2020-12-26/">秋～冬の名古屋のイベントまとめて</a></td>					<td class="blog_right"><img height="75" src="../../../images/blog/7cd3751fdb6d7620e0968446cb29749d53e626dd6b414ac9000203de7a544f21.webp" width="100" alt="古田悟郎のいきもの展 ナゴヤレプタイルズワールド2026"></td></tr>
 </tbody></table>
 <table style="width: 100%">
