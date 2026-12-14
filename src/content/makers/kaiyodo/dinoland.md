@@ -9,21 +9,33 @@ titleHeading: DINOLAND タイトル一覧
 heroSourceId: kaiyodo/dinoland
 heroImage: coverImage
 seriesSections:
-  - name: すべて
+  - name: 1/20 スケールソフビキット
     format: コレクション
     titleIds:
-    - kaiyodo/dinoland/20ankylosaurus
-    - kaiyodo/dinoland/20chasmosaurus
     - kaiyodo/dinoland/20tyrannosaurs
     - kaiyodo/dinoland/20tyrannosaurs_B
+    - kaiyodo/dinoland/20ankylosaurus
+    - kaiyodo/dinoland/20chasmosaurus
+    - kaiyodo/dinoland/brachiosaurus
+    - kaiyodo/dinoland/elasmosaurus
+    - kaiyodo/dinoland/styracosaurus
+  - name:  1/35 スケールソフビキット
+    format: コレクション
+    titleIds:
+    - kaiyodo/dinoland/35tyrannosaursType1
+    - kaiyodo/dinoland/35triceratops
+    - kaiyodo/dinoland/35tyrannosaurs
     - kaiyodo/dinoland/35allosaurus
     - kaiyodo/dinoland/35camarasaurus
     - kaiyodo/dinoland/35stegosaurs
-    - kaiyodo/dinoland/35triceratops
-    - kaiyodo/dinoland/35tyrannosaurs
-    - kaiyodo/dinoland/35tyrannosaursType1
-    - kaiyodo/dinoland/styracosaurus
+    - kaiyodo/dinoland/maiasaura
+  - name: レジンキット
+    format: コレクション
+    titleIds:
+    - kaiyodo/dinoland/barosaurus-allosaurus
     - kaiyodo/dinoland/Deinonychus
+    - kaiyodo/dinoland/velociraptor
+    
   - name: 100mm恐竜シリーズ(初期)
     format: コレクション
     titleIds:
@@ -54,7 +66,7 @@ seriesSections:
     - kaiyodo/dinoland/skull_mini_model/003
     - kaiyodo/dinoland/skull_mini_model/004
     - kaiyodo/dinoland/skull_model/Velociraptor
-  - name: すべて
+  - name: まめモデル・ディフォルメ
     format: コレクション
     titleIds:
     - kaiyodo/dinoland/mamemodel/mame_tyranno
@@ -66,9 +78,45 @@ seriesSections:
     - kaiyodo/dinoland/mamemodel/mame_anchiceratops
     - kaiyodo/dinoland/mamemodel/toki_triceratops
     - kaiyodo/dinoland/mamemodel/toki_brontosaurus
+  - name: 展示作品
+    titleIds:
+    - kaiyodo/dinoland/apatosaurus
+    - kaiyodo/dinoland/amargasaurus
+    - kaiyodo/dinoland/diplodocus
+    - kaiyodo/dinoland/meiolania
 ---
 ### 概要
 「恐竜は地球の遺産であり、人類の憧憬である」（1990年のカタログより）
-1990年から始まった、海洋堂の恐竜シリーズ（シリーズが始まったのはこの年だが、恐竜モデルはそれ以前からあった）。
-アクアランドと同じく、大きなものから小さなものまでありましたが、通し番号はありません。
-こちらも、「素晴らしき逸品たち」にまとめています。
+海洋堂の恐竜モデル「DINOLAND」（ダイノランド）は1990年に池袋で開催された同名の恐竜博、「DINOLAND」展で発足しました。
+
+90年代の海洋堂を代表するシリーズの一つ。
+
+<details>
+<summary>詳細を見る</summary>
+
+DINOLAND発足時、当時のホビージャパン（1990年5月号）に掲載された広告の記載を転記します。
+
+<blockquote>
+
+KAIYODOの恐竜造型が目指すもの
+
+ - 学術復元モデルとしてのリアルさ。
+ - 彫刻作品としての感動。
+ - 大きな恐竜から小さなものまで同一スケールで揃える。
+ - ひとつの恐竜をいろいろなスケールで作ってみる。
+ - いままで立体化されていない恐竜まで網羅した大コレクションにする。
+ - 巨大な恐竜を巨大なスケールでキット化する。
+ - そのままジオラマに使える、生き生きとした躍動感をもつモデルにする。
+ - 最新の学説を考慮しつつ、製作者の新解釈を積極的にとり入れる。
+ - 大人の観賞に堪え得る。
+ - 小供の血を沸きたたせる。etc……。
+
+私たちが、6年前恐竜造型をはじめたときに頭に描いてきた諸々の思いです。まあ、かなり奔放というか、言いたいと言っているという感じではありますが、6年間日のあたらぬところ（!?）でこつこつと作り続けてきて、少しはその目標に到達できたかなと思っています。そこでこの春、松村しのぶ、そして荒木一成氏の最新造型による恐竜キットを、ソフトビニールにして本格発売することにしました。これまで大赤字を出しながら恐竜を作ってきたのは「売れなくたって、いいものを作れば…」なんていう自己満足だけのためではありません。何より上記したかった恐竜造型の目標というのが……。
+
+ - 世界中の博物館、ホビーショップにKAIYODOの恐竜モデルを並べる——。
+
+「大ばら吹きやがって」と思われますか？結構本気なんですよ、私たちは。KAIYODOの世界戦略の第一弾がこのページで紹介した恐竜たちです。じっくりごらんになってください。
+
+</blockquote>
+
+</details>

@@ -27,36 +27,35 @@ figureIds:
   - sculptors/MatsumuraShinobu/oosaicho
   - sculptors/MatsumuraShinobu/kiwi
   - sculptors/MatsumuraShinobu/hohojiro
-  - sculptors/MatsumuraShinobu/ryukyu-yamagame
-  - sculptors/MatsumuraShinobu/semaruhakogame
+  - kaiyodo/naturetales/ryukyu-yamagame
+  - kaiyodo/naturetales/semaruhakogame
   - sculptors/MatsumuraShinobu/jackson-chameleon
   - sculptors/MatsumuraShinobu/oo-suzumebachi
-  - kaiyodo/dinoland/35tyrannosaursType1
   - sculptors/MatsumuraShinobu/tyrannosaurus5
   - sculptors/MatsumuraShinobu/tyrannosaurus6
   - sculptors/MatsumuraShinobu/allosaurus
   - sculptors/MatsumuraShinobu/giganotosaurus
-  - sculptors/MatsumuraShinobu/carnotaurus
+  - kaiyodo/dinotales/dinotales_polystone/carnotaurus
   - sculptors/MatsumuraShinobu/coelophysis
   - sculptors/MatsumuraShinobu/shisocho
   - sculptors/MatsumuraShinobu/deinonychus
-  - sculptors/MatsumuraShinobu/velociraptor
-  - sculptors/MatsumuraShinobu/barosaurus-allosaurus
-  - sculptors/MatsumuraShinobu/brachiosaurus
-  - sculptors/MatsumuraShinobu/apatosaurus
-  - sculptors/MatsumuraShinobu/amargasaurus
-  - sculptors/MatsumuraShinobu/diplodocus
+  - kaiyodo/dinoland/velociraptor
+  - kaiyodo/dinoland/barosaurus-allosaurus
+  - kaiyodo/dinoland/brachiosaurus
+  - kaiyodo/dinoland/apatosaurus
+  - kaiyodo/dinoland/amargasaurus
+  - kaiyodo/dinoland/diplodocus
   - sculptors/MatsumuraShinobu/seismosaurus
   - sculptors/MatsumuraShinobu/triceratops2
-  - sculptors/MatsumuraShinobu/maiasaura
+  - kaiyodo/dinoland/maiasaura
   - sculptors/MatsumuraShinobu/pteranodon
   - sculptors/MatsumuraShinobu/rhamphorhynchus
-  - sculptors/MatsumuraShinobu/elasmosaurus
+  - kaiyodo/dinoland/elasmosaurus
   - sculptors/MatsumuraShinobu/smilodon
   - sculptors/MatsumuraShinobu/megatherium
   - sculptors/MatsumuraShinobu/pteraspis
   - sculptors/MatsumuraShinobu/lystrosaurus
-  - sculptors/MatsumuraShinobu/meiolania
+  - kaiyodo/dinoland/meiolania
   - sculptors/MatsumuraShinobu/red-dragon
   - sculptors/MatsumuraShinobu/ryuso
   - sculptors/MatsumuraShinobu/kappa
@@ -89,8 +88,8 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/oosaicho
       - sculptors/MatsumuraShinobu/kiwi
       - sculptors/MatsumuraShinobu/hohojiro
-      - sculptors/MatsumuraShinobu/ryukyu-yamagame
-      - sculptors/MatsumuraShinobu/semaruhakogame
+      - kaiyodo/naturetales/ryukyu-yamagame
+      - kaiyodo/naturetales/semaruhakogame
       - sculptors/MatsumuraShinobu/jackson-chameleon
       - sculptors/MatsumuraShinobu/oo-suzumebachi
   - title: "恐竜・古代生物・その他編"
@@ -99,27 +98,27 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/tyrannosaurus6
       - sculptors/MatsumuraShinobu/allosaurus
       - sculptors/MatsumuraShinobu/giganotosaurus
-      - sculptors/MatsumuraShinobu/carnotaurus
+      - kaiyodo/dinotales/dinotales_polystone/carnotaurus
       - sculptors/MatsumuraShinobu/coelophysis
       - sculptors/MatsumuraShinobu/shisocho
       - sculptors/MatsumuraShinobu/deinonychus
-      - sculptors/MatsumuraShinobu/velociraptor
-      - sculptors/MatsumuraShinobu/barosaurus-allosaurus
-      - sculptors/MatsumuraShinobu/brachiosaurus
-      - sculptors/MatsumuraShinobu/apatosaurus
-      - sculptors/MatsumuraShinobu/amargasaurus
-      - sculptors/MatsumuraShinobu/diplodocus
+      - kaiyodo/dinoland/velociraptor
+      - kaiyodo/dinoland/barosaurus-allosaurus
+      - kaiyodo/dinoland/brachiosaurus
+      - kaiyodo/dinoland/apatosaurus
+      - kaiyodo/dinoland/amargasaurus
+      - kaiyodo/dinoland/diplodocus
       - sculptors/MatsumuraShinobu/seismosaurus
       - sculptors/MatsumuraShinobu/triceratops2
-      - sculptors/MatsumuraShinobu/maiasaura
+      - kaiyodo/dinoland/maiasaura
       - sculptors/MatsumuraShinobu/pteranodon
       - sculptors/MatsumuraShinobu/rhamphorhynchus
-      - sculptors/MatsumuraShinobu/elasmosaurus
+      - kaiyodo/dinoland/elasmosaurus
       - sculptors/MatsumuraShinobu/smilodon
       - sculptors/MatsumuraShinobu/megatherium
       - sculptors/MatsumuraShinobu/pteraspis
       - sculptors/MatsumuraShinobu/lystrosaurus
-      - sculptors/MatsumuraShinobu/meiolania
+      - kaiyodo/dinoland/meiolania
       - sculptors/MatsumuraShinobu/red-dragon
       - sculptors/MatsumuraShinobu/ryuso
       - sculptors/MatsumuraShinobu/kappa

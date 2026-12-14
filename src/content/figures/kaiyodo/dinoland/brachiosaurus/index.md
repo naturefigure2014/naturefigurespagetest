@@ -1,12 +1,12 @@
 ---
+seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION "
 title: "ブラキオサウルス"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-maker: "-"
+maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ブラキオサウルス"
-speciesGroup: "竜脚類"
 price: "-"
 releaseStart: "-"
 genre:
