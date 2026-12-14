@@ -7,7 +7,7 @@ figureId: "010"
 maker: "-"
 sculptor: "-"
 species: "-"
-price: "300円 企画総指揮：佐藤純也 製作協力：株式会社京都科学"
+price: "300円"
 releaseStart: "2014.07"
 genre:
   - "-"

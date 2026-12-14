@@ -8,7 +8,7 @@ maker: "SO-TA"
 sculptor: "-"
 species: "オニタマオヤモリ"
 speciesGroup: "トカゲ類"
-price: "500円 原型・監修：蟹蟲修造"
+price: "500円"
 releaseStart: "2021.06"
 genre:
   - "-"

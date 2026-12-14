@@ -9,7 +9,7 @@ sculptor: "田熊勝夫"
 executiveProducer: "-"
 themes: 
   - "道具"
-price: "300円 監修：国立科学博物館"
+price: "300円"
 releaseStart: "2007.04"
 genre:
   - "-"

@@ -10,7 +10,7 @@ executiveProducer: "-"
 speciesEntries:
   - species: "縄文犬"
   - species: "ホモ・サピエンス"
-price: "300円 監修：国立科学博物館"
+price: "300円"
 releaseStart: "2007.04"
 genre:
   - "-"

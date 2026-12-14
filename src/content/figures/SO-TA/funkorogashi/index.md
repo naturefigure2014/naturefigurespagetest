@@ -14,7 +14,7 @@ figureIds:
   - SO-TA/funkorogashi/006
 seriesName: "アニマリエコレクション"
 releaseStart: "2022.07"
-price: "500円 監修：福井敬貴"
+price: "500円"
 species: "-"
 genre:
   - "-"

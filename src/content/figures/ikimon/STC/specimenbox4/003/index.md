@@ -7,7 +7,7 @@ figureId: "003"
 maker: "いきもん"
 sculptor: "-"
 species: "オオルリオサムシ"
-price: "500円 企画総指揮：佐藤純也"
+price: "500円"
 releaseStart: "2025.05"
 genre:
   - "-"

@@ -18,7 +18,7 @@ figureIds:
   - ikimon/STC/jintaimoke2/010
 seriesName: "-"
 releaseStart: "2014.07"
-price: "300円 企画総指揮：佐藤純也 製作協力：株式会社京都科学"
+price: "300円"
 species: "-"
 genre:
   - "-"

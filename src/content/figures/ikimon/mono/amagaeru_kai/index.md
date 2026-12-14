@@ -16,7 +16,7 @@ figureIds:
   - ikimon/mono/amagaeru_kai/008
 seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2011.02"
-price: "200円 監修：豊平両生類爬虫類研究所"
+price: "200円"
 species: "-"
 genre:
   - "-"

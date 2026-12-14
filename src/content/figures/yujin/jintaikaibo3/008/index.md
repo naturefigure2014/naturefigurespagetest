@@ -9,7 +9,7 @@ sculptor: "？？？"
 themes:
   - "骨格"
   - "内臓"
-price: "300円 製作協力：株式会社京都科学"
+price: "300円"
 releaseStart: "2008.11"
 genre:
   - "-"
