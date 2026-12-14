@@ -55,7 +55,7 @@ topics:
       - "img/styracosaurus005.jpg"
       - "img/styracosaurus006.jpg"
       - "img/styracosaurus007.jpg"
-      - "img/araki029.jpg"
+      - "../../../sculptors/ArakiKazunari/015/araki029.jpg"
     comment: |
       フィギュアミュージアム黒壁で見たもの。
   - title: ""

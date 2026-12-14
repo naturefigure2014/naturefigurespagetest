@@ -47,7 +47,7 @@ topics:
       骨板とスパイクパーツは左右対照ではないため、きちんと番号が振られています。
   - title: ""
     images:
-      - "img/stego001.jpg"
+      - "../100mm_model/stegosaurus/img/stego001.jpg"
     comment: |
       完成品は名古屋に来たことがあります。
 ---
