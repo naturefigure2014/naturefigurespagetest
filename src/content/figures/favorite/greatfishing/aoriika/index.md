@@ -15,8 +15,8 @@ tags:
   - "-"
 freetag:
   - label: "重量"
-    value: "232"
-  - label: "g 素材"
+    value: "232 g"
+  - label: "素材"
     value: "ポリレジン"
   - label: "公式サイト"
     value: "コチラ"
