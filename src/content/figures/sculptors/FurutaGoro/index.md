@@ -2,6 +2,7 @@
 title: "古田悟郎さんの作品"
 description: ""
 contentType: title
+lineupShowEyebrow: true
 titleId: sculptors/FurutaGoro
 kind: collection
 sculptor: "古田悟郎"
