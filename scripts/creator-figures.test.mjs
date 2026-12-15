@@ -25,3 +25,17 @@ test("uses an explicitly configured folder without a creator link or figureIds",
   );
   assert.deepEqual(getCreatorFigures(figures, {}), []);
 });
+
+test("includes explicitly listed figures outside the creator folder in lineup order", () => {
+  const entries = [
+    { id: "sculptors/example/index", data: { contentType: "title", figureIds: ["kaiyodo/dinoland/triceratops", "sculptors/example/a", "kaiyodo/dinoland/not-a-figure"] } },
+    { id: "sculptors/example/a", data: { contentType: "figure" } },
+    { id: "kaiyodo/dinoland/triceratops/index.md", data: { contentType: "figure" } },
+    { id: "kaiyodo/dinoland/not-a-figure", data: { contentType: "title" } },
+    { id: "kaiyodo/dinoland/unlisted", data: { contentType: "figure" } }
+  ];
+  assert.deepEqual(
+    getCreatorFigures(entries, { figureFolder: "sculptors/example" }).map((entry) => entry.id),
+    ["kaiyodo/dinoland/triceratops/index.md", "sculptors/example/a"]
+  );
+});

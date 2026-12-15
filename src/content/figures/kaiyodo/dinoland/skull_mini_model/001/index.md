@@ -2,9 +2,7 @@
 title: "ティラノサウルス"
 description: ""
 contentType: figure
-figureId: "001"
 species: "ティラノサウルス"
-speciesGroup: ""
 maker: "海洋堂"
 figureTopImage: "skull_tyranno004.jpg"
 coverImage: "skull_tyranno004.jpg"

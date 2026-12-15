@@ -6,7 +6,7 @@ seriesPageSlug: dinoland
 titleSeries: dinoland
 pageDescription: 海洋堂の恐竜シリーズ、DINOLANDのタイトルを紹介します。
 titleHeading: DINOLAND タイトル一覧
-heroSourceId: kaiyodo/dinoland
+heroSourceId: kaiyodo/dinoland/35tyrannosaurs
 heroImage: coverImage
 seriesSections:
   - name: 1/20 スケールモデル
@@ -22,10 +22,10 @@ seriesSections:
     - kaiyodo/dinoland/brachiosaurus
     - kaiyodo/dinoland/elasmosaurus
     - kaiyodo/dinoland/styracosaurus
-    - sculptors/ArakiKazunari/012
-    - sculptors/ArakiKazunari/007
-    - sculptors/ArakiKazunari/018
-    - sculptors/ArakiKazunari/022
+    - kaiyodo/dinoland/anchiceratops
+    - kaiyodo/dinoland/triceratops
+    - kaiyodo/dinoland/stegosaurus
+    - kaiyodo/dinoland/brontosaurus
   - name:  1/35 スケールモデル
     format: ソフビキット
     description: 1/35スケール版。こちらもDINOLAND発足時から展開されています。
@@ -83,6 +83,25 @@ seriesSections:
     - kaiyodo/dinoland/skull_model/Velociraptor
   - name: まめモデル・ディフォルメ
     format: コレクション
+    description: ディフォルメ恐竜のシリーズ。<br />
+      大きく分けて「ソフビ（大）」「ソフビ（小）」「陶器製ﾏｽｺｯﾄ」の３つに分けられます。
+    descriptionMore: >-
+      【ソフビ（大）】<br />
+      原型制作：松村しのぶ<br />
+      ティラノサウルス：1,600円、アンキケラトプス：1,300円（どちらも再販価格）<br />
+      こちらの2種は、よく見るDINOLANDの箱に入って販売されました。<br />
+      <a href="../../../blog/blog20190210.html">2019冬のワンフェス</a>にて再販されたため、しばらくは手に入りやすいでしょう。<br />
+      <br />
+      【ソフビ（小）】<br />
+      原型制作：白井武志<br />
+      価格：980円（完成品・当時価格）販売開始：‘９３年<br />
+      完成品は紙タグにビニール袋の簡易パッケージで販売。<br />
+      HJ'93年８月号の広告によるとデザインは松村さんで、原型制作は白井武志さん。<br />
+      2020冬のワンフェスにて「ごま恐竜」として復刻しました。こちらもしばらくは手に入りやすいはず。<br />
+      <br />
+      【陶器製マスコット】<br />
+      原型制作：？？？<br />
+      陶器製マスコットには「マメモデル」の記載がないのですが、似たようなデザインであるので、マメモデルとして扱います。今では陶器製フィギュアなんて考えられませんが、<a href="../../aqualand/caricature">AQUALAND</a>にも陶器製フィギュアがありました。
     titleIds:
     - kaiyodo/dinoland/mamemodel/mame_tyranno
     - kaiyodo/dinoland/mamemodel/mame_brachiosaurus

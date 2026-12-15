@@ -12,22 +12,22 @@ figureIds:
   - sculptors/ArakiKazunari/004
   - sculptors/ArakiKazunari/005
   - sculptors/ArakiKazunari/006
-  - sculptors/ArakiKazunari/007
+  - kaiyodo/dinoland/triceratops
   - sculptors/ArakiKazunari/008
   - sculptors/ArakiKazunari/009
   - sculptors/ArakiKazunari/010
   - sculptors/ArakiKazunari/011
-  - sculptors/ArakiKazunari/012
+  - kaiyodo/dinoland/anchiceratops
   - sculptors/ArakiKazunari/013
   - sculptors/ArakiKazunari/014
   - sculptors/ArakiKazunari/015
   - sculptors/ArakiKazunari/016
   - sculptors/ArakiKazunari/017
-  - sculptors/ArakiKazunari/018
+  - kaiyodo/dinoland/stegosaurus
   - sculptors/ArakiKazunari/019
   - sculptors/ArakiKazunari/020
   - sculptors/ArakiKazunari/021
-  - sculptors/ArakiKazunari/022
+  - kaiyodo/dinoland/brontosaurus
   - sculptors/ArakiKazunari/023
   - sculptors/ArakiKazunari/024
   - sculptors/ArakiKazunari/025

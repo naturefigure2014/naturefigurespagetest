@@ -16,7 +16,10 @@ export function getCreatorFigures(figures, creator) {
     entry.data.contentType === "figure" && normalizeId(entry.id).startsWith(`${normalizedFolder}/`)
   );
   const creatorEntry = figures.find((entry) => normalizeId(entry.id) === normalizedFolder);
-  const listed = orderLineupByFigureIds(items, creatorEntry?.data.figureIds ?? []);
+  const listed = orderLineupByFigureIds(
+    figures.filter((entry) => entry.data.contentType === "figure"),
+    creatorEntry?.data.figureIds ?? []
+  );
   const listedEntries = new Set(listed);
   return [...listed, ...items.filter((entry) => !listedEntries.has(entry))];
 }
