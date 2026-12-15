@@ -1,8 +1,7 @@
 ---
-title: "1/20アンキロサウルス"
-description: ""
+seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION "
+title: "1/20 アンキロサウルス"
 species: "アンキロサウルス"
-speciesGroup: "装盾類"
 contentType: figure
 maker: "海洋堂"
 price: "4,000円（ソフビキット） 5,400円（完成品） 8,800円（2021復刻キット）"

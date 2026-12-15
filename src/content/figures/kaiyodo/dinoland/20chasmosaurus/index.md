@@ -1,12 +1,11 @@
 ---
-title: "DINOLAND 1/20カスモサウルス"
+seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION "
+title: "1/20 カスモサウルス"
 description: ""
 maker: "海洋堂"
 species: "カスモサウルス"
-speciesGroup: "角竜類"
 contentType: figure
 sculptor: "松村しのぶ"
-seriesName: "DINOLAND"
 releaseStart: "-"
 genre:
   - "-"

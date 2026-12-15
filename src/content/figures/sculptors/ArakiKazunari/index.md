@@ -14,7 +14,7 @@ figureIds:
   - sculptors/ArakiKazunari/006
   - kaiyodo/dinoland/triceratops
   - sculptors/ArakiKazunari/008
-  - sculptors/ArakiKazunari/009
+  - kaiyodo/dinoland/20triceratops
   - sculptors/ArakiKazunari/010
   - sculptors/ArakiKazunari/011
   - kaiyodo/dinoland/anchiceratops
@@ -32,8 +32,8 @@ figureIds:
   - sculptors/ArakiKazunari/024
   - sculptors/ArakiKazunari/025
   - sculptors/ArakiKazunari/026
-  - sculptors/ArakiKazunari/027
-  - sculptors/ArakiKazunari/028
+  - kaiyodo/dinoland/mosasaurus
+  - kaiyodo/dinoland/archelon
 executiveProducer: "-"
 seriesName: "-"
 releaseStart: "-"

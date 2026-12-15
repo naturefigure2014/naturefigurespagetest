@@ -1,5 +1,6 @@
 ---
-title: "ステゴサウルス"
+seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION "
+title: "1/20 ステゴサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari

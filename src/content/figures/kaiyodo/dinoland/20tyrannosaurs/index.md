@@ -1,5 +1,6 @@
 ---
-title: "1/20ティラノサウルス Aタイプ"
+seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION "
+title: "1/20 ティラノサウルス Aタイプ"
 description: ""
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"

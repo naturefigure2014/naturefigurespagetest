@@ -43,11 +43,14 @@ seriesSections:
     - kaiyodo/dinoland/barosaurus-allosaurus
     - kaiyodo/dinoland/Deinonychus
     - kaiyodo/dinoland/velociraptor
-    - sculptors/ArakiKazunari/009
-    - sculptors/ArakiKazunari/027
-    - sculptors/ArakiKazunari/028
-    - kaiyodo/dinoland/apatosaurus
     - kaiyodo/dinoland/amargasaurus
+  - name: レジンキット
+    format: コレクション
+    titleIds:
+    - kaiyodo/dinoland/20triceratops
+    - kaiyodo/dinoland/mosasaurus
+    - kaiyodo/dinoland/archelon
+    - kaiyodo/dinoland/apatosaurus
     - kaiyodo/dinoland/diplodocus
     - kaiyodo/dinoland/meiolania
   - name: 100mm恐竜シリーズ(初期)

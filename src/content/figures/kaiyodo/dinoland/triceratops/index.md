@@ -1,5 +1,6 @@
 ---
-title: "トリケラトプス"
+seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION "
+title: "1/20 トリケラトプス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari

@@ -1,6 +1,6 @@
 ---
 seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION "
-title: "ブラキオサウルス"
+title: "1/20 ブラキオサウルス"
 collectionStatus: "exibition"
 description: ""
 contentType: figure

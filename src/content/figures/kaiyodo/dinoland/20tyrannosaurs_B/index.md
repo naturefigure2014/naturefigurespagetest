@@ -1,13 +1,11 @@
 ---
-title: " 1/20 スケールソフトビニールキット ティラノサウルス (B)"
+seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION "
+title: "1/20 ティラノサウルス Bタイプ"
 description: ""
 contentType: figure
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-executiveProducer: "-"
-seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION"
 species: "ティラノサウルス"
-speciesGroup: "獣脚類"
 price: "6,800円（ソフビキット） 9,800円（塗装済み完成品）"
 releaseStart: "-"
 genre:
