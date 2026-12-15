@@ -88,6 +88,9 @@ seriesSections:
     - kaiyodo/dinoland/skull_mini_model/002
     - kaiyodo/dinoland/skull_mini_model/003
     - kaiyodo/dinoland/skull_mini_model/004
+    - kaiyodo/dinoland/skull_mini_model/005
+    - kaiyodo/dinoland/skull_mini_model/006
+    - kaiyodo/dinoland/skull_mini_model/007
   - name: 頭骨モデル
     format: コレクション
     description: DINOLANDの頭骨シリーズ。原型はすべて「ホネ師」山崎さんが担当。
