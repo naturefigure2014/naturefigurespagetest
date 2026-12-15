@@ -3,7 +3,6 @@ title: "モササウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "027"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"
