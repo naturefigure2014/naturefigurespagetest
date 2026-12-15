@@ -2,7 +2,6 @@
 title: "ティラノサウルス"
 description: ""
 contentType: figure
-titleId: kaiyodo/dinoland/skull_mini_model
 figureId: "001"
 species: "ティラノサウルス"
 speciesGroup: ""

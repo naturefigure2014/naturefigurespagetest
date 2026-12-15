@@ -2,7 +2,6 @@
 title: "ブラキオサウルス"
 description: ""
 contentType: figure
-titleId: kaiyodo/dinoland/mamemodel
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"

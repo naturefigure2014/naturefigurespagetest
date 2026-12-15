@@ -2,7 +2,6 @@
 title: "陶器製マスコット ブロントサウルス"
 description: ""
 contentType: figure
-titleId: kaiyodo/dinoland/mamemodel/toki_brontosaurus
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

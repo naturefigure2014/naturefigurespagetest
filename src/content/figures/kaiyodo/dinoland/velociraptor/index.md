@@ -3,7 +3,6 @@ title: "モンゴリアン・ヴェロキラプトル"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-titleId: sculptors/MatsumuraShinobu
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ヴェロキラプトル"

@@ -2,7 +2,6 @@
 title: "アロサウルス"
 description: ""
 contentType: figure
-titleId: kaiyodo/dinoland/skull_mini_model
 figureId: "002"
 species: "アロサウルス"
 speciesGroup: ""

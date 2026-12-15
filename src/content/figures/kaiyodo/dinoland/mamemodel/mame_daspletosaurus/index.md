@@ -2,7 +2,6 @@
 title: "ティラノサウルス"
 description: ""
 contentType: figure
-titleId: kaiyodo/dinoland/mamemodel/mame_daspletosaurus
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"

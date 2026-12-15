@@ -1,7 +1,6 @@
 ---
 title: "1/20ティラノサウルス Aタイプ"
 description: ""
-titleId: kaiyodo/dinoland
 figureId: ""
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"

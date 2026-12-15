@@ -1,7 +1,7 @@
 ---
 title: "100mm恐竜シリーズ ヴェロキラプトル"
+seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-titleId: kaiyodo/dinoland
 figureId: ""
 species: "ヴェロキラプトル"
 speciesGroup: "獣脚類"

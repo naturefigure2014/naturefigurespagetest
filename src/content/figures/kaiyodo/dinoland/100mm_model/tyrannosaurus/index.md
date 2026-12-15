@@ -1,7 +1,7 @@
 ---
 title: "100mm恐竜シリーズ ティラノサウルス"
+seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-titleId: kaiyodo/dinoland
 figureId: ""
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"

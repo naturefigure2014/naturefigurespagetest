@@ -1,7 +1,6 @@
 ---
 title: "1/20アンキロサウルス"
 description: ""
-titleId: kaiyodo/dinoland
 figureId: ""
 species: "アンキロサウルス"
 speciesGroup: "装盾類"
