@@ -1,9 +1,8 @@
 ---
-seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION "
+seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION"
 title: "1/20 ブロントサウルス"
 description: ""
 contentType: figure
-titleId: sculptors/ArakiKazunari
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"
