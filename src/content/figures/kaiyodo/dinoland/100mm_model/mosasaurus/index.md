@@ -2,7 +2,6 @@
 title: "100mm恐竜シリーズ モササウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-figureId: ""
 species: "モササウルス"
 speciesGroup: "古代の海生爬虫類"
 contentType: figure

@@ -2,7 +2,6 @@
 title: "100mm恐竜シリーズ バロサウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-figureId: ""
 species: "バロサウルス"
 speciesGroup: "竜脚類"
 contentType: figure

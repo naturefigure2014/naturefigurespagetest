@@ -2,7 +2,6 @@
 title: "アロサウルス"
 description: ""
 contentType: figure
-figureId: "002"
 species: "アロサウルス"
 speciesGroup: ""
 maker: "海洋堂"

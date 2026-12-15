@@ -50,15 +50,20 @@ seriesSections:
     - kaiyodo/dinoland/amargasaurus
     - kaiyodo/dinoland/diplodocus
     - kaiyodo/dinoland/meiolania
-    
   - name: 100mm恐竜シリーズ(初期)
     format: コレクション
+    description: あああ。
+    descriptionMore: >-
+      あああ
     titleIds:
     - kaiyodo/dinoland/100mm_model/camarasaurus
     - kaiyodo/dinoland/100mm_model_dinoalive/tyrannosaurs
     - kaiyodo/dinoland/100mm_model_dinoalive/camarasaurus
   - name: 100mm恐竜シリーズ
     format: コレクション
+    description: あああ。
+    descriptionMore: >-
+      あああ
     titleIds:
     - kaiyodo/dinoland/100mm_model/allosaurus
     - kaiyodo/dinoland/100mm_model/barosaurus
@@ -68,8 +73,8 @@ seriesSections:
     - kaiyodo/dinoland/100mm_model/triceratops
     - kaiyodo/dinoland/100mm_model/tyrannosaurus
     - kaiyodo/dinoland/100mm_model/velociraptor
-  - name: 頭骨モデル
-    format: コレクション
+  - name: 頭骨ミニモデル
+    format: レジンキット
     description: DINOLANDの頭骨シリーズ。原型はすべて「ホネ師」山崎さんが担当。
     descriptionMore: >-
       1996年のカタログに100mm恐竜とともに載っていました。
@@ -80,36 +85,46 @@ seriesSections:
     - kaiyodo/dinoland/skull_mini_model/002
     - kaiyodo/dinoland/skull_mini_model/003
     - kaiyodo/dinoland/skull_mini_model/004
-    - kaiyodo/dinoland/skull_model/Velociraptor
-  - name: まめモデル・ディフォルメ
+  - name: 頭骨モデル
     format: コレクション
-    description: ディフォルメ恐竜のシリーズ。<br />
+    description: DINOLANDの頭骨シリーズ。原型はすべて「ホネ師」山崎さんが担当。
+    titleIds:
+    - kaiyodo/dinoland/skull_model/Velociraptor
+  - name: まめモデル
+    format: コレクション
+    description: ディフォルメ恐竜のシリーズ。
       大きく分けて「ソフビ（大）」「ソフビ（小）」「陶器製ﾏｽｺｯﾄ」の３つに分けられます。
     descriptionMore: >-
-      【ソフビ（大）】<br />
-      原型制作：松村しのぶ<br />
-      ティラノサウルス：1,600円、アンキケラトプス：1,300円（どちらも再販価格）<br />
-      こちらの2種は、よく見るDINOLANDの箱に入って販売されました。<br />
-      <a href="../../../blog/blog20190210.html">2019冬のワンフェス</a>にて再販されたため、しばらくは手に入りやすいでしょう。<br />
-      <br />
-      【ソフビ（小）】<br />
-      原型制作：白井武志<br />
-      価格：980円（完成品・当時価格）販売開始：‘９３年<br />
-      完成品は紙タグにビニール袋の簡易パッケージで販売。<br />
-      HJ'93年８月号の広告によるとデザインは松村さんで、原型制作は白井武志さん。<br />
-      2020冬のワンフェスにて「ごま恐竜」として復刻しました。こちらもしばらくは手に入りやすいはず。<br />
-      <br />
-      【陶器製マスコット】<br />
-      原型制作：？？？<br />
-      陶器製マスコットには「マメモデル」の記載がないのですが、似たようなデザインであるので、マメモデルとして扱います。今では陶器製フィギュアなんて考えられませんが、<a href="../../aqualand/caricature">AQUALAND</a>にも陶器製フィギュアがありました。
+      価格：980円（完成品・当時価格）販売開始：‘９３年
+      完成品は紙タグにビニール袋の簡易パッケージで販売。
+      HJ'93年８月号の広告によるとデザインは松村さんで、原型制作は白井武志さん。
+      2020冬のワンフェスにて「ごま恐竜」として復刻しました。こちらもしばらくは手に入りやすいはず。
     titleIds:
     - kaiyodo/dinoland/mamemodel/mame_tyranno
     - kaiyodo/dinoland/mamemodel/mame_brachiosaurus
     - kaiyodo/dinoland/mamemodel/mame_triceratops
     - kaiyodo/dinoland/mamemodel/mame_pteranodon
     - kaiyodo/dinoland/mamemodel/mame_elasmosaurus
+  - name: まめモデル（大）
+    format: コレクション
+    description: ディフォルメ恐竜のシリーズ。
+      大きく分けて「ソフビ（大）」「ソフビ（小）」「陶器製ﾏｽｺｯﾄ」の３つに分けられます。
+    descriptionMore: >-
+      原型制作：松村しのぶ<br />
+      ティラノサウルス：1,600円、アンキケラトプス：1,300円（どちらも再販価格）<br />
+      こちらの2種は、よく見るDINOLANDの箱に入って販売されました。<br />
+      <a href="../../../blog/blog20190210.html">2019冬のワンフェス</a>にて再販されたため、しばらくは手に入りやすいでしょう。<br />
+    titleIds:
     - kaiyodo/dinoland/mamemodel/mame_daspletosaurus
     - kaiyodo/dinoland/mamemodel/mame_anchiceratops
+  - name: 陶器製マスコット
+    format: コレクション
+    description: ディフォルメ恐竜のシリーズ。
+      大きく分けて「ソフビ（大）」「ソフビ（小）」「陶器製ﾏｽｺｯﾄ」の３つに分けられます。
+    descriptionMore: >-
+      原型制作：？？？<br />
+      陶器製マスコットには「マメモデル」の記載がないのですが、似たようなデザインであるので、マメモデルとして扱います。今では陶器製フィギュアなんて考えられませんが、<a href="../../aqualand/caricature">AQUALAND</a>にも陶器製フィギュアがありました。
+    titleIds:
     - kaiyodo/dinoland/mamemodel/toki_triceratops
     - kaiyodo/dinoland/mamemodel/toki_brontosaurus
 ---

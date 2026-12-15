@@ -2,7 +2,6 @@
 title: "100mm恐竜シリーズ トリケラトプス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-figureId: ""
 species: "トリケラトプス"
 speciesGroup: "角竜類"
 contentType: figure

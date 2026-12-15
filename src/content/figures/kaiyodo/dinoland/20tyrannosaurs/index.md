@@ -1,7 +1,6 @@
 ---
 title: "1/20ティラノサウルス Aタイプ"
 description: ""
-figureId: ""
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 contentType: figure

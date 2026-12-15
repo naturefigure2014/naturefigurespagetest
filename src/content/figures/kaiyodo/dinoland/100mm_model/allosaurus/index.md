@@ -2,7 +2,6 @@
 title: "100mm恐竜シリーズ アロサウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-figureId: ""
 species: "アロサウルス"
 speciesGroup: "獣脚類"
 contentType: figure

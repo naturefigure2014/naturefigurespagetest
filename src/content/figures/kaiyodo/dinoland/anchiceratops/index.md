@@ -3,7 +3,6 @@ title: "アンキケラトプス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "012"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

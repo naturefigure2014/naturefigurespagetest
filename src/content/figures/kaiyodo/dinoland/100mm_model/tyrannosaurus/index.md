@@ -2,7 +2,6 @@
 title: "100mm恐竜シリーズ ティラノサウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-figureId: ""
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 contentType: figure

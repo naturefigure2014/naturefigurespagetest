@@ -2,7 +2,6 @@
 title: "100mm恐竜シリーズ ステゴサウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-figureId: ""
 species: "ステゴサウルス"
 speciesGroup: "装盾類"
 contentType: figure

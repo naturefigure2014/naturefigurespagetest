@@ -2,7 +2,6 @@
 title: "DINOLAND 1/20カスモサウルス"
 description: ""
 maker: "海洋堂"
-figureId: ""
 species: "カスモサウルス"
 speciesGroup: "角竜類"
 contentType: figure

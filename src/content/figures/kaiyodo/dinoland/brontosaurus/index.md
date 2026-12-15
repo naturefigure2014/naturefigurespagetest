@@ -3,7 +3,6 @@ title: "ブロントサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "022"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

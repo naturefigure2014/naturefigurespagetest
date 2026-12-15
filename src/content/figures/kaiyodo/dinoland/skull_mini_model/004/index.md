@@ -3,7 +3,6 @@ title: "パキケファロサウルス"
 description: ""
 contentType: figure
 speciesImagePriority: 10
-figureId: "004"
 species: "パキケファロサウルス"
 speciesGroup: "堅頭竜類"
 maker: "海洋堂"

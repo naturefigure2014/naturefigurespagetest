@@ -2,7 +2,6 @@
 title: "カマラサウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-figureId: "DIS-10"
 species: "カマラサウルス"
 speciesGroup: "竜脚類"
 contentType: figure

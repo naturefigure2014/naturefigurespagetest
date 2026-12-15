@@ -2,7 +2,6 @@
 title: "ランベオサウルス"
 description: ""
 contentType: figure
-figureId: "003"
 species: "ランベオサウルス"
 speciesGroup: ""
 maker: "海洋堂"

@@ -1,7 +1,6 @@
 ---
 title: "1/20アンキロサウルス"
 description: ""
-figureId: ""
 species: "アンキロサウルス"
 speciesGroup: "装盾類"
 contentType: figure

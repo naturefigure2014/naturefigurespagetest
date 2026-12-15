@@ -3,7 +3,6 @@ title: "ステゴサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "018"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"
