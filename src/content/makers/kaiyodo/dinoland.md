@@ -26,6 +26,9 @@ seriesSections:
     - kaiyodo/dinoland/triceratops
     - kaiyodo/dinoland/stegosaurus
     - kaiyodo/dinoland/brontosaurus
+    - kaiyodo/dinoland/20allosaurus
+    - kaiyodo/dinoland/20saltasaurus
+    - kaiyodo/dinoland/20kentrosaurus
   - name:  1/35 スケールモデル
     format: ソフビキット
     description: 1/35スケール版。こちらもDINOLAND発足時から展開されています。
@@ -44,6 +47,7 @@ seriesSections:
     - kaiyodo/dinoland/Deinonychus
     - kaiyodo/dinoland/velociraptor
     - kaiyodo/dinoland/amargasaurus
+    - kaiyodo/dinoland/dilophosaurus
   - name: レジンキット
     format: コレクション
     titleIds:
