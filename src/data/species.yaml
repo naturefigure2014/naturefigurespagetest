@@ -2968,6 +2968,7 @@ groups:
     imageFigureId: ikimon/daiza/koseibutsu/005
     species:
       - "セントロサウルス"
+      - "モノクロニウス"
       - "トロサウルス"
       - "パキリノサウルス"
       - "ペンタケラトプス"
