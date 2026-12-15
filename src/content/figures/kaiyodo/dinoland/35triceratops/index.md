@@ -5,7 +5,7 @@ contentType: figure
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
-seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION "
+seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION"
 species: "トリケラトプス"
 speciesGroup: "角竜類"
 price: "1,940円"

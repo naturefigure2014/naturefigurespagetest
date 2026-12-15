@@ -2,7 +2,6 @@
 title: "トリケラトプス"
 description: ""
 contentType: figure
-titleId: sculptors/ArakiKazunari
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

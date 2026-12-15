@@ -2,7 +2,6 @@
 title: "アルケロン(アーケロン)"
 description: ""
 contentType: figure
-titleId: sculptors/ArakiKazunari
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"
