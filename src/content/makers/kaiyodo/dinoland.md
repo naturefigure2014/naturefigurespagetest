@@ -96,6 +96,7 @@ seriesSections:
     description: DINOLANDの頭骨シリーズ。原型はすべて「ホネ師」山崎さんが担当。
     titleIds:
     - kaiyodo/dinoland/skull_model/Velociraptor
+    - kaiyodo/dinoland/skull_model/arsinoitherium
   - name: まめモデル
     format: コレクション
     description: ディフォルメ恐竜のシリーズ。
