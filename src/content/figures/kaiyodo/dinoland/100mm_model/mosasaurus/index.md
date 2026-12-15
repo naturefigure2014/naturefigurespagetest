@@ -1,7 +1,7 @@
 ---
 title: "100mm恐竜シリーズ モササウルス"
+seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-titleId: kaiyodo/dinoland
 figureId: ""
 species: "モササウルス"
 speciesGroup: "古代の海生爬虫類"

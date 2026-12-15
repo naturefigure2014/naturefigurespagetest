@@ -1,7 +1,7 @@
 ---
 title: "100mm恐竜シリーズ ステゴサウルス"
+seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-titleId: kaiyodo/dinoland
 figureId: ""
 species: "ステゴサウルス"
 speciesGroup: "装盾類"

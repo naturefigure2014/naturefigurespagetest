@@ -1,7 +1,7 @@
 ---
 title: "100mm恐竜シリーズ ディメトロドン"
+seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
-titleId: kaiyodo/dinoland
 figureId: ""
 species: "ディメトロドン"
 speciesGroup: "古生物/古代の爬虫類"

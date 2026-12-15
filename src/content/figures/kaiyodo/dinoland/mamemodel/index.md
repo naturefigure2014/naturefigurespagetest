@@ -2,7 +2,6 @@
 title: "DINOLAND マメモデル / ごま恐竜"
 description: ""
 contentType: title
-titleId: kaiyodo/dinoland/mamemodel
 kind: series
 maker: "海洋堂"
 figureIds:

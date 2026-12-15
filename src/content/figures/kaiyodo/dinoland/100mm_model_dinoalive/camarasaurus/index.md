@@ -1,5 +1,6 @@
 ---
 title: "カマラサウルス＆トリケラトプス"
+seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
 contentType: figure
 maker: "海洋堂"

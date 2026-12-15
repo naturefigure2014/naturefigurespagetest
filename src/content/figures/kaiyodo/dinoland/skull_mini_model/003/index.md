@@ -2,7 +2,6 @@
 title: "ランベオサウルス"
 description: ""
 contentType: figure
-titleId: kaiyodo/dinoland/skull_mini_model
 figureId: "003"
 species: "ランベオサウルス"
 speciesGroup: ""
