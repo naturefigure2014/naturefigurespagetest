@@ -76,6 +76,12 @@ seriesSections:
     - kaiyodo/dinoland/100mm_model/triceratops
     - kaiyodo/dinoland/100mm_model/tyrannosaurus
     - kaiyodo/dinoland/100mm_model/velociraptor
+  - name: 全身骨格モデル
+    titleIds:
+    - kaiyodo/dinoland/skeleton_model/tyrannosaurus
+    - kaiyodo/dinoland/skeleton_model/velociraptor
+    - kaiyodo/dinoland/skeleton_model/triceratops
+    - kaiyodo/dinoland/skeleton_model/futabasaurus
   - name: 頭骨ミニモデル
     format: レジンキット
     description: DINOLANDの頭骨シリーズ。原型はすべて「ホネ師」山崎さんが担当。
