@@ -9,8 +9,11 @@ titleHeading: DINOLAND タイトル一覧
 heroSourceId: kaiyodo/dinoland
 heroImage: coverImage
 seriesSections:
-  - name: 1/20 スケールソフビキット
-    format: コレクション
+  - name: 1/20 スケールモデル
+    format: ソフビキット
+    description: DINOLANDシリーズのメインラインのひとつ。
+    descriptionMore: >-
+      DINOLANDシリーズ発足時から展開された、1/20スケールで統一された恐竜モデル。2021年から「復刻版DINOLAND」、「ソフビレガシー」として再販されました。モノによっては同モデルのレジンキット版もあるようです。
     titleIds:
     - kaiyodo/dinoland/20tyrannosaurs
     - kaiyodo/dinoland/20tyrannosaurs_B
@@ -23,8 +26,9 @@ seriesSections:
     - sculptors/ArakiKazunari/007
     - sculptors/ArakiKazunari/018
     - sculptors/ArakiKazunari/022
-  - name:  1/35 スケールソフビキット
-    format: コレクション
+  - name:  1/35 スケールモデル
+    format: ソフビキット
+    description: 1/35スケール版。こちらもDINOLAND発足時から展開されています。
     titleIds:
     - kaiyodo/dinoland/35tyrannosaursType1
     - kaiyodo/dinoland/35triceratops
