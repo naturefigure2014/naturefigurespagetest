@@ -1,5 +1,6 @@
 ---
 title: "ヴェロキラプトル骨格モデル"
+seriesName: "DINOLAND 全身骨格モデル"
 description: ""
 contentType: figure
 species: "ヴェロキラプトル"
