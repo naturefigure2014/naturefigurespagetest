@@ -29,4 +29,9 @@ topics:
       - "/images/blog/ed4541fc516dfd4d5e58f9e3f69c914dfbebe1a1a258d296a8f0be480881f82f.webp"
     comment: |
       出典：[門真お宝発見伝！（４周年）](/test/blog/2019-11-02/)
+  - title: ""
+    images:
+      - "/images/blog/64a35003c6e0a07b38b796c993b1d5874068878375d20d3893747435c5b2eec0.webp"
+    comment: |
+      出典：[夏休み2019② 憧れの地、海洋堂ホビー館四万十 その１](/test/blog/2019-07-21-4/)
 ---
