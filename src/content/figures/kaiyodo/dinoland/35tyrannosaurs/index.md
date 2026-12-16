@@ -25,7 +25,6 @@ topics:
     images:
       - "img/35tyranno017.jpg"
       - "img/35tyranno016.jpg"
-      - "/images/blog/cfd21e8dd06dfcfd5ffead983330fb4e2f22ba5190ace92fa15008f5e656b425.webp"
     comment: |
       塗装完了：2021/10 ワンフェス2021秋に合わせて、海洋堂スペースファクトリーなんこくのオンラインショップで販売が始まった「復刻版」を組み立てたもの。 土台は旧キットから拝借。
       出典：[春休みその6(終)：フィギュアミュージアム黒壁ふたたび](/test/blog/2017-04-01/)
@@ -103,6 +102,12 @@ topics:
       - "img/matsumura002.jpg"
     comment: |
       発見 ： ホビー館四万十(2019, 7)発見 ： フィギュアミュージアム黒壁(2016, 2)
+  - title: "作例-2"
+    images:
+      - "/images/blog/cfd21e8dd06dfcfd5ffead983330fb4e2f22ba5190ace92fa15008f5e656b425.webp"
+      - "img/35tyranno024.jpg"
+    comment: |
+      発見 ： フィギュアミュージアム黒壁(2016, 2)
 ---
 
 ### 概要
