@@ -1,5 +1,5 @@
 ---
-title: "100mm恐竜シリーズ ヴェロキラプトル"
+title: "ヴェロキラプトル"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
 species: "ヴェロキラプトル"

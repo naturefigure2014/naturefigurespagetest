@@ -1,5 +1,5 @@
 ---
-title: "100mm恐竜シリーズ ティラノサウルス"
+title: "ティラノサウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
 species: "ティラノサウルス"
@@ -9,10 +9,10 @@ maker: "海洋堂"
 price: "1,800円"
 sculptor: "松村しのぶ"
 coverImage: "img/tyrannosaurus001.jpg"
+figureTopImage: "img/tyrannosaurus011.jpg"
 topics:
   - title: ??
     images:
-      - "img/tyrannosaurus011.jpg"
       - "img/tyrannosaurus001.jpg"
       - "img/tyrannosaurus002.jpg"
       - "img/tyrannosaurus003.jpg"

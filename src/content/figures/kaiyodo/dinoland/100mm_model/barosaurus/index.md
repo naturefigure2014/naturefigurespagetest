@@ -1,5 +1,5 @@
 ---
-title: "100mm恐竜シリーズ バロサウルス"
+title: "バロサウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
 species: "バロサウルス"

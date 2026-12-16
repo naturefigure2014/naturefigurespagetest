@@ -1,5 +1,5 @@
 ---
-title: "100mm恐竜シリーズ ディメトロドン"
+title: "ディメトロドン"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
 species: "ディメトロドン"
@@ -9,10 +9,10 @@ maker: "海洋堂"
 price: "1800円"
 sculptor: "山崎 繁"
 coverImage: "img/dimetoro_p002.jpg"
+figureTopImage: "img/dimetrodon_header.jpg"
 topics:
   - title: ??
     images:
-      - "img/dimetrodon_header.jpg"
       - "img/dinoland003.jpg"
       - "img/dinoland004.jpg"
       - "img/dinoland005.jpg"

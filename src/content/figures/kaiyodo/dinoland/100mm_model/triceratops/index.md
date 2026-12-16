@@ -1,5 +1,5 @@
 ---
-title: "100mm恐竜シリーズ トリケラトプス"
+title: "トリケラトプス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
 species: "トリケラトプス"

@@ -1,5 +1,5 @@
 ---
-title: "100mm恐竜シリーズ モササウルス"
+title: "モササウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
 species: "モササウルス"
