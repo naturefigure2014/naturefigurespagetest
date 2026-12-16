@@ -40,6 +40,13 @@ topics:
   - title: ""
     images:
       - "img/allosaurusbook.jpg"
+  - title: ""
+    images:
+      - "/images/blog/96476a67c0dbe5116d75e8fa023c07efd6f98d19faba011e5fa75aeb5e3cc5ed.webp"
+      - "/images/blog/3f33e45a8f383f01d6defd3976db38b7fb768fe3a629eb47a632893287a50b68.webp"
+      - "/images/blog/61b050648529734fe1a44ed70d84d7cb94506cf420e783d652b9c24cd7e44e43.webp"
+    comment: |
+      出典：[【レポ】GO!GO!海洋堂展 名古屋会場 その１](/test/blog/2019-08-27-2/)
 ---
 
 原型制作：木下隆志<br />
