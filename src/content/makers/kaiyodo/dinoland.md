@@ -25,7 +25,6 @@ seriesSections:
     - kaiyodo/dinoland/anchiceratops
     - kaiyodo/dinoland/triceratops
     - kaiyodo/dinoland/stegosaurus
-    - kaiyodo/dinoland/brontosaurus
     - kaiyodo/dinoland/20allosaurus
     - kaiyodo/dinoland/20saltasaurus
     - kaiyodo/dinoland/20kentrosaurus
@@ -40,6 +39,7 @@ seriesSections:
     - kaiyodo/dinoland/35camarasaurus
     - kaiyodo/dinoland/35stegosaurs
     - kaiyodo/dinoland/maiasaura
+    - kaiyodo/dinoland/brontosaurus
   - name: レジンキット
     format: コレクション
     titleIds:
