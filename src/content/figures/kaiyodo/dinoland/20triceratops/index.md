@@ -3,7 +3,7 @@ title: "トリケラトプス"
 description: ""
 contentType: figure
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "荒木一成"
 executiveProducer: "-"
 species: "トリケラトプス"
 speciesGroup: "角竜類"

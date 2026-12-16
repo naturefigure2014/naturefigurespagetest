@@ -40,7 +40,7 @@ seriesSections:
     - kaiyodo/dinoland/35stegosaurs
     - kaiyodo/dinoland/maiasaura
     - kaiyodo/dinoland/brontosaurus
-  - name: レジンキット
+  - name: レジンキット(松村しのぶ)
     format: コレクション
     titleIds:
     - kaiyodo/dinoland/barosaurus-allosaurus
@@ -48,15 +48,15 @@ seriesSections:
     - kaiyodo/dinoland/velociraptor
     - kaiyodo/dinoland/amargasaurus
     - kaiyodo/dinoland/dilophosaurus
-  - name: レジンキット
+    - kaiyodo/dinoland/apatosaurus
+    - kaiyodo/dinoland/diplodocus
+    - kaiyodo/dinoland/meiolania
+  - name: レジンキット(荒木一成)
     format: コレクション
     titleIds:
     - kaiyodo/dinoland/20triceratops
     - kaiyodo/dinoland/mosasaurus
     - kaiyodo/dinoland/archelon
-    - kaiyodo/dinoland/apatosaurus
-    - kaiyodo/dinoland/diplodocus
-    - kaiyodo/dinoland/meiolania
   - name: 100mm恐竜シリーズ(初期)
     format: コレクション
     description: あああ。

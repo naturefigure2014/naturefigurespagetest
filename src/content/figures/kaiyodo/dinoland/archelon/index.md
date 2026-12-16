@@ -3,7 +3,7 @@ title: "アルケロン(アーケロン)"
 description: ""
 contentType: figure
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "荒木一成"
 executiveProducer: "-"
 species: "アルケロン"
 speciesGroup: "古代の海生爬虫類"
