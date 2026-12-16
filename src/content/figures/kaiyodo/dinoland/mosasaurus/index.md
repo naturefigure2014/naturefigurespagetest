@@ -3,7 +3,7 @@ title: "モササウルス"
 description: ""
 contentType: figure
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "荒木一成"
 executiveProducer: "-"
 species: "モササウルス"
 speciesGroup: "古代の海生爬虫類"
