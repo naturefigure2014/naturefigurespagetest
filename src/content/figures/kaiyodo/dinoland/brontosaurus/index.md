@@ -24,4 +24,9 @@ topics:
     comment: |
       発見 ： 海洋堂フィギュアワールド(2015, 名古屋)
       出典：[春休みその6(終)：フィギュアミュージアム黒壁ふたたび](/test/blog/2017-04-01/)
+  - title: ""
+    images:
+      - "/images/blog/ed4541fc516dfd4d5e58f9e3f69c914dfbebe1a1a258d296a8f0be480881f82f.webp"
+    comment: |
+      出典：[門真お宝発見伝！（４周年）](/test/blog/2019-11-02/)
 ---

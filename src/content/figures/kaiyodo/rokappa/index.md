@@ -56,6 +56,11 @@ topics:
       - "img/roukappa008.jpg"
     comment: |
       墨入れ版のほうがパッケージの印刷が大きい。
+  - title: ""
+    images:
+      - "/images/blog/1f3b44d101c8308c4ade54cd14d140ad482cac3e430781cb991500dd8a4eaa18.webp"
+    comment: |
+      出典：[春休みその6(終)：フィギュアミュージアム黒壁ふたたび](/test/blog/2017-04-01/)
 ---
 
 販売開始：2016年7月31日　価格：3,000円　原型制作：松村しのぶ<br />
