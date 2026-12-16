@@ -1,5 +1,6 @@
 ---
 title: "エラスモサウルス"
+seriesName: "DINOLAND マメモデル"
 description: ""
 contentType: figure
 maker: "海洋堂"
