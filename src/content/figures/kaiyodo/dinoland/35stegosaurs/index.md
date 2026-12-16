@@ -1,5 +1,5 @@
 ---
-title: "1/35 スケールソフトビニールキット ステゴサウルス"
+title: "1/35 ステゴサウルス"
 description: ""
 contentType: figure
 maker: "海洋堂"

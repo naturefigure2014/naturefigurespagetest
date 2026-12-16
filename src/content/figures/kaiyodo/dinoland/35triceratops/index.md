@@ -1,5 +1,5 @@
 ---
-title: "1/35 スケールソフトビニールキット トリケラトプス"
+title: "1/35 トリケラトプス"
 description: ""
 contentType: figure
 maker: "海洋堂"

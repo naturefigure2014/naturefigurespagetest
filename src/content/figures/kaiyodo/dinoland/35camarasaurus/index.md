@@ -1,5 +1,5 @@
 ---
-title: "1/35 スケールソフトビニールキット カマラサウルス"
+title: "1/35 カマラサウルス"
 description: ""
 contentType: figure
 maker: "海洋堂"
