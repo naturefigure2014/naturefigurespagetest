@@ -1,5 +1,6 @@
 ---
-title: "陶器製マスコット トリケラトプス"
+title: "トリケラトプス"
+seriesName: "DINOLAND 陶器製マスコット"
 description: ""
 contentType: figure
 maker: "海洋堂"
