@@ -48,7 +48,6 @@ seriesSections:
     - kaiyodo/dinoland/velociraptor
     - kaiyodo/dinoland/amargasaurus
     - kaiyodo/dinoland/dilophosaurus
-    - kaiyodo/dinoland/apatosaurus
     - kaiyodo/dinoland/diplodocus
     - kaiyodo/dinoland/meiolania
   - name: レジンキット(荒木一成)
@@ -57,6 +56,14 @@ seriesSections:
     - kaiyodo/dinoland/20triceratops
     - kaiyodo/dinoland/mosasaurus
     - kaiyodo/dinoland/archelon
+  - name: Dino Alive 関連キット
+    format: コレクション
+    titleIds:
+    - kaiyodo/dinoland/apatosaurus
+    - kaiyodo/dinoland/shantungosaurus
+    - kaiyodo/dinoland/oviraptor
+    - kaiyodo/dinoland/parasaurolophus_dinoalive
+    - kaiyodo/dinoland/iguanodon
   - name: 100mm恐竜シリーズ(初期)
     format: コレクション
     description: あああ。
