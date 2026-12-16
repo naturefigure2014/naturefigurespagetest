@@ -1,5 +1,5 @@
 ---
-title: "100mm恐竜シリーズ ティラノサウルス"
+title: "ティラノサウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
 species: "ティラノサウルス"

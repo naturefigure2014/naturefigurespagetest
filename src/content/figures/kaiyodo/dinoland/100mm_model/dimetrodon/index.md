@@ -1,5 +1,5 @@
 ---
-title: "100mm恐竜シリーズ ディメトロドン"
+title: "ディメトロドン"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
 species: "ディメトロドン"

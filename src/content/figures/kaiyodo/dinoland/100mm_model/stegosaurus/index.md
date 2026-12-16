@@ -1,5 +1,5 @@
 ---
-title: "100mm恐竜シリーズ ステゴサウルス"
+title: "ステゴサウルス"
 seriesName: "DINOLAND 100mm恐竜シリーズ"
 description: ""
 species: "ステゴサウルス"
