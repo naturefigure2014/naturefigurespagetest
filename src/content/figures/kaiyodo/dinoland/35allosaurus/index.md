@@ -1,5 +1,5 @@
 ---
-title: "DINOLAND 1/35スケールソフトビニールキット [アロサウルス]"
+title: "1/35 アロサウルス"
 description: ""
 contentType: figure
 maker: "海洋堂"

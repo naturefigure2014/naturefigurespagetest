@@ -1,5 +1,5 @@
 ---
-title: "1/35 スケールソフトビニールキット ティラノサウルス"
+title: "1/35 ティラノサウルス"
 description: ""
 contentType: figure
 maker: "海洋堂"

@@ -1,5 +1,5 @@
 ---
-title: "1/35 スケールソフトビニールキット ティラノサウルス -TYPEⅡ-"
+title: "1/35 ティラノサウルス -TYPEⅡ-"
 description: ""
 contentType: figure
 speciesImagePriority: 20

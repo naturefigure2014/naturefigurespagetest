@@ -1,5 +1,6 @@
 ---
-title: "マイアサウラ"
+title: "1/35 マイアサウラ"
+seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
