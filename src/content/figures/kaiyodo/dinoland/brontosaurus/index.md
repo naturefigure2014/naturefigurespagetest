@@ -1,6 +1,6 @@
 ---
 seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION"
-title: "1/20 ブロントサウルス"
+title: "1/35 ブロントサウルス"
 description: ""
 contentType: figure
 maker: "海洋堂"
