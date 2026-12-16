@@ -22,4 +22,15 @@ topics:
       - "matsumura090.jpg"
     comment: |
       シリーズ ： DINOLAND スケール ： 1/20 販売形態 ： ソフビキット・ソフビ完成品 発見 ： 海洋堂フィギュアワールド(2015, 名古屋) 発見 ： ホビー館四万十(2019, 7) 掲載 ： HJ1990年5月号
+  - title: ""
+    images:
+      - "/images/blog/d976d98ea53cb2e73f7d3801781c9027a948be9489d384566681a76accab7fdb.webp"
+      - "/images/blog/88a5390c443d4e3c36154a37981213f53f8e66e71060b39df5a5a10eed219f48.webp"
+    comment: |
+      出典：[夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２](/test/blog/2019-07-21/)
+  - title: ""
+    images:
+      - "/images/blog/9db58c635b16dedd00f164ce9e601cc095e6fb75e4f292c9c63f690c89906ddd.webp"
+    comment: |
+      出典：[福井県立恐竜博物館 その３](/test/blog/2020-11-27-2/)
 ---

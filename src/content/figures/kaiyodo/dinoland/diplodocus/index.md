@@ -22,4 +22,9 @@ topics:
       - "HLK015.jpg"
     comment: |
       発見 ： (左) 海洋堂フィギュアワールド(2015, 名古屋)、(右) ホビーロビー門真(2016, 10)
+  - title: ""
+    images:
+      - "/images/blog/9db58c635b16dedd00f164ce9e601cc095e6fb75e4f292c9c63f690c89906ddd.webp"
+    comment: |
+      出典：[福井県立恐竜博物館 その３](/test/blog/2020-11-27-2/)
 ---

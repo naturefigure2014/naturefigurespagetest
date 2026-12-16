@@ -83,6 +83,11 @@ topics:
       - "img/matsumura013.jpg"
     comment: |
       シリーズ ： DINOLAND スケール ： 1/20 販売形態 ： ソフトビニールキット フィギュアミュージアム黒壁(2016, 2)にて発見。 こちらはバランスが悪いらしく、再販されるのはBタイプのものばかりです。
+  - title: ""
+    images:
+      - "/images/blog/f86fb21c4d6fe6543d162abaae2d42fd8fae27788196beac90bb826447e4808b.webp"
+    comment: |
+      出典：[福井県立恐竜博物館 その３](/test/blog/2020-11-27-2/)
 ---
 ### 概要
 DINOLANDで1/20スケールのティラノサウルスは2タイプあり、こちらは「Aタイプ」と呼ばれています。DINOLAND発足当初からあった初期ラインナップのひとつ。

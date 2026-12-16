@@ -56,6 +56,11 @@ seriesSections:
     - kaiyodo/dinoland/20triceratops
     - kaiyodo/dinoland/mosasaurus
     - kaiyodo/dinoland/archelon
+  - name: 恐竜コレクションシリーズ
+    format: コレクション
+    titleIds:
+    - kaiyodo/dinoland/dinosaurscollection/gorgosaurus
+    - kaiyodo/dinoland/dinosaurscollection/tyrannosaurus_yamashita
   - name: Dino Alive 関連キット
     format: コレクション
     titleIds:
