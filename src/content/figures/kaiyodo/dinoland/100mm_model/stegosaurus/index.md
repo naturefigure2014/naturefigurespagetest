@@ -8,10 +8,10 @@ contentType: figure
 maker: "海洋堂"
 sculptor: "木下隆志"
 coverImage: "img/stegosaurus001.jpg"
+figureTopImage: "img/stegosaurus007.jpg"
 topics:
   - title: ??
     images:
-      - "img/stegosaurus007.jpg"
       - "img/stegosaurus001.jpg"
       - "img/stegosaurus002.jpg"
       - "img/stegosaurus003.jpg"
