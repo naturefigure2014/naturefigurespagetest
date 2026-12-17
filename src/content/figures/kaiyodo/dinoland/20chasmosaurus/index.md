@@ -62,6 +62,11 @@ topics:
       - "img/matsumura061.jpg"
     comment: |
       シリーズ ： DINOLAND スケール ： 1/20 販売形態 ： ソフビキット・完成品 発見 ： 天王寺動物園 なぜか動物園で発見しましたが、さすが大阪の動物園です。
+  - title: ""
+    images:
+      - "/images/blog/f90c90fd252680481555503f9692f6fec2f97bee171a0d7e50795f8634b5b6df.webp"
+    comment: |
+      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28/)
 ---
 
 ### 概要

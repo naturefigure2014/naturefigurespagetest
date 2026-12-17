@@ -22,4 +22,9 @@ topics:
       - "matsumura089.jpg"
     comment: |
       シリーズ ： DINOLAND 発見 ： ホビー館四万十(2019, 7) 発見：ワンフェス2019夏
+  - title: ""
+    images:
+      - "/images/blog/b5d34a8e7ba97d085d6300a4460c4ef741e32efdd14950ed08001da1f386ef39.webp"
+    comment: |
+      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28/)
 ---

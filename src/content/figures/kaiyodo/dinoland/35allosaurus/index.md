@@ -47,6 +47,11 @@ topics:
       - "/images/blog/61b050648529734fe1a44ed70d84d7cb94506cf420e783d652b9c24cd7e44e43.webp"
     comment: |
       出典：[【レポ】GO!GO!海洋堂展 名古屋会場 その１](/test/blog/2019-08-27-2/)
+  - title: ""
+    images:
+      - "/images/blog/35bb9bbb93fe358ab1be19ab2e1abb98b690621e46296f9f7dc96fc9f4e7713d.webp"
+    comment: |
+      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28/)
 ---
 
 原型制作：木下隆志<br />
