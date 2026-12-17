@@ -38,4 +38,9 @@ topics:
       - "/images/blog/d3875c215a790507dc1691b0a5bd443f87740394dd01db9369ca7cb70676847a.webp"
     comment: |
       出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その２](/test/blog/2021-08-27/)
+  - title: ""
+    images:
+      - "/images/blog/3bc4e81f504d571194b9f593a33035e0a0add96125cfe8b3e22122dc73c1c775.webp"
+    comment: |
+      出典：[わけあって絶滅しました。展 【フィギュア編】](/test/blog/2022-08-31/)
 ---
