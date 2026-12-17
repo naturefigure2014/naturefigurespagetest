@@ -23,4 +23,9 @@ topics:
       - "matsumura014.jpg"
     comment: |
       シリーズ ： DINOLAND スケール ： 1/20 販売形態 ： ソフトビニールキット 掲載 ： HJ1994年2月号 発見 ： フィギュアミュージアム黒壁(2016, 2)
+  - title: ""
+    images:
+      - "/images/blog/3a368584aa634d4c09971cd79f3fd23c84593f3f5060ce950350a74d8bd9018a.webp"
+    comment: |
+      出典：[海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１](/test/blog/2020-07-15-2/)
 ---

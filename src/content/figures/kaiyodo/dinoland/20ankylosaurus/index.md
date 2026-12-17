@@ -27,6 +27,11 @@ topics:
   - title: ??
     images:
       - "img/ankylosaurusbook.jpg"
+  - title: ""
+    images:
+      - "/images/blog/a0baf9735793d6fb609363c6fc1fae5b5e9a5dfaa7963ac24fbb80b88d2aa20e.webp"
+    comment: |
+      出典：[海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１](/test/blog/2020-07-15-2/)
 ---
 
 スケール1/20ということでかなり大きめ。ゴツゴツした鎧がかっこいいですね。

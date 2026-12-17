@@ -61,6 +61,11 @@ topics:
       - "img/matsumura091.jpg"
     comment: |
       発見 ： ホビー館四万十(2019, 7)
+  - title: ""
+    images:
+      - "/images/blog/24f81e3bef943c7be68fda6d4ab1024576f86ebe34125c5da678b5881351e075.webp"
+    comment: |
+      出典：[静岡① 東海大学海洋学部博物館と三保の松原](/test/blog/2021-11-27-2/)
 ---
 
 原型制作：松村しのぶ<br />

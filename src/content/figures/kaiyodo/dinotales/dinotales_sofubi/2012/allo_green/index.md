@@ -34,6 +34,11 @@ topics:
   - title: ""
     images:
       - "allo005.jpg"
+  - title: ""
+    images:
+      - "/images/blog/2adeb58f1825b8af027b1232bd90807ccbc0b8228ab9bd239ae536a08c2ac295.webp"
+    comment: |
+      出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１](/test/blog/2021-08-27-3/)
 ---
 
 販売開始時期：2012年　価格：2,980円(アロサウルス)　3,480円(ティラノサウルス)　<br />
