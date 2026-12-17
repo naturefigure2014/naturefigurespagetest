@@ -2654,6 +2654,7 @@ groups:
     species:
       - "オウムガイ"
       - "オオベソオウムガイ"
+      - "チョッカクガイ"
   カタツムリ・ナメクジ類:
     imageFigureId: kaiyodo/aquatales/sumida/002
     icon: "〰"

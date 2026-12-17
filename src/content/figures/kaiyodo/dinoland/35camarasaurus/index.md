@@ -15,7 +15,7 @@ genre:
 tags:
   - "-"
 figureTopImage: "img/camara013.jpg"
-coverImage: "img/camara013.jpg"
+coverImage: "/images/blog/953e8a894c4f3a2547ad442cc4893db039307660b4763d55bcbd62b34ac57ed7.webp"
 topics:
   - title: ""
     images:
@@ -76,6 +76,11 @@ topics:
       - "/images/blog/35bb9bbb93fe358ab1be19ab2e1abb98b690621e46296f9f7dc96fc9f4e7713d.webp"
     comment: |
       出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28/)
+  - title: ""
+    images:
+      - "/images/blog/953e8a894c4f3a2547ad442cc4893db039307660b4763d55bcbd62b34ac57ed7.webp"
+    comment: |
+      出典：[愛媛県美術館 海洋堂展：古田さんの作品編](/test/blog/2023-11-18/)
 ---
 
 原型制作：松村しのぶ<br />
