@@ -71,6 +71,11 @@ topics:
       - "/images/blog/681ecc80d2e4bfa23654383d056b87e9899539b243392d29bcee3f22b130594d.webp"
     comment: |
       出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３](/test/blog/2021-08-27-2/)
+  - title: ""
+    images:
+      - "/images/blog/35bb9bbb93fe358ab1be19ab2e1abb98b690621e46296f9f7dc96fc9f4e7713d.webp"
+    comment: |
+      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28/)
 ---
 
 原型制作：松村しのぶ<br />
