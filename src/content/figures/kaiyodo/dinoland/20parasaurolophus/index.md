@@ -21,4 +21,9 @@ topics:
   - title: ""
     comment: |
       トップイメージ出典：[わけあって絶滅しました。展 【フィギュア編】](/test/blog/2022-08-31/)
+  - title: ""
+    images:
+      - "/images/blog/54698c0982ade7aa12fb315d44926373f3f805af29d55204688cab397002636b.webp"
+    comment: |
+      出典：[海洋堂と虫虫展 in 海洋堂ホビーランド、松村さん講演会 その3](/test/blog/2022-05-08-2/)
 ---

@@ -42,6 +42,16 @@ topics:
       - "/images/blog/50d69f1c396bc98793e0db67142330f6a8ddc4d88d42a6fd80b8f89f055b6cdd.webp"
     comment: |
       出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28-2/)
+  - title: ""
+    images:
+      - "/images/blog/7501a8016ca25f49d43c3ad6f89ccd121196c24bbff7285975f4539f49307d03.webp"
+    comment: |
+      出典：[愛媛県美術館 海洋堂展：ARTPLAとお蔵入りフィギュア](/test/blog/2023-12-02/)
+  - title: ""
+    images:
+      - "/images/blog/bcc209dece14c823c4ca7cd75c6857e16beda479ed26fd0d64621ea686d0d00d.webp"
+    comment: |
+      出典：[恐竜＆地球の生きもの進化展【後編】荒木一成 恐竜模型の世界](/test/blog/2023-11-04/)
 ---
 
 スケール1/20ということでかなり大きめ。ゴツゴツした鎧がかっこいいですね。

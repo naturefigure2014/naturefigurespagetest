@@ -52,6 +52,7 @@ seriesSections:
     - kaiyodo/dinoland/diplodocus
     - kaiyodo/dinoland/meiolania
     - kaiyodo/dinoland/albertosaurus-vs-pachycephalosaurus
+    - kaiyodo/dinoland/silurian
   - name: レジンキット(荒木一成)
     format: コレクション
     titleIds:
@@ -197,3 +198,9 @@ KAIYODOの恐竜造型が目指すもの
 </blockquote>
 
 </details>
+  - name: dinotales
+    format: コレクション
+    titleIds:
+    - kaiyodo/dinotales/dinotales_polystone/chokkakugai
+    - kaiyodo/dinotales/dinotales_polystone/carnotaurus
+    - kaiyodo/dinotales/dinotales_gorgosaurus
