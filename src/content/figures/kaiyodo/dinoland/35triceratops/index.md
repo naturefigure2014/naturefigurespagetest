@@ -76,6 +76,11 @@ topics:
       - "img/matsumura073.jpg"
     comment: |
       シリーズ ： DINOLAND スケール ： 1/35 販売形態 ： ソフビキット・完成品。 発見 ： フィギュアミュージアム黒壁(2016, 2) 発見 ： ホビー館四万十(2019, 7)
+  - title: ""
+    images:
+      - "/images/blog/18cbd4cfa422e0bc8d14161d3ed07e3389f69278462176b8d05326eca6364b1d.webp"
+    comment: |
+      出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04/)
 ---
 
 ### 概要
