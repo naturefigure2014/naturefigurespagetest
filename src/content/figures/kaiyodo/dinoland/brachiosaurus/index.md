@@ -33,4 +33,9 @@ topics:
       - "/images/blog/9db58c635b16dedd00f164ce9e601cc095e6fb75e4f292c9c63f690c89906ddd.webp"
     comment: |
       出典：[福井県立恐竜博物館 その３](/test/blog/2020-11-27-2/)
+  - title: ""
+    images:
+      - "/images/blog/d3875c215a790507dc1691b0a5bd443f87740394dd01db9369ca7cb70676847a.webp"
+    comment: |
+      出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その２](/test/blog/2021-08-27/)
 ---

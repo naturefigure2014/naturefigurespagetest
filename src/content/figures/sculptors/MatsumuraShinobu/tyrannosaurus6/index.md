@@ -23,4 +23,9 @@ topics:
       - "matsumura071.jpg"
     comment: |
       販売形態 ： レジンキャストキット 発見 ： フィギュアミュージアム黒壁(2016, 3)発見 ： ホビー館四万十(2019, 7)
+  - title: ""
+    images:
+      - "/images/blog/a8177bf3456c184b9d24f03828b79efa44daff9654dde807c4580c155d22cd02.webp"
+    comment: |
+      出典：[海洋堂ホビーランド その３](/test/blog/2021-07-03-3/)
 ---

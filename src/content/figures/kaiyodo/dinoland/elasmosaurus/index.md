@@ -28,4 +28,9 @@ topics:
       - "/images/blog/3a368584aa634d4c09971cd79f3fd23c84593f3f5060ce950350a74d8bd9018a.webp"
     comment: |
       出典：[海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１](/test/blog/2020-07-15-2/)
+  - title: ""
+    images:
+      - "/images/blog/d886742dc756ca2c426cb13b58cb36ab086a5c60daa2193574226fdf4df81564.webp"
+    comment: |
+      出典：[海洋堂ホビーランド その１](/test/blog/2021-07-03/)
 ---

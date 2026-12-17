@@ -33,4 +33,9 @@ topics:
       - "/images/blog/d86eab8e767b9457d80030bfeb30049e0f921edbb719a313bc3568d4b5c28276.webp"
     comment: |
       出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１](/test/blog/2021-08-27-3/)
+  - title: ""
+    images:
+      - "/images/blog/843cc06eadaba7e7c609fbd7a380faba021b5062e6e955436c725e4ba9fd661d.webp"
+    comment: |
+      出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３](/test/blog/2021-08-27-2/)
 ---
