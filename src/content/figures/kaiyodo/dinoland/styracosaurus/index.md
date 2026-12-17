@@ -76,6 +76,11 @@ topics:
       - "img/styracosaurus023.jpg"
     comment: |
       塗装は光沢のあるアクリジョンを使用。 これはつや消し前の状態。 この状態でもよかったかも。
+  - title: ""
+    images:
+      - "/images/blog/ba7307e29f4362f2f79a4d5e29305d47e412c47453cb92c111c7acf3d1867bdd.webp"
+    comment: |
+      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28-2/)
 ---
 
 原型制作：荒木一成<br />

@@ -28,6 +28,7 @@ seriesSections:
     - kaiyodo/dinoland/20allosaurus
     - kaiyodo/dinoland/20saltasaurus
     - kaiyodo/dinoland/20kentrosaurus
+    - kaiyodo/dinoland/20parasaurolophus
   - name:  1/35 スケールモデル
     format: ソフビキット
     description: 1/35スケール版。こちらもDINOLAND発足時から展開されています。

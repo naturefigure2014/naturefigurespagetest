@@ -43,4 +43,14 @@ topics:
       - "/images/blog/3bc4e81f504d571194b9f593a33035e0a0add96125cfe8b3e22122dc73c1c775.webp"
     comment: |
       出典：[わけあって絶滅しました。展 【フィギュア編】](/test/blog/2022-08-31/)
+  - title: ""
+    images:
+      - "/images/blog/017b051c75c0edf9c22776d96a48de8ee0823abdaeb64fe01f07f5376c482a37.webp"
+    comment: |
+      出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04/)
+  - title: ""
+    images:
+      - "/images/blog/6ac5d5537e900111ad70329515d02efb0c93a28be1c1469af59a3c9f9af1549c.webp"
+    comment: |
+      出典：[フィギュアミュージアム黒壁 ジオラマワンダーランド](/test/blog/2021-01-21/)
 ---

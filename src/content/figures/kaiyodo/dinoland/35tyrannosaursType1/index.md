@@ -97,6 +97,11 @@ topics:
       - "img/tyranno_type1_020.jpg"
     comment: |
       あとはいつもどおりの塗装。
+  - title: ""
+    images:
+      - "/images/blog/18cbd4cfa422e0bc8d14161d3ed07e3389f69278462176b8d05326eca6364b1d.webp"
+    comment: |
+      出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04/)
 ---
 
 ### 概要
