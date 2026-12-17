@@ -150,8 +150,28 @@ const categories = [...new Set(items.map((item) => item.data.category))]
   const count = document.querySelector<HTMLElement>("#blog-count");
   const empty = document.querySelector<HTMLElement>("#blog-empty");
 
-  let activeCategory = "all";
-  let activeYear = "all";
+  const params = new URLSearchParams(location.search);
+  let activeCategory = params.get("category") ?? "all";
+  let activeYear = params.get("year") ?? "all";
+  if (search && params.get("q")) search.value = params.get("q") ?? "";
+  if (sort && params.get("sort")) sort.value = params.get("sort") ?? "new";
+
+  function syncUrl() {
+    const next = new URLSearchParams();
+    if (activeCategory !== "all") next.set("category", activeCategory);
+    if (activeYear !== "all") next.set("year", activeYear);
+    if (search?.value) next.set("q", search.value);
+    if (sort && sort.value !== "new") next.set("sort", sort.value);
+    const query = next.toString();
+    history.replaceState(null, "", query ? `?${query}` : location.pathname);
+  }
+
+  function syncControls() {
+    buttons.forEach((b) => b.classList.toggle("is-active", b.dataset.category === activeCategory));
+    if (categorySelect) categorySelect.value = activeCategory;
+    yearButtons.forEach((b) => b.classList.toggle("is-active", b.dataset.year === activeYear && activeYear !== "all"));
+    if (yearSelect) yearSelect.value = activeYear;
+  }
 
   // 本文検索インデックスは、検索欄が使われたタイミングで遅延取得する。
   // 取得前・取得失敗時はタイトルと概要だけを対象にする。
@@ -200,6 +220,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
 
     if (count) count.textContent = `全${cards.length}件中 ${sorted.length}件を表示`;
     if (empty) empty.hidden = sorted.length !== 0;
+    syncUrl();
   }
 
   buttons.forEach((button) => button.addEventListener("click", () => {
@@ -234,5 +255,6 @@ const categories = [...new Set(items.map((item) => item.data.category))]
     render();
   });
   sort?.addEventListener("change", render);
+  syncControls();
   render();
 </script>
