@@ -159,6 +159,12 @@ seriesSections:
     titleIds:
     - kaiyodo/dinoland/mamemodel/toki_triceratops
     - kaiyodo/dinoland/mamemodel/toki_brontosaurus
+  - name: dinotales
+    format: コレクション
+    titleIds:
+    - kaiyodo/dinotales/dinotales_polystone/chokkakugai
+    - kaiyodo/dinotales/dinotales_polystone/carnotaurus
+    - kaiyodo/dinotales/dinotales_gorgosaurus
 ---
 ### 概要
 「恐竜は地球の遺産であり、人類の憧憬である」（1990年のカタログより）  
@@ -198,9 +204,3 @@ KAIYODOの恐竜造型が目指すもの
 </blockquote>
 
 </details>
-  - name: dinotales
-    format: コレクション
-    titleIds:
-    - kaiyodo/dinotales/dinotales_polystone/chokkakugai
-    - kaiyodo/dinotales/dinotales_polystone/carnotaurus
-    - kaiyodo/dinotales/dinotales_gorgosaurus
