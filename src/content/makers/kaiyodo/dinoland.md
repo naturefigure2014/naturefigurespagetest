@@ -59,11 +59,14 @@ seriesSections:
     - kaiyodo/dinoland/20triceratops
     - kaiyodo/dinoland/mosasaurus
     - kaiyodo/dinoland/archelon
+    - kaiyodo/dinoland/saichania
   - name: 恐竜コレクションシリーズ
     format: コレクション
     titleIds:
     - kaiyodo/dinoland/dinosaurscollection/gorgosaurus
     - kaiyodo/dinoland/dinosaurscollection/tyrannosaurus_yamashita
+    - kaiyodo/dinoland/dinosaurscollection/iguanodon
+    - kaiyodo/dinoland/dinosaurscollection/stegosaurus
   - name: Dino Alive 関連キット
     format: コレクション
     titleIds:

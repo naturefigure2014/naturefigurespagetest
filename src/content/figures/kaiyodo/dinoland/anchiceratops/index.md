@@ -22,4 +22,9 @@ topics:
       - "araki006.jpg"
     comment: |
       シリーズ ： DINOLAND スケール ： 1/20 販売形態 ： ソフビキット 発見 ： フィギュアミュージアム黒壁(2016, 2)
+  - title: ""
+    images:
+      - "/images/blog/5e84fb22531fb5ca0d097c657f7940184d0525f6e0a64c06be6545e8f67fcfca.webp"
+    comment: |
+      出典：[海洋堂ホビー館四万十：「海洋堂の軌跡」編](/test/blog/2024-08-20/)
 ---
