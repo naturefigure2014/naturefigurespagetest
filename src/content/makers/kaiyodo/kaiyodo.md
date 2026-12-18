@@ -1,7 +1,8 @@
 ---
 maker: 海洋堂
 english: KAIYODO
-heroImage: "img/kaiyodo_hero.png"
+heroSourceId: kaiyodo/dinoland/elasmosaurus
+heroImage: "/images/blog/d886742dc756ca2c426cb13b58cb36ab086a5c60daa2193574226fdf4df81564.webp"
 genreDescription: さまざまなシリーズでリリースされた海洋堂製のフィギュアを、ジャンルごとに分けて紹介します。
 genres:
   - name: 水棲生物
