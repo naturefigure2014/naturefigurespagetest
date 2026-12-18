@@ -15,6 +15,11 @@ tags:
 figureTopImage: "img/tyrannoB006.jpg"
 coverImage: "img/tyrannoB006.jpg"
 topics:
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_106.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
   - title: ""
     images:
       - "img/tyrannoB006.jpg"

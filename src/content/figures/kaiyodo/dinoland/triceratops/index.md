@@ -17,6 +17,11 @@ tags:
 figureTopImage: "araki005.jpg"
 coverImage: "araki005.jpg"
 topics:
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_109.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
   - title: ""
     images:
       - "araki005.jpg"

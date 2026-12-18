@@ -7,7 +7,7 @@ titleSeries: dinoland
 pageDescription: 海洋堂の恐竜シリーズ、DINOLANDのタイトルを紹介します。
 titleHeading: DINOLAND タイトル一覧
 heroSourceId: kaiyodo/dinoland/35tyrannosaurs
-heroImage: coverImage
+heroImage: ../dinoland.jpg
 seriesSections:
   - name: 1/20 スケールモデル
     format: ソフビキット
@@ -68,6 +68,8 @@ seriesSections:
     - kaiyodo/dinoland/dinosaurscollection/tyrannosaurus_yamashita
     - kaiyodo/dinoland/dinosaurscollection/iguanodon
     - kaiyodo/dinoland/dinosaurscollection/stegosaurus
+    - kaiyodo/dinoland/dinosaurscollection/stegosaurus_yamashita
+    - kaiyodo/dinoland/dinosaurscollection/allosaurus
   - name: Dino Alive 関連キット
     format: コレクション
     titleIds:

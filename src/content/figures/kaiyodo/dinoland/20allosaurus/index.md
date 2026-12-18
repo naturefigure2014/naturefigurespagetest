@@ -5,7 +5,7 @@ contentType: figure
 species: "アロサウルス"
 maker: "海洋堂"
 figureTopImage: "/images/blog/c0b1e8d8912be253dfee3db32fe553ddc8026da7f46e7b51889f2d4b1060b2fb.webp"
-coverImage: "/images/blog/c0b1e8d8912be253dfee3db32fe553ddc8026da7f46e7b51889f2d4b1060b2fb.webp"
+coverImage: "blog20240915_183.jpg"
 topics:
   - title: ""
     images:
@@ -27,4 +27,9 @@ topics:
       - "/images/blog/8d35e504854e09ea24af11b35917cd641639c3955fb0eb19fd1ff1e11d711c4d.webp"
     comment: |
       出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04/)
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_183.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
 ---

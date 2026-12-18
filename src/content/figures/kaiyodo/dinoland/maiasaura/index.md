@@ -17,6 +17,11 @@ tags:
 figureTopImage: "maia.jpg"
 coverImage: "maia.jpg"
 topics:
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_104.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
   - title: ""
     images:
       - "maia.jpg"

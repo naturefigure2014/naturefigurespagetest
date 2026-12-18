@@ -58,6 +58,16 @@ const categories = [...new Set(items.map((item) => item.data.category))]
         </label>
       </div>
 
+      <section class="filter-section archive-section">
+        <h2>年別アーカイブ</h2>
+        <div class="archive-list">
+          {years.map((year) => (
+            <button type="button" data-year={year}>{year} <span>{items.filter((item) => item.data.date?.getFullYear() === year).length}</span></button>
+          ))}
+        </div>
+        <button class="archive-all" type="button" data-year="all">すべての年</button>
+      </section>
+
       <section class="filter-section">
         <h2>カテゴリー</h2>
         <div class="filter-list">
@@ -68,16 +78,6 @@ const categories = [...new Set(items.map((item) => item.data.category))]
             </button>
           ))}
         </div>
-      </section>
-
-      <section class="filter-section archive-section">
-        <h2>年別アーカイブ</h2>
-        <div class="archive-list">
-          {years.map((year) => (
-            <button type="button" data-year={year}>{year} <span>{items.filter((item) => item.data.date?.getFullYear() === year).length}</span></button>
-          ))}
-        </div>
-        <button class="archive-all" type="button" data-year="all">すべての年</button>
       </section>
     </aside>
 

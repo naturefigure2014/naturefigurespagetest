@@ -19,6 +19,11 @@ coverImage: "img/Velociraptor001.jpg"
 themes:
   - "化石"
 topics:
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_202.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：まだまだ続く作品たち](/test/blog/2024-09-20/)
   - title: ""
     images:
       - "img/Velociraptor001.jpg"

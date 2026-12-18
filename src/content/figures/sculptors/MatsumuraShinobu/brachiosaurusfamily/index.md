@@ -17,6 +17,11 @@ tags:
 figureTopImage: "blog20250906_068.jpg"
 coverImage: "blog20250906_068.jpg"
 topics:
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_206.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：松村さんの作品](/test/blog/2024-09-18/)
   - title: "松村しのぶ特別展"
     images:
       - "blog20250906_068.jpg"

@@ -8,6 +8,16 @@ price: "4,000円（ソフビキット） 5,400円（完成品） 8,800円（2021
 sculptor: "荒木一成"
 coverImage: "/images/blog/50d69f1c396bc98793e0db67142330f6a8ddc4d88d42a6fd80b8f89f055b6cdd.webp"
 topics:
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_197.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：まだまだ続く作品たち](/test/blog/2024-09-20/)
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_105.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
   - title: ??
     images:
       - "img/ankylosaurus001.jpg"

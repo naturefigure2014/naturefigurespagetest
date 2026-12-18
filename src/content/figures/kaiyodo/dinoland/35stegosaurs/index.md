@@ -15,7 +15,7 @@ genre:
 tags:
   - "-"
 figureTopImage: "img/stego012.jpg"
-coverImage: "img/stego012.jpg"
+coverImage: "blog20240915_179.jpg"
 topics:
   - title: ""
     images:
@@ -50,6 +50,11 @@ topics:
       - "../100mm_model/stegosaurus/img/stego001.jpg"
     comment: |
       完成品は名古屋に来たことがあります。
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_179.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
 ---
 
 原型制作：山下伸一<br />

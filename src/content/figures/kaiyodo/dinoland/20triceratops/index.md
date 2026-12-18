@@ -26,4 +26,9 @@ topics:
       - "/images/blog/1412e4103d50af36a92a746f866e30f5c68a3c0bef60a4db117b892d10f94b39.webp"
     comment: |
       出典：[海洋堂ホビーランド その１](/test/blog/2021-07-03/)
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_068.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
 ---

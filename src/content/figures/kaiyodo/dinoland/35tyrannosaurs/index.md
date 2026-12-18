@@ -21,6 +21,11 @@ freetag:
 figureTopImage: "img/35tyranno017.jpg"
 coverImage: "img/35tyranno017.jpg"
 topics:
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_102.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
   - title: "組み立てたもの"
     images:
       - "img/35tyranno017.jpg"

@@ -19,6 +19,11 @@ speciesEntries:
 figureTopImage: "matsumura034.jpg"
 coverImage: "matsumura034.jpg"
 topics:
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_205.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：松村さんの作品](/test/blog/2024-09-18/)
   - title: ""
     images:
       - "matsumura034.jpg"

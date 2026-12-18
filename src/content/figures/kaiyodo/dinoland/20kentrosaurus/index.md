@@ -4,6 +4,7 @@ description: ""
 contentType: figure
 species: "ケントロサウルス"
 maker: "海洋堂"
+coverImage: "blog20240915_182.jpg"
 topics:
   - title: ""
     images:
@@ -15,4 +16,9 @@ topics:
       - "/images/blog/08b9a87dba02e081cc5d6b9e636388f678f9be542d4fb3c8978350068564ac6b.webp"
     comment: |
       出典：[わけあって絶滅しました。展 【フィギュア編】](/test/blog/2022-08-31/)
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_182.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
 ---

@@ -44,4 +44,9 @@ topics:
       - "/images/blog/a2524fb519e44a75ad2a883070fcdc954f384a82ceedbe609c28f88644bd4710.webp"
     comment: |
       出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１](/test/blog/2021-08-27-3/)
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_180.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
 ---

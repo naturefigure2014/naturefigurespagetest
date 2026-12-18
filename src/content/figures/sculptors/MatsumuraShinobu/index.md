@@ -36,6 +36,8 @@ figureIds:
   - sculptors/MatsumuraShinobu/oo-suzumebachi
   - sculptors/MatsumuraShinobu/tyrannosaurus5
   - sculptors/MatsumuraShinobu/tyrannosaurus6
+  - sculptors/MatsumuraShinobu/sue
+  - sculptors/MatsumuraShinobu/tyrannosaurus-hatching
   - sculptors/MatsumuraShinobu/allosaurus
   - sculptors/MatsumuraShinobu/giganotosaurus
   - kaiyodo/dinotales/dinotales_polystone/carnotaurus
@@ -55,6 +57,8 @@ figureIds:
   - sculptors/MatsumuraShinobu/lambeosaurus
   - sculptors/MatsumuraShinobu/pteranodon
   - sculptors/MatsumuraShinobu/rhamphorhynchus
+  - sculptors/MatsumuraShinobu/dimorphodon
+  - sculptors/MatsumuraShinobu/stenopterygius
   - kaiyodo/dinoland/elasmosaurus
   - sculptors/MatsumuraShinobu/smilodon
   - sculptors/MatsumuraShinobu/megatherium
@@ -103,6 +107,8 @@ lineupGroups:
     figureIds:
       - sculptors/MatsumuraShinobu/tyrannosaurus5
       - sculptors/MatsumuraShinobu/tyrannosaurus6
+      - sculptors/MatsumuraShinobu/sue
+      - sculptors/MatsumuraShinobu/tyrannosaurus-hatching
       - sculptors/MatsumuraShinobu/allosaurus
       - sculptors/MatsumuraShinobu/giganotosaurus
       - kaiyodo/dinotales/dinotales_polystone/carnotaurus
@@ -122,6 +128,8 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/lambeosaurus
       - sculptors/MatsumuraShinobu/pteranodon
       - sculptors/MatsumuraShinobu/rhamphorhynchus
+      - sculptors/MatsumuraShinobu/dimorphodon
+      - sculptors/MatsumuraShinobu/stenopterygius
       - kaiyodo/dinoland/elasmosaurus
       - sculptors/MatsumuraShinobu/smilodon
       - sculptors/MatsumuraShinobu/megatherium
