@@ -534,6 +534,7 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
 .maker-detail-hero--compact > div { align-self: center; padding: 12px 20px; }
 .maker-detail-hero--compact h1 { display: inline-block; margin: 0; padding: 6px 18px; border-radius: 12px; background: #fff; color: #111; font-size: 1.9rem; }
 .maker-detail-hero--compact p { display: none; }
+.maker-detail-hero--compact .maker-detail-hero-english { display: block; margin: 4px 0 0 18px; color: #111; font-size: .8rem; font-weight: 700; letter-spacing: .12em; }
 .maker-series-detail-hero { min-height: 112px; }
 .maker-series-detail-hero::after { background: linear-gradient(90deg, rgba(13,61,42,.88), rgba(13,61,42,.34)); }
 .maker-series-detail-hero > div { padding: 12px 20px; }
