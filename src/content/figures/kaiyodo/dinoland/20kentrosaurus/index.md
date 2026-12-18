@@ -15,7 +15,7 @@ topics:
     images:
       - "/images/blog/08b9a87dba02e081cc5d6b9e636388f678f9be542d4fb3c8978350068564ac6b.webp"
     comment: |
-      出典：[わけあって絶滅しました。展 【フィギュア編】](/test/blog/2022-08-31/)
+      出典：[わけあって絶滅しました。展 【フィギュア編】](/test/blog/2022-08-31-2/)
   - title: "海洋堂と恐竜フィギュア展"
     images:
       - "blog20240915_182.jpg"

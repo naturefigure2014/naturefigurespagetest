@@ -1,59 +1,64 @@
 ---
-title: "静岡⑤ 竜ヶ岩洞"
+title: "静岡④ 沼津深海魚水族館"
 date: 2021-12-11
 category: note
-legacyPath: "/blog/blog20211211_2.html"
-coverImage: "/images/blog/4e690088f9442cb9045c0b191bb3da938e9791e3809b3758b404a5d8121460b0.webp"
+legacyPath: "/blog/blog20211211.html"
+coverImage: "/images/blog/f09cb197aea99d394c4177b682f373338b8b00b29ecf66417761b98d11409c49.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-静岡旅行４日目、最終日。<br>
-名古屋に戻りつつ、浜松の竜ヶ岩洞（りゅうがしどう）へ来ました。<br>
+引き続き静岡旅行。<br>
+伊豆を後にし、沼津へやってきました。<br>
 <br>
-<a href="../2021-08-21/">高知ですっかり鍾乳洞の魅力に取り付かれ</a>、他にも鍾乳洞はと探したところ、なんとこんなに近くにあったとは。</td>
+到着後、まずはサカナを食らう。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_002.jpg">
-<img height="283" src="../../../images/blog/4e690088f9442cb9045c0b191bb3da938e9791e3809b3758b404a5d8121460b0.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_003.jpg"><img height="283" src="../../../images/blog/767445512a413866412462b5751b3f76d7d1e9a91474272b253408b2e7c3cbc3.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_179.jpg">
+<img height="283" src="../../../images/blog/f09cb197aea99d394c4177b682f373338b8b00b29ecf66417761b98d11409c49.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
 </tr>
 <tr>
 <td class="comment">
-ホームページによると、 「2億5千万年前の石灰岩地帯に形成された
-総延長1000ｍを越える東海地方最大級の観光鍾乳洞」とのこと。<br>
-突入します。</td>
+やはり沼津は海鮮が美味い。<br>
+<br>
+そして目的地、沼津深海魚水族館へ行きます。<br>
+平日とはいえ、日曜と祝日にはさまれた日だったためか、入場まで３０分ほど並びました。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_008.jpg">
-<img height="283" src="../../../images/blog/8d7091d8d7c94e1d898e6503b7398b4a2800f662834aa1ae2e3110ddd9d3024a.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_011.jpg"><img height="283" src="../../../images/blog/061a1f5ed98bec00e449fc562424e28ebc4ed7d0ce863b873533b6c2bc8eab77.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_180.jpg">
+<img height="283" src="../../../images/blog/95d2e2686b847093615bf0474852e6fda9a161c11ffe091c0e76ca22d0035ffa.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_182.jpg"><img height="283" src="../../../images/blog/4de49f1ee82dc3ef937a206cebba94900723e7ca4deb1ef078ae28aecce56af2.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
 </tr>				<tr>
 <td class="comment">
-1,000mのうち、400mが観光用に整備されています。</td>
+来館は３回目ですが、ブログにしたためるのは初めてのはず。<br>
+１階は深海らしい雰囲気になっています。<br>
+<br>
+珍しい生き物たちがたくさん。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_035.jpg">
-<img height="283" src="../../../images/blog/19807d794c3076a80de4d0b8a0b6eacbccf5801df1ee5212a4492546054945e7.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_029.jpg"><img height="283" src="../../../images/blog/02baeea5706d628a90367ea17792ebf190138592ad4f9ab9cf04dcaf2b8383ac.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>				<tr>
-<td class="comment">
-雨水で削られた鍾乳石を、何かの形に見立てるというのは鍾乳洞あるある。<br>
-写真はワニの形と、考える人。</td>
-</tr>
-<tr>
-<td class="comment">
-カーテン状の鍾乳石が美しい。</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_361.jpg">
+<img height="283" src="../../../images/blog/b4f527e4537f56ccdcc4c94f7bd64586a831fe992c607e9c97895cc4ccc3fac4.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_362.jpg"><img height="283" src="../../../images/blog/54eea368569f8d2ec5bb0298d10ba1cc438a15a2e85ab3b6c68cbd6506b262af.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_052.jpg">
-<img height="283" src="../../../images/blog/5ec8828cfd39c99842df671410aa1f65a1e812961c6676effeadc71a2a95c93c.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_056.jpg"><img height="283" src="../../../images/blog/9e18dae3e809fd064f6d0c8078cca5ea1c06cd2f93e85976ccbdc02a83bb2f0b.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_360.jpg">
+<img height="283" src="../../../images/blog/66a3f273c3c1763964c08663e7901580a9c0b9eea9245df1123f9178227bd9ef.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
 </tr>				<tr>
 <td class="comment">
-鍾乳洞が美しく水面に映ることから「天女の鏡」と命名されています。<br>
-すばらしいネーミングセンス。</td>
+バリエーション豊かな深海生物達は、日本一深い駿河湾から産地直送されています。<br>
+展示されている生き物はいつも変わるため、何度きても面白い。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_341.jpg">
+<img height="283" src="../../../images/blog/7c151f075ac02d6663ad25994f439f5291bebd479b8d00d2f234f4c08addb971.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_339.jpg"><img height="283" src="../../../images/blog/728a0c77af3669b9e11728ce1f356fa815cea97170bbb81507eead162e53c363.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>
+<tr>
+<td class="comment">
+タカアシガニの足元にはシーラカンスのオブジェ。</td>
 </tr>
 <tr>
 <td class="comment">
@@ -61,126 +66,69 @@ coverImage: "/images/blog/4e690088f9442cb9045c0b191bb3da938e9791e3809b3758b404a5
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_053.jpg">
-<img height="283" src="../../../images/blog/9fdda564a4be8e70bb226b06e651b375ac0440dae1fa0f6f779a53a87e37b901.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_324.jpg">
+<img height="283" src="../../../images/blog/50da25acc0d9acf23fdf3e80486d6157b202e1b267459e3dcd8ce8deae314a3f.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_327.jpg"><img height="283" src="../../../images/blog/c2ca3e9a3f3c24a3f7876c0f0d87b7b86aec3a735f9a52f6fca7cfe9baf55ced.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
 </tr>				<tr>
 <td class="comment">
-飲んではいけない、「長寿の泉」。</td>
+オオホモラは一番後ろの脚が上向きについているタイプのカニ。<br>
+貝などを背負うらしい。</td>
 </tr>
 <tr>
 <td class="comment">
-落差30メートルの滝は圧巻。</td>
+２階はシーラカンスミュージアムとなっております。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_059.jpg">
-<img height="283" src="../../../images/blog/6af829bb7e08276366224c73d4af4fe0a9dda5fa5fef58d5539a18fbd64b0502.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_060.jpg"><img height="283" src="../../../images/blog/c7f0eba6ef6689a94c6695a4cd87513f65fcabb72fbb5a086e1c78f688518d7f.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_188.jpg">
+<img height="283" src="../../../images/blog/c28ccdc76ddee123f55b4d32998ee41bdc2c7a6b4bfbcc6740fa7b571abf7079.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_202.jpg"><img height="283" src="../../../images/blog/23bb75c4d98762e932a24bfffdcd398d5c5118b0bc05f173b085a1c02ec01c5b.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>				<tr>
+<td class="comment">
+まずはシーラカンスの発見の歴史を学ぶ。</td>
+</tr>
+<tr>
+<td class="comment">
+本館にはシーラカンスの標本が５体あり、最初の２体は「太古の海」ジオラマに使用されています。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_193.jpg">
+<img height="283" src="../../../images/blog/90913bebf27e9f283ca2024a6bbfdfa14d1f5040efab3e8d9ae8067132692d87.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_206.jpg"><img height="283" src="../../../images/blog/9aeede4f2f9039ade18b281a9f900727972039771a676a7ba5d3d1cc36248439.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>				<tr>
+<td class="comment">
+この展示はいつも映り込みが激しく、まともに写真が撮れないのでご注意を。<br>
+その代わり、後ろからはく製をじっくり見ることが出来ます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_208.jpg">
+<img height="283" src="../../../images/blog/bcb1d8e189bbadd0084233e35ab9b52e17214d332d2c462d8699a0bff7e73779.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
 </tr>				<tr>
 <td class="comment">
 &nbsp;</td>
 </tr>
 <tr>
+<td class="comment">
+お次が目玉展示の冷凍シーラカンス。<br>
+世界で唯一の展示方法で２体が並んでいます。</td>
+</tr>
+<tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_070.jpg">
-<img height="283" src="../../../images/blog/f9551b80731ab9fc90102189d1bf9fce5f7252ab534b107c5a92e7d27243f31f.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_219.jpg">
+<img height="283" src="../../../images/blog/c5cfd5c279729c0c805782933fdff34350475804251f71e499cf779a2d43d864.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_229.jpg"><img height="283" src="../../../images/blog/25b5c3ba5de01381ffcb9ee46614314f05305c00d5464411c9887ea2c8726531.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_220.jpg">
+<img height="283" src="../../../images/blog/51e769104d3b912ec188eb0a0ea571b81492a638b066503e631799f363ce4bce.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_232.jpg"><img height="283" src="../../../images/blog/b17ba6eeced11b60556b6707c39d081a39d2431590e0841fc0565efb73057514.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
 </tr>				<tr>
 <td class="comment">
-幻想的だ。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
+ガラス玉ではない目玉や、生々しい大きな舌。<br>
+はく製では見えない部分が良く見えます。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_077.jpg">
-<img height="283" src="../../../images/blog/3ed7d943eecf5380da1be32b6e4a416ca597ff3c991bf82010c30e17764b6c2a.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>				<tr>
-<td class="comment">
-広がる鍾乳洞から「鳳凰の間」と名づけられた場所。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_130.jpg">
-<img height="283" src="../../../images/blog/a14f7975b9c60cec1c5cacee43705c936b7e6156d26827058105f2038bec103c.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>
-<tr>
-<td class="comment">
-壺を使って鍾乳石の成長を見よう、というのは高知でも見たな。</td>
-</tr>
-<tr>
-<td class="comment">
-出口は資料館とお土産売り場に直結しています。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_089.jpg">
-<img height="283" src="../../../images/blog/a0e9e1546ec5cea4b11cc2d620c91752e2e1df2ab2ac8426dea3ba95fc9952cd.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>				<tr>
-<td class="comment">
-地球の歴史、ということで化石も並びます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_094.jpg">
-<img height="283" src="../../../images/blog/905e9c4bced61e91b9a5b5d8f0d7e3ef9e521b3706eee7b8c46910e27c520260.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_098.jpg"><img height="283" src="../../../images/blog/d84a646ad505d27d4555436ec26981a904bae7de4294e901b3d224958d32de44.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_099.jpg">
-<img height="283" src="../../../images/blog/3f1f9e22614325867653afe589bc60450ed97442627deaca25ba41f7f9fc3d72.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_100.jpg"><img height="283" src="../../../images/blog/80dda5cbbb78d16dffee419aac5bd87585a322f9a9928ca1823143ccdb1187dc.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>
-<tr>
-<td class="comment">
-味のある壁画。<br>
-なんか吐いてない？</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_101.jpg">
-<img height="283" src="../../../images/blog/afea073a7f942b17c60f13c83fca473e6bf6ea9fcdf5a8632b55db87782da3f3.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>				<tr>
-<td class="comment">
-ほんのわずかな恐竜成分でしたが、お土産売り場は恐竜まみれ。<br>
-気になるおもちゃを発見。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_104.jpg">
-<img height="283" src="../../../images/blog/f861ef04a5792ba3d96c52ca378906b0cc990878a89762c59371763a32deb1eb.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_105.jpg"><img height="283" src="../../../images/blog/07e70f312bd066f5a71d8cd0963a1666b2ab0abcc04c0c5be82c39547a2f7094.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>
-<tr>
-<td class="comment">
-この手のおもちゃでブラキオサウルスでもなくディプロドクスでもなく、セイスモサウルスとは。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_112.jpg">
-<img height="283" src="../../../images/blog/12ffb220e74264d353bde0be82c7f574db2f1121a1383985b03ad677cb3cfe12.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_111.jpg"><img height="283" src="../../../images/blog/a3be84752fed5a0cae3bbb94cf850e64e7a9a92148eb1b8d2590dc37bae7b194.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_113.jpg">
-<img height="283" src="../../../images/blog/3918687c50a830e6ee532a7e9cb6d4480a4bf5899c8826dc049e8698eb0e1b58.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>				<tr>
-<td class="comment">
-ご当地アイス「マテリア」。<br>
-わさび味を食べてみる。<br>
-後味は完全にわさび。つーんと来ます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_110.jpg">
-<img height="283" src="../../../images/blog/5536b2b53d3f8f0fbec1ddfdbd94ce24dd71ca4b9f09eca946e484bbf1f66c7a.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
-</tr>
-<tr>
-<td class="comment">
-なんでライオンのはく製？<br>
-バブル経済期に日本に輸入された後、各地を点々としてここにたどり着いたそうです。</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_230.jpg">
+<img height="283" src="../../../images/blog/70a68cdc92d13b94fd1cda44f8e24304b43bc47dc4ccf7ffd4856984233b73e4.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
 </tr>
 <tr>
 <td class="comment">
@@ -188,25 +136,113 @@ coverImage: "/images/blog/4e690088f9442cb9045c0b191bb3da938e9791e3809b3758b404a5
 </tr>
 <tr>
 <td class="comment">
-近くの観光スポット、龍潭寺（りょうたんじ）にも立ち寄りました。</td>
+最後の１体は乾燥標本。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_118.jpg">
-<img height="283" src="../../../images/blog/34ec805eca8ae246e1dc9b5fcd4cae7d111a021ae875eaa3f5b9c117c4f82780.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_129.jpg"><img height="283" src="../../../images/blog/2ea70513d48f3f2185e5b16c9709afadd3a9517c2b44406f18591c80207545f4.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_234.jpg">
+<img height="283" src="../../../images/blog/459cf714063d959b9fcd1744109704390a2d048e831dcffa166a75ae594aaac6.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_239.jpg"><img height="283" src="../../../images/blog/adc10ddd45c09db1d4cf087d5557eee34062fb30a8817c0c8684bd2ce7eff7cf.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
 </tr>				<tr>
 <td class="comment">
-美しい日本庭園に息を呑みます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_127.jpg">
-<img height="283" src="../../../images/blog/984378da0950c68cb83ec8ffce82a083f24c1bffba7e3a1bd9730ef174601bca.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211211_122.jpg"><img height="283" src="../../../images/blog/7e7373f3500f0cdbea21f4ba46b0d97eff9a094690783610571840c0d64a7b6c.webp" width="378" alt="静岡⑤ 竜ヶ岩洞"></a></td>
+360度から舐めまわしましょう。</td>
 </tr>
 <tr>
 <td class="comment">
-そんなわけで静岡旅行でした。<br>
-東西に長い県、ということで４日では足りませんでしたね。<br>
-次回は掛川花鳥園、iZooのコモドドラゴンを見たいと思います。</td>
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+このフロアには「プラスティネーション」と呼ばれる、水分や脂肪分を合成樹脂に置き換えた標本が展示されていました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_259.jpg">
+<img height="283" src="../../../images/blog/87b1624eeb85a554f3fe9f6200cece98461dcc34a6710fbcd6d20e91acad7b52.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_261.jpg"><img height="283" src="../../../images/blog/e0611f498747185e44367840a7756781baa5109e3ed6475a275166f256b83a58.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_268.jpg">
+<img height="283" src="../../../images/blog/909f92ede4041f79bdc1c0b61a07545bc4be30b2331185f27c9fa7c4dcc5345a.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_267.jpg"><img height="283" src="../../../images/blog/4542811034895df3f2d3bfeb592173d740bf5dcb6e74f5092b27be70109309bd.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>				<tr>
+<td class="comment">
+生きていた頃の色が失われるというのはホルマリン漬けと同じですが、形や柔らかさは保持されるそうです。<br>
+まるで生きているかのよう。</td>
+</tr>
+<tr>
+<td class="comment">
+最後は深海サメたちの乾燥標本。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_281.jpg">
+<img height="283" src="../../../images/blog/42c68ec2759302ade4971c39dd14eec10aaf5e480ff5c7b8d42e190b69585a76.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_283.jpg"><img height="283" src="../../../images/blog/b899be44e8a26472abbba845047167894a547cc855072b86a6aeaa801fb4c5eb.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_285.jpg">
+<img height="283" src="../../../images/blog/9ccf323dc817264b244c2ed28ce50509baecc3ff8da92fcaac23e81f8350bcba.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>				<tr>
+<td class="comment">
+メガマウスは最近設置された展示。<br>
+2019年に沼津に打ちあがった個体でした。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_288.jpg">
+<img height="283" src="../../../images/blog/844b6c926a6e57f9b4258c311e90b9aa641a5e5d7af0db1e7ef5d5dc748a43fd.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_289.jpg"><img height="283" src="../../../images/blog/ecf03feceb099224efc229a27ed44d6c43248305e17a8262c6d05d9c79068e7c.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+ミュージアムショップでガチャをチェック。<br>
+いきもんもありますね。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_350.jpg">
+<img height="283" src="../../../images/blog/434b7b073becc574e5b72ed5f893aebdbaa92b64cd46096338e9eff1907a1082.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_351.jpg"><img height="283" src="../../../images/blog/2b97441312b0129bc0fb7dbb9855d9d57f38cc03d5ab2730a7c120b4155dd82b.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>				<tr>
+<td class="comment">
+この旅で１回もガチャ回してねぇな、ということでクリスタルキューブを１回。<br>
+謎技術が使用されたお土産の定番、今や３００円とは驚き。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_363.jpg">
+<img height="283" src="../../../images/blog/3e525ae24713f75097b21427f646e0cddeaca08cb388f62d658e997203297703.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ダイオウイカでした。</td>
+</tr>
+<tr>
+<td class="comment">
+水族館を出た後は、以前SNSで見かけて次は食べようと思っていたシーラカンスパンケーキ。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_355.jpg">
+<img height="283" src="../../../images/blog/240644a72739d258e19e930d6e349b8c954c62a017f0eb21b8c82c9ded494349.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_353.jpg"><img height="283" src="../../../images/blog/f2e471ab21cb82af868b07b34a9b39e01922836dc8d50850810de7f8d919924c.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>				<tr>
+<td class="comment">
+シーラカンス型の金型がおもしろい。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_354.jpg">
+<img height="283" src="../../../images/blog/8bf6c1c8c4ff54f695fc7280a2b9e9b2959384b2b76632a4983a5429c13781f8.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20211204_356.jpg"><img height="283" src="../../../images/blog/5d1fbddd2b34e9c362042f2f9d2fc5cce3dab56fd702466ab69160fddec0ad04.webp" width="378" alt="静岡④ 沼津深海魚水族館"></a></td>
+</tr>
+<tr>
+<td class="comment">
+黒い衣はイカスミが練りこんであります。</td>
+</tr>
+<tr>
+<td class="comment">
+流石に１日でバナナワニ園と深海魚水族館は無理がありました。<br>
+沼津の観光は他にほとんどせず、３日目は終了。<br>
+最終日は<a href="../2021-12-11-2/">名古屋に戻りつつ鍾乳洞へ</a>。</td>
 </tr>
 </tbody></table>

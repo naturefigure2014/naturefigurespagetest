@@ -1,426 +1,288 @@
 ---
-title: "夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"
+title: "夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"
 date: 2019-07-21
 category: "kaiyodo-ex"
-legacyPath: "/blog/blog20190721_3.html"
-coverImage: "/images/blog/c45c9abca75b77f0ccf376a292f0857f8a44dee9cfb169ca1d62d08efc911d9d.webp"
+legacyPath: "/blog/blog20190721_2.html"
+coverImage: "/images/blog/b942ffa1d71f672aa73217a7ffb09dcabb54685cc3d700c00a97cdac181d9271.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-ホビー館四万十のレポその３です。（<a href="../2019-07-21-4/">その１</a>、<a href="../2019-07-21-4/">その2</a>）<br>
+ホビー館四万十のレポその２です。（<a href="../2019-07-21/">その１</a>、<a href="../2019-07-21-3/">その３</a>）<br>
 <br>
-最後は資料館と特別展等を見ていきましょう。<br>
-<br>
-その前に、<br>
-</td>
+続いては施設の真ん中に鎮座している帆船の内部に侵入します。この中にはミニチュアフィギュアたちが展示されていました。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_192.jpg">
-<img height="283" src="../../../images/blog/c45c9abca75b77f0ccf376a292f0857f8a44dee9cfb169ca1d62d08efc911d9d.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_190.jpg"><img height="283" src="../../../images/blog/7c76c95aa8151b4fa160755d7c1686ca4b9cff316aff866deb1d0120f6777f71.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_084.jpg">
+<img height="283" src="../../../images/blog/b942ffa1d71f672aa73217a7ffb09dcabb54685cc3d700c00a97cdac181d9271.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_089.jpg"><img height="283" src="../../../images/blog/f1289f3f4426d5997419fd5e2a095a2391f9c3507485b6ab667e14811b93ac16.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ずらっと並べられたミニチュアフィギュア。圧巻です。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_194.jpg">
-<img height="283" src="../../../images/blog/a3aa4a86687554a8a1e76e4effc4067c56d25998292f03a567123a53c2247871.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_195.jpg"><img height="283" src="../../../images/blog/7acf738834bd91c3cbd5a1f73a650c15cf990e1cd5850cc850d7c19837385e40.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_197.jpg">
-<img height="283" src="../../../images/blog/68d6e7075dfc59326e9d90889a0437ece941aad673523539cef518c4c1198046.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_196.jpg"><img height="283" src="../../../images/blog/3dc103c4042e3fded2f928512778d628bd7eb55e08244e9dddafe169584c468f.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_092.jpg">
+<img height="283" src="../../../images/blog/8b0b98eb61830bc2cf987e5f762f9b5416bc90bcea14cf7c0c12a45443465ae2.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_091.jpg"><img height="283" src="../../../images/blog/57ebe968331fabdb8051c10edf424f47700680708d1725b347d13dc1e58ce73e.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-ジュラシック・パークの撮影に使用されたフィギュアたち。海洋堂が所蔵しています。勘違いされがちですが、これらは海洋堂製ではないので、要注意。<br>
-その旨の説明があったほうがいいと思うんだけどなぁ。<br>
-というか、ここに置いてあったら勘違いして当然でしょう。<br>
-<br>
-続いては資料館。</td>
+パッケージの展示も良いですね。かつて新作がないかとコンビニをウロウロしたのを思い出します。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_228.jpg">
-<img height="283" src="../../../images/blog/9e557047eb750e959e8308f8edcb271bd529ca8a0bb96a53f4a377533b2af033.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_235.jpg"><img height="283" src="../../../images/blog/e49d3b849eef718c0eea18a419ad9f53ca3a75394be64361dcd5be7194ea3166.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_233.jpg">
-<img height="283" src="../../../images/blog/dbda5b3279736e3edeac702c42e2b3549dd381fd2073088f7fcf11e169d78586.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_231.jpg"><img height="283" src="../../../images/blog/2fea72d659c55584a5cba252f94c881560bbce6bcdbdef85982d3a9c1e3a7ab3.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_095.jpg">
+<img height="504" src="../../../images/blog/28e78e3ccb85cc060d9d1ff18e9c9b186998ec18bbe72a63e21e182f0e3bacde.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_097.jpg"><img height="504" src="../../../images/blog/2db58c02ab8efafb0965d25162393c8ddcd4781386a90b711b4dfccce74bb5a0.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-資料室には海洋堂フィギュアが付録となった書籍がずらり。販促品もあります。</td>
+これくらい余裕をもって飾れるといいなぁ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_239.jpg">
-<img height="283" src="../../../images/blog/fbc0ab53061b46b46614e5a8120b6e1490996ffabfe63e1f6b94909621e375e1.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_250.jpg"><img height="283" src="../../../images/blog/5919e04ae987310e41e780d73026860e3b1857fecc7e22995408f1a9269e01e3.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_087.jpg">
+<img height="283" src="../../../images/blog/e9bc7dc29de6c0cfe7a889ad8283fdbf7c13ca8650a36dfb5ffd1d36351f64be.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_088.jpg"><img height="283" src="../../../images/blog/4888afd1d592b9f904838fb48e6172fdbf16ca20d2ec0043c6e3a895dabe08a8.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-インスタントカメラにも付いていたのか・・・！<br>
-有名なチョコエッグトランクス。<a href="https://ninjaaquarium.web.fc2.com/anima/chocoegg_gold">付録は金のカメ</a>。おいおい・・・。</td>
+「<a href="https://ninjaaquarium.web.fc2.com/etc/retroclassicdino">レトロクラシック恐龍</a>」じゃないか！だいたいどこの特別展でもスルーなのに！</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_240.jpg">
-<img height="283" src="../../../images/blog/8f80e5c131903e791dab270b48d0207fe18214b4ed04691d6b5fc9d5ad660ce4.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_101.jpg">
+<img height="283" src="../../../images/blog/0707d1d78ce16f4312f2d140c17388b0af0e320e5d300b5567e7050999121508.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+恐竜達。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_105.jpg">
+<img height="504" src="../../../images/blog/6d9d52202fdc3d35daaaafa7ff2409cd743eaa4a27b7d725fe2dce3613969053.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_102.jpg"><img height="283" src="../../../images/blog/727cb76edbc7e574a4a0173953de4d9976355a9f4fbdcb19fd1049b6465d1aa6.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-HJ、フィギュア王、などは手にとって読めます。じっくり読みてぇ・・・。</td>
+旭山動物園はラフ画も展示されていました。初めて見たような気がします。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_249.jpg">
-<img height="283" src="../../../images/blog/8d107cd5cbbeb4b5eef88b82d61222332ae4bdd4bc758e524c3b6c047ba53345.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_108.jpg">
+<img height="504" src="../../../images/blog/e1056cebe4bd89af26ff1e10d230dfa311264ba5bad4e2ac220e01c02b17802a.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_110.jpg"><img height="504" src="../../../images/blog/290aeed51306cc35e413744a02c37e454b1f32f9defe5ad647f4adb631c76533.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-「小学二年生」を読む２７歳・男性・会社員。</td>
+ダイノテイルズも大体ありました。全プレのシャモティラヌスと<a href="https://ninjaaquarium.web.fc2.com/dino/dinotales_2002_seismosaurus">WF記者会見配布のセイスモサウルス</a>もあれば完璧なんだけどなぁ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_241.jpg">
-<img height="283" src="../../../images/blog/b7fda5d2dc87416e2ae8a4810be38acc6c713e99a148e5a388c10f3c12b0aef0.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_242.jpg"><img height="283" src="../../../images/blog/a10a98b0093a88135ebe273b401706edaa1e4b80a2a93638055945adb8ffc43a.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_116.jpg">
+<img height="504" src="../../../images/blog/1117a27ae2ff94fb86a407d0be9088c88b4ecea4a240105f2e5eaca2ec8f3b43.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_117.jpg"><img height="504" src="../../../images/blog/a9723f19c3697900831a3d1aab4fa8afeca21f9d8a6b4d36f27c1dfb24d096d4.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-書籍風にディスプレイされた「<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/fabre">ファーブル昆虫記</a>」のフィギュア。何だこれ初めて見た。</td>
+もちろんアニマテイルズも。やっぱりハブられる「<a href="https://ninjaaquarium.web.fc2.com/anima/wagaten2">わが天</a>」。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_237.jpg">
-<img height="283" src="../../../images/blog/bac3ff9f34e7e313689865b40db10f6d96239f34d2c04008b339bd95fb8c44cf.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_122.jpg">
+</a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_120.jpg">
+<img height="283" src="../../../images/blog/c7dec764bb95f8f0a7e600fe330c07cc7dc4b6f5ea8c1f6e9d58650e14cda83b.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><img height="283" src="../../../images/blog/e41c0a958c53b6a0bd520cdad864b76212f1468da4bfa96af0fec3c36b642212.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></td>
+</tr>				<tr>
 <td class="comment">
-松村さんのサインとイラスト発見。</td>
+２階（?)にも続きます。ご当地モノや博物館モノがずらり。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_193.jpg">
-<img height="283" src="../../../images/blog/ecc434c1f6597ca2306217c1013fbc6478b0b4aa782332cd8caad0f633e92a7a.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_198.jpg"><img height="283" src="../../../images/blog/9f1bce4d70dfd871274d0284f8801ba91a264376b4ad91b92af9893134f9d8a2.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_124.jpg">
+<img height="283" src="../../../images/blog/b6baed77d7339589242522f04b9ccd6ea18f0f8b2fec884b423ce0f698e91628.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_129.jpg"><img height="283" src="../../../images/blog/1578223d740f89490d423b301938f288f7d2560bd051a41faabf6bb4b03ddfb8.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
 </tr>
 <tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_127.jpg">
+<img height="283" src="../../../images/blog/73b3ebe4998d9e8643d5678b8fdaa7994c45f02ff2e6848f349ba6d52f84fd4c.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_131.jpg"><img height="283" src="../../../images/blog/04570202a9e8a6e360b1f601fded935358cecc8ebedfed41c7d035895dbb3fba.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-この夏の特別展は「ミニチュアフィギュアEXPO」。</td>
+ほとんど出回らない「週刊世界の博物館」付録のレプリカフィギュアたち。<br>
+プレミア化した海のエジプト展ももちろんあります。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_199.jpg">
-<img height="283" src="../../../images/blog/fa558fccf98aab9755ee4e79338d12cc06a5ac583a31d8fe643e811529397a4c.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_201.jpg"><img height="283" src="../../../images/blog/b1547d2f99f6af758a9e588a4be328f1df3a4c8eeb2e213e385a733407cd21a8.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_133.jpg">
+<img height="504" src="../../../images/blog/0c1a5d42acc8149ad7110040048c5461803b52a2471637444bf4370c80aff834.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_335.jpg"><img height="283" src="../../../images/blog/a31ab078a3d5ddf2b0b2e8474abddf3c1e86bfc1ed180e0b2b870b067944c1db.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-もちろん始まりはこのシリーズ。</td>
+科博や大英博物館の公認フィギュアももちろんあります。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_202.jpg">
-<img height="283" src="../../../images/blog/ef8a390380f428ff0a9649cab5e69a14391fcda0c3a25f07fccd1fb5c6264c18.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_204.jpg">
-<img height="283" src="../../../images/blog/50993970a9641806811dfa4ae7bf5fa2316b2bd3714bf9a0db008bb6429a507a.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_203.jpg"><img height="283" src="../../../images/blog/2e1ceaea9e1f339606b8b8f24bbca4819201dba2cfb4c6ee80bcaaa3232d315f.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_135.jpg">
+<img height="504" src="../../../images/blog/faf30ccf9f9135fca7565746c6c4115512353b5c5d2045c3c78f270347be1984.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-これがすべて、一人の造型師によるものというのは改めて驚きです。</td>
+たる型ケースに配置された王立科学博物館。なにやらワンフェスで動きがありそう。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_207.jpg">
-<img height="283" src="../../../images/blog/60a67c6cab11a85631e5ddf67cbb907f47547e0a990e96b13358e95a05b62451.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_136.jpg">
+<img height="283" src="../../../images/blog/7bb1f1258f98047448d23577e2eb7d3707310977b2fe948fa7e3150fa071250f.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_336.jpg"><img height="283" src="../../../images/blog/feec57116e022d4f8707d67d8665ebf6c747b9db7cd7048ccbc8f73fff921588.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/reddataanimals">レッドデータアニマルズ</a>は販促品とともに展示。</td>
+最近再販された風神・雷神の初版。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_208.jpg">
-<img height="283" src="../../../images/blog/b610d5d63b555f33c7e17955e524f312e122622a89961c81e5a25f801bd83b7b.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_210.jpg"><img height="283" src="../../../images/blog/8531ec513c01b0d2e5b085cbddbc06e676e5bde1ec4fc7ca7b379b71292452dc.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_137.jpg">
+<img height="283" src="../../../images/blog/cb68198372fe022dc3fd9996fd7df4e4b38d2301270818a04c4e3e5c1e3c2e7f.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-ミニチュアフィギュアを使ったジオラマ。最近こんなサル話題になりましたよね。</td>
+アニメキャラクターたちもいます。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_212.jpg">
-<img height="283" src="../../../images/blog/c0da90eb060d412bb8e19f884fccf106458bcb27c7275ec6e8146b5e71bb29fa.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_213.jpg"><img height="283" src="../../../images/blog/f49cf69b2a3e156468930b6b26122ebebbbd53a3c54ae6ea673f407ae34c5f65.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_139.jpg">
+<img height="283" src="../../../images/blog/92761c6d472a155477054fbdac81250e528bc1e1cad3f7e80850059bd68abca7.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_140.jpg"><img height="283" src="../../../images/blog/9e6c4dcc9b7fdef4ef046515a624976fb617e896633476aec7397494c4d1adf4.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-こちらも販促品でしょうか。</td>
+高校～大学でどっぷりハマった物語シリーズ。進撃の巨人。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_214.jpg">
-<img height="283" src="../../../images/blog/0642dfabca8dd830485a2d8a6bb6d0f8a52a7507965a7a1cf374fe20c638755c.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_216.jpg"><img height="283" src="../../../images/blog/9f0f7345217047327486ce46ed41be59f5394753dded80de7fa0a700c6b14158.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_141.jpg">
+<img height="283" src="../../../images/blog/285a8753d272bb7b51a5dd3caab3da3ec8433c4d81a77882585c0c6df5726985.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_342.jpg"><img height="283" src="../../../images/blog/420c614fa3fcfcaee5966709f64139cbf9844dbdffd217853fbae0283ca71517.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-アクアテイルズのコーナー。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_218.jpg">
-<img height="283" src="../../../images/blog/e5d17443f93da7c51029cefd010ec35073d167b4ae6a2b51e5b0d886e74b8019.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_219.jpg"><img height="283" src="../../../images/blog/8406f926dfcce9ed39e77844a6e7903a04459f6a1d54142cf853b6cd1bf2dc6f.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_220.jpg">
-<img height="283" src="../../../images/blog/5ea5040890675a160eedf45d5c93b1b60300255610ee0050ba5962ccadaff539.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_221.jpg"><img height="504" src="../../../images/blog/74855a3ecd3e5875b0bbe029095ff530802260243155d1c30fc443f26e7eaaa2.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td class="comment">
-<a href="https://ninjaaquarium.web.fc2.com/aqua/enosui/enosui1">江ノ水</a>のコレクションBOX、<a href="https://ninjaaquarium.web.fc2.com/aqua/komekko1">黒潮コメッコ</a>のBOX（販促品）、限定版含むパッケージそろい踏み。展示会に並ぶのはどれも珍しい品々。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_223.jpg">
-<img height="283" src="../../../images/blog/1f8def5304866c936d24fddbfd0110abc1444e06fe505359205368870990b909.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_225.jpg"><img height="283" src="../../../images/blog/ed189e0b65c06a7697182a071a1d6906128d8b7d09cc1d4ba67bef90b623620e.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td class="comment">
-なぜか<a href="https://ninjaaquarium.web.fc2.com/aqua/zuroku/zuroku5">５弾</a>がない図録。<a href="https://ninjaaquarium.web.fc2.com/aqua/sunshine">コブシメ</a>は間違い。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_256.jpg">
-<img height="283" src="../../../images/blog/013160ea4dd7d11cd6342b97fc0b71d89f9cd18d0d9ea195d18b24084ece6947.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_255.jpg"><img height="283" src="../../../images/blog/ad7639a84b6429c659f24eab933ed1f3d81b0bd2504d61ccaf5de27e91bf1162.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td class="comment">
-看板にいるのに展示にいないぞシャモティラヌス。<br>
+ミイラと古代エジプト展の看板もありました。<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/Mummy_the_inside_story">バーチャルマミー</a>が販売された特別展ですね。<br>
 <br>
-ここでダイジェストでばばっと。</td>
+いたるところにフィギュア、最高かよ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_252.jpg">
-<img height="283" src="../../../images/blog/431324f638730dd62a71cc9c527d5c9eee83ac5b7021aa8c07ae08d65aec051f.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_254.jpg">
-</a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_253.jpg">
-<img height="283" src="../../../images/blog/fa68c1129155f484184435c7c7e0ea27bf3a14be610525457df9a71a23493a55.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><img height="283" src="../../../images/blog/da33035eb552fa7fb0fbbc59782077d48f47969fcfdaba198e6113c61d2428c3.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_260.jpg">
-<img height="283" src="../../../images/blog/62e57a379f65d2e4b0200a37549d04860ab0cd3db1f7cdf1f348f9b397976e99.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_258.jpg"><img height="283" src="../../../images/blog/d3e65ebe7e41bc5859f46ac8950f8bf0983f86063ac9ae34dc7fac711e9818f6.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_262.jpg">
-<img height="283" src="../../../images/blog/da2afd2522586e3adf7a4bec1ef80e7d4998c34a0404b3a5eba985e5fa5d20a4.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_263.jpg"><img height="283" src="../../../images/blog/95de8ff146eb83e0c24901bbfed780c7812b93a63ab264d29faf0a2f09df6e06.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_266.jpg">
-<img height="283" src="../../../images/blog/e0db0a8a0c3f4274f02f95388585d822b19b03c3e5f94b320afe3490f9ace205.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_265.jpg"><img height="283" src="../../../images/blog/3767a2a2ded35354c01a45eeb3562e802da27b7f632bbdfb3c90685644f4cf56.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_144.jpg">
+<img height="283" src="../../../images/blog/27d4072b2c8ea6b799861928381bda2e6b25c364787a6624d12501f2c5260e84.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_143.jpg"><img height="283" src="../../../images/blog/a4b8db23a35c2b000fecfd9f812299d5acb8ba4bcf31c6ce0d469a77182599a5.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-個人的に「おお！」となったのが「<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/ouritsu1">王立科学博物館</a>」の海外版（博物館で販売）。海外版はブラインドパッケージではなく、中身がわかる仕様で販売されたようです。ちょうど先に出てきたファーブル昆虫記のように、ブック風ブリスターですね。中身も見たかったなぁ。</td>
+甲板に上がればミュージアムが一望できます。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_270.jpg">
-<img height="283" src="../../../images/blog/d841b9911530e94cf0545a8b9215703412271f5b98b5b454c2f2923074d4bce9.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_146.jpg">
+<img height="283" src="../../../images/blog/4a3f470469300537338ca61c4d3eec34efb79de07a8b01626f73aa10bc598343.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-少し戻って、体育館のステージに続きます。こちらは２０１３年以降の、カプセルQを中心としたカプセルフィギュアたち。</td>
+ちょっとヤバめなコーナーもちらり。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_271.jpg">
-<img height="283" src="../../../images/blog/89c9efcfef37860a82fc1351c2febc48d56cfc3a67b11e164d8ad353bd9ef6e1.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_272.jpg"><img height="283" src="../../../images/blog/35a46c10e0e22d09ea321adca1d34720d600a261ed0ea78c901edbf734d0da5a.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_278.jpg">
-<img height="283" src="../../../images/blog/8003cea0ce2d08034d713614d7ba08a01d5990ca0859bc7fb22a74324fa4ab9d.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_273.jpg"><img height="283" src="../../../images/blog/44c8e29517b8b1a8aead6afd71e2be1d71fa8470231bc12110d41341a8b6d84f.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_278.jpg">
-</a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_287.jpg">
-<img height="283" src="../../../images/blog/cd658bfde0e243723b155a795a549e000aa92dd03388930c2fe559af8dc16846.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_290.jpg"><img height="283" src="../../../images/blog/3fde058ef5f06b5b4106d492cd3ac7b57dd28e74221f14ff40d61ea64a86b90b.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_292.jpg">
-<img height="283" src="../../../images/blog/6d186b2bf62b6704a942b4dddaf154f62a5b3c8e3ed22abbffb1ad51fea05c23.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_296.jpg"><img height="283" src="../../../images/blog/2e919b3dba65f99d47b1ec63938b1821d94dc64f7cb0140618081b23d6422dd9.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td class="comment">
-たくさん出ましたなぁ。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_299.jpg">
-<img height="283" src="../../../images/blog/6dbf340f2449cd8fe2a17b167ca82fa643115b4e2e4d45c1d90fc1d3ade252b7.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td class="comment">
-アベンジャーズは全部見ました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_303.jpg">
-<img height="283" src="../../../images/blog/d4ffb0636b8ef9c5fcc92306697254e60364b749ce10ea15f65f9a20f72c9241.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td class="comment">
-仏像たち。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_322.jpg">
-<img height="283" src="../../../images/blog/7e086e42c83821445649e45321d89e23de193be084bba5b2087d684abfb47201.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_324.jpg"><img height="283" src="../../../images/blog/bc4e586adbc751434153b0b73750758867f9d3544aaf5cef8d3bf6c11ec2158f.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td class="comment">
-ここで一旦、塗装教室。<br>
-めずらしくカマラサウルスがいました。いつもどおりレジン製かと思いきや、ソフビ？っぽい柔らかい素材。<br>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/dinoland/100mm_model_dinoalive">
-DinoAlive版</a>と同じかな？<br>
-塗装の出来はイマイチなので、塗りなおしてアップします。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_325.jpg">
-<img height="283" src="../../../images/blog/9a70ba958f9598426cf2aaa51af0a76a7e0db482834f2c57ec49aded8afbb94b.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td class="comment">
-足元に<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/kyoryuhaku2004">ミクロラプトル</a>の化石あった・・・！これは塗装教室しないと気付かないでしょう。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_333.jpg">
-<img height="283" src="../../../images/blog/5569fb60c9e82b559481130e7d8384ffc32492d3dfb8eb49618a315727315556.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td class="comment">
-おれが一番遠いぜ！と思ったら関東民もいました。<br>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_147.jpg">
+<img height="283" src="../../../images/blog/10527140027a3caf40d3139a6eedf422d97249d21db75992d865a960e01524bc.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
+<td class="comment" id="matsumura">
+船を降り、最後は造型師別のコーナー。<br>
 <br>
-続いてガチャコーナー。</td>
+松村さんの作品は２ケース分展示されていました。すばらしい。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_350.jpg">
-<img height="283" src="../../../images/blog/bf09b8d965c13ba6e115f2a025f43cbb9f544bdf373436a86e2cccfadbfea43b.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_351.jpg"><img height="283" src="../../../images/blog/3d1d75116b03255070a1a1fef18df1c1e78074ca82f86ab00a08d3a0905f9f13.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_352.jpg">
-<img height="283" src="../../../images/blog/6863ab2038c68f56a61d1a6a352dc5ba0869f71c6a99d1caaa90c889558aeeba.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_353.jpg"><img height="283" src="../../../images/blog/d90b5a41dc58a93c839da03ea1d98dcda6ca0daa7b7b909cc556ef0c16e6b223.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_355.jpg">
-<img height="283" src="../../../images/blog/fc96f35a3bf6b83364ce16aa8ccd4f7ca52b62ace33e7a92473d76d411459e16.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_356.jpg"><img height="283" src="../../../images/blog/1a6310fd4e9b78b66cea8716e8407b43ca65cb52b5dd1b9b4cc71d266d1c8cd2.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_153.jpg">
+<img height="283" src="../../../images/blog/3bf38c7324ecfcbe3562e5a0dcc5afd2799f75e4918697f3ea3ea7a201b4f374.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-思ったほど古いのはありませんでしたが、日本の動物シリーズがあるのは貴重かも。<br>
-いまだ持っていない「カワセミ（雄）」や「ツチノコ」狙いで何回か回しましたが、残念ながら出ず。</td>
+まずは古生物と現生の陸生動物のコーナー。ヨダレが出ます。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_306.jpg">
-<img height="283" src="../../../images/blog/23669fde47ea98edfcb850028ca4c76ddf53d4704bdb0275129f12453048fec1.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_156.jpg">
+<img height="283" src="../../../images/blog/3962aabeb573814b023495fee93e96316ca9117c9c40223bf04ee4bd4f26c7a9.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_158.jpg"><img height="283" src="../../../images/blog/2d53ac956c746a5fa147808afdd427bbeca7f946ab84f1a1a2310337a8e2669e.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-最後はミュージアムショップ。<br>
-上の看板はショップの宣伝ではなく、数年前のワンフェスでの看板なので、カッパフィギュアはここには無いので注意（紛らわしい・・・）。それらはかっぱ館で買えます（買った）。</td>
+メイオラニアのキャプションには「キット原型」（！）<br>
+キット用の型取りしてから塗装、HJ掲載だったのかな。<br>
+<br>
+死ぬまでに欲しいシリーズのひとつ、カルノタウルス。<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK">HLK</a>では奥のほうにあって見づらかったのでうれしい。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_307.jpg">
-<img height="283" src="../../../images/blog/7275c93b34168839b679ae1dd28415f19f2ec302d2a61b893353661cb31834f1.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_308.jpg"><img height="283" src="../../../images/blog/d89b4bdd251795f214224cdf609d07796fd11f5866b6642c5fa1f91e359550c7.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_309.jpg">
-<img height="283" src="../../../images/blog/a27e2319228fb8089ca1336ebb66c126f1ba72dd4a98edb8950485df0f98a373.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_317.jpg"><img height="283" src="../../../images/blog/08f149147fab60659d755a11b24e957df5a44a810da0f7ff8741deafe6d56430.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_160.jpg">
+<img height="283" src="../../../images/blog/daeea1b6d53653a059bb161d39c9dab0989d07339ae6c12fdafd11c3923f7e21.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_161.jpg"><img height="283" src="../../../images/blog/46ad720874a6fb17ec27609b685cee3c46406717efaf02c3a791d190d221c0df.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-<a href="../2019-02-10-2/">冬のワンフェス</a>で販売されたものや、ゴルゴサウルス胸像もありました。</td>
+スミロドンは黒壁のミュージアムでも見えますが、<a href="https://ninjaaquarium.web.fc2.com/masterarts/matsumura/img/matsumura052.jpg">照明の関係でとても撮りづらかった</a>ので、こちらは明るくて助かります。<br>
+<br>
+ランフォリンクスは初めてみました。かっこいいなぁ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_319.jpg">
-<img height="283" src="../../../images/blog/6a577e74b85a4bafcf444f9a5cbb85a76bcc57b1638939cd54764246a68994d6.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
-</tr>
-<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_162.jpg">
+<img height="283" src="../../../images/blog/70013828acde2c8f6662813e709d2312cec2ddc2f6b24a0658511ab06cafb314.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_163.jpg"><img height="283" src="../../../images/blog/1fdd8e743157ff68150124f8abb5195097a25c0d578150185bcc7cdcdc6672e1.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-こちらもワンフェスで販売されたメガソフビのキット。トリケラを購入。<br>
-他にも「こんな古いものが！」というものもありました。気になる方は現地へGOです。<br>
-<br>
-最後に駐車場横の物置場所。</td>
+キーウィとオオアリクイはHJ掲載品。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_360.jpg">
-<img height="283" src="../../../images/blog/a52ccc6cbf2d9fc08020f6a858a1735ed67010338aa9e5c56e20ba742f67e2f2.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_362.jpg"><img height="283" src="../../../images/blog/923f8cd1a1c776f5aed3b655ae611966fc7d047becca2e5e3b1f8b9b464a5356.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_164.jpg">
+<img height="283" src="../../../images/blog/27eebfd91ebefb0ae184f452388f554cd091440273adae199fc4d319582adcbc.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_165.jpg"><img height="283" src="../../../images/blog/bc6f3dd53bbd10246548c666331c1eeeba112dbcc92fcb0ec88adcd85d57919c.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+こちらも死ぬまでに（以下略）なモンゴリアン・ヴェロキラプトル。<br>
+<br>
+トリケラトプスはずんぐりしていますが、すごくかっこいい。塗装って大事ですね。</td>
+</tr>
+<tr id="raptor">
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_166.jpg">
+<img height="283" src="../../../images/blog/a2ab65b865b1741cf1ee70edc44f81109b67329d871c10f9470086ae1771d61c.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_167.jpg"><img height="283" src="../../../images/blog/2f96cf01b2f355f41c08fc35378a470fdff3755a2d92c6e07d4a0463eedd5dba.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+アマルガサウルスは<a href="https://ninjaaquarium.web.fc2.com/masterarts/matsumura/img/matsumura030.jpg">HLKとは違った塗装</a>。<br>
+<br>
+何度も見ている1/35のティラノサウルスはいつ見てもかっこいい。コイツも手に入れたい。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_363.jpg">
-<img height="283" src="../../../images/blog/d6ec0b02cf16c611068021e6e71b7204a311fac2d586fbc1f6dad23704e9052c.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_364.jpg"><img height="283" src="../../../images/blog/dfef6fb675869d4dfd1c2e261fb4c7615daba0ede12d41d45b0fab83ef78735d.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_169.jpg">
+<img height="283" src="../../../images/blog/4b87acd4e57cf007f69f6664a380fc34722dad6afa3cb94660bb69e2c3b8c1e8.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+続いて海生生物のゾーン。見たことのあるものがほとんどなので、ピックアップ。</td>
 </tr>
 <tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_179.jpg">
+<img height="283" src="../../../images/blog/bf3ddb055ed412b3dda2fc6cb0d8806102583e8afc0bf2d49811ec7b8d8972cb.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_175.jpg"><img height="283" src="../../../images/blog/57d0744fcccd4099ff93f1e8f08ed35e87b707c7bee4eb243a4c4e83c1833010.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-このへんも海洋堂製なのかなぁ。<br>
-そういえばカマキリのフィギュアって無いですよね。</td>
+HJ掲載品のカモノハシ。キット化してください・・！<br>
+<br>
+ジンベエザメはMサイズ。</td>
 </tr>
 <tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_177.jpg">
+<img height="283" src="../../../images/blog/845489c796b7f2aee9eec8736ea47c26d53b0f6ee8743da145f26f0f3054be70.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_180.jpg"><img height="283" src="../../../images/blog/6cc820bec9f6337feecbbd7efeed3f70b778c92f518d7a159ca1e46a1f808762.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
 <td class="comment">
-以上、ついに到達した憧れの地、ホビー館四万十のレポでした。<br>
-たっぷり３時間も過ごしてしまい、後の予定はグダグダ（このあとのかっぱ館は駆け足になった）。<br>
-それでも、名古屋からここにこれて本当によかったという思いでいっぱいであります。<br>
+ホホジロザメも近くでじっくり見えます。歯の造形がヤバいな。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_186.jpg">
+<img height="283" src="../../../images/blog/65b10909b9a5fdc41a9a832d3e139173020c676f73828f57a3c9900133d02ec7.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_187.jpg"><img height="283" src="../../../images/blog/abf9f3a3274f7e38638e7b8dfb16668a57d83f119cecc1ca5ba269aa40642e62.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+しれっとケースの上にも置いてあるのはDINOLAND。<br>
+左のブラキオサウルスは分割線が見えないのでブロンズか何かの特注品でしょうか。めちゃくちゃ重そう。<br>
+隣にはカマラサウルスの大行進。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_184.jpg">
+<img height="283" src="../../../images/blog/d976d98ea53cb2e73f7d3801781c9027a948be9489d384566681a76accab7fdb.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190721_185.jpg"><img height="283" src="../../../images/blog/88a5390c443d4e3c36154a37981213f53f8e66e71060b39df5a5a10eed219f48.webp" width="378" alt="夏休み2019② 憧れの地、海洋堂ホビー館四万十 その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+ブラキオサウルスのレジンキットに触れました。<br>
+材料費だけでもすごい額になりそうです。<br>
 <br>
-良い点を挙げると、<br>
-【良い点】<br>
-・普通の展示館とは違った、カオスな展示の仕方をしているため、どこを見ても楽しい。<br>
-・アクアランドのコーナーがある。<br>
-・松村さんのコーナーが比較的デカイ。<br>
-・無料駐車場が大きい。<br>
+豊富な数の松村モデルズでしたが、ネットでちらりと調べてみると、改装前はもっとぎっしりとたくさん置かれていたようです。<br>
+当時の写真をお持ちの我こそはという方、送っていただけるとうれしいです。<br>
 <br>
-ですね。<br>
-しかしながら、本サイト的にはやはり「もっとこうしたらいいのに！」という点もあります。<br>
-<br>
-【悪い点】<br>
-・思ったより施設が小さい。<br>
-・コーナーは他の展示会と同じ流れ。<br>
-<br>
-<a href="http://ksmv.jp/hobbykan/floorguide" target="_blank">
-ホームページ</a>にも書いてあるとおり、「世界的なフィギュアメーカーとして知られる海洋堂の歴史とコレクションを展示するミュージアム」がテーマなので、企業の歴史博物館としての側面がやや強いかなぁという印象。<br>
-<br>
-最近の各地での展示会も海洋堂の歴史がテーマが多いです。<br>
-<br>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_kurokabe/kaiyodo_kurokabe1.html">
-改装前のフィギュアミュージアム黒壁</a>を見てみると、「ジオラマのコーナー」、「ネイチャー系のコーナー」、「怪獣のコーナー」、「アニキャラのコーナー」のようにテーマ別に分かれていて、海洋堂をまったく知らない人でも、その雰囲気で楽しむことが出来ました。<br>
-<br>
-つまり、海洋堂の歴史をたどる「ホビー館四万十」、テーマ性を楽しむ「フィギュアミュージアム黒壁」の棲み分けが出来ていたのですが、<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_kurokabe2">現在のフィギュアミュージアムは改装中のためか、他の展示会と同じく歴史をたどる流れ</a>。<br>
-<br>
-黒壁の新装オープンが待ち遠しいですな。<br>
-<br>
-一番の不満点は、<a href="https://ninjaaquarium.web.fc2.com/masterarts/furuta">古田さん</a>や<a href="https://ninjaaquarium.web.fc2.com/masterarts/shimizu">清水さん</a>の作品が見られないというのもありますが・・・。<br>
-<br>
-長くなってしまいましたが、ここまで読んだコアなファンの皆様、<br>
-こんな「へんぴなミュージアム」に「わざわざ行こう」。<br>
-<br>
-高知旅はまだまだ続きます・・・。<br>
-<a href="../2019-07-21-3/">2日目後半</a>につづく。</td>
+<a href="../2019-07-21-3/">その３</a>へ続く。</td>
 </tr>
 </tbody></table>

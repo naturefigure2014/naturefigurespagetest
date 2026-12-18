@@ -6,11 +6,10 @@ import { siteUrl } from "../../lib/site-url";
 import { resolveBlogCoverImage } from "../../lib/blog-images";
 import { cacheKeyFor } from "../../lib/cache-key.mjs";
 import { blogCategoryLabels } from "../../lib/blog-categories";
+import { compareBlogChronology } from "../../lib/content-order.mjs";
 
 export async function getStaticPaths() {
-  const entries = (await getCollection("blog")).sort(
-    (a, b) => (a.data.date?.getTime() ?? 0) - (b.data.date?.getTime() ?? 0)
-  );
+  const entries = (await getCollection("blog")).sort(compareBlogChronology);
   const nav = (e?: (typeof entries)[number]) =>
     e ? { slug: e.id.replace(/\/index(?:\.md)?$/, ""), title: e.data.title, date: e.data.date } : undefined;
   return entries.map((entry, i) => ({

@@ -23,7 +23,7 @@ figureIds:
   - sculptors/ArakiKazunari/015
   - sculptors/ArakiKazunari/016
   - sculptors/ArakiKazunari/017
-  - kaiyodo/dinoland/stegosaurus
+  - kaiyodo/dinoland/20stegosaurus
   - sculptors/ArakiKazunari/019
   - sculptors/ArakiKazunari/020
   - sculptors/ArakiKazunari/021

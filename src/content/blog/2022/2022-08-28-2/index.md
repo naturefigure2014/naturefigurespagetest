@@ -2,167 +2,237 @@
 title: "海洋堂フィギュア展 in メイカーズピア"
 date: 2022-08-28
 category: "kaiyodo-ex"
-legacyPath: "/blog/blog20220828.html"
-coverImage: "/images/blog/17e281c482a55af09a254fd150bda8cde20be727f5efc8e393797b18294763aa.webp"
+legacyPath: "/blog/blog20220828_2.html"
+coverImage: "/images/blog/4c22a58c74d037c90ea7be616d869060ef97ab01df664e1f64987aa66ef2b79f.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-この夏、二か所目の海洋堂フィギュア展。<br>
-（一か所目は<a href="../2022-08-14-2/">こちら</a>。）<br>
+海洋堂フィギュア展 in メイカーズピアのレビューの２ページ目。<br>
+ページ１は<a href="../2022-08-28/">コチラ</a>。</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■博物館モデル</span></td>
+</tr>
+<tr>
+<td class="comment">
+博物館や特別展の監修を受けた、オフィシャルなフィギュアたちのコーナー。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_029.jpg">
+<img height="283" src="../../../images/blog/4c22a58c74d037c90ea7be616d869060ef97ab01df664e1f64987aa66ef2b79f.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_058.jpg"><img height="283" src="../../../images/blog/53ec889ca614cba35637b94cabca73d50562bfd4dc8dc9102b4578c206c37e72.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td class="comment">
+超高級フィギュア、阿修羅像を先頭に、国内外のカルチャーをテーマにしたフィギュアが集結。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_033.jpg">
+<img height="283" src="../../../images/blog/8f0add32b7b13be313edb6a235548147338374b191167c8b37027c48ede376df.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_036.jpg"><img height="283" src="../../../images/blog/c2265f017298982ca843b7d3db14e77b1ad52a99b3f91b77dc85a87411faf70f.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td class="comment">
+今ホットな岡本太郎フィギュアも並ぶ。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+日本の国宝級たちがミニチュアで勢ぞろい。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_030.jpg">
+<img height="283" src="../../../images/blog/16b4e89e69c29c029927375868905dfcbce509e3b989a1ae73f4f0a6632b060e.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_032.jpg"><img height="283" src="../../../images/blog/413676557304e8d46da36f2f29debdf8eed462401c152b7ce8b34d1562c35722.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td class="comment">
+この「水煙」がいつも気になる。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■おまけフィギュアギャラリー</span></td>
+</tr>
+<tr>
+<td class="comment">
+ミニチュアフィギュアが、圧倒的な物量で観客に襲い掛かります。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_060.jpg">
+<img height="283" src="../../../images/blog/0029e7956218cbc8eb7b76fbda76aa253bcf4ec4e869656e57dd76d4f94eea99.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_083.jpg"><img height="283" src="../../../images/blog/f02c2b4fa730cfd4133751dbc0ccfc543540bac6f6b66eea769af488217ffff7.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td class="comment">
+よく見る段ボール型ケースも名古屋へ出張。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+名作は何度見ても、たとえ所持していても、ついつい見てしまいます。<br>
 <br>
-今回はレゴランド名古屋の隣にある商店街、メイカーズピアで開催された海洋堂展のレビュー。<br>
-<br>
-<br>
-展示会タイトルがやたらカラフルなのは、レゴを意識しているに違いない。
+<a href="https://ninjaaquarium.web.fc2.com/anima/syutenn">週刊日本の天然記念物</a>、<a href="https://ninjaaquarium.web.fc2.com/aqua/zuroku/zuroku1">日本水族館立体生物図録</a>など。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_059.jpg">
+<img height="283" src="../../../images/blog/5587839fb9191fba038ba9a103612399988e64ce3c96fdd584f6985173e3fda6.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_066.jpg"><img height="283" src="../../../images/blog/50fc0f85f334518b919dc1ba3609f4a5179992c2c9cef39801daba63b160a087.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+チョコエッグ日本の動物シリーズなど。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_082.jpg">
+<img height="283" src="../../../images/blog/a955f18b92d2c7d91cebc1ab2470cc0516ea395b58cab9b9494c7b4e1d3059e2.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+これは持っている、持っていないなどと考えながら眺めます・・・。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_068.jpg">
+<img height="283" src="../../../images/blog/0c07d74594d0d52c966fc3cb6875119f39be5635d443e65fc02b64f9cda3ca01.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_069.jpg"><img height="283" src="../../../images/blog/6900d0b086625ad2e76f5acc2ac55a06bcb88dbea6b397cbac09ad5c6cf2b621.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_073.jpg">
+<img height="283" src="../../../images/blog/372cd27467e19398b3f2fd67dcdfe0dfec14f1ef0d6ff38a71d57ee69e90cb09.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_081.jpg"><img height="283" src="../../../images/blog/ad2cf26e6d834cb01b8a7c38a60252a4da58a01ec2271c96faf1cc4676ac9f1b.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+食玩タワー。<br>
+ガチャにはなくて食玩にあるもの、それがこの魅力的なパッケージ。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_078.jpg">
+<img height="283" src="../../../images/blog/1dfcb8a01a5cd56624eff2ca0f0539040793118c414a14841cde66f72bfbeaab.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_079.jpg"><img height="283" src="../../../images/blog/499d6d8f40f8ba070b5df4a5accef280d893c555a07b5aff4ff8e73d4129bc2c.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_080.jpg">
+<img height="283" src="../../../images/blog/d0a7c76fb83de09543138543149b72c930bc77950e107045ddc98bfa382cc2df.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>				<tr>
+<td class="comment">
+バラエティ豊かで楽しい。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■ボックスジオラマギャラリー</span></td>
+</tr>
+<tr>
+<td class="comment">
+最後はジオラマ。<br>
+いつもは写り込みに悩まされて、まともに撮影できないボックスジオラマですが・・・。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_127.jpg">
+<img height="283" src="../../../images/blog/e8123996e1f45a4256d51c7cad2af4b5cb2ea0bd59bea57875b74bf123589921.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_135.jpg"><img height="283" src="../../../images/blog/2cd858d54eedbd43fdcc19ed74b49307c4a00b9409efdd8d2ef6d80dc3498d92.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td class="comment">
+今回は内部に照明が仕込まれており、かなり撮りやすい。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+古生物ジオラマたち。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_129.jpg">
+<img height="283" src="../../../images/blog/35bb9bbb93fe358ab1be19ab2e1abb98b690621e46296f9f7dc96fc9f4e7713d.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_131.jpg"><img height="283" src="../../../images/blog/b5d34a8e7ba97d085d6300a4460c4ef741e32efdd14950ed08001da1f386ef39.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_132.jpg">
+<img height="283" src="../../../images/blog/f90c90fd252680481555503f9692f6fec2f97bee171a0d7e50795f8634b5b6df.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_136.jpg"><img height="283" src="../../../images/blog/6d54367c04e0e0fb9d86870e091d3518c26764394c1a7091394b6dcbc717fb15.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_137.jpg">
+<img height="283" src="../../../images/blog/9870b78f233ca5e4e1a10c79ac8bbf2c5878d7e5c599a94be01a35cb67e0fa8e.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+現生生物たちもいくつか。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_139.jpg">
+<img height="283" src="../../../images/blog/df5cb8c659c5dedad42fb4fdd7135a045a33b866946cc5f765d7226f26b2748e.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_142.jpg"><img height="283" src="../../../images/blog/955a760e72affed75cc081eb20794bf7b5ac330d597eee1d5a1a2f649f5678d6.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+フィギュア展示はこれで終わり。<br>
+展示の流れは「いつもの企画展」といった感じですね。<br>
+最近のフィギュアが展示に組み込まれてないのが、ファンとしてはちょっと残念だったりします。<br>
 </td>
 </tr>
 <tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_001.jpg">
-<img height="283" src="../../../images/blog/17e281c482a55af09a254fd150bda8cde20be727f5efc8e393797b18294763aa.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_004.jpg"><img height="283" src="../../../images/blog/2924a3244d08254bc2d88d58de3ab284e91ebf1351f81c2cce994937a07cc0b5.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+<td class="comment">
+<span class="font_Bold">■グッズ売り場</span></td>
 </tr>
 <tr>
 <td class="comment">
-会場に入ると、まずは大型フィギュアがお出迎え。<br>
-</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■海洋堂フィギュアギャラリー</span></td>
+最後はグッズ売り場を通過。<br>
+フィギュアミュージアム黒壁で見かけるグッズもありますね。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_008.jpg">
-<img height="283" src="../../../images/blog/c7bb94375b86a8e7a2fc12f205a813b0df2c36e9a0cfc1285452ad6a9d64d1ea.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>
-<tr>
-<td class="comment">
-最初は海洋堂の歴史や原型師別の展示コーナー。<br>
-各地の企画展やミュージアムと同じ構成ですね。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_009.jpg">
-<img height="283" src="../../../images/blog/4f19f84f8e5c6485d972276ca3ee28382b687a65171899ace875de655bfc2942.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_039.jpg"><img height="283" src="../../../images/blog/8f64a971566a1fb3b54b9e7a95c78696974b2ed0b019bdff6cbf910905918ccb.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_150.jpg">
+<img height="283" src="../../../images/blog/9dec5b7db0ef45d46d22166cb98ef1a11f5b464caa000af2f355d82838d0a732.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_151.jpg"><img height="283" src="../../../images/blog/ccd9eafc1b18a985dfcdacb8d6aa2b880b722a0290e221f091e4fb210cfda46c.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
 </tr>				<tr>
 <td class="comment">
-ガレージキット時代のネイチャーモデルとして、荒木先生によるDINOLANDのキットが並びます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_040.jpg">
-<img height="283" src="../../../images/blog/ba7307e29f4362f2f79a4d5e29305d47e412c47453cb92c111c7acf3d1867bdd.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_042.jpg"><img height="283" src="../../../images/blog/50d69f1c396bc98793e0db67142330f6a8ddc4d88d42a6fd80b8f89f055b6cdd.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
+当然、ガチャも並びます。</td>
 </tr>
 <tr>
 <td class="comment">
-作品別の展示もありました。<br>
-スターウォーズやエヴァ。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_010.jpg">
-<img height="283" src="../../../images/blog/87ef00c02fb0794e145b06e3b3786c8a5c0636608b0a995bb6599001865b7d87.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_051.jpg"><img height="283" src="../../../images/blog/eeb18d1a76b11cb71f7a54e5ab5627f85f935e18f3fd266a5b57e250e71facaf.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-原型師さんごとのコーナー。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_011.jpg">
-<img height="283" src="../../../images/blog/fcb7482488eb6fe3503086614cb02a1330a10af43e222ee24c733457dfbc2617.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_053.jpg"><img height="283" src="../../../images/blog/f8f592e76bb58d063ad3af17aa1af15d1142b87ac457a02276d5d5ec1340e5e4.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_055.jpg">
-<img height="283" src="../../../images/blog/8970355bf3f210ea6dc429af1039a29541382a32c1c5b364c9bb3863f779ea6a.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_054.jpg"><img height="283" src="../../../images/blog/0189d3d8fbec620681d686835e79b060c719ec0a9b835394d348dca070edbf19.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-松村さんのコーナーは大きく３ケース分確保されていました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_012.jpg">
-<img height="283" src="../../../images/blog/cf55cb43e1cffd25e71e1684595d4004f61ac1277bd62b06af3b96204f947bb9.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-古生物コーナー。<br>
-今回いつにも増して写りこみが激しくて、ちょっと写真が撮りづらい・・・。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_015.jpg">
-<img height="283" src="../../../images/blog/9c85511a93e977d16c672cc0e94ec76581d1bdefcb76c06e07330c7f5a92734d.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_018.jpg"><img height="283" src="../../../images/blog/adb04248933a8fe66864f15a56045fea5384383e9ad04b7082fa9151c80254d9.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_016.jpg">
-<img height="283" src="../../../images/blog/523fa212344229eb5c4b2ff2ddf5c0c931c08c3cfbbdf9c85fe9116bd37ee580.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_017.jpg"><img height="283" src="../../../images/blog/5c42dd39b197040d6cfb087c30b08adfdb6d73188dc8f36b25c3b114641c3fb7.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-水棲生物コーナー。<br>
-名作アクアランドやネイチャーテイルズが並びます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_014.jpg">
-<img height="283" src="../../../images/blog/263c6c94571a51400de19d94385cc1abd8f8488248b2cdd8145d210453d39088.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_022.jpg"><img height="283" src="../../../images/blog/9c55844b47c6514f5ec0498f6a080a1dbd6b7e12c7bd31979601ec3293597f06.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/aqualand/img/AQ-067.jpg"><img height="283" src="../../../images/blog/13bd764b8f6b1f38556023e39dd14463c58b34f481da3e974b2532363898a1b7.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/aqualand/img/AQ-048_2.jpg"><img height="283" src="../../../images/blog/a4d0da70c9ad8837f4d2a83cb7f257e649ee3401373d0f9e27f3322a54c22035.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>				<tr>
-<td class="comment">
-このシャチは初めて見ましたが、よく見る「<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/aqualand/index2.html#48">シャチとアシカ</a>」のシャチと同じかな？</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-陸上生物などのコーナー。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_013.jpg">
-<img height="283" src="../../../images/blog/34a6063c881c6cb9f0db3740fafdc790b3854ad570363fb89a57ad9b45247b65.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_024.jpg"><img height="283" src="../../../images/blog/5014fc6776d5a11d4b7d9dff48d84f523cb6aa7e61cf104c853c34fe5618c5ad.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_025.jpg">
-<img height="283" src="../../../images/blog/56039c552d4567e42818ad1f5d1d453fa83c818334c4aaf5d0d74baa35b9a6c6.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20220828_026.jpg"><img height="283" src="../../../images/blog/45301c95f0b3dae73d8349cddac2ad871824fe5cbc718af77c80eea5340e9fdf.webp" width="378" alt="海洋堂フィギュア展 in メイカーズピア"></a></td>
-</tr>
-<tr>
-<td class="comment">
-カメに紛れて河童もおります。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<a href="../2022-08-28/">次のページへ続きます</a>。</td>
+以上、久々に名古屋で開催された海洋堂フィギュア展でした。<br>
+<br>
+久々に行動制限のない夏。<br>
+次からは遠征のブログが続きます。</td>
 </tr>
 </tbody></table>

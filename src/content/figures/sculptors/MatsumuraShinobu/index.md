@@ -59,7 +59,7 @@ figureIds:
   - sculptors/MatsumuraShinobu/rhamphorhynchus
   - sculptors/MatsumuraShinobu/dimorphodon
   - sculptors/MatsumuraShinobu/stenopterygius
-  - kaiyodo/dinoland/elasmosaurus
+  - kaiyodo/dinoland/20elasmosaurus
   - sculptors/MatsumuraShinobu/smilodon
   - sculptors/MatsumuraShinobu/megatherium
   - sculptors/MatsumuraShinobu/pteraspis
@@ -130,7 +130,7 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/rhamphorhynchus
       - sculptors/MatsumuraShinobu/dimorphodon
       - sculptors/MatsumuraShinobu/stenopterygius
-      - kaiyodo/dinoland/elasmosaurus
+      - kaiyodo/dinoland/20elasmosaurus
       - sculptors/MatsumuraShinobu/smilodon
       - sculptors/MatsumuraShinobu/megatherium
       - sculptors/MatsumuraShinobu/pteraspis

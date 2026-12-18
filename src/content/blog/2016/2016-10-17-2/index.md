@@ -1,144 +1,139 @@
 ---
-title: "京都・大阪旅行③ 海洋堂ホビーロビー門真"
+title: "京都・大阪旅行② 恐竜博2016"
 date: 2016-10-17
-category: "kaiyodo-ex"
-legacyPath: "/blog/blog20161017_3.html"
-coverImage: "/images/blog/4a8e9e950ca6e7338aab68f3841a4603e7668c6496641b15e0f21248345069dd.webp"
+category: "museum"
+legacyPath: "/blog/blog20161017_2.html"
+coverImage: "/images/blog/33289e1376348fa1cbd31e87cd61f5f5bbe5bc854d79a523e050a2ffccc401e6.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-京都・大阪旅行の2日目のつづき。<br>
-<a href="./">前回のブログはコチラ</a>。<br>
+京都・大阪旅行の2日目。<br>
+<a href="../2016-10-17/">前日のブログはコチラ</a>。<br>
 <br>
-16時～<br>
-海洋堂本社の隣にあるホビーロビー門真へ<br>
+この日は過密スケジュールです。<br>
 <br>
-大阪のホビーロビーはかつては日本橋にありましたが、現在は本社の隣にあります。新大阪からは電車で30分ほどかかる場所にありますが、非売品もたくさん展示してあったので行く価値アリです。レジのお姉さんによると、この展示もときどき入れ替えているらしいのでまた行きましょう。<br>
-<br>
-<br>
-小学生の頃にまだ日本橋にあったホビーロビーに連れて行ってもらったのですが、知らないうちに移転していました。こちらでは<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/poly_aquatales1">ポリストーン製アクアテイルズ</a>と模型雑誌「ARTPLA」を購入。</td>
+10時～<br>
+朝から移動、大阪へ。まずは以前から前売り券を買っておいた恐竜博2016に行きました。お隣の海遊館ではデスモスチルス展をやっていましたが、今回は時間の関係上スルー。<br>
+10時開場の一番乗りを狙いましたがファミリーに先を越されました。ぐぬぬ</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK019.jpg">
-<img height="283" src="../../../images/blog/4a8e9e950ca6e7338aab68f3841a4603e7668c6496641b15e0f21248345069dd.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK021.jpg">
-<img height="283" src="../../../images/blog/6bc11e3d2969453d660450dce1b0ebbecdd023dde2d89109342c0fdec0b4f409.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK020.jpg"><img height="283" src="../../../images/blog/c989ed5bdd1b9e59c046bb1243041d9ad3dd55eb370965124cc9a43d0c424959.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK018.jpg">
-<img height="283" src="../../../images/blog/6c1b2c25c186b93f8dab533855a7e9df01a5d896815f0ac8b7cc855a617f9392.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016013.jpg">
+<img height="283" src="../../../images/blog/33289e1376348fa1cbd31e87cd61f5f5bbe5bc854d79a523e050a2ffccc401e6.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a></td>
 </tr>
 <tr>
 <td class="comment">
-建物の上にはよく見かける光景、ティラノサウルスとトリケラトプスのヘッドモデルが置いてあります。<br>
-ホビーロビーから本社も見えます。<br>
+東京会場 2016年3月8日～6月12日<br>
+北九州会場 2016年7月9日～9月4日<br>
+大阪会場 2016年9月17日～2017年1月9日<br>
 <br>
-松村氏の恐竜たち。後ろには「幻想ビバリウム」の記事が貼ってあるように、前はこちらに古田氏のオオサンショウウオやメイオラニアがあったようですが、今はありませんでした。残念。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK034.jpg">
-<img height="283" src="../../../images/blog/a04ad512560e0edd528894ac53dbda50548ff9132d24ef65a0809b4bb821cf97.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK014.jpg"><img height="283" src="../../../images/blog/17f2d1b37199287419e592d74ac37954c6c8a8bb562536cca800c4aa21059a2f.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a></td>
-</tr>
-<tr>
-<td class="comment">
-チョコラザウルス第1弾のキャンペーン品のティラノサウルス。現在販売されているものは若干造形が省略されているらしいので貴重。<br>
+今年の恐竜博は「起源」・「植物食」・「飛翔」・「水中進出」・「赤ちゃん」・「恒温、鳴き声」をキーワードとした展示になっています。今回の目玉は新解釈による新復元のスピノサウルス。これには衝撃を受けました。<br>
 <br>
-チョコラザウルス第2弾キャンペーン品のアロサウルスホワイトカラー。初めて見ました。</td>
+入ってすぐに上映されているプロローグムービーでは海洋堂関連のフィギュアがたくさん映りました。チョコラザウルスをはじめとするたくさんの海洋堂製フィギュア、古田悟郎氏の古代生物(ギャラリーカフェでの展示の様子?)マチカネワニは特に長く映されていました。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK015.jpg">
-<img height="283" src="../../../images/blog/ed3ebf554083765b2184298249ffb03a2b4a20de3b3969c285b57c711c36c74f.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK013.jpg"><img height="283" src="../../../images/blog/5dd3dfe56a8beb3299e013232199b908365b8df6c7385f1ea2f90fbc7e882739.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016015.jpg">
+<img height="283" src="../../../images/blog/71fef571562acface8269b32e9ff46175836e0e84089c0a1811e9d16292d6cb8.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016014.jpg"><img height="283" src="../../../images/blog/3435396e41f55c466f934dff6ff5df9c88e376c7f4fe790b101a8cf123debcce.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a></td>
 </tr>
 <tr>
 <td class="comment">
-ディプロドクスでしょうか。おそらくガレージキット。<br>
+チレサウルスの全身骨格と産状化石。獣脚類なのに歯の形状から植物食であることが分かったそうです。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016016.jpg">
+<img height="283" src="../../../images/blog/811a781c2d2ac75dd73e0bfe45d004325fbf93852fd08e6b6731005a877d2873.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016018.jpg"><img height="283" src="../../../images/blog/4f1aabf3a2881f4fcea61d9bcea5c51a2a24ff2a6d40640c40312e679189d062.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a></td>
+</tr>
+<tr>
+<td class="comment">
+今回の目玉、水棲スピノサウルス。比較的小さな後ろ脚や発達した前脚、空洞の無い骨などから水棲であったことが分かりました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016017.jpg">
+<img height="283" src="../../../images/blog/39885527d0d8443d02a39d5ff0b638fced660b1ed36fd680f386cda35ac07e4f.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016024.jpg"><img height="283" src="../../../images/blog/f4f97b03c8867fc3f366b5d7db1c885cc6ea1b43f1378039a4fcd1613a05ee0c.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a></td>
+</tr>
+<tr>
+<td class="comment">
+おなじみティラノサウルスも羽毛復元が普通になってきました。今回展示されたのは「スコッティ」と呼ばれる個体。スピノサウルスとの対比として、同じ部屋に展示してありました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016019.jpg">
+<img height="283" src="../../../images/blog/28f93058dd23230f86456f4fb4785508b94133563cc97f5f71b9a45b54fb837f.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016023.jpg"><img height="283" src="../../../images/blog/315b94522c6d0aecc600b663888d5732922d42abca89fb3d62ed8342d09d3bcc.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a></td>
+</tr>
+<tr>
+<td class="comment">
+<a href="https://ninjaaquarium.web.fc2.com/dino/dinotales1">チョコラザウルス</a>でもおなじみ、アクセルロディクティス。ぱかっと割った化石。<br>
 <br>
-先ほどのティラノサウルスの元になったガレージきっとじゃないかな。素晴らしい塗装。</td>
+原始的な鳥盤類ですでに羽毛を持っていたことが分かったクリンダドロメウス。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK025.jpg">
-<img height="283" src="../../../images/blog/b86bdae202d77bf7e9a7881959241ada0c343ca1f497c9e6a4e2d0c7c8c2cb3d.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK024.jpg"><img height="283" src="../../../images/blog/a6acf0bb84ac1bda09101959f5e4f524297a04dd89655b978a9390873786b88d.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016020.jpg">
+<img height="283" src="../../../images/blog/395ca05668eefff1f8471858fd873d8e85904adcbf2974b8503a383979e80d6c.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016021.jpg"><img height="283" src="../../../images/blog/db187e73435f230ae98a5dd5b183565e6ded69b65f33026699e0383b17ef1c63.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a></td>
 </tr>
 <tr>
 <td class="comment">
-アクアランド?のザトウクジラ親子、レッドドラゴン。<br>
+カスモサウルス幼体。前脚と尻尾の先端以外そろっている奇跡的な化石。<br>
 <br>
-ドラゴンの脱皮をねらう猫。以前テレビで観たのですが、現物を見られて感激。</td>
+パラサウロロフス幼体。こちらも保存状態が良い。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK017.jpg">
-<img height="283" src="../../../images/blog/d0bfd06ca1ef2455d48f8c6f0189c11e7b92b5a6c029768828423386155ad49c.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a></td>
-</tr>
-<tr>
-<td>
-アクアランドのシャチ。まあ大きいこと。<br>
-となりは「ちいさなブイヨン」。→<a href="https://www.1101.com/kaiyodo/2011-06-07.html">公式ページ</a><br>
-公式ページでは製作時の裏話やアニマテイルズシリーズについてのコメントもあるのでチェックです。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK028.jpg">
-<img height="283" src="../../../images/blog/57b518e72242c11055ef1779ffec0cd61964e972aafd0542039c73ddb8d108f2.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK029.jpg"><img height="283" src="../../../images/blog/64ea99202f4fff5bc16072adf6e9ef6912cd0dcf5855d547c20ff6441ad891b0.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku2016022.jpg">
+<img height="283" src="../../../images/blog/482c9fd818d0da99b66411dcb971a955f42b713d0ce87a3b27441bc8570b4cee.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a></td>
 </tr>
 <tr>
 <td class="comment">
-カワウソ?もはや剥製です。ガレージキットのアマルガサウルス、ゾウガメ。DINOTALESのカルノタウルスとゴルゴサウルス胸像。ゴルゴサウルスは持っています。カルノタウルスもほしいな～。</td>
+ムササビのように滑空していた「イー」。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK026.jpg">
-<img height="283" src="../../../images/blog/fd7d36cc4f6747b62f5c7d9371e7e623bd8f624385ddf89c3c7e560518628c00.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK030.jpg"><img height="283" src="../../../images/blog/ca4536f7dcabbdc0c84f5c33325e9904e8c3309277d2d4bea63ae680cf7bb833.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016/img/kyoryuhaku20161013.jpg">
+<img height="283" src="../../../images/blog/e2d51b32e16f6ea1f8b087267018dd84872da7906ca5d1ba37abb807d9ce1e33.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a></td>
 </tr>
 <tr>
 <td class="comment">
-小さなものもたくさん。</td>
-</tr>
-<tr>
-<td class="comment">
-以上、HL門真でした。<br>
+エレベーター内に貼ってありました。朝飯抜いてこればよかった…。<br>
 <br>
-商品の多くが直営店価格で若干割引されています。ポリストーン製アクアテイルズは20%オフだったので二つほど購入。ガレキ時代の雑誌「ARTPLA」も売っていたので買いました。</td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2016">海洋堂の限定フィギュア</a>のガチャはミュージアムショップの前にたくさん置いてありました。大阪会場では両替機がなかったので、たくさん100円玉を持っていくとよかったです。<br>
+<br>
+戦績は7回まわしてスピノが出ず。<br>
+となりでちびっ子が一発で出していたのを、物欲センサーってあるんだなーと思いながら見ていました。<br>
+いいんだ。ネットで手に入れたし、前売り券付属分もあるし(泣。<br>
+<br>
+ミュージアムショップでは図録を購入。<br>
+また、神流町の恐竜フィギュアもたくさんありました。<br>
+</td>
 </tr>
 </tbody></table>
 <table width="100%">
 <tbody><tr>
-<td><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog1017_027.jpg">
-<img height="283" src="../../../images/blog/eb81329031969096a08df8f737252d84919f294907236aba0dd38e6f328b5547.webp" width="378" alt="京都・大阪旅行③ 海洋堂ホビーロビー門真"></a></td>
+<td class="comment">海遊館のショップだけのぞいたのですが、<a href="https://ninjaaquarium.web.fc2.com/ntc/mono/kinoko_amagaeru_newcolour">いきもんのキノアマ</a>が置いてありました。<br>
+そのうち<a href="https://ninjaaquarium.web.fc2.com/ntc/daiza/kaiyukann">海遊館ミュージアム</a>の再販あるんじゃないかなぁ。</td>
 </tr>
 <tr>
-<td class="comment">
-18時～<br>
-最後は大阪のオタクタウン、日本橋へ。「ごちうさカフェ」にギョッとしました。さすがオタクタウン。<br>
-<br>
-このあたりが名古屋大須との違いだと思います。もうちょっとがんばれ、大須。<br>
-<br>
-こちらではいくつかショップをめぐりました。<br>
-古いガチャガチャがいくつか並んでいるショップではタカトミのサソリを発見。<br>
-<br>
-さらに、ずっと気になっていたバンダイのDG熱帯魚(定価300円)が超特価の100円で並んでいました。<br>
-これはバカみたいに回しました。1000円札一枚で10回も回せるなんですごいですね。<br>
-<br>
-自分がフィギュアを集めだした頃はすでに１回３００円が当たり前の時期だったので感動しました。ちなみにそのショップ、店内で開封済みをかなり高い価格で販売していましたが、気づいていないのでしょうか。ふはは、ばかめ。</td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog1017_024.jpg">
+<img height="283" src="../../../images/blog/b11977718d39f0be7d236f23840573067ac99b49813f72bcaa27956ba267287a.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a></td>
 </tr>
 <tr>
-<td class="comment">
-さらに周囲を散策していると、大通りから少し外れたレンタルショーケースで<a href="https://ninjaaquarium.web.fc2.com/anima/syutenn">週天</a>をたくさん売っているお店発見。これはうれしかったですね。どれも価格はほぼヤフオクの相場くらいで、出品者の方、わかってるなと思いました。オオワシ・甲斐犬・リュウキュウヤマガメ・ゲンジボタルを購入。</td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog1017_025.jpg">
+<img height="283" src="../../../images/blog/7d696f1661b7089a334e0832615372492de8d88ac1d12bfb9ccf32ade4cbe9f4.webp" width="378" alt="京都・大阪旅行② 恐竜博2016"></a></td>
 </tr>
 <tr>
-<td class="comment">
-以上、京都・大阪旅行でした。途中で本来の目的を忘れましたが、社会人になる前にいろいろ行きたいところに行っておかなきゃね。しかしスーツであちこち行くもんじゃないですね。<br>
+<td class="comment">12時～<br>
+以前から行きたかった天王寺動物園へ。写真はそのうちまとめましょう。サバンナゾーンにはびっくりしました。東山とは違って屋外にいたコアラは高すぎてまったく見えませんでした。<br>
+ほんとはもっとゆっくりしたかったですね。<br>
 <br>
-さて、ブログを書いている今日は東山動物園に行って<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/higashiyama">限定ガチャ</a>を回してきました。その件はまた次回にしましょう。</td>
+16時～<br>
+海洋堂本社の隣にあるホビーロビー門真へ。<br>
+<a href="../2016-10-17-3/">旅はまだ続きます。</a><br>
+</td>
 </tr>
 </tbody></table>

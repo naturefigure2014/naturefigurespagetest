@@ -26,5 +26,5 @@ topics:
     images:
       - "/images/blog/c1f08aea4bee2a74681bd87488f33f05bfb150a8e8091f5b8b7db094693c40e6.webp"
     comment: |
-      出典：[海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１](/test/blog/2020-07-15-2/)
+      出典：[海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１](/test/blog/2020-07-15/)
 ---

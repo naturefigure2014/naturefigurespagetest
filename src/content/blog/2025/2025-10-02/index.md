@@ -83,7 +83,7 @@ coverImage: "/images/blog/27187509ce92f23ed36317327a3fc763a223b8ed911048fa5c147c
 <tr><td><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251002_008.jpg"><img height="283" src="../../../images/blog/b3e116f337d52254be0646aeba8b5544b90881cefcbee4d5d401a4ab77454df2.webp" width="378" alt="松村しのぶ特別展：ホビーロビー門真編"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251002_009.jpg"><img height="283" src="../../../images/blog/b72fb8e67ec9276e01384adf8b1c63ab84b5e19b360601386157e4c304be5b2c.webp" width="378" alt="松村しのぶ特別展：ホビーロビー門真編"></a></td></tr>
 <tr><td class="comment"></td></tr>
 <tr><td class="comment">松村さんのイラスト発見。<br>
-それぞれ、<a href="../../2022/2022-09-04-2/">「日本画と恐竜」展</a>、<a href="../../2022/2022-05-08-3/">海洋堂と虫虫展</a>のときのものですね。</td></tr>
+それぞれ、<a href="../../2022/2022-09-04/">「日本画と恐竜」展</a>、<a href="../../2022/2022-05-08/">海洋堂と虫虫展</a>のときのものですね。</td></tr>
 <tr><td><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251002_010.jpg"><img height="283" src="../../../images/blog/53c6e552f1a4dba332bf574395860a2557ad3e2b5a5140cd57d1897d8630fef1.webp" width="378" alt="松村しのぶ特別展：ホビーロビー門真編"></a></td></tr>
 <tr><td class="comment"></td></tr>
 <tr><td class="comment">ガチャは・・・いつもどおりな感じです。</td></tr>

@@ -2,13 +2,13 @@
 import "../../styles/global.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getSortedCollection as getCollection } from "../../lib/content";
-import { compareContentId } from "../../lib/content-order.mjs";
+import { compareBlogChronology } from "../../lib/content-order.mjs";
 import { siteUrl } from "../../lib/site-url";
 import { resolveBlogCoverImage } from "../../lib/blog-images";
 import { blogCategoryLabels, blogCategoryOrder } from "../../lib/blog-categories";
 
 const items = (await getCollection("blog"))
-  .sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0) || compareContentId(a, b));
+  .sort((a, b) => compareBlogChronology(b, a));
 const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 
 const categoryLabels = blogCategoryLabels;
@@ -140,6 +140,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
 
 <script>
   const cards = Array.from(document.querySelectorAll<HTMLElement>(".blog-card"));
+  const cardOrder = new Map(cards.map((card, index) => [card, index]));
   const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>(".filter-button"));
   const yearButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("button[data-year]"));
   const search = document.querySelector<HTMLInputElement>("#blog-search");
@@ -208,7 +209,8 @@ const categories = [...new Set(items.map((item) => item.data.category))]
     });
 
     const sorted = [...visible].sort((a, b) => {
-      const diff = Number(a.dataset.date ?? 0) - Number(b.dataset.date ?? 0);
+      const diff = Number(a.dataset.date ?? 0) - Number(b.dataset.date ?? 0)
+        || (cardOrder.get(b) ?? 0) - (cardOrder.get(a) ?? 0);
       return sort?.value === "old" ? diff : -diff;
     });
 

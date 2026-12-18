@@ -25,7 +25,7 @@ coverImage: "/images/blog/d033dafd91c7533b2fef575fc42751de076884268bd3785c88128b
 ホビーランドは大賑わいのミャクミャク塗装ワークショップ、そして異様な雰囲気が漂っている「いきもの展」という対比が面白い。</td></tr>
 <tr><td><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_014.jpg"><img height="283" src="../../../images/blog/1ca869e9ecd21549a8a2cf1e7eb31eadffe3f20ffcdcb69d71cf28dc564d49eb.webp" width="378" alt="古田悟郎のいきもの展：伊藤若冲とダイノバードたち"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_023.jpg"><img height="283" src="../../../images/blog/8e2b96b94e330db562265873f883b569f5e74d66d0c3e7911c941884e4b6bc5f.webp" width="378" alt="古田悟郎のいきもの展：伊藤若冲とダイノバードたち"></a></td></tr>
 <tr><td class="comment">古田さんの作品が大集合。<br>
-同じく古田さんの作品がたくさん見えた展示会として、2020年の「<a href="../../2020/2020-11-14-2/">海洋堂塗装造形師
+同じく古田さんの作品がたくさん見えた展示会として、2020年の「<a href="../../2020/2020-11-14/">海洋堂塗装造形師
 いきもの展</a>」がありましたが、それに匹敵しそうです。</td></tr>
 <tr><td><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_001.jpg"><img height="283" src="../../../images/blog/77c883dbbc4a13e1e1b29c12137f46ec78baa8d19a9d4ddbd41e6bbb90286fc9.webp" width="378" alt="古田悟郎のいきもの展：伊藤若冲とダイノバードたち"></a></td></tr>
 <tr><td class="comment">そんなわけで、展示作品の紹介です。&nbsp;</td></tr>
@@ -48,7 +48,7 @@ coverImage: "/images/blog/d033dafd91c7533b2fef575fc42751de076884268bd3785c88128b
 元になった伊藤若冲の日本画も一緒に展示してありました。</td></tr>
 <tr><td><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_002.jpg"><img height="283" src="../../../images/blog/d9a04ed38c707bfb24a3d010e9879aa915124ec2bd2ccc7bc46038bf1c2ff4da.webp" width="378" alt="古田悟郎のいきもの展：伊藤若冲とダイノバードたち"></a></td></tr>
 <tr><td class="comment"></td></tr>
-<tr><td class="comment">カブトムシは<a href="../../2022/2022-05-08-3/">2022年の「海洋堂と虫虫展」</a>でも展示されていましたね。</td></tr>
+<tr><td class="comment">カブトムシは<a href="../../2022/2022-05-08/">2022年の「海洋堂と虫虫展」</a>でも展示されていましたね。</td></tr>
 <tr><td><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_003.jpg"><img height="283" src="../../../images/blog/28644bd75919d1fc95b797ba2d563fb07514e609b9ae0764e2348f3f0faabe74.webp" width="378" alt="古田悟郎のいきもの展：伊藤若冲とダイノバードたち"></a></td></tr>
 <tr><td class="comment">&nbsp;</td></tr>
 <tr><td class="comment">マス目で描かれたゾウは、マス目ごと立体化。<br>
@@ -69,7 +69,7 @@ coverImage: "/images/blog/d033dafd91c7533b2fef575fc42751de076884268bd3785c88128b
 <tr><td class="comment">&nbsp;</td></tr>
 <tr><td class="comment">始祖鳥は2カラーで展示していました。</td></tr>
 <tr><td><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_005.jpg"><img height="283" src="../../../images/blog/7d5948835ac9f3f729f05f9994ec7d9f48886b67aa56f178f34a82f58bcb8ba6.webp" width="378" alt="古田悟郎のいきもの展：伊藤若冲とダイノバードたち"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_006.jpg"><img height="283" src="../../../images/blog/cfa2f753fc0f5ca23a18722114fac5eef85b79bc0dccaf53520359f221fb142a.webp" width="378" alt="古田悟郎のいきもの展：伊藤若冲とダイノバードたち"></a></td></tr>
-<tr><td class="comment">始祖鳥はコロナ禍の真っただ中、2020年の「<a href="../../2020/2020-11-14-2/">海洋堂塗装造形師
+<tr><td class="comment">始祖鳥はコロナ禍の真っただ中、2020年の「<a href="../../2020/2020-11-14/">海洋堂塗装造形師
 いきもの展</a>」で新作として発表されました。あれからもう5年かぁ・・・。</td></tr>
 <tr><td class="comment">&nbsp;</td></tr>
 <tr><td class="comment">シノルニトサウルス。</td></tr>

@@ -27,7 +27,7 @@ coverImage: "/images/blog/e6f70a168ec0cdebca6df2ea17e3266262c0b02af2ed4d75b1083c
 </tr>
 <tr>
 <td class="comment">
-（前回きたときの展示は<a href="../../2019/2019-07-21/">コチラ</a>。）</td>
+（前回きたときの展示は<a href="../../2019/2019-07-21-2/">コチラ</a>。）</td>
 </tr>
 <tr>
 <td class="comment">
@@ -213,7 +213,7 @@ coverImage: "/images/blog/e6f70a168ec0cdebca6df2ea17e3266262c0b02af2ed4d75b1083c
 </tr>
 <tr>
 <td class="comment">
-以前は<a href="../../2016/2016-10-17-2/">（移転前の）ホビーロビー門真に展示されていました</a>ね。</td>
+以前は<a href="../../2016/2016-10-17-3/">（移転前の）ホビーロビー門真に展示されていました</a>ね。</td>
 </tr>
 <tr>
 <td class="comment">

@@ -1,6 +1,19 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { compareContentId, selectRecentFigures, sortContentById } from "../src/lib/content-order.mjs";
+import { compareBlogChronology, compareContentId, selectRecentFigures, sortContentById } from "../src/lib/content-order.mjs";
+
+test("blog chronology orders same-day article suffixes numerically in both directions", () => {
+  const date = new Date("2023-03-25");
+  const entries = [10, 2, 1, 3].map((n) => ({
+    id: `2023/2023-03-25${n === 1 ? "" : `-${n}`}/index`,
+    data: { date }
+  }));
+  const ascending = ["2023-03-25", "2023-03-25-2", "2023-03-25-3", "2023-03-25-10"];
+  const slugs = (items) => items.map((item) => item.id.split("/")[1]);
+  assert.deepEqual(slugs([...entries].sort(compareBlogChronology)), ascending);
+  assert.deepEqual(slugs([...entries].sort((a, b) => compareBlogChronology(b, a))), [...ascending].reverse());
+  assert.ok(compareBlogChronology(entries[0], { id: "other/index", data: { date: new Date("2023-03-24") } }) > 0);
+});
 
 test("content IDs have the same order regardless of collection input order", () => {
   const entries = [{ id: "series/010" }, { id: "series/002" }, { id: "series/001" }];

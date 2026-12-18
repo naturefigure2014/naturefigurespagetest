@@ -314,6 +314,6 @@ coverImage: "/images/blog/c9a4697bb953e027d26c38ae40eba4fdaee6537322aa0502f36457
 <tr>
 <td class="comment">
 そんなわけでバナナワニ園でした。<br>
-お昼からは<a href="../2021-12-11-2/">沼津へ向かいます</a>。</td>
+お昼からは<a href="../2021-12-11/">沼津へ向かいます</a>。</td>
 </tr>
 </tbody></table>

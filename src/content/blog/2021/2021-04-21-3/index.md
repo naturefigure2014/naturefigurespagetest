@@ -1,207 +1,178 @@
 ---
-title: "終わる施設①志摩マリンランド編 その１"
+title: "終わる施設①志摩マリンランド編 その３"
 date: 2021-04-21
 category: "zoo-aquarium"
-legacyPath: "/blog/blog20210421.html"
-coverImage: "/images/blog/188ae940c46e7018f96deea631e57ca1d3e41fedc7f03b3ef438c51022e378c8.webp"
+legacyPath: "/blog/blog20210421_3.html"
+coverImage: "/images/blog/7fb7dc02c5306a4c937c120575a0aa23ea08248b784ab5ead5226bf3c5f55901.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-3月、別れの季節。<br>
+志摩マリンランド探訪記の3ページ目。1ページ目は<a href="../2021-04-21/">コチラ</a>。<br>
 <br>
-昨今のウィルス騒動の影響も少なからずあったのでしょう、今年は近場の２つのスポットが3月いっぱいでクローズしました。<br>
+<span class="font_Bold">■淡水魚・希少魚コーナー<br>
+</span>
 <br>
-今回はひとつめ、三重県・志摩マリンランドの探訪記。</td>
-</tr>
-<tr>
-<td class="comment">
-三重県にある主な水族館として、鳥羽水族館、伊勢シーパラダイス、そして志摩マリンランドが挙げられました。<br>
-<br>
-やはり<a href="https://ninjaaquarium.web.fc2.com/ntc/daiza/tobasui3">ネイチャーフィギュア的には鳥羽水族館の存在が大きく</a>、他二つはいつか行こう、いつか行こう・・・と思っていたところ、1月に志摩マリンランドの営業休止が発表。<br>
-<br>
-今行かねば、永久に行けなくなる・・・というわけで、3月の末に滑り込んできました。<br>
-最初で最後の探訪記。</td>
+最後のマンボウ館に入る前に、屋外のコーナー。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_297.jpg">
-<img height="283" src="../../../images/blog/188ae940c46e7018f96deea631e57ca1d3e41fedc7f03b3ef438c51022e378c8.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_001.jpg"><img height="283" src="../../../images/blog/eb5590207f86c395ef1ee47bf5ea008a88bb19b884fd499fb8a8fcbd9f73c960.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-志摩市賢島（かしこじま）は島と言いつつ本州とほとんど離れていない有人島。<br>
-近鉄志摩線で行くことができます。<br>
-<br>
-駅からのアクセスも良いので、今回は電車で行きました。</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_217.jpg">
+<img height="283" src="../../../images/blog/7fb7dc02c5306a4c937c120575a0aa23ea08248b784ab5ead5226bf3c5f55901.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_002.jpg"><img height="283" src="../../../images/blog/6f0709505d22ce1cdd33abf837f3129b9352880fe3544355b13660fb70dafdc3.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_223.jpg">
+<img height="283" src="../../../images/blog/b5675696f577600b095a4763fce03e75753856590c1acba9882320bbfee5d0d6.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_225.jpg"><img height="283" src="../../../images/blog/375e7d4c5baf9a29560344500822703f4289ebae47e599282be4106859e5a129.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+絶滅危惧なサカナたち。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_229.jpg">
+<img height="283" src="../../../images/blog/5e070b32cc5bd4d0199f76225e42732eb4b7ae410b4254e3690805ea7b2c44f8.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_231.jpg"><img height="283" src="../../../images/blog/83f6910ea91af165cba7701f296ee94fb5dfd93ac9d62b81b577367f9c48eeda.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
 </tr>				<tr>
 <td class="comment">
-マリンランドは「マンボウに会える水族館」でした。<br>
-屋外にあるモニュメントは、日本で捕獲された最大サイズのマンボウ（3メートル越え）を再現しているとのこと。<br>
+オオサンショウウオもいました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_232.jpg">
+<img height="283" src="../../../images/blog/d1a254afc3e8b255350822a95a8eb1ad1ca029103e912e8b6d0b722de66349f2.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_219.jpg"><img height="283" src="../../../images/blog/a3118c0df13eb66373ab762ea6850a1556ad34ec486248f34d2f4fa445b18143.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+メダカの水槽、良い雰囲気。<br>
 <br>
-平日に行きましたが、駐車場は満車。</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■ペンギン島</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_009.jpg">
-<img height="283" src="../../../images/blog/0376d6c7cbe920d8e01e233034275fb689d1e7885ac43838de4453c8ff1c9a3f.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_286.jpg"><img height="283" src="../../../images/blog/e6e4a63b4ed48f69d7ec0a57bbb38a2c5512eab93fcdc657e27edf374f2bd22b.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-入場ゲートをくぐると最初はペンギンエリア。<br>
+それでは最後のマンボウ館へ。<br>
 <br>
-エサやりタイムでは、飼育員さんがペンギンの解説をしてくれます。<br>
-与えられたエサ（アジ）をひたすら巣に持って帰って、干物にしちゃう子もいるのだとか。<br>
+<span class="font_Bold">■マンボウ館</span></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_218.jpg">
+<img height="283" src="../../../images/blog/9dc9fad79f971d216fd34f4c5d70ea82d5557b0f489df43a99edfaf11dca355b.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+大きな水槽に2ヶ所、計5匹ほどだったかな？</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_237.jpg">
+<img height="283" src="../../../images/blog/0227c2741981bc787414923f3aeb8a929ed88f6d1cc9ddc8e1b5363b82ef62d8.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_241.jpg"><img height="283" src="../../../images/blog/b82279f3c722191021b04cfed37bfd6debe8a0a19b351c57b532cab7716c5707.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_254.jpg">
+<img height="283" src="../../../images/blog/99d2f1d7044a5877274fa3b9fd0eede8353d29b14698c53fec7c61c397aa9a8b.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_255.jpg"><img height="283" src="../../../images/blog/0df3bc2ab7085ad958c0aee9a3f1a2791c27d7dbbbb49c13ad90520b963bc604.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+広い水槽をスイスイ泳いでいました。<br>
+泳ぐ速度は意外と速い。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_252.jpg">
+<img height="283" src="../../../images/blog/c272e3bb569e0bcdd8b6487215d7eada0e4fdf64121026ff4bfeb4e9d1517438.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_249.jpg"><img height="283" src="../../../images/blog/54e5fe94466c329355e6457846e31456fc9e6d1b835306a30270cb57465b2518.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+不思議な骨格ですね。<br>
 <br>
-■<span class="font_Bold">干潟</span></td>
+同施設内には大型魚つながりということなのか、アマゾンの巨大魚たちもいました。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_013.jpg">
-<img height="283" src="../../../images/blog/3d88db476cc7ca5863eb80128d6b8c7ff086297c4390b4b9c5025de5994b73fa.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_014.jpg"><img height="283" src="../../../images/blog/d9d99cafe0fd8712692da4b9878d63348785ca9df1d29cc988e1a65f5bccb975.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_256.jpg">
+<img height="283" src="../../../images/blog/a0cc62672b43ddc75a7a869436671afd7b7245b1500ddcd473ea1909cd5705c7.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_263.jpg"><img height="283" src="../../../images/blog/5952173728911a9837b84a2fbfefaa108707ca63afeadb0ee589879732d579dc.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
 </tr>				<tr>
 <td class="comment">
-干潟にはシオマネキがいたようですが、見当たらず。</td>
+その他、標本たちも。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_016.jpg">
-<img height="283" src="../../../images/blog/75482661b65670f58d8ccd04b6c0802b320b65bffa05340ce69d7f5de9a8487f.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_264.jpg">
+<img height="283" src="../../../images/blog/27fa463b64c66a59defa254a926af56d825aa1fe0b808ddebe81d945acc78071.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_266.jpg"><img height="283" src="../../../images/blog/b6c689cb9c74fedb557474aa344cdf1d9a034bfa7b699250c44d7baf01d4c3d8.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
 </tr>				<tr>
 <td class="comment">
-それでは館内へ。<br>
+最後はみやげ売り場。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_007.jpg">
+<img height="283" src="../../../images/blog/e97dbe27b4791b2b8a80ff0757f9a696dd3b660481ef3f44f9a01b55cf9bc9be.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_295.jpg"><img height="283" src="../../../images/blog/03c0962b6f053c996f61bb7bddc9d6c6a25bdaac931cacd5d877cba058580ae6.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+やはりイセエビ多め。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_006.jpg">
+<img height="283" src="../../../images/blog/44fa02d0f782b1e620bc05a1a257dd5029479663f66a297dabfb1c3eb02d5db9.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_301.jpg"><img height="283" src="../../../images/blog/d46639fc4bf2b007ab85e124209986dcec6215bb84f6e4ca0dc3d50a2373f996.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+いろいろあって志摩市非公認になってしまった碧志摩メグちゃん。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_299.jpg"><img height="283" src="../../../images/blog/6563b6c49d64861d40a92cc2f13e8c5f305e566867035eff39f078585a0464bf.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+賢島駅ではキャンペーンとして、1500円以上の切符と水族館チケット半券でグッズがゲットできました。<br>
 <br>
-<span class="font_Bold">■エントランスホール</span></td>
+以上、最初で最後の志摩マリンランドでした。<br>
+後日、マンボウは撤去されたようです。<br>
+</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_020.jpg">
-<img height="283" src="../../../images/blog/7f40546886aab31327f39ff5ebaf4263bc2b098490969ded2c63c708eaa8ba1d.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_025.jpg"><img height="283" src="../../../images/blog/df8c0270b8f073c1f679a3f1aa190150e2cadff4905076a48c15ac7fee08dfa1.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">お騒がせしているようですので、こちらでお伝えします。<br><br>入口のマンボウモニュメントは、4月1日の朝に、撤去いたしましたことをご報告いたします。<br>モニュメントの行き先は決まっておりません。<br><br>春の空に空飛ぶ、”フライングマンボウ”。。。私も初めて見ました。 <a href="https://t.co/TogZPmBGtx">pic.twitter.com/TogZPmBGtx</a></p>— 志摩マリンランド(公式) (@shimamarineland) <a href="https://twitter.com/shimamarineland/status/1378577140136878080?ref_src=twsrc%5Etfw">April 4, 2021</a></blockquote>
+</td>
 </tr>
 <tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_021.jpg">
-<img height="283" src="../../../images/blog/39f07a0afd875e4695da637e5acfae1adf15d6418f624b408d943334eb152f26.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_023.jpg"><img height="283" src="../../../images/blog/643772108f69d01a9baa950bd2c737cee396e0f7d1c7d7e556d427b97df8e61d.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_090.jpg">
-<img height="283" src="../../../images/blog/fb3f7ae1893c8bacf8ebe290c3a84a2d42e413754b05dbd08c25318b322ffd3b.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>				<tr>
 <td class="comment">
-マリンランドは館内に「賢島神社」があります。<br>
-「なんちゃって神社」ではなく、宮司さんがおはらいをするタイプの本物の（？）神社。<br>
+51年間、お疲れ様でした。<br>
+またどこかに展示されると良いですね。<br>
 <br>
-境内風の水槽には「運気が上がるように」と上向きに泳ぐ魚・アオギハゼが飼育されていました。</td>
-</tr>
-<tr>
-<td class="comment">
-■<span class="font_Bold">古代館<br>
-</span><br>
-マリンランドは水族館だけでなく、「生きた化石」や「化石」が展示されている古代館があります。</td>
+最近は「まん延防止等重点措置」のせいで不名誉なマンボウさん。<br>
+せっかくなのでマンボウフィギュアを振り返って名誉挽回を。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_027.jpg">
-<img height="283" src="../../../images/blog/03f58183d95c4573305f93c15531502bb13f1c3bf9b9fe1dc1c69b725bf7cc3c.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/aqua/komekko1/img/komekko1_011.jpg">
+<img height="283" src="../../../images/blog/58de2ad331295160310fe4bacb029fa9401ecc21c9cd4a3ec0530e2bcb03e60a.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a><a href="https://ninjaaquarium.web.fc2.com/aqua/zuroku/zuroku1/img/zuroku1001.jpg"><img height="283" src="../../../images/blog/e2f30b7e8e36bcc0ff6ce568b1aa5f2ae2e3121cdf80357d02a704bbc0b15574.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_032.jpg">
-<img height="283" src="../../../images/blog/80f4e5ee614176d4d27ddf9e7f2a19c9e649def9e28349fb4fec3444dd4049c7.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_034.jpg"><img height="283" src="../../../images/blog/87d239f65ae7d75cedb762580074da3210c5afcf358943d2736c156e9878f357.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>				<tr>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/kahaku_official/img/kahaku005.jpg">
+<img height="283" src="../../../images/blog/b5a132a175eb53ff238bb08de68dc4b7429e2969b9d383b596906e08b3864e5c.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>
+<tr>
 <td class="comment">
-各時代の絵とともに、化石も展示されています。</td>
+海洋堂製、<a href="https://ninjaaquarium.web.fc2.com/aqua/komekko1">黒潮コメッコ</a>（2002）、<a href="https://ninjaaquarium.web.fc2.com/aqua/zuroku/zuroku1">日本水族館立体生物図録</a>（2007）、<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/kahaku_official">科博所蔵品再現モデル</a>（2004）</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_036.jpg">
-<img height="283" src="../../../images/blog/3bec2303ab93153ab36c88cfd0e08e8bcae9baf1e18a656e13c844498855a9b2.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_038.jpg"><img height="283" src="../../../images/blog/ebd680ae66c17dac81d3faef8c9f0846568d849df3663a6df2d43a90e04259e1.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/epoch/maguro/img/maguro003.jpg">
+<img height="283" src="../../../images/blog/ba10cc2aeaa5fada58be248949a6fb908f7866b1bd1a23127844f0840d7d1069.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
 </tr>
 <tr>
 <td class="comment">
-「ザウルス」表記が時代を感じさせます。<br>
+エポック社、<a href="https://ninjaaquarium.web.fc2.com/epoch/maguro">地球生命紀行「マグロ」＆広大な海に棲む生き物</a>（2009）。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/ntc/mono/shinkaiseibutsu2/img/shinkai2_007.jpg">
+<img height="283" src="../../../images/blog/38652ec6f440c8625adc1fe4a6d046e4bab86bf274e57ce3583a03e1f4ab8e30.webp" width="378" alt="終わる施設①志摩マリンランド編 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ネイチャーテクニカラー<a href="https://ninjaaquarium.web.fc2.com/ntc/mono/shinkaiseibutsu2">深海生物２</a>（2017）よりアカマンボウ。<br>
+これはノーマンボウ。<br>
 <br>
-「ザウルス」はドイツ語読みで、戦後欧米の学問が浸透しだしてから「サウルス」読みにシフトしていった・・・と、某サイエンスライターさんの講義で聞きました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_039.jpg">
-<img height="283" src="../../../images/blog/90a1f41a86fcaa3e186053c805bdbb3b9cd80bba0d157b73bb1bbed7d1f84cd5.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_041.jpg"><img height="283" src="../../../images/blog/7c5a6128aee89ba6eaab1d5f22e460f8bc2f33faf045e0cab4b29aa330f840a1.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_057.jpg">
-<img height="283" src="../../../images/blog/c6eae55da599ec7d668ae4ea663492baa3d2cc279fb26b40a095d750a51d4cd1.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-「中生代の海」は絵と立体物、生体のコラボ。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_058.jpg">
-<img height="283" src="../../../images/blog/7ffdf6b0fa1372a0eed7ec649b89a6e1a36c58563686629e599e95564de5047a.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_043.jpg"><img height="283" src="../../../images/blog/304f653d2604d50077380d15113243bdc1cd2806f51cf1751b2f32df4889e792.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_061.jpg">
-<img height="283" src="../../../images/blog/60afdbbe6f12d418364b1d02a8e75c8a1c4e3517d509b097e8bacf9345cb8328.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_059.jpg"><img height="283" src="../../../images/blog/9a1572990ea285fe7a2ca6c221f7a73fe6e844dc2cf81efdd479e80cd2ce8066.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-カブトガニは本物。<br>
-<br>
-円柱状水槽には「生きた化石」と呼ばれる連中。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_044.jpg">
-<img height="283" src="../../../images/blog/a36e7a48759e946066c29aa11e8715d067833e47815d2ba9de65262c6045f909.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_051.jpg"><img height="283" src="../../../images/blog/fbc8379739f3badd28ee7de63c71f015fe583a69ec85827dcdbd69cec445b3aa.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_050.jpg">
-<img height="283" src="../../../images/blog/921a2c4718ae186ae7711ea13b4bd4a2a883f50f2625f8ae511081caf7c43294.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_047.jpg"><img height="283" src="../../../images/blog/ce622e5d26475bce484d162bf4b2d84753b03bb5babebb4baee7527d0bd8f31b.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-博物館のように、ずらりと化石が並びます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_066.jpg">
-<img height="283" src="../../../images/blog/5aa72652700e68f63af41e4339c4212ba887eca956c5846b15c7565770f3400d.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_069.jpg"><img height="283" src="../../../images/blog/aea3263b38e17019ee300ee0374cf5fbd6d1dfbba998d41f044f8006abb93242.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_072.jpg">
-<img height="283" src="../../../images/blog/b3dabc79b2bfe3f30403244783251e7751c4c5e050adafcbd0c1f443150f53e8.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_075.jpg"><img height="283" src="../../../images/blog/f579f7931be94b34287914e4acdb5f7cff767a0348b9abcb67bcbb91487fa940.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_074.jpg">
-<img height="283" src="../../../images/blog/06294d6a6130c13326972e7ea8d68ca46161388fe88aeddd23d50109896e0512.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-アンモナイトとオウムガイの違い、知らなかった。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_076.jpg">
-<img height="283" src="../../../images/blog/ef89e6cae00a87d9b7301bf7f1a25e6369fbfb1a160dab22073f5825a555092e.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_01_06/blog20210421_077.jpg"><img height="283" src="../../../images/blog/cac1ae7593a949967e73c6fd7cef2d5852895aa47b534f190568e404d565bd5f.webp" width="378" alt="終わる施設①志摩マリンランド編 その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-<a href="../2021-04-21/">ページ２（2/3）へ続きます。</a></td>
+おわり。</td>
 </tr>
 </tbody></table>

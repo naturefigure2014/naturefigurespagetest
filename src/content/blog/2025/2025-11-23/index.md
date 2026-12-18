@@ -18,7 +18,7 @@ coverImage: "/images/blog/d033dafd91c7533b2fef575fc42751de076884268bd3785c88128b
 <tr><td class="comment">陸上へ進出する生き物として、ティクターリクとアカントステガ。<br>
 </td></tr>
 <tr><td><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_026.jpg"><img height="283" src="../../../images/blog/c1f7c9280ea986ce5af5a28016eb3c422d0e55a53bbbc132f66097b0bb1e1a87.webp" width="378" alt="古田悟郎のいきもの展：両生類たち"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_028.jpg"><img height="283" src="../../../images/blog/ed6cc596f8f14fbfefb684194712e4bcd4b80b36c9f4068cc65fea60cd2df843.webp" width="378" alt="古田悟郎のいきもの展：両生類たち"></a></td></tr>
-<tr><td class="comment">ティクターリク、以前<a href="../../2020/2020-11-14-2/">展示会で一般販売された</a>こともありました。<br>
+<tr><td class="comment">ティクターリク、以前<a href="../../2020/2020-11-14/">展示会で一般販売された</a>こともありました。<br>
 欲しかったなぁ。<br>
 そのときは<a href="https://www.instagram.com/p/CG9AeWQspd2/" target="_blank">反転出力されて</a>2個体が対になっていました。</td></tr>
 <tr><td class="comment">&nbsp;</td></tr>

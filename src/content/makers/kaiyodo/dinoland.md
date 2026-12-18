@@ -20,11 +20,11 @@ seriesSections:
     - kaiyodo/dinoland/20ankylosaurus
     - kaiyodo/dinoland/20chasmosaurus
     - kaiyodo/dinoland/brachiosaurus
-    - kaiyodo/dinoland/elasmosaurus
+    - kaiyodo/dinoland/20elasmosaurus
     - kaiyodo/dinoland/styracosaurus
     - kaiyodo/dinoland/anchiceratops
     - kaiyodo/dinoland/triceratops
-    - kaiyodo/dinoland/stegosaurus
+    - kaiyodo/dinoland/20stegosaurus
     - kaiyodo/dinoland/20allosaurus
     - kaiyodo/dinoland/20saltasaurus
     - kaiyodo/dinoland/20kentrosaurus

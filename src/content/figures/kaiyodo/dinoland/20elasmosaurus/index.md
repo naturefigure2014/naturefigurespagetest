@@ -7,15 +7,14 @@ contentType: figure
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "エラスモサウルス"
-speciesGroup: "古代の海生爬虫類"
 price: "-"
 releaseStart: "-"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "matsumura007.jpg"
-coverImage: "matsumura007.jpg"
+figureTopImage: "/images/blog/d886742dc756ca2c426cb13b58cb36ab086a5c60daa2193574226fdf4df81564.webp"
+coverImage: "matsumura014.jpg"
 topics:
   - title: ""
     images:
@@ -27,7 +26,7 @@ topics:
     images:
       - "/images/blog/3a368584aa634d4c09971cd79f3fd23c84593f3f5060ce950350a74d8bd9018a.webp"
     comment: |
-      出典：[海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１](/test/blog/2020-07-15-2/)
+      出典：[海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１](/test/blog/2020-07-15/)
   - title: ""
     images:
       - "/images/blog/d886742dc756ca2c426cb13b58cb36ab086a5c60daa2193574226fdf4df81564.webp"

@@ -1,214 +1,183 @@
 ---
-title: "【レポ】GO!GO!海洋堂展 名古屋会場 その２"
+title: "【レポ】GO!GO!海洋堂展 名古屋会場 その１"
 date: 2019-08-27
 category: "kaiyodo-ex"
-legacyPath: "/blog/blog20190827_2.html"
-coverImage: "/images/blog/e82951e5551a5914ab57f35a5162d5dbed51722188d72057d5f2f69853e9e890.webp"
+legacyPath: "/blog/blog20190827.html"
+coverImage: "/images/blog/6897b1db8ed1cce6751a6b85a82dacfec4a168fd70ee457f0d8eb95f48ea1874.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-GO!GO!海洋堂展、後半戦。<a href="../2019-08-27-2/">1ページ目はコチラ</a>。</td>
+久々の海洋堂の巡回展、名古屋会場。今回は栄のパルコにて開催されました。<br>
+この展示会は福岡、名古屋、池袋、札幌を巡回するようです。今後見に行かれる方は、このブログは薄目で見ると良いでしょう。<br>
+もう2ヶ月も前ですが、初日に早速行ってきたので、ざっくりレポート。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_040.jpg">
-<img height="283" src="../../../images/blog/e82951e5551a5914ab57f35a5162d5dbed51722188d72057d5f2f69853e9e890.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_039.jpg"><img height="283" src="../../../images/blog/7739665858522fffaf1ea77a940ef962ae4d420625f45b27c81a57059ac6a81c.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_001.jpg">
+<img height="283" src="../../../images/blog/6897b1db8ed1cce6751a6b85a82dacfec4a168fd70ee457f0d8eb95f48ea1874.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_005.jpg"><img height="283" src="../../../images/blog/247942c506017057a96d2a5ac3061f2af74dca5dc7a9e636561bd25a63db8fda.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>
 <tr>
 <td class="comment">
-フィギュアが出来るまでの工程紹介のコーナー。上の写真に使われているのはワイルドラッシュのトナカイ（吉良さん）。</td>
+まずは海洋堂おなじみの等身大フィギュアたちに迎えられながら進んでいきます。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_041.jpg">
-<img height="283" src="../../../images/blog/d5b8e0991134c4c1ff1d0da3533e0b35991c8cad7836691d591fde699c4f10f5.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_004.jpg">
+<img height="283" src="../../../images/blog/342af914e53e24e96ddb7dbfbc764d5f2875198efb62221ddf3d82a4043f972c.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_006.jpg"><img height="283" src="../../../images/blog/9cc720e8b5059d7de1d5dad834db2ff7172db29253a82632caa9073af75f0b4e.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/CapQ/chinnzyu1">珍獣動物園</a>のハダカデバネズミとハシビロコウの塗装工程が紹介されていました。</td>
+<a href="https://ninjaaquarium.web.fc2.com/anima/anima_jap5_parco">ヒメネズミ</a>で作られた「55」、なんでヒメネズミなんだ？と思いましたが、そうか、パルコだ。<br>
+最初のコーナーでは「歴代最高傑作」のコーナー。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_042.jpg">
-<img height="283" src="../../../images/blog/6af0a1a7fdc4c9d81bdcfb35119e6c448cca02ece9e4c2c22dc92d1199d136f7.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_043.jpg"><img height="283" src="../../../images/blog/ebf0f4ab0aa4f54493fc679fd44950eb246a0ad0d7cae15f71147dace46012dc.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_007.jpg">
+<img height="504" src="../../../images/blog/f0a2b3b9aa6d6cb1a1a13c2fa207999466f609bc1a0e022155be7897ec982ed8.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_010.jpg"><img height="283" src="../../../images/blog/c8e52b962bb0b31337f93b2b0da1f31d6ae20ab89bd2a0786469d1292c2ea36d.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_046.jpg">
-<img height="283" src="../../../images/blog/a237cf5b0663417f31e6b49e835d52c3b8181076f7a323c20be57c3fab459fac.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_047.jpg"><img height="283" src="../../../images/blog/3881e2a96b1b7aae0cc07038ef4465f43ce63f7d09452296ec6f92f51a22bd8e.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_048.jpg">
-<img height="283" src="../../../images/blog/95fa808691f1d767930941c9cf6ee2734c71904a7e971741439da5b11e829344.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_049.jpg"><img height="283" src="../../../images/blog/adfc54d01e89ff418b7b0ab7d5f51a75475f893e42d1b0089f922b022591d98d.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_008.jpg">
+<img height="283" src="../../../images/blog/3dafd4ef6959b1daf9d624601142bedce2f213971d5e5c17c7eba73a3dda1a53.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-以前はよくダイノテイルズを使用した塗装工程紹介の展示がありましたが、時代に合わせてカプセルQで作り直したようです。工程数が段違いなんですよね。<br>
+松村さんのアロサウルスVSバロサウルス。歴代最高傑作と言って差し支えないでしょう。ちなみにこのフィギュアが名古屋の地を踏むのは5年ぶり。<a href="https://ninjaaquarium.web.fc2.com/go_out/figure_in_chiba">フィギュアin千葉</a>でもこれと同じものがあり、おそらく各展示会ではこれが毎回使用されているのだと思います。<br>
+アロサウルスはクロイワトカゲモドキのカラーっぽいですね。かっこいい。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_011.jpg">
+<img height="283" src="../../../images/blog/5d170ec94a3ae453cc83182d4b3f0ecf45beafcafd0ef285a7597e58db7f6384.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_012.jpg"><img height="283" src="../../../images/blog/ea6b01117bbcb00512c5def2f71dc027abf0b999472064470a6ec9da4cd625fa.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_013.jpg">
+<img height="283" src="../../../images/blog/bb6ff6a49a4727e6c07be7420e974817a7ef36eeeb60e8d552a9b9bf17b94a7e.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
+</tr>				<tr>
+<td class="comment">
+時代を振り返るコーナー。チョコQもありますが、一大ムーブメントを起こしたのはチョコエッグですしね。<br>
+大きなニホンザルは奇想天外によるもの。<br>
+なおここにいる日本の動物１のテンは初期版の「寝テン」であることに注目しておきたい。<br>
 <br>
-さてお待ちかねの、造型師別コーナー。</td>
+続いてはもはやおなじみのダンボール風ケースによるミニチュア展示。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_045.jpg">
-<img height="283" src="../../../images/blog/c6c1c99917667896ee4b546c4bd3359c38f96b577c430281912d1ef654f93f46.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_093.jpg"><img height="212" src="../../../images/blog/d4da4955c9c14acb0728baea973c54412fd99c70c2b5eed49f10029f3cde2023.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_014.jpg">
+<img height="283" src="../../../images/blog/bdcf45f751932eb9a481ab1fe3e36564b0d118a6332c49b0fcb2f2996f23c786.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_016.jpg"><img height="283" src="../../../images/blog/8089b5b150712130354608c67e1c60dc85eeaa62c95ad2b3cd5d3aa260df9806.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-今回の松村さんのコーナーはこんな感じ。</td>
+ここでのテンは後期版のテン。この展示会では2パターンのテンが見られるのだ（だからなんだ）。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_059.jpg">
-<img height="283" src="../../../images/blog/04d77084d4aa1225ce095920a23387d41204851588e3b970272b76f6af39a7af.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_060.jpg"><img height="283" src="../../../images/blog/a38269095c6d619d31334c5cb2abfd8733b2db34cf2fe534e6f63e0a5777be0c.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_017.jpg">
+<img height="283" src="../../../images/blog/14eb3a710e69d496c19db433bb204e30dafe66f9829a890bf7e3ec363674f9b9.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_019.jpg"><img height="283" src="../../../images/blog/64ba8d2c4bfdc25d3021bcd33ec8441b628de0c39250f99c79dd84459355ee8f.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-&nbsp;</td>
+チョコQのパッケージはカラーコピーでした。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_057.jpg">
-<img height="283" src="../../../images/blog/bd71cb390b0deec438ae564ec3758e44354ac77b01950bca2ebeafaa14bd6220.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_056.jpg"><img height="283" src="../../../images/blog/bbb2a6700b84baca900e7517f77a0218418493105af46c6f5a9657a34e198ef2.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_018.jpg">
+<img height="283" src="../../../images/blog/5136207843d91652b6b70131f95335c0d666da673491c9296011d0db35c780c1.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_015.jpg"><img height="283" src="../../../images/blog/e8e0deb30433504508ac935f0eaa48975a139b761c1cbc097808c3a12906ba14.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-チンパンジー胸像は初めて見ました。<br>
+オオアリクイだけ一般販売版。ボトルキャップのカラーが違うのです。<br>
 <br>
-メガネカイマンは<a href="../2019-02-10-2/">ワンフェスで再販されたもの</a>ですね。こう見てみると、<a href="https://ninjaaquarium.web.fc2.com/production/meganekaiman">自分の塗装</a>も悪くないな。</td>
+レッド・データアニマルズは現在展開中「ワイルド・ラッシュ」の先駆けとなった世界の動物シリーズだ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_068.jpg">
-<img height="283" src="../../../images/blog/0d9327204eb23baa76850438f69f0cca64f7a2f551f55a9d92fbcc53b268d3f7.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/masterarts/matsumura/img/matsumura083.jpg"><img height="283" src="../../../images/blog/fc1fe624afdb8c14965dbfe228eced24954631ee78d9b9a8ef9229735dbc97b9.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-ホホジロザメは歯までよく出来ていますね。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_061.jpg">
-<img height="283" src="../../../images/blog/757b11484a5c1d3677c48722d93bf116bcf4ec1cf0d320be518bf092fd78e169.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_062.jpg"><img height="283" src="../../../images/blog/b72f2eaeb2dece196a67e76e43905bf288f9275201c20cc92f7fb0ad89b3e231.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_020.jpg">
+<img height="283" src="../../../images/blog/a127352ff44838101607fde428d06efae174d4ae1324d59900e630d6088040d6.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_021.jpg"><img height="283" src="../../../images/blog/327e08edb35f874251d14fd7d19f66abbed8570dbe3fac668fcce6a511acf0e7.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-フィギュアのテストショットが出来るまでは「<a href="https://ninjaaquarium.web.fc2.com/go_out/figure_in_chiba">フィギュアin千葉</a>」で見たので流し見。<br>
+ちょっと最近気になっている七福神シリーズ。販売元の主張が強い。<br>
 <br>
-そしておそらく、一番の見所である、「造型師のデスク」。松村さんによるラフ画が展示されていました。一部紹介。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_070.jpg">
-<img height="504" src="../../../images/blog/7d857418e9f155694c05ba412cf139ccf22dc79152b981f9f3ef09c84c20e5b9.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_063.jpg"><img height="504" src="../../../images/blog/4458751e6fe3a4f595de1986f3fcc53d4a30a9b96341462bc0025b7cd35b1810.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_066.jpg">
-<img height="504" src="../../../images/blog/44dcca21c85d98eae949e636247348f0f21f047d776e23034ed1916de3d3faf2.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_069.jpg"><img height="504" src="../../../images/blog/5f4f6eb898396e757b2f5e10f444889778b5553671c707d64d857244e5c77ad9.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-カプセルQの日本の動物シリーズ。これらは原型も松村さんなので、指示メモは少なめ。<br>
-もうこれだけで下敷きとかのグッズにしてくれ。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_064.jpg">
-<img height="504" src="../../../images/blog/97a96a66189d2346e3aa225f5ae31d343676ae4bc038cf6f708f7e99b0663f73.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_065.jpg"><img height="504" src="../../../images/blog/fbadeccecdd8aadfe2d089c6d894072433416266898befa321f79a20e06469a6.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>				<tr>
-<td class="comment">
-松村さんが造形総指揮の図録シリーズ。</td>
-</tr>
-<tr id="tennoji">
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_067.jpg">
-<img height="283" src="../../../images/blog/39138cc5d9601773f187e79acaa0c7148803c496c38a22461807c785ce423774.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_071.jpg"><img height="283" src="../../../images/blog/66226a2501c67d88d7c39878ffa0179dbccab0a87be29143b279344f1bc285b7.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-最新の<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/tennoji">天王寺動物園</a>シリーズ。最新といいつつ、もう1年前ですか。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_072.jpg">
-<img height="283" src="../../../images/blog/edd2f8fd24cddb6795c4c92104c76b59debbd45ad262b5e3171a48fffeaca309.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_073.jpg"><img height="283" src="../../../images/blog/8e3136a4955036b59b8e56fa46a13e3cf04ac0964e35371e15ca2ab9ab6fcb66.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>				<tr>
-<td class="comment">
-おなじみのダンボーたち。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_074.jpg">
-<img height="283" src="../../../images/blog/b23b6a9705f8bc3fd9aa123ad0d0f063ec86e624cc113ede2a8b28c732de9921.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_075.jpg"><img height="283" src="../../../images/blog/fe543d57b240a9b5b67129bb5d81ca372dd12f178c7b288ee8a99c2e2bedb1e6.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-勢いのあるデジタルガレージキット。この夏のワンフェスでは30種を超えるラインナップで販売されました。<br>
+チョコラ１弾は前期版・後期版の混合。スコミムスは前期版のほうが塗装がきれいなので、こちらを選んで正解。<br>
 <br>
-センムのプラモコレクションに囲まれる太陽の塔。</td>
+続いてはジオラマギャラリー</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_076.jpg">
-<img height="283" src="../../../images/blog/253185f199e9df01f7358d4e6c5f43f81eaf2e340ec4576ff19810afc14b78f0.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_077.jpg"><img height="283" src="../../../images/blog/46a46c5a4040044a6c0dd8225968933eb96a97dae5b52cdf00b8818e675a0589.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_022.jpg">
+<img height="283" src="../../../images/blog/d9cd6b8596fc5f17358eaca076fde3bc98191c0043cce1296abe2b139d04da0d.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_023.jpg"><img height="504" src="../../../images/blog/96476a67c0dbe5116d75e8fa023c07efd6f98d19faba011e5fa75aeb5e3cc5ed.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ジオラマを見下ろしながら強化ガラスの上を歩きます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_025.jpg">
+<img height="283" src="../../../images/blog/25a4ea2b4ccfe96a4d8a56e892e7b515c3d475b80ecfc6f1c486c9e3fd8918be.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_024.jpg"><img height="283" src="../../../images/blog/3f33e45a8f383f01d6defd3976db38b7fb768fe3a629eb47a632893287a50b68.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_026.jpg">
+<img height="283" src="../../../images/blog/61b050648529734fe1a44ed70d84d7cb94506cf420e783d652b9c24cd7e44e43.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-ジャンル問わずいろいろと。</td>
+フィギュアは松村さんのカマラサウルスと木下さんのアロサウルス。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_078.jpg">
-<img height="283" src="../../../images/blog/466a157712a6b5ae2a49a42db4998422db99553f8420d013b66248ebc4ceb6bc.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_079.jpg"><img height="283" src="../../../images/blog/9716afbf4f412b0727d50a832302b78cd916472f6f4d7691c68788ec0f9e9d82.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_027.jpg">
+<img height="283" src="../../../images/blog/c6a71d3f23eabcf0a05c9745c430da8e50623b9ff30149a24775ac831f201dcc.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_028.jpg"><img height="283" src="../../../images/blog/6926d27ac601169bb8ba0c0ec0535a2f929189551ee0f2a9161021dbb1929d81.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>
 <tr>
 <td class="comment">
-超・高額製品達。これからは世界を相手に、これらで戦っていくのでしょう。<br>
+カピバラ。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_029.jpg">
+<img height="283" src="../../../images/blog/5c764f6340fa093373af5b545ac11c63dba1fca5bfd4d853aa4fa74cb8333296.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_030.jpg"><img height="283" src="../../../images/blog/a68345a730afdced895f0acb7526f26fad0143f87e8f0695575865b9fb691ee1.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
+</tr>				<tr>
+<td class="comment">
+よつばと一行がオーパーツを掘り起こすという謎シチュ。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_031.jpg">
+<img height="283" src="../../../images/blog/72ca97864e505b747b6eff81ed4f683961ef48168ab310e73ab84e26bdfee3a3.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_032.jpg"><img height="283" src="../../../images/blog/9f9818a77d27efa3007d7de287a899b8210e7dc9737e8f75103c4a426e784703.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ネコ。<br>
 <br>
-最後は物販。ポリストーン製アクアテイルズは一部を除き販売中。</td>
+そしてなにやら のれんがありました。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_082.jpg">
-<img height="283" src="../../../images/blog/2b3cf00bfdf6079d32bb3e7e9aa0571af8610a7b7ee65aee0d0d38e13522c81b.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_083.jpg"><img height="283" src="../../../images/blog/c006c279664994c883ef52dde3d408835698e1e83bee7858f18b064463590a0a.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_084.jpg">
-<img height="283" src="../../../images/blog/534a8fcad193b082857b41990daaecc6eb888cf3877f7af36f7799d5244abcba.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_033.jpg">
+<img height="283" src="../../../images/blog/b89e6a5959ac0a9ae81dfea023e7241a8c2fdf6828401acd220e42206f1b6915.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_034.jpg"><img height="283" src="../../../images/blog/ef642151d5013c421320620f3a95b741f3b41891d78fd2e6bc3401870339a855.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-ガチャは豊富な品揃え。</td>
+のれんの向こうでは中を覗く展示になっています。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_085.jpg">
-<img height="283" src="../../../images/blog/7acc472293510ffef462105637a34fae6f9a80d84c38f3612a0d1e4c2e5258a5.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_086.jpg"><img height="283" src="../../../images/blog/99268a8a74d8eb209adf9cb8bd9037ddfbb7b1f7634bab191cd53dfa79f123f0.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_087.jpg">
-<img height="283" src="../../../images/blog/4b8c44a3f216711fcd521429e6f0792b6712028da8ff9d2211e4a07db2a24253.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_088.jpg"><img height="283" src="../../../images/blog/1a5904d4c65c4202ae6a6c8979d015da9eccfc169ccf57462182533e10e02462.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_089.jpg">
-<img height="283" src="../../../images/blog/9fb860763f6afc1aeff75b7f98719d50219a0dff2d037c490737443fb04c3039.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_090.jpg"><img height="283" src="../../../images/blog/a64e17953d192822b1d2940926b2cc35c9279d10e9e0328c898a794aeca84d9f.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_092.jpg">
-<img height="283" src="../../../images/blog/b6688f68ca94b20292d18fdb4440b471b94bc3765fdb622916d2cf8f89a0a80e.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_035.jpg">
+<img height="283" src="../../../images/blog/9ee28b6809da1463dea5fc3d7099d96e6a0a9a1169096e0ade7d0571943b53b9.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_036.jpg"><img height="283" src="../../../images/blog/24132a6153ee4ee5dd2af204c583b7a0e507bb9cd267d3a646af813efb7cc524.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>
 <tr>
 <td class="comment">
-まだレアカラー版プレシオサウルスを持っていなかった「<a href="https://ninjaaquarium.web.fc2.com/dino/capq/plesiosaurus">プレシオサウルスの海</a>」を執念の鬼回し。もう5年前か。</td>
+松村さんの初号機ですね。見づらいので普通に展示して欲しかった。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_126.jpg">
-<img height="504" src="../../../images/blog/64294b02b6776e0a3e826451f0309e35c42204e16bae82dfecfc1d0c66438d5e.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_037.jpg">
+<img height="283" src="../../../images/blog/95ee9d8e507d3e99f57df56b3fa59c0e21a85b63dbe45b4e0a546b65e63a0e82.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190827_038.jpg"><img height="283" src="../../../images/blog/216c2af0ba63dce1219620b9ffaf809594f10a253ffff905de597f4affd6fc49.webp" width="378" alt="【レポ】GO!GO!海洋堂展 名古屋会場 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-名古屋会場にはありませんでしたが、池袋会場では陶器風フィギュアが売っていたようです（ワンフェスにて撮影）。<br>
-名古屋は間に合わなかったのかなぁ。<br>
+こちらも覗き穴。周りに見られながら覗くのはやや恥ずかしさはありますが、据え膳食わぬはなんとやら。<br>
+でも見づらいので普通に展示して欲しかったぜ。<br>
 <br>
-以上、GO!GO!海洋堂展名古屋会場でした。約5年前の「<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_nagoya/kaiyodo_nagoya1.html">海洋堂フィギュアワールド</a>」に比べればコンパクトな展示でしたが（というか、あの展示会は今思うと異常な規模だった。）、なかなか良い展示会でした。</td>
+2018冬のワンフェスで発表された、MUSHIBUCHIさんの「蛸と海女（葛飾北斎）」ですね。<br>
+<br>
+<a href="../2019-08-27-2/">2ページ目</a>へ続く。</td>
 </tr>
 </tbody></table>

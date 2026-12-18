@@ -32,7 +32,7 @@ coverImage: "/images/blog/57a00003044b6c9d460a3d9934e7805f02f59a3061668a08216654
 </tr>
 <tr>
 <td class="comment">
-<span class="font_small">画像は <a href="../../2022/2022-08-14-2/">「海洋堂の小さなフィギュア展」(2022.08)</a>より。</span></td>
+<span class="font_small">画像は <a href="../../2022/2022-08-14/">「海洋堂の小さなフィギュア展」(2022.08)</a>より。</span></td>
 </tr>
 <tr>
 <td class="comment">

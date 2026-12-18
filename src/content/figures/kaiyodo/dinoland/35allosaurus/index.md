@@ -4,7 +4,6 @@ description: ""
 contentType: figure
 maker: "海洋堂"
 sculptor: "木下隆志"
-executiveProducer: "-"
 seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION"
 species: "アロサウルス"
 speciesGroup: "獣脚類"
@@ -14,13 +13,17 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "img/allosaurus001.jpg"
-coverImage: "img/allosaurus001.jpg"
+figureTopImage: "35allosaurus001.jpg"
+coverImage: "35allosaurus001.jpg"
 topics:
-  - title: ""
+  - title: "パッケージ"
+    images:
+      - "img/allosaurus002.jpg"
+    comment: |
+      白地の箱の側面には「ART PLA」の記載。
+  - title: "未塗装キット-1"
     images:
       - "img/allosaurus001.jpg"
-      - "img/allosaurus002.jpg"
     comment: |
       白地の箱の側面には「ART PLA」の記載。
   - title: ""
@@ -34,9 +37,8 @@ topics:
       - "img/allosaurus006.jpg"
       - "img/allosaurus007.jpg"
       - "img/allosaurus003.jpg"
-      - "img/kinoshita002.jpg"
     comment: |
-      すらっとした胴体と四肢。自立できないため、スタンドが付属していました。 こんな感じになります。
+      すらっとした胴体と四肢。自立できないため、スタンドが付属していました。
   - title: ""
     images:
       - "img/allosaurusbook.jpg"
@@ -46,12 +48,12 @@ topics:
       - "/images/blog/3f33e45a8f383f01d6defd3976db38b7fb768fe3a629eb47a632893287a50b68.webp"
       - "/images/blog/61b050648529734fe1a44ed70d84d7cb94506cf420e783d652b9c24cd7e44e43.webp"
     comment: |
-      出典：[【レポ】GO!GO!海洋堂展 名古屋会場 その１](/test/blog/2019-08-27-2/)
+      出典：[【レポ】GO!GO!海洋堂展 名古屋会場 その１](/test/blog/2019-08-27/)
   - title: ""
     images:
       - "/images/blog/35bb9bbb93fe358ab1be19ab2e1abb98b690621e46296f9f7dc96fc9f4e7713d.webp"
     comment: |
-      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28/)
+      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28-2/)
 ---
 
 原型制作：木下隆志<br />

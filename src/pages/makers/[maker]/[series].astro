@@ -147,7 +147,7 @@ const heroImage = page.data.heroSourceId
       </div>
 
       <div class="maker-detail-hero-wrap">
-        <section class="maker-detail-hero maker-series-detail-hero">
+        <section class:list={{ "maker-detail-hero": true, "maker-series-detail-hero": true, "maker-series-detail-hero--dinoland": normalizeId(page.id) === "kaiyodo/dinoland" }}>
           <div>
             {page.data.maker !== page.data.pageTitle && <p class="maker-series-detail-maker">{page.data.maker}</p>}
             <h1>{page.data.pageTitle}</h1>

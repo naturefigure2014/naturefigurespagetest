@@ -32,5 +32,5 @@ topics:
     images:
       - "/images/blog/0d9327204eb23baa76850438f69f0cca64f7a2f551f55a9d92fbcc53b268d3f7.webp"
     comment: |
-      出典：[【レポ】GO!GO!海洋堂展 名古屋会場 その２](/test/blog/2019-08-27/)
+      出典：[【レポ】GO!GO!海洋堂展 名古屋会場 その２](/test/blog/2019-08-27-2/)
 ---

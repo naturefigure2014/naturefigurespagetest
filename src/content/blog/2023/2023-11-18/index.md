@@ -38,7 +38,7 @@ coverImage: "/images/blog/313846917126834dd66cd7e602c5f902fd0ebd3ef8fca0eb8129bb
 </tr>
 <tr>
 <td class="comment">
-このアマルガサウルスも、以前<a href="../../2019/2019-07-21/">ホビー館四万十に展示されていました</a>ね。</td>
+このアマルガサウルスも、以前<a href="../../2019/2019-07-21-2/">ホビー館四万十に展示されていました</a>ね。</td>
 </tr>
 <tr>
 <td class="comment">

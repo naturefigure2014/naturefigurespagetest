@@ -2,7 +2,7 @@
 import "../styles/global.css";
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getSortedCollection as getCollection } from "../lib/content";
-import { compareContentId, selectRecentFigures } from "../lib/content-order.mjs";
+import { compareBlogChronology, selectRecentFigures } from "../lib/content-order.mjs";
 import { resolveFigureImage } from "../lib/figure-images";
 import { resolveBlogCoverImage } from "../lib/blog-images";
 import { makerNames } from "../lib/maker";
@@ -26,7 +26,7 @@ const featuredFigures = featuredFigureIds
   .filter((item): item is (typeof figures)[number] => Boolean(item));
 
 const recentPosts = (await getCollection("blog"))
-  .sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0) || compareContentId(a, b))
+  .sort((a, b) => compareBlogChronology(b, a))
   .slice(0, 3);
 ---
 

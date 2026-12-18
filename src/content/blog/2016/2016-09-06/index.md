@@ -1,144 +1,94 @@
 ---
-title: "関東へ② サンシャイン水族館"
+title: "関東へ① 海洋堂ホビーロビー東京"
 date: 2016-09-06
-category: "zoo-aquarium"
-legacyPath: "/blog/blog20160906_2.html"
-coverImage: "/images/blog/f1c1c64dbba65dcb21362b2fa24c628096c85133e8dc153bb6c74c362380fe11.webp"
+category: "kaiyodo-ex"
+legacyPath: "/blog/blog20160906.html"
+coverImage: "/images/blog/0071da2193d589379a631bd0143bf9ceef79ad7d90a52a33279e1838f7073a89.webp"
 ---
 
 <table width="100%">
-<tbody><tr><td class="comment">
-関東遠征日記②<br>
-<a href="../2016-09-06-2/">前日のブログはコチラ</a>。<br>
+<tbody><tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_027.jpg">
+<img height="378" src="../../../images/blog/0071da2193d589379a631bd0143bf9ceef79ad7d90a52a33279e1838f7073a89.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a></td>
+</tr>
+<tr><td class="comment">
+9月1日～3日の間、関東に行ってきました。慶應義塾大学での学会発表のためです。普段なかなか行けない関東に学校のお金で行けるのでずっと楽しみにしていました。もちろん学会以外を。<br>
 <br>
-3日目は学会最終日。この日は終わってからサンシャイン水族館へ。池袋、すごい人の数でした。<br>
-サンシャイン水族館はサンシャインシティという大きなビルの屋上。たどり着くのが大変でした・・。<br>
+まずは1日朝、新横浜に到着。<br>
 <br>
-途中、サンシャインシティにはシンゴジラが脚を突っ込んでいました。大きいですね。</td>
+1日目は学会以外特に何も出来ずに終わってしまったので割愛。<br>
+<br>
+<br>
+2日目は自分の発表が無事終わったので一安心。それではお待ちかねの秋葉原へ行きましょう。<br>
+<br>
+ホテルから電車で45分くらいで到着。一人で来たのは初めてなのでフィギュアあさりでもしようか・・・、と思ったのですが、到着したのは18時すぎ。あまり時間がなかったので海洋堂ホビーロビーへ。<br>
+<br>
+ここではminiQ002白亜紀の対決とソフビキットのニホンザルを購入。まだ学会が1日残っているのに(物理的に)大きな買い物をしてしまいました・・・。<br>
+<br>
+その他にもフィギュアショップをいくつか覗いて見ましたが、高いですね。特にレンタルショウケースタイプのお店、生き物フィギュアが少ない上に、相場より高いものばかり。これが東京か。</td>
 </tr>
 <tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_026.jpg">
-<img height="283" src="../../../images/blog/f1c1c64dbba65dcb21362b2fa24c628096c85133e8dc153bb6c74c362380fe11.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_043.jpg">
+<img height="283" src="../../../images/blog/a5fe2b8df0f4b6308090df0c57945f4ac2a65fd9919a28ce0a98ac3e21e02326.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a><br>
+</td>
 </tr>
-</tbody></table>
-<table style="width: 100%">
-<tbody><tr>
-<td>
+<tr><td>
 &nbsp;</td>
 </tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_003.jpg">
-<img height="283" src="../../../images/blog/9e9f40c392ce57ea58d50c9819632c7742f3d2adaafa0134f0efc4b93a2a492d.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_028.jpg">
+<img height="276" src="../../../images/blog/05882319cb262fd9e223f69c4090af8318625a4bdbb195d67cb4fb6741590328.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_029.jpg"><img height="283" src="../../../images/blog/bdcd2c212ea0bca734937de5c85fea9539e4289364647c800df4f5c238d3ecef.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a></td>
 </tr>
-<tr>
-<td class="comment">
-きれいで大きな受付。とても混雑するときもあるようです。</td>
+<tr><td class="comment">
+入り口の看板(↑)の隣には新作の展示が。<br>
+miniQのティラノvsトリケラ<br>
+これは買いました。<br>
+<br>
+新作のメガソフビアドバンス。実物は初めてみました。</td>
 </tr>
-<tr>
-<td class="comment">
-1階：大海の旅</td>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_031.jpg">
+<img height="283" src="../../../images/blog/67f9b7be84e85bb460bc78b0ea9fc09a7c2b7cadc7bd4be90c0d83c91ccb2808.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_039.jpg"><img height="503" src="../../../images/blog/636a50c2f01ad2ea77969ed3db8bfa742f483082666516715cb31971f5b563b3.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a></td>
 </tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_004.jpg">
-<img height="283" src="../../../images/blog/3ca66e8bd1b06c1beed36dec85e49e339e5b30ab178af1cdcfb6272dad126bd2.webp" width="378" alt="関東へ② サンシャイン水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_005.jpg"><img height="283" src="../../../images/blog/1354e5434415d2f52142d567a31d550fda86ed437784bbec8656b759d592a854.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
+<tr><td class="comment">
+ワンフェスで販売されたチョコエッグのニホンザルの大きなソフビキット。これも購入しました。<br>
+<br>
+ナウシカに出てくる生き物</td>
 </tr>
-<tr>
-<td class="comment">
-マイワシの中にコブダイ。</td>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_032.jpg">
+<img height="283" src="../../../images/blog/4d0eca4f3702d4b9d3a1b853f1e06830ecb49e2139adc02211467cd792e2316a.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_037.jpg"><img height="283" src="../../../images/blog/4a3afd95305c449db2bdb25dd648a6bef251da10a04e110fe569051c1cdc39bc.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a></td>
 </tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_007.jpg">
-<img height="283" src="../../../images/blog/a93b60d21ed13877b409928e55ebc11aec3fa6ae9e40e7d918353ba3665c4734.webp" width="378" alt="関東へ② サンシャイン水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_008.jpg"><img height="283" src="../../../images/blog/6432bf0784ef00c698bfa1dbce12d16f8e1462ac663ac0e8d794716d733713c6.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
+<tr><td class="comment">
+店内のショーケースにはカプセルQが勢ぞろいで展示。</td>
 </tr>
-<tr>
-<td class="comment">
-エイでウツボが隠れた・・・。</td>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_036.jpg">
+<img height="283" src="../../../images/blog/dfc7894593f358d321a71c97dad897291d96837a209e362fbcf8dd991bd08599.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_038.jpg"><img height="283" src="../../../images/blog/f1b6a352ef18dbe5475b3807cd238df7bbcd83220276d91ec0afdaeb6fb82e74.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a></td>
 </tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_009.jpg">
-<img height="283" src="../../../images/blog/e33aa3421e5667ccfab5b4c9a54df0b390590ded990b16194ef1a1bb76176a5b.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
+<tr><td class="comment">
+上には新作の予告が。</td>
 </tr>
-<tr>
-<td>
-&nbsp;</td>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_033.jpg">
+<img height="283" src="../../../images/blog/7c42fe82777dc3faa87f95e522cec6b16be4ff752aad88a5faa49b8721b056f2.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_034.jpg"><img height="283" src="../../../images/blog/76b456b88010381581da6e6564c01ac74527adac9c6ced3c05d1f77814083b7e.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a></td>
 </tr>
-<tr>
-<td class="comment">
-2階：水辺の旅</td>
+<tr><td class="comment">
+アクアテイルズのコーナー。<br>
+右側は大きなサイズのネイチャー系フィギュア。<br>
+<br>
+ポリストーン版アクアテイルズもすべて売っています。<br>
+全種セットは売り切れ。</td>
 </tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_010.jpg">
-<img height="283" src="../../../images/blog/7e1843397d6c51931786a5c5bfa2907a000bd7eaf36093c184c8ad8c4a3315d8.webp" width="378" alt="関東へ② サンシャイン水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_011.jpg"><img height="283" src="../../../images/blog/cf72219aa3e7d0171629e0471e2eeec0ee293e5765e2cc55c8d7ad00612bf71e.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLT/img/blog0906_035.jpg">
+<img height="283" src="../../../images/blog/50a495d31c61820af2825376f89ac665e76a281e8429ab6b0f04f030bdfd1b16.webp" width="378" alt="関東へ① 海洋堂ホビーロビー東京"></a></td>
 </tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_012.jpg">
-<img height="283" src="../../../images/blog/3c661e75df9268091a61cf580b61603cc65ff5fdce938b35b790ffea8b1f5097.webp" width="378" alt="関東へ② サンシャイン水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_013.jpg"><img height="283" src="../../../images/blog/8fa9a5f831f6a6d636575acd52ad5f1bb174657ecf08f0dad3111604911b2fcd.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
-</tr>
-<tr>
-<td class="comment">
-フィギュアにもあるドラド。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_014.jpg">
-<img height="283" src="../../../images/blog/bb5106c4e45ba8aaffaf1a5009c356698e3ac6c2bd2caa82bd42d39f0413f397.webp" width="378" alt="関東へ② サンシャイン水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_015.jpg"><img height="283" src="../../../images/blog/2b355da8f95ed056b1b959fa8078d5df7af31303fb68403f834fad3cc44c972a.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_016.jpg">
-<img height="283" src="../../../images/blog/c7cce09a5c7f5b261cd5dc46b85b413a00f370c5b94ae9d5e52f91275c749c49.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
-</tr>
-<tr>
-<td class="comment">
-すごく近くでシオマネキが見られます。感激。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_017.jpg">
-<img height="283" src="../../../images/blog/bc29c5a2ba46ef5ec87267971ef24ba8732a7ddc39462512888fc089b74865b7.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
-</tr>
-<tr>
-<td class="comment">
-背中に卵を乗せて運ぶコモリガエル。乗せてませんが。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_018.jpg">
-<img height="283" src="../../../images/blog/e2ff520a1df1dba75f80c797dbc96312c9bb915e0d3d039b99e4f7729a60fb27.webp" width="378" alt="関東へ② サンシャイン水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_019.jpg"><img height="283" src="../../../images/blog/d902950b73ce0c522f02fc8b4afa6289d0e04258230e642a05d1e3f41842bef0.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
-</tr>
-<tr>
-<td class="comment">
-きれいなヤドクガエルたち。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_020.jpg">
-<img height="283" src="../../../images/blog/efa101719d02c9d8fba003a1b00efdc79c1cf60885821543a535ea6e326d862d.webp" width="378" alt="関東へ② サンシャイン水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_021.jpg"><img height="283" src="../../../images/blog/9768b2339b9b083e8f0d518c8f4c434889efddd19fa6685a975e7e3d023caa99.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
-</tr>
-<tr>
-<td>
-&nbsp;</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_022.jpg">
-<img height="283" src="../../../images/blog/fed98b6f55da2ebd62bec36682d17b32dc40d9e117a92cbbb521f481360fa8f8.webp" width="378" alt="関東へ② サンシャイン水族館"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_023.jpg"><img height="283" src="../../../images/blog/fcac66f4e05e089894dcc97efa6e6fd2afd74b3162bb49b19c7dbe35e60688ec.webp" width="378" alt="関東へ② サンシャイン水族館"></a></td>
-</tr>
-<tr>
-<td class="comment">
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog0906_023.jpg">
-</a>お待ちかねのガチャコーナー。<br>
-詳細はコチラ→<a href="https://ninjaaquarium.web.fc2.com/aqua/sunshine">サンシャイン水族館フィギュアコレクション</a><br>
-22回回してコンプできず・・・。</td>
-</tr>
-<tr>
-<td class="comment">
-以上、関東出張でした。この学会の準備で8月はほぼ夏休みがありませんでした。ようやく夏休みかと思いきや次の学会の原稿締め切りが近づきます。残りの学生生活、研究と趣味を両立できるように頑張りましょう。</td>
+<tr><td class="comment">
+うわさのアフリカゾウ。いつか欲しいな。<br>
+<br>
+以上、HL東京でした。現在購入可能な海洋堂のネイチャー系がほとんど売っているなと思った反面、これだけしかないのかとも感じました。今後はソフビトイボックスやアクアテイルズ新作なども控えているので、ネイチャー系がにぎやかになることを期待しましょう。<br>
+<br>
+<a href="../2016-09-06-2/">2日目に続きます</a>。</td>
 </tr>
 </tbody></table>

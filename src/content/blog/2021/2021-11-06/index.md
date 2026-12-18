@@ -20,7 +20,7 @@ coverImage: "/images/blog/681baf3906f83cc88990ba49af00111fb3da9636da661b699f4d35
 <td class="comment">
 <span class="font_Bold">■海洋堂スペースファクトリーなんこく</span><br>
 <br>
-夏に<a href="../2021-08-27-3/">ソフビ工場を見学した</a>高知の海洋堂スペースファクトリー南国から、待望の発表。</td>
+夏に<a href="../2021-08-27/">ソフビ工場を見学した</a>高知の海洋堂スペースファクトリー南国から、待望の発表。</td>
 </tr>
 <tr>
 <td>
@@ -29,7 +29,7 @@ coverImage: "/images/blog/681baf3906f83cc88990ba49af00111fb3da9636da661b699f4d35
 <tr>
 <td class="comment">
 ついに名作キット、ダイノランドシリーズが復刻しました。<br>
-<a href="../../2020/2020-02-09-2/">2020年冬のワンフェス</a>で2種類が復刻したり、<a href="https://twitter.com/sennmusann/status/1293746360873660417?s=20" target="_blank">センムのツイート</a>があったりと、しばらく復刻を匂わせていましたが、ついに復刻です。<br>
+<a href="../../2020/2020-02-09/">2020年冬のワンフェス</a>で2種類が復刻したり、<a href="https://twitter.com/sennmusann/status/1293746360873660417?s=20" target="_blank">センムのツイート</a>があったりと、しばらく復刻を匂わせていましたが、ついに復刻です。<br>
 <br>
 しかも、一気に15種類の販売が開始されました。<br>
 <br>

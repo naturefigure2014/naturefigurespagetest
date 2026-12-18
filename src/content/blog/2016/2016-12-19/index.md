@@ -1,175 +1,222 @@
 ---
-title: "「北海道への旅」 その２ 旭山動物園"
+title: "「北海道への旅」 その１ 千歳水族館"
 date: 2016-12-19
 category: "zoo-aquarium"
-legacyPath: "/blog/blog20161219_2.html"
-coverImage: "/images/blog/20ead5756a689db98f02f6fc0beb7c665e62ab78c5a0c6bc0860ef07ae1db760.webp"
+legacyPath: "/blog/blog20161219.html"
+coverImage: "/images/blog/45e8a89cf75e152781e2b918bafc399e18dc010413abe7e7082dcb832e930d2d.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td colspan="2" class="comment">
-北海道への旅のブログの２ページ目。<br>
-<a href="../2016-12-19-2/">１ページ目はコチラ</a>。<br>
-</td>
+8月ごろから準備していた学会にようやく行ってきました。冬の北海道は初めてなのですが、寒さと雪がすごかったです。積雪で完全にみえない横断歩道や、セイコーマートに売ってたスープ付きのカップ焼きそば・・・、なかなか見識が広まった4日間でした。</td>
 </tr>
 <tr>
-<td class="comment" colspan="2">
-４日目<br>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20161219_001.jpg">
+<img height="283" src="../../../images/blog/45e8a89cf75e152781e2b918bafc399e18dc010413abe7e7082dcb832e930d2d.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td valign="middle">
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20161219_002.jpg">
+<img height="283" src="../../../images/blog/a62d097bccb774ccdce9acaf0e26bca5ced0c09569bd6b8252f6a23e69ab33a7.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+</tr>
+<tr>
+<td colspan="2" class="comment">
+1日目、2日目<br>
+発表をひたすら聞いていただけなので割愛。<br>
 <br>
-学会の疲れにくわえて快眠とはいえないバッドコンディションでしたが、旭山動物園へ。<br>
+3日目<br>
+たった15分の発表はいつもどおりに終わらせ、3日目の昼過ぎからはお待ちかね観光タイム。まずは水族館に行くことにしました。<br>
 <br>
-旭川って札幌から遠いんですね。片道が高すぎてどうしようかと思いましたが、札幌～旭川（特急）、旭川～動物園（バス）の往復券が付いた入場券が6,000円ほどでJRで買えるとのことで安心。移動中はほとんど寝こけて旭川へ。<br>
-<br>
-特急オホーツクは「一部指定席」という雑な仕様の車両があるので注意です。</td>
+事前にしらべたところ、北海道には水族館がいくつかあるのですが、道内とは言えかなり遠い場所もたくさんありました。そこで、比較的近場の千歳水族館に決定。札幌から電車で1時間以内の千歳駅へ。</td>
 </tr>
 <tr>
 <td colspan="2">
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/hokkaido_land/img/hokkaidolandgacha.jpg">
-<img height="279" src="../../../images/blog/20ead5756a689db98f02f6fc0beb7c665e62ab78c5a0c6bc0860ef07ae1db760.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20161219_003.jpg">
+<img height="283" src="../../../images/blog/1ee53b10ed5d052b935ae80d6727bf4b2bc02a5c818d0f02a4bf813461feffa2.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium001.jpg"><img height="283" src="../../../images/blog/281f863b8bde3dee79c76ca952ba409b4d70802ed30bfcfdf4b2e76eeac5f6d6.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
 </tr>
 <tr>
-<td class="comment" colspan="2">
-到着した旭川の駅の売店にて発見。<br>
-お菓子付きで販売されている<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/hokkaido_land">北海道ランド</a>が300円のガチャで販売されていました。お菓子付きだと高いんですよね。カプセルはいつもの大きくてまんまるなモノではなく、よく見るタイプ(半分は色付きで、もう半分は透明なやや楕円形なもの)。<br>
+<td colspan="2" class="comment">
+これまでの水族館とちがい、海に近いわけでもなく、都会でもない。しかも積雪。ほんとにあるのか思いながら進んでいくと・・・<br>
 <br>
-解説書を持っていなかったので鬼回ししようかと思ったのですが、ここは我慢、と2回のみ回しました。<br>
-<br>
-ここで出たヒグマとアザラシが、このあと動物園内で買ったお菓子付きのパッケージ版２つからも出現することはまだ知らない・・・。<br>
-<br>
-旭川発のバスに揺られること40分。ようやく動物園に到着。前回はサークルの同期旅行でレンタカーで来たためか、こんなに遠いとは思ってませんでした。たしかそのとき運転したのは自分だったと思うのですが・・・。<br>
-<br>
-人生2度目の旭山動物園は寒い12月。園内気温1.7度で雪が積もっていました。<br>
-寒かったのですが、この時期限定のペンギンの行列やモフモフの冬毛の動物たちが見られたのでよしとしましょう。<br>
-<br>
-写真が多いのでアルバム的にざっと載せていきます。</td>
+とつぜん中国人観光客の観光バスが停まる大きな駐車場が出現。その奥に水族館がありました。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_002.jpg">
-<img height="283" src="../../../images/blog/9d0788b30a61de3b5cc1b684f6473365ecf1b5a149abdf0d2c7fc48c942dc91e.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium001.jpg">
+</a>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium002.jpg">
+<img height="283" src="../../../images/blog/30177df032dea224d40af3bed9cdfa69163a294d5362a2720aa8b27d406501b2.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+&nbsp;</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium003.jpg">
+<img height="283" src="../../../images/blog/b6aa5b8170ddc755e012790e3b29128c215796af8e4b63e03c0339873f450618.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium004.jpg">
+<img height="283" src="../../../images/blog/b22bef168262112b2d35ce8bdff8491eb17fcf80ebd20df9ffc581ab9a672942.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+</tr>
+<tr>
+<td colspan="2" class="comment">
+サーモンゾーン<br>
+<br>
+シロザケやベニマス</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium005.jpg">
+<img height="283" src="../../../images/blog/dca36fbfc00008c34c1a90c2ec2bc28ad922a990dd5caab27728c5724ec4619e.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+&nbsp;</td>
+</tr>
+<tr>
+<td colspan="2" class="comment">
+大水槽<br>
+<br>
+大きな水槽にチョウザメやイトウ、ニジマス、ブラウントラウトがたくさん。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium006.jpg">
+<img height="283" src="../../../images/blog/e84f8350c841e529a959f6d7059fd0116a90b1d93358381d598378be69390211.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+&nbsp;</td>
+</tr>
+<tr>
+<td colspan="2" class="comment">
+体験ゾーンのタッチングプールではチョウザメに触れます。ドクターフィッシュもいました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium007.jpg">
+<img height="283" src="../../../images/blog/b2852b8a108e0acc3624bfb4eae3c42946cac34d1f771e3de4de84026355ba05.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+&nbsp;</td>
+</tr>
+<tr>
+<td colspan="2" class="comment">
+カイツブリ水槽<br>
+<br>
+水面下で頑張って脚を動かしているのがかわいらしい。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium008.jpg">
+<img height="283" src="../../../images/blog/2f2913a8e3f8198c60778ffbb45816374d2cd3c3fb96dd8163616c032e6071e3.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium009.jpg">
+<img height="283" src="../../../images/blog/3afdb7edc48c250020d381bbac567fee032e9cf69ce3b6b1d64392db11f661b6.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium010.jpg">
+<img height="283" src="../../../images/blog/11a715c319a1dfecb19e634cc024fb0564ea9ff43f9da98dd7f86672bf969b45.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium011.jpg">
+<img height="283" src="../../../images/blog/a20093171ac73757ebc2539c4b6db0c20e53d5dea1eb229d43acad2c1f7eb519.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">
+千歳川ゾーンでは千歳川に棲む生き物を展示。<br>
+<br>
+その次は世界の淡水魚ゾーンとして、おなじみの淡水魚たちがいました。<br>
+干潟の展示も良い雰囲気。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium012.jpg">
+<img height="283" src="../../../images/blog/7a5403980b04e83a27d5ad2bcc17051e5f9b080148d410dbbcd182c9c80ea07a.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium014.jpg">
+<img height="283" src="../../../images/blog/ce3e4512331d7bf0e7c73da41982251a7b621cd29cdb0d58fd2c4e4158b452e7.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium015.jpg">
+<img height="283" src="../../../images/blog/0930452622ecd9bbcae9394f118b5e93f0ee0cbed6a165bb49962a8662493474.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium016.jpg">
+<img height="283" src="../../../images/blog/a09508f830a5c4269027882dfd8fedd3e1383cd095d68045cd3ec30d7d4ef64b.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium017.jpg">
+<img height="283" src="../../../images/blog/3fcdbae94ea2c322957664ae70f8ea5f65e5f3c74ea616e3ae0fa5d616d1fb66.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium018.jpg">
+<img height="283" src="../../../images/blog/46ff431b34ed2cfee044e925b59bf5b532f35c1537070b5f9943db1ed9588a31.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium019.jpg">
+<img height="283" src="../../../images/blog/1d3648e744dcfd5742e888b4b2396367e873f021fe516321ce4663bc8226dc12.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium020.jpg">
+<img height="283" src="../../../images/blog/f0ce99e006798d4622adcab9eb7030f485eff91f39e1612561b1bc7d118977e7.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">
+地下の水中観察ゾーンでは千歳川を覗くことができたのですが、<br>
+<br>
+←理想　現実→</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium021.jpg">
+<img height="283" src="../../../images/blog/fd0e56ba3981526e1993e18827573695cfad1f6bb382f04b3447aa91af0e87c1.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium022.jpg">
+<img height="283" src="../../../images/blog/416bf233844d98c31647ada6d763a5ca1e6ecd74e6064fbafd762e691267d709.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+</tr>
+<tr>
+<td class="comment" colspan="2">
+流れてくる落ち葉しか見えませんでしたね。<br>
+<br>
+2階の学習ゾーンにむかう廊下には北海道の両生類、爬虫類、甲殻類、昆虫がすこしだけいました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium023.jpg">
+<img height="283" src="../../../images/blog/697453b8955b85bc7138702b6e5b97f9bde2ad31c32a8d8302a38a1026527282.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium024.jpg">
+<img height="283" src="../../../images/blog/ee2473a45b398d76d34186cffcc62c868a934ea8a302ad65308e63b414248796.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium025.jpg">
+<img height="283" src="../../../images/blog/c4d6e8d903636098188dc012d1cf9bf5122f9199ff49d53311ba087eb934be30.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
 <td class="comment">
-&nbsp;</td>
+画像はアマガエル、エゾアカガエル、エゾサンショウウオ</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_003.jpg">
-<img height="283" src="../../../images/blog/b8e60ac6439dc6302c316dbc76cb423b3bb7f817e84c9918a416ef318cb1fd6c.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium026.jpg">
+<img height="283" src="../../../images/blog/94d3636a63a5c21a9205de1e039a2410281057e8d9c7d2d7515eb7b54c49ae59.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_004.jpg">
-<img height="283" src="../../../images/blog/4196bcf0711d8d23f8ecd177dbab2a33e85da7066a342f749a76b335fb93e55c.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_005.jpg">
-<img height="283" src="../../../images/blog/470c61dffd39d44513120b4c14900daa6a9884413cf1850f155013764f6b17de.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_006.jpg">
-<img height="283" src="../../../images/blog/1bf52dcffb026b6070738682841e5521fa2269474beee2d55f9ff0edf98e21d1.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_007.jpg">
-<img height="283" src="../../../images/blog/5e5f0b3c67393dc72514b02663a45e853d5362db18c758e0dd5f0755e7f1671c.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_008.jpg">
-<img height="283" src="../../../images/blog/c8f1e4c7a5934eb78c818524b5641fbefba771dc6b902c13ac874513086a5fe0.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_009.jpg">
-<img height="283" src="../../../images/blog/b4ea0e2bd444f1d22f4359b7d5786b617975d03857e4b18f50f20be233868fe7.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_010.jpg">
-<img height="283" src="../../../images/blog/b511b3c9a3140f9a54a7c986dbe062aec46e911d0b2242f41be19b3a51f8fa93.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_011.jpg">
-<img height="283" src="../../../images/blog/5937465bf62d18d4b1748eacee2a3e75353bba2174015edc0cda01e3ec0bce76.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_012.jpg">
-<img height="283" src="../../../images/blog/1451be5678554390a8b2b3f923e0bb78e787eac58de57faa6602d55e70d8a08f.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_013.jpg">
-<img height="283" src="../../../images/blog/efbe774cd8c3eceb3794320fc6ea95975f9bbc85be92cae49a98293b214356b7.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_014.jpg">
-<img height="283" src="../../../images/blog/a0b4326739fe551bb0282391879f13ef1e663f55ce6d3d5ff92389f518dd32d3.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_019.jpg">
-<img height="283" src="../../../images/blog/03d5e1cb18dfaab82afdf2a2c92780499a02c78c5f13df279f0031d70d2f8d09.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_020.jpg">
-<img height="283" src="../../../images/blog/808ef5611ab3a8c569bc565d231b2c32850a651bd69541686e48399e4630ee96.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/chitoseaquarium/img/chitoseaquarium027.jpg">
+<img height="283" src="../../../images/blog/bc82f092274654ce4f9e1e6bfbcb2f3c77685ab1a4a150f5f1398bd60ab3aedc.webp" width="378" alt="「北海道への旅」 その１ 千歳水族館"></a></td>
 </tr>
 <tr>
 <td class="comment" colspan="2">
-資料館は多くの人がスルーしがちですが、是非見て欲しい。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_015.jpg">
-<img height="283" src="../../../images/blog/ad375f900d96e43b62b7bb7729b2ccaf8583785a6469b5374b7925f7d189c626.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_016.jpg">
-<img height="283" src="../../../images/blog/b518f9f6466c1cf2259068e66f909b5a930049d14f0069b8d99253146249aa6a.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_017.jpg">
-<img height="283" src="../../../images/blog/766d5e0a0e090d904082235e7862d189f6b4cdb35cc191b49d09cd4b183c3dcb.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/asahiyamazoo/img/asahiyamazoo1612_018.jpg">
-<img height="283" src="../../../images/blog/92cb4e704b23be97b5e3ddbd2f811d70555ff5f6d87d915426f3e61490c56de9.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-</tr>
-<tr>
-<td>
-&nbsp;</td>
-<td>
-&nbsp;</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/asahiyama/asahiyama6/img/asahiyama6_012.jpg">
-<img height="283" src="../../../images/blog/3e1922e2eafec6f0f0e385119f066940c1c476c233e4ff609a899a8c4e6d7897.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a><a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/asahiyama/asahiyama6/img/asahiyama6_012.jpg"></a></td>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment" colspan="2">園内のいたるところで海洋堂のカプセルフィギュア販売中。<br>
+タレントのしょこたんこと中川翔子さんのコーナー。北海道の初代水産課長の子孫にあたり、ブログにも登場していたカメを寄贈したとのこと。<br>
 <br>
-2016年現在では1、３、５弾、そして今回回した6弾を見てみましょう。画像クリックでそれぞれのページへ行けます。</td>
-</tr>
-<tr>
-<td><a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/asahiyama/asahiyama1/">
-<img height="283" src="../../../images/blog/46b311eeaa02d9f4cbebf00a582b504dcf3a38d409f50faddfc7cf39ad68b41b.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/asahiyama/asahiyama3/">
-<img height="283" src="../../../images/blog/09524857d47703a3dec14aaec26fc93aed53aa01e433ba6f8821516416afd532.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-</tr>
-<tr>
-<td><a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/asahiyama/asahiyama5/">
-<img height="283" src="../../../images/blog/a3d7b15f08df365d80b9922138b883f7e367b1503949db026e2e00766acb2ea5.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/asahiyama/asahiyama6/">
-<img height="283" src="../../../images/blog/3435ab56a2346d1c5132c1208a9744e8dbba0a30ee699aa5f05eec18ffa24e59.webp" width="378" alt="「北海道への旅」 その２ 旭山動物園"></a></td>
-</tr>
-<tr>
-<td class="comment" colspan="2">
-１、３、５弾は前回、現地で半分くらい集めた後、オークション等でコンプしました。4弾のスノードームは保留中・・・。2弾のマグネットは現在絶版なので、他の手段で入手しなければなりませんね。そしてそのマグネット枠を埋めるための6弾でしょうか。<br>
+札幌にもどり、すすきの周辺のショップを漁る。まんだらけで昔のホビージャパンを4冊ほど購入。ホビージャパンの件についてはまたの機会にご紹介しましょう。しかしここのまんだらけもネイチャー系フィギュアの取り扱いはありませんでした。最近はめっきり減ってしまいましたね。<br>
 <br>
-画像の6弾は未コンプです。14回目に6個目のアザラシが出て心が折れてしまったのです。一回400円は心臓に悪い・・・。<br>
+この日の夜は初のネカフェへ。学会の出張費は学校が出してくれるのですが、観光のための一泊分は実費です。<a href="../2016-10-17/">前回</a>と同じくカプセルホテルでいいかと思ったのですが、予約がとれなかったので最終手段です。<br>
 <br>
-今回ヴィネットをコンプしてから初めて現地に行ったのですが、なるほど雰囲気をうまく表現していると思います。次の7弾は500円のヴィネットにしましょう（提案）。ラインナップには旭山動物園らしく、エゾクロテンとキタキツネをお願いします。</td>
-</tr>
-<tr>
-<td class="comment" colspan="2">
-学会の準備でわーってなって気付けばもう年末ですか。今年の遠出もこれが最後のようですね。<br>
-冬の北海道はまとめると「寒いが飯がうまい」でした。以上。</td>
+「快活クラブ」というネカフェなのですが、<br>
+・３畳ほどの個室に大きなモニターつきのPC<br>
+・漫画、雑誌読み放題<br>
+・ドリンクバー飲み放題、ソフトクリームもあり<br>
+・シャワー300円、タオル類も販売<br>
+という廃人まっしぐらな快適空間。PCのスペックは雑魚、回線激重でしたが、希望すればゲーム用のハイスペPCも利用できるのでしょう。<br>
+周囲の騒音や絶妙な狭さで正直、また泊まりたいとは思いませんでしたが、読みたい漫画がたまったら一日つぶすにはもってこいですね。<br>
+<br>
+ついついマンガを読みすぎて気付いたら２時半。次の日は早いのに、失敗。<br>
+<br>
+<a href="../2016-12-19-2/">２ページ目に続きます</a>。<br>
+</td>
 </tr>
 </tbody></table>

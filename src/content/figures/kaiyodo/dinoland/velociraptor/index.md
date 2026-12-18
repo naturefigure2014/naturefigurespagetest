@@ -26,5 +26,5 @@ topics:
     images:
       - "/images/blog/b5d34a8e7ba97d085d6300a4460c4ef741e32efdd14950ed08001da1f386ef39.webp"
     comment: |
-      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28/)
+      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28-2/)
 ---

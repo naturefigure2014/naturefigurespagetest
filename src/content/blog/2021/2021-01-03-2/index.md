@@ -1,104 +1,104 @@
 ---
-title: "始まりました2021年 その１"
+title: "始まりました2021年 その２"
 date: 2021-01-03
 category: "figure-info"
-legacyPath: "/blog/blog20210103.html"
+legacyPath: "/blog/blog20210103_2.html"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-あけましておめでとうございます。<br>
+2021年に楽しみなことをまとめたページの２ページ目。<br>
+１ページ目は<a href="../2021-01-03/">コチラ</a>。</td>
+</tr>
+<tr>
+<td class="comment">
+■いきもん<br>
 <br>
-年明け早々、関東圏で緊急事態宣言が出るとかでないとか。<br>
+ネイチャーテクニカラーシリーズのいきもんさん。<br>
+昨年は缶詰シリーズやSNSアイコンのシリーズなど、「アートユニブテクニカラー」シリーズで新たな客層を獲得していましたが、生き物フィギュアはリリースされませんでした（ヤドクの再販除く）。<br>
 <br>
-なんだかまたワンフェスはなくなりそうな予感・・・。
-<br>
-<br>
-さて今年も注目のトピックスをざっと見ておきましょう。<br>
-<br>
-■海洋堂・カプセルQ</td>
+昨年末、ついにNTCの新作発売が発表されました。</td>
 </tr>
 <tr>
 <td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【カプセルQミュージアム】お財布亀2 全9種/1回300円2021年01月発売予定！<br>大人気お財布亀シリーズより第2弾が登場しました。<br>守り亀で金運アップに健康長寿!? <a href="https://t.co/7xArkXKM38">pic.twitter.com/7xArkXKM38</a></p>— 株式会社海洋堂 (@kaiyodo_PR) <a href="https://twitter.com/kaiyodo_PR/status/1318415659403915265?ref_src=twsrc%5Etfw">October 20, 2020</a></blockquote>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">この子達はもう少しで商品化出来そうです。長かった。。 <a href="https://t.co/MbZ1w3rRYW">pic.twitter.com/MbZ1w3rRYW</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1262687254041866240?ref_src=twsrc%5Etfw">May 19, 2020</a></blockquote>
+</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">小さすぎて全然ピントがあわないカワイイ( ^ω^ ) <a href="https://t.co/qYB4gJTrKq">pic.twitter.com/qYB4gJTrKq</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1165034043613700097?ref_src=twsrc%5Etfw">August 23, 2019</a></blockquote>
 </td>
 </tr>
 <tr>
 <td class="comment">
-昨年は<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/CapQ/osaifugaeru2">お財布蛙２</a>でスタートしましたが、今年はお財布亀２。<br>
-年の初めは縁起モノ、ということでしょうか。<br>
+卸向け広告によると、「NTC MICRO 里山のいきもの（仮）」として４月発売、200円とのこと。<br>
 <br>
-■海洋堂・REVOGEO</td>
+新シリーズ「MICRO」として、台座はありませんが、生息地をイメージした専用台紙が付属します。<br>
+<br>
+２００円という価格設定には驚きました。<br>
+果たしてこの価格での出来栄えはいかに。</td>
 </tr>
 <tr>
 <td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">最新情報<br><br>リボジオのタガメ　ペイントマスター(デコマスにあらず)が上がってきたので確認<br><br>あと少し松村くんのチェックが入ってからの彩色サンプルからの発売 <a href="https://t.co/ZG8NF04QaW">pic.twitter.com/ZG8NF04QaW</a></p>— 宮脇修一　海洋堂センム (@sennmusann) <a href="https://twitter.com/sennmusann/status/1274952350239580160?ref_src=twsrc%5Etfw">June 22, 2020</a></blockquote>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【情報解禁】いきもん×SUMART ネイチャーテクニカラー長江I デコマス特別公開　アジア最大の大河・長江流域に生息する絶滅危惧種をテーマにした最高峰の生物フィギュアシリーズ！<br>企画総指揮：佐藤純也<br>原型制作：KOW<br>　<a href="https://twitter.com/hashtag/%E3%83%8D%E3%82%A4%E3%83%81%E3%83%A3%E3%83%BC%E3%83%86%E3%82%AF%E3%83%8B%E3%82%AB%E3%83%A9%E3%83%BC?src=hash&amp;ref_src=twsrc%5Etfw">#ネイチャーテクニカラー</a><br>　<a href="https://twitter.com/hashtag/%E3%83%96%E3%83%A9%E3%82%A4%E3%83%B3%E3%83%89%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw">#ブラインドボックス</a> <a href="https://t.co/yVadePY4wN">pic.twitter.com/yVadePY4wN</a></p>— SUM ART (@SUMART_official) <a href="https://twitter.com/SUMART_official/status/1316759324979458048?ref_src=twsrc%5Etfw">October 15, 2020</a></blockquote>
 </td>
 </tr>
 <tr>
 <td class="comment">
-昨年新ジョイントを採用したリボジオ、次はタガメです。発売日は未発表。</td>
+昨年は長江のデコマスが公開されました。いつ発売されるのか、日本販売があるのかは不明。<br>
+今年何か動きがあるといいですね。<br>
+<br>
+以下のものたちは・・・気長に待ちましょう。</td>
 </tr>
 <tr>
 <td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">高知に向かおうとしておったらなんか大きな虫をみんなです見ております、近く発表するらしいですが。<br>ギラファノコギリクワガタというらしいですが　なんかこれまで見たことないなぁ <a href="https://t.co/bQpZ4pRkQ0">pic.twitter.com/bQpZ4pRkQ0</a></p>— 宮脇修一　海洋堂センム (@sennmusann) <a href="https://twitter.com/sennmusann/status/1339207936661307394?ref_src=twsrc%5Etfw">December 16, 2020</a></blockquote>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">コアラちゃんのかわいさとタスマニアデビルちゃんの無邪気さ。そしてウォンバットのこのポーズを！香港のDennisのサジ加減で年内にはお届けしたいと思います。きっちり試算してないけど純利益の50%くらいはオーストラリアに寄付するつもり。 <a href="https://t.co/cah6UvQvEs">pic.twitter.com/cah6UvQvEs</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1232321187247607809?ref_src=twsrc%5Etfw">February 25, 2020</a></blockquote>
 </td>
 </tr>
 <tr>
 <td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">昨日撮影したギラファノコギリクワガタの動画入手。<br><br>思ったよりよく動きます。 <a href="https://t.co/LigRIgjfeB">pic.twitter.com/LigRIgjfeB</a></p>— 宮脇修一　海洋堂センム (@sennmusann) <a href="https://twitter.com/sennmusann/status/1339591011496968192?ref_src=twsrc%5Etfw">December 17, 2020</a></blockquote>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">コアラもウォンバットも良いのですがカンガルーやカモノハシも良いのです。ですが一番良いのはウォンバットです。大切なことなので繰り返して言いますが今商品で一番良いのはウォンバットです。ウォンバットの右手！かわええ。。Dennis頼むよ何とか夏前に発売したい。 <a href="https://t.co/BNrrtk9rxx">pic.twitter.com/BNrrtk9rxx</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1232328308856983552?ref_src=twsrc%5Etfw">February 25, 2020</a></blockquote>
+</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">最近新しいの作り始めたけどコメントが全然終わらない...GW前に全部投げ返すの無理かも。 <a href="https://t.co/wl1csHZBw7">pic.twitter.com/wl1csHZBw7</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1120449248754118662?ref_src=twsrc%5Etfw">2019年4月22日</a></blockquote>
+</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">みんなきっと信じられないと思うよ。このデカさ。。デカすぎて怖い。 <a href="https://t.co/6jN1BtkEtG">pic.twitter.com/6jN1BtkEtG</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/1101162747096518656?ref_src=twsrc%5Etfw">February 28, 2019</a></blockquote>
+</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">知床原型完成しました！ <a href="http://t.co/McuLg8Y4X8">pic.twitter.com/McuLg8Y4X8</a></p>— 佐藤純也 (@indiana1974) <a href="https://twitter.com/indiana1974/status/509549236472385536?ref_src=twsrc%5Etfw">September 10, 2014</a></blockquote>
 </td>
 </tr>
 <tr>
 <td class="comment">
-早くもその次のギラファのペイントマスターも完成したようです。<br>
-昨年<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/nature_history/giraffa">オリジナル版のキット</a>を入手したので、早く並べたいところ。<br>
+■企画展<br>
 <br>
-■海洋堂・復刻キット？</td>
-</tr>
-<tr>
-<td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">高知ソフビファクトリーで恐竜金型捜索中。<br>いっぱいいっぱいおりますよ。 <a href="https://t.co/hi10haY7kF">pic.twitter.com/hi10haY7kF</a></p>— 宮脇修一　海洋堂センム (@sennmusann) <a href="https://twitter.com/sennmusann/status/1293746360873660417?ref_src=twsrc%5Etfw">August 13, 2020</a></blockquote>
+昨年はさまざまな企画展が中止・延期されました。<br>
+これからのイベントは、「ソーシャルディスタンス」を意識した展示スタイルになるのでしょう。<br>
 </td>
 </tr>
 <tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【大地のハンター展　開催期間決定！】<br>延期しておりました、大地のハンター展の開催期間が決定しました！<br>2021年3月9日（火）～6月13日（日）東京・上野公園　国立科学博物館にて「大地のハンター展 ～陸の上にも4億年～」を開催します。 <a href="https://t.co/n4fe5wq7KZ">pic.twitter.com/n4fe5wq7KZ</a></p>— 【公式】大地のハンター展 (@huntersonland) <a href="https://twitter.com/huntersonland/status/1336515471604998149?ref_src=twsrc%5Etfw">December 9, 2020</a></blockquote>
+</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">南港で「ティラノサウルス展」来夏開催へ　日本初公開含む5体の全身復元骨格展示 - 大阪ベイ経済新聞 <a href="https://t.co/bGPgeX2VGu">https://t.co/bGPgeX2VGu</a></p>— 【公式】ティラノサウルス展 〜T.rex 驚異の肉食恐竜〜 (@Trex2021_osaka) <a href="https://twitter.com/Trex2021_osaka/status/1341339224629411842?ref_src=twsrc%5Etfw">December 22, 2020</a></blockquote>
+</td>
+</tr>				<tr>
 <td class="comment">
-昨年は<a href="../../2020/2020-02-09-2/">ワンフェスにてDINOLANDの２種（＋マメモデル５種）が復刻</a>しました。<br>
-DINOLANDシリーズは復刻しそうな雰囲気なので、最近はヤフオクで手を出さないようにしています。<br>
-<br>
-また、3月に完成予定の南国市ものづくりサポートセンターでは海洋堂製品が製造され、その様子を見学することもできるそうです（<a href="https://www.kochinews.co.jp/article/301796/" target="_blank">高知新聞</a>）。<br>
-また高知に行かなければならないですね。<br>
-<br>
-■海洋堂ホビーランド<br>
-<br>
-昨年は<a href="../../2020/2020-07-15-2/">長浜のフィギュアミュージアムがリニューアルオープン</a>しましたが、今年は「海洋堂ホビーランド」がオープン。<br>
-「フィギュアミュージアム」とどう違うのかが楽しみです。<br>
-</td>
-</tr>
-<tr>
-<td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">（つづき）<br>海洋堂ホビーランドに関する詳細は、公式SNSで随時公開！<br>ぜひフォロー・ご登録をお願い致します。<br>（ホビーロビー門真のアカウントも継続します）<br>●KHL公式Twitter<a href="https://t.co/TQksFnWOJ9">https://t.co/TQksFnWOJ9</a><br>●KHL公式Facebook<a href="https://t.co/Ujah6oeooq">https://t.co/Ujah6oeooq</a> <a href="https://t.co/hj7dgWXDlD">pic.twitter.com/hj7dgWXDlD</a></p>— 海洋堂ホビーロビー門真 (@HLK_kaiyodo) <a href="https://twitter.com/HLK_kaiyodo/status/1316996841628561408?ref_src=twsrc%5Etfw">October 16, 2020</a></blockquote>
-</td>
-</tr>
-<tr>
-<td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">昨日のディノアライブティラノからの大型ティラノ造型作品確認作業。<br>大きくてリアルな造形作品は最高です。 <a href="https://t.co/ofCUca6xor">pic.twitter.com/ofCUca6xor</a></p>— 宮脇修一　海洋堂センム (@sennmusann) <a href="https://twitter.com/sennmusann/status/1334150117033558016?ref_src=twsrc%5Etfw">December 2, 2020</a></blockquote>
-</td>
-</tr>
-<tr>
-<td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">大阪の街を元気にしたい、<a href="https://twitter.com/hashtag/%E6%B5%B7%E6%B4%8B%E5%A0%82?src=hash&amp;ref_src=twsrc%5Etfw">#海洋堂</a> から今年最後のサプライズ！<br>大阪市内をティラノサウルス（巨大フィギュア）が激走中！現在、なんば！ <a href="https://t.co/g3D0fXU2zC">pic.twitter.com/g3D0fXU2zC</a></p>— 海洋堂ホビーランド (@KHL_PR) <a href="https://twitter.com/KHL_PR/status/1342018685884502016?ref_src=twsrc%5Etfw">December 24, 2020</a></blockquote>
-</td>
-</tr>
-<tr>
-<td class="comment">
-長浜から姿を消したティラノヘッドはやはり大阪に戻っていました。<br>
-海洋堂本社ビルに据え付けられていたティラノとトリケラもホビーランドに移動するとのことです。<br>
-<br>
-頑張ってオープン日にお休みとるぞ。<br>
+共用場所への接触が避けられるこのご時世、会場限定ガチャは期待しないほうがよいかもしれません。<br>
 <br>
 <br>
-Twitter貼りすぎてページが重いので<a href="../2021-01-03/">次ページに続きます</a>。</td>
+<br>
+今年も収集や塗装、がんばっていきましょう。</td>
 </tr>
 </tbody></table>

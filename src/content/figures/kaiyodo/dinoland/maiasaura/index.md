@@ -31,5 +31,5 @@ topics:
     images:
       - "/images/blog/f86fb21c4d6fe6543d162abaae2d42fd8fae27788196beac90bb826447e4808b.webp"
     comment: |
-      出典：[福井県立恐竜博物館 その３](/test/blog/2020-11-27-2/)
+      出典：[福井県立恐竜博物館 その３](/test/blog/2020-11-27-3/)
 ---

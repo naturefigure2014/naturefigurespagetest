@@ -1,266 +1,345 @@
 ---
-title: "海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"
+title: "海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"
 date: 2020-07-15
 category: "kaiyodo-ex"
-legacyPath: "/blog/blog20200715.html"
-coverImage: "/images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d045e501abb2.webp"
+legacyPath: "/blog/blog20200715_2.html"
+coverImage: "/images/blog/43bacd36f2e9404f3f84f4bcc055b388e7305da7830d832fdcfe4b0a8a98f13a.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
-<td class="comment">
-日本に２ヶ所ある海洋堂のミュージアム。<br>
+<td class="comment">改装したフィギュアミュージアム黒壁のレビュー２ページ目。１ページ目は<a href="../2020-07-15/">こちら</a>。<br>
 <br>
-ひとつが高知県四万十市の<a href="../../2019/2019-07-21-4/">ホビー館四万十</a>、そしてもうひとつが滋賀県長浜市のフィギュアミュージアム黒壁（龍遊館）であります。<br>
-<br>
-フィギュアミュージアム黒壁は2017年11月から改装工事をしていましたが、2020年７月に無事リニューアルオープンしました。<br>
-（当初は2019年春予定であった）<br>
-<br>
-いつものごとく、ネイチャー系ピックアップのレビュー行ってみよう。<br>
-<br>
-なお、過去の施設の様子は以下参照。<br>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_kurokabe/kaiyodo_kurokabe1.html">
-改装前の施設</a>（～2017/11)<br>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_kurokabe2">改装中の仮施設</a>（2017/12～2020/6)</td>
+<span class="font_Bold">
+③「MARINE LIFE」</span><br>
+「海洋堂」の名が示すとおり、海洋生物シリーズはネイチャーモノのメインストリーム。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_181.jpg">
-<img height="283" src="../../../images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d045e501abb2.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_180.jpg"><img height="283" src="../../../images/blog/abc72587c54c4864f4e149b9d6757d8e428f83d7cfd3344e4d0f0b4a446220a3.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_098.jpg">
+<img height="283" src="../../../images/blog/43bacd36f2e9404f3f84f4bcc055b388e7305da7830d832fdcfe4b0a8a98f13a.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_037.jpg"><img height="283" src="../../../images/blog/f01aa3762df0c68180d6dc66acfa21932805dbcdb3934d4cd2b4447934e2d34d.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>
 <tr>
 <td class="comment">
-まずは入り口。花で隠れてしまっていますが、拡大コピーされた日本の動物シリーズが配置してありました。<br>
-これは仮施設時代にも展示されていたものですね。<br>
-<br>
-この日はオープン初日と言うこともあり、センムや館長、各種イベントで見たことのある海洋堂のスタッフさんたちも来ていました。<br>
-<br>
-入って最初はミュージアムショップという流れも前と同じ。<br>
-しかし入り口の大きなティラノサウルスヘッドは撤去されてしまいました。</td>
+ガラスケースはAQUALANDとNATURE TALESで構成されています。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_001.jpg">
-<img height="283" src="../../../images/blog/b5e0c8c033440abd7727c15243b6d3a8fc7d9953bfe896f96f399278f9a99c38.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_002.jpg"><img height="283" src="../../../images/blog/ae2ffa193ab97d3107f84724cb45b81b7200b8fbbec373e33a070212e49f316e.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_040.jpg">
+<img height="283" src="../../../images/blog/9052edf6d7ca208db6fed5cf0ff1bbb0d9bfaa7fccf1eb33958e627a2aae9fd6.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_043.jpg"><img height="283" src="../../../images/blog/16cc06bf1d12fa6e6a0976d1973907fde38dc8af092ccbd486ad9aaa6bec9823.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-ここにはフィギュアワークショップのエリアもあるのですが、土日のみの開催ということもあり、まだ準備が整っていないようでした。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_003.jpg">
-<img height="283" src="../../../images/blog/fa3dbe94aaf2633b2c1061a43dde234aa87903dd1542738e80448cfe1b86a420.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_004.jpg"><img height="283" src="../../../images/blog/a6782b66766f0191abd1b5377723be446d422402a52ed89bcedccc4b75d3603d.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-入館ガチャもあります。現在発売中の東京フィギュアみやげもありますね。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_005.jpg">
-<img height="283" src="../../../images/blog/459a48c014c27e04237f23125703185a6993e6db0b1c3c006fb0b7634ca48259.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-施設はこのように区切られています。「フィギュア自然史博物館」なるステキなエリアがあるではないか。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_006.jpg">
-<img height="283" src="../../../images/blog/340e74c9c9be515c6a1f243827fe2f3f5cc7321880ae1b52f7c126c08d78c4e3.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-展示室１は「海洋堂ヒストリー」<br>
-このあたりはホビー館四万十や特別展でもおなじみの構成ですね。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_007.jpg">
-<img height="283" src="../../../images/blog/2109a6b7bd6ba2df05bd3d293e837c144c0a668bb55c3921c46c09b04191b408.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_015.jpg"><img height="283" src="../../../images/blog/dc6d48c3ad170bc1ceda55b37a14421b75bf0952c7186a1f55c659f276a6b23e.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-年表がアップデートされていました。<br>
+昨今のソフビ製は軽くて頑丈で良いですが、やはりポリストーンやレジン製も高級感があってよろしい。<br>
 <br>
-驚いたのは2021年に「海洋堂ホビーランド始動！」とのこと。<br>
-続報を待とう。</td>
+さてこの「フィギュア自然史博物館」コーナー、目玉展示はどれかと言われたら、僕はこのゾーンのボックスジオラマを推します。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_008.jpg">
-<img height="283" src="../../../images/blog/9d95cb0bfffe1b8174da85eca573f009348bcc1edc67fdb90f7970b1ce2071ec.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_014.jpg"><img height="283" src="../../../images/blog/9f42d88ef70d0e10650334e3ec445c9b1ee22a548ed76e7c5847d372a23d608d.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_012.jpg">
-<img height="283" src="../../../images/blog/ceeec2ea2e5fdd3c99e2af9b2171d99dae7d505401ff6eccb1d5c2cab6686af0.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_009.jpg"><img height="283" src="../../../images/blog/13b5396db8e0270e18c9622dd03fcbf74b646aa4bf9464894fc1f093483f2e06.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_114.jpg">
+<img height="283" src="../../../images/blog/0da4ff19c288985bc8520d554c1d3a0bef7e1c11529bfa824fc048f48a563a7e.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_113.jpg"><img height="283" src="../../../images/blog/1f22dfd8b0f204e0147f6f5d0f63749b4a617603de18608b0d36cce611c215c9.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-「ネイチャーモデルの始まり」と題して、荒木先生をはじめとする先駆者達のモデルを展示。</td>
+最初は沈没船ジオラマ。<br>
+<br>
+ジオラマ正面のアクリルは球面になっており、潜水艇か潜水服のヘルメットから覗いているような気分です。<br>
+<br>
+メインはアクアランドLサイズマッコウクジラ。<br>
+ダイオウイカとともに、中に仕込まれたLEDで目が光っています。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_018.jpg">
-<img height="283" src="../../../images/blog/9373266dbdc5acdcf56a4bec5290d4b3de181b1607eef31bd3134949e759f12e.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_019.jpg"><img height="283" src="../../../images/blog/5f92534489dd86d1102d4b125c07dd9565f067507ad37e4adbf9795e1a35eabb.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_182.jpg">
+<img height="283" src="../../../images/blog/bf86a60136a6e31faf810ee79c243440035de47634b5d558669975bf0f7b7dd4.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-展示室2は「キャラクターフィギュアの世界」。BOMEさんの部屋が広い面積を占めていました。</td>
+レトロな雰囲気の潜水士。生き生きとしています（ひとり死にそうだけど）。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_020.jpg">
-<img height="283" src="../../../images/blog/30e454dcdfae0d8f9c45b4fe94961a9379083b97ad32e7c8fe394c587072c26d.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-そして展示室3、「フィギュア自然史博物館」。<br>
-今回の展示ではボックスジオラマが中心となりました。<br>
-<br>
-展示によると、「生命の進化や営みを再現しようという試み」とのことです。<br>
-<br>
-<span class="font_Bold">①「ANIMALS」</span></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_119.jpg">
+<img height="283" src="../../../images/blog/5de030c5a7e73532977054a3ea8de54ccc085d143d42a61c24d6b68693eb1464.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_120.jpg"><img height="283" src="../../../images/blog/eb96e389090b8f7dc54cd47c771d192c77316c590ba7cec889859c511a5cf871.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_021.jpg">
-<img height="283" src="../../../images/blog/02094b4c22c3476ac32ae6aac8ed33c90203f50e7f6ec28fad28fafb7ec5253f.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_022.jpg"><img height="283" src="../../../images/blog/7267a74f7de8561517c556fd7c501dbe338b6281b8ec9d72befaa42e9799e696.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-最初は現生の陸棲動物が中心となっています。<br>
-（ドラゴンやドードーがいるけど。）<br>
-<br>
-松村さんのブースも兼ねているので、ボックスジオラマはすべて松村さん原型のフィギュアが使用されていますが、ガラスケースには木下さんや清水さんの作品も展示されています。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_028.jpg">
-<img height="283" src="../../../images/blog/7feca0fce660dfb0d13f20683b1af161a4ea50ff5988880852e50ff548ad839c.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_029.jpg"><img height="283" src="../../../images/blog/be9d29efd0e3e6acedbda83230cbafbc0927e1ebee5ccd40e58ab1858d835075.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-ドードーは初めて見ました。たしかワイルドラッシュ掲載用だった気がします。<br>
-タテゴトアザラシは以前<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_nagoya/kaiyodo_nagoya1.html">５０周年記念の特別展</a>で見ました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_057.jpg">
-<img height="283" src="../../../images/blog/dd741a64855d2c0bfd9e0a9d67c29917a85b1cb94410ad79625b0318f2209ffb.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_025.jpg"><img height="283" src="../../../images/blog/914619de44886f4acbd468968f75d925e9998c43d8211635fd7c529b5aa92ced.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_116.jpg">
+<img height="283" src="../../../images/blog/d012faa5ad2213927f1002731cb3eb7ffa7fa1ba54d95eaff6a3cd37f5c3707a.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-ヘラクレスは改装前の展示にもありましたね。原型は木下さん。<br>
-オオサイチョウは<a href="https://ninjaaquarium.web.fc2.com/go_out/figure_in_chiba">フィギュアINチバ</a>で展示されていました。</td>
+入手困難のアクアランドSサイズモデルもふんだんに使用されていることに注意。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_062.jpg">
-<img height="283" src="../../../images/blog/98d597298921cc558fa68931614fe76a3c047f50b205cfc4144598abbba9f7d9.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_063.jpg"><img height="283" src="../../../images/blog/1fa883cbdaf136ef2c795056c13371e52747d57e0764909fb9c9faab6cab9081.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_066.jpg">
-<img height="283" src="../../../images/blog/b492cb0f9324b2abee813fd5fb15858a7f42c5018b794664bc2c13c26540e722.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-名作、ライオンとハイエナはベースが取っ払われてジオラマ仕様になっています。<br>
-これはワンフェスか何かで見た覚えがあります。<br>
-<br>
-サーバルとアフリカゾウのジオラマは初めて見ました。<br>
-アフリカゾウの近くにいる鳥はなんだろうか。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_064.jpg">
-<img height="283" src="../../../images/blog/78d4b27de911037243a376f1ad72639ecc7853304821e21f28b26436a7a0709d.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_068.jpg"><img height="283" src="../../../images/blog/d5845d78d416fd750ad86d7d686143ab84033f2618fc604b9a1464ef76e86b9d.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_069.jpg">
-<img height="283" src="../../../images/blog/c2274db9616e7d0463ead059b1d6bef71ed5c9b564032e08a5d991ea0b94aadb.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_121.jpg">
+<img height="283" src="../../../images/blog/26501aae076c49a3d7c403741fe0eda61fd567024bcb7e2836228881b10a6812.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-ガラパゴスコバネウは雑誌掲載時を思い出させる作りですね。<br>
-ジャクソンカメレオンは以前、ガラスケースに単体で入って展示されていましたが、ジオラマ仕様になって戻ってきました。<br>
-ナイルワニは以前もガラスケースでも展示していましたが、塗装はまったく違ったものでした。<br>
-こっちのほうがいいですね。<br>
+クラゲはカプセルフィギュアの拡大品だと思われます。<br>
 <br>
-<span class="font_Bold">②「ANCIENT CREATURES」</span></td>
+今回気付きましたが、タテ方向を自在に使えるという点で、<br>
+ボックスジオラマは水中表現にうってつけですね。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_071.jpg">
-<img height="283" src="../../../images/blog/c86adb83dd462aa52ea221945814e4a647142b1daa79104b9672fefb05fc74b3.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_046.jpg"><img height="283" src="../../../images/blog/22de12a4229ceb63ee3d146fc998d2d4a5d8824f078d7e8743c0ceaa5994cc20.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_052.jpg">
-<img height="283" src="../../../images/blog/b7f09fb044f0f665af46728da0941861d86cbe45a12264990103ed3dc9e2b19f.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_055.jpg"><img height="283" src="../../../images/blog/c1f08aea4bee2a74681bd87488f33f05bfb150a8e8091f5b8b7db094693c40e6.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-続いては古生物コーナー。<br>
-ガラスケース内は以前から黒壁にあったものが中心ですね。<br>
-あいかわらずギガノトはかっこいい。キット化してくれないかなぁ。<br>
-<br>
-特筆すべきはボックスジオラマ。<br>
-<br>
-時代ごとのボックスジオラマがあるというのは以前と同じですが、中生代以外が完全新規で造り下ろされています。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_072.jpg">
-<img height="283" src="../../../images/blog/fa74704d541b343b20050f03ed4923dc2e69032d9a665bdf94bd0aad09a1d100.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_076.jpg"><img height="283" src="../../../images/blog/b2c32c143ef001c7672843ddd4bb464865cf4a24ce2f56d380460c2d335d09eb.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_106.jpg">
+<img height="283" src="../../../images/blog/55cc0c6b858e01ad959505508dc169c1fe6ebde040f10b0ffa044b2e1ff63e08.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_107.jpg"><img height="283" src="../../../images/blog/47c3af03a1e7a7101e6a5aa729aa880a01dc773ba240540318f01b68584bdae0.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-ご覧のとおり、これまでの海洋堂製のミニチュアが塗装そのままに拡大されているのです。<br>
-<br>
-ミニチュアをそのまま使用したジオラマは、フィギュア間のスケールが合わないという問題があります。<br>
-（それを「問題」として見るかどうかはさておき。）<br>
-<br>
-今回のコンセプトである「自然の営み」を表現するために、よりリアリティを追求した結果がこれだったのでしょう。3Dプリンターあっぱれです。</td>
+こちらはアクアランドLサイズのザトウクジラをメインに置いたジオラマ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_079.jpg">
-<img height="283" src="../../../images/blog/86e7ef6f781525f6697884f39b4bd0057c96ba3f258fb2c6c504e464c98a1c50.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_082.jpg"><img height="283" src="../../../images/blog/318ae41054dcf2dec9974685366c00f5836efc7713ae68a28f09d7002651ee7d.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_087.jpg">
-<img height="283" src="../../../images/blog/d598ae288466dca614e0a95f3ae0d1ee9985b08975809ae0c2744c38de543e20.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_108.jpg">
+<img height="283" src="../../../images/blog/cdc30ea3554dc7652849ed039311eb6b19022ff70c8076be6977ffa3c8732d27.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_109.jpg"><img height="283" src="../../../images/blog/f9fb6ee6a0a0d32497f9ed146b57aa27de128cb9d6c514cea3b7ee7e86b2c09b.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-ディメトロドンはカラー的にはチョコラザウルスですが、全体的なシルエットは生命大躍進のガチャをベースにしてそう。</td>
+水中ニーソとともに泳ぐのはポリストーンアクアテイルズのマンタとアクアランドのマンタ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_089.jpg"><img height="283" src="../../../images/blog/3a368584aa634d4c09971cd79f3fd23c84593f3f5060ce950350a74d8bd9018a.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_092.jpg"><img height="283" src="../../../images/blog/15ee31503032cb39f1f9c17b05b333a7c0bfb4c014bfd9562c5e76f4321f8212.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_110.jpg">
+<img height="283" src="../../../images/blog/a93fc7c991a28589ca4d3bcc3aeec36259ca8e1caffc79ab8e6c24da9f9102ea.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_111.jpg"><img height="283" src="../../../images/blog/9ab89e8e8b65ef8d47cb86888ebc0d8fe9e4a2592365fc6fa8f607c967468208.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_093.jpg"><img height="283" src="../../../images/blog/a0baf9735793d6fb609363c6fc1fae5b5e9a5dfaa7963ac24fbb80b88d2aa20e.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_095.jpg"><img height="283" src="../../../images/blog/4f5d7bdc5ab0256171fcddc7ae81b054e7e7eea23cf1664afdb87f11fa299907.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-中生代のジオラマは見覚えがありますね。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_096.jpg">
-<img height="283" src="../../../images/blog/aa31d201de249bd8c959cba01e388067fe5f9226c79bdf2676efbcfc46d28335.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_097.jpg"><img height="283" src="../../../images/blog/7c8451128b2afaa1efbdb432d22c48baf7305284cbe0cbdaccaf01e0f1767697.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-新生代もチョコラザウルスのフィギュアを巨大化。毛並みのディテールもグレードアップされています。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_090.jpg">
-<img height="283" src="../../../images/blog/1a2e5b36176b11d0f06a3f5959e4def46a676d95bceb4c178dfa58f067854cad.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_094.jpg"><img height="283" src="../../../images/blog/50e72fa9a6ed89a6d6cc208c2bf6fd785690c573fcb74aba320d4faae949302b.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_112.jpg">
+<img height="283" src="../../../images/blog/1b381532150e10e80dc38795e9ca9d07ba8a8a9cd8002133f5638901e3aa631f.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-木下さんのティラノと山崎さんのラプトルも続投。</td>
+その他にも食玩やカプセルフィギュアなど、これまでの製品を集結させた逸品。<br>
+これはあのシリーズ・・・と同定しながら見るのも良いでしょう。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_104.jpg">
+<img height="283" src="../../../images/blog/1835f25057704c69aa0b83e04d3dc584bd8768a1be27aac389937c5307e94545.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_100.jpg"><img height="283" src="../../../images/blog/77ebf60345db3c14e02d239c2a405a09bab6fa14daaca95f3f4d2bd2b4d34146.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
 </tr>
 <tr>
 <td class="comment">
-<a href="../2020-07-15/">ページ２</a>に続く。</td>
+途絶えてしまった<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/poly_aquatales1">ポリストーンアクアテイルズ</a>、おそらく同様の仕様で再開されることは無いでしょう。<br>
+それならば、少量多品種生産が可能なデジタルガレージキットでお願いします。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_103.jpg">
+<img height="283" src="../../../images/blog/1e651f1aae8676f85954b7e15c3ef6019c5f2a60ff2b40191fef4ce0aa4a2bcc.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_102.jpg"><img height="283" src="../../../images/blog/0042f1911fc4a88cb613baa24761332ac3ffd87f0a5906b79dc243939c77d2d2.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+最後はシーラカンス。この箱は後ろの光源で映り込みが激しいので注意。<br>
+<br>
+ネイチャーフィギュアコーナーとしては、面積的には以前より狭くなってしまいました。<br>
+しかし、それにネガティブな印象を受けることはなく、海洋堂のフィギュアがさまざまなジャンルに進出しているということを改めて認識させられました。<br>
+<br>
+以前は「海洋堂の造形力はすごいぞ！」「ミニチュアを並べてこんなこと出来るぞ！」という展示がメインでしたが、海洋堂の名が知れ渡った今、展示の役割は一段階上の「自然界の一場面をフィギュアで表現する」というステージに達しています。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_122.jpg">
+<img height="283" src="../../../images/blog/6ecbcadd17a5e2d623db7a4e78685d1bc7ee3e836c522c75390d1301081e01f0.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+展示室4は「おまけフィギュアアーカイブ」<br>
+おなじみのダンボールチックなショーケースにずらりと食玩・カプセルフィギュアが展示されています。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_124.jpg">
+<img height="283" src="../../../images/blog/eb9e694812d6b1b585ae1d0e4dbec3cbc5644c1da3d9a0c13e0e344549a4d663.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_127.jpg"><img height="283" src="../../../images/blog/e6322505d182845c7bfb6be458a8cccf4579baf5c3f95523cb7ebab0c3be9900.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ついに、「<a href="https://ninjaaquarium.web.fc2.com/anima/wagaten2">わが天</a>」が展示されているところを発見。<br>
+これまでいくつもミュージアム・展示会を見てきましたが、なぜかハブられ続けたわが天。<br>
+展示スペースに余裕が出来たのか、ついに歴代チョコエッグと一緒に並ぶ日が来ました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_128.jpg">
+<img height="283" src="../../../images/blog/2b4739029892d3652054d26e6eb124e873ae8da2c646dcfc5defeb7eac4a3d81.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_132.jpg"><img height="283" src="../../../images/blog/df45bb17d887039a16d4f60af7dd3d9ff045f7cf990021b8ca23b5ad36d5a785.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_131.jpg">
+<img height="283" src="../../../images/blog/f1a1d176b257644459e1150c22f7780bad674786fb1f9b7079346a87f8c1554a.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_130.jpg"><img height="283" src="../../../images/blog/fadb3658b011e1c3f5b4e78fde3006b2d21ac461e01aa81e99f5b96a676cadb7.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+もちろん最近のカプセルフィギュアもあります。<br>
+深海生物はキャプションが逆ですね。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_134.jpg">
+<img height="283" src="../../../images/blog/276a6202f7e8c39cda148a26c12e57fb8a3415f8cfb8d98752399788719cdb56.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+チョコラザウルスで最もレアなフィギュアのひとつ、シャモティラヌスも展示されていました。<br>
+これ生で見るの初めてな気がする。<br>
+そしてシルバーのタルボサウルスは何なんだ・・・。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_136.jpg">
+<img height="283" src="../../../images/blog/64a603a14f9bdc1155a6c273589046fb6badfc5adf482b3c5e43bbe4c19c0635.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_138.jpg"><img height="283" src="../../../images/blog/a81ebf5eeaa8aa96df37eeffdced73dbd54309e11941c038d99d1f668a6fc820.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+フィギュアが出来るまでの工程展示。<br>
+松村さんのラフ画も飾ってありました。<a href="https://ninjaaquarium.web.fc2.com/dino/dinotales7">DINOTALES7</a>のラフ画の一部は<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/postcard">ポストカード</a>で見たことがありましたが、全種を見たのは初めて。<br>
+メイが検討されていたという事実が衝撃。<br>
+<br>
+他にも「<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/nightaquamuseum">ナイトアクアミュージアム</a>」のラフ画を見ると驚きのボツ画が。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_141.jpg">
+<img height="283" src="../../../images/blog/8adef1269f3bba4908c76844a0e270ff1f445578e449b8253f181230ab565f04.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_143.jpg"><img height="283" src="../../../images/blog/cbd5e6e7bf93a184ccc8b12c93326e753649183ea98256358accea3d4fd5f17a.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+工場の工程紹介、今回は<a href="https://ninjaaquarium.web.fc2.com/anima/anima_japIV">日本の動物Ⅳ</a>のアカウミ。<br>
+カプセルQ日本の動物でも特に出来の良いシリーズからの登場。甲羅の塗装、第２工程の時点で職人技が冴える。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_144.jpg">
+<img height="283" src="../../../images/blog/cc44a601abe0931d007dfe91d49314d1db7f53b2f3a20b57b8fe437fb74bc72e.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_149.jpg"><img height="283" src="../../../images/blog/9e9c5f98c2de7f683c3a9a0e16929f6c8fc8af67da376148d7de04a2f7ac3dec.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+原型～製品までの紹介にはチョコQのアメザリが使用されていました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_152.jpg">
+<img height="283" src="../../../images/blog/d8aaf061eb9f5ba0e80758c51736af727634a8bdbbba09d215d317ac961b9753.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_153.jpg"><img height="283" src="../../../images/blog/dfdaab43e3b512630695e6d3b5099810555f8dea0456e4fc275d5700fc595eec.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+展示室5は「コレクションギャラリー」<br>
+カルチャー系のフィギュアとカプセルQが集められており、ご覧のようにビビッドなケースに飾られています。<br>
+<br>
+内容的には先ほどの展示室4と被る部分もありますね。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_154.jpg">
+<img height="283" src="../../../images/blog/25196f2d335f13cabfaa7b3f3ec6e5aa8b7fe159113ffe9e997c5a08f6655500.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_155.jpg"><img height="283" src="../../../images/blog/6788f028fa7c3e8a493a29346973125918344096d4b24a37647f726c764115e2.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+ずらっと並んだカプセルQ、こういう飾り方いいね。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_156.jpg">
+<img height="283" src="../../../images/blog/1826d90e5c607074eea9d5be8b417f191b7e8e9177715fbeb0d180eac0435c49.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_157.jpg"><img height="283" src="../../../images/blog/fc091301e991e3e1b2bdfceeccf29301c0d57e83bbd41259e2ead7d140bdfe3a.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+じわじわ相場が高騰している博物館モノもじっくり見ていこう。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_158.jpg">
+<img height="283" src="../../../images/blog/df3225a240c299722d13674d4212df66291746a5cc68fd23412b9f60ef8917f0.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_159.jpg"><img height="283" src="../../../images/blog/3e619ad491f81a7443d74ffd9307534b586216b71ebc563b3b0bab804500e220.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ミュージアム限定や非売品も。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_161.jpg">
+<img height="283" src="../../../images/blog/8b9a84534430dfe8a2c8b206de82119b4665bbbf139b5ec4f46290127bd0893d.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_162.jpg"><img height="283" src="../../../images/blog/a86bbdc3d66cb22b5ce97ed64d9bf3a2fe9e591cc32eb93b1fa05e3c7501eefc.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+岡本太郎コーナーには生命の樹もありました。<br>
+タケヤ式自在置物も綺麗に並んでいます。<br>
+<br>
+常設展示はここまで。<br>
+<br>
+特別展エリアもかなり広く取られています。今はエヴァの特別展。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_164.jpg">
+<img height="283" src="../../../images/blog/7265bfc49aa54bdb8b0f5b836b1838c30134886a0681f6da25ba6d46f616289b.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_165.jpg"><img height="283" src="../../../images/blog/eb51cbbaf090785e306c51be2a049955e356a9c138ba9cca04f18c952f48850e.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_166.jpg">
+<img height="283" src="../../../images/blog/3953110c5fa12ce23a2d2a737532f70d35d309fe668852b29627fdb0b2a62882.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_167.jpg"><img height="283" src="../../../images/blog/737b3557b235b4018f348e325a9ca90b0f60e1b9e74cd6debe2674107878ec68.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+ペンペンは松村さん原型。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_168.jpg">
+<img height="283" src="../../../images/blog/0a8f96a7afef14aed706aae9bebf40904a718c2298106fb9decf80c194ee6bf9.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_169.jpg"><img height="283" src="../../../images/blog/a21f509edc66b4d8cfa167fc8b65217fc9e97530f88b8e3d4585e27edb1e1d9b.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+トラウマシーンたち。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_170.jpg">
+<img height="283" src="../../../images/blog/1789ad289df53b3cef1ff787a1ef89f2cc41485899bdabc33e30ba200d7bb876.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_171.jpg"><img height="283" src="../../../images/blog/35580f8aa678d64c4f6344479df93229c0c79bc250146e5b75ef81a9882d7d6c.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+既存フィギュアを並べただけの、眠たくなるジオラマなんてありません。<br>
+ほとんどフルスクラッチのジオラマもたくさんあります。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_172.jpg">
+<img height="283" src="../../../images/blog/0d20844296255fcb7531e87e2626767f340e1c45b7e6151e3667b3e831dd5551.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_173.jpg"><img height="283" src="../../../images/blog/e3a7f1961eb517082aa2935a75919dad2be7e7fc27faf20156e35060bfcde513.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_174.jpg">
+<img height="283" src="../../../images/blog/3b834689efbb3a15f09f9f30106ef6295110f0fd51ebd863148a1491e161991e.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+最新作も特報動画から早くもジオラマ化。公開はいつになるやら・・・。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_175.jpg">
+<img height="283" src="../../../images/blog/e56666b8aed7a5a773c25b674cc741476de48da228280c59483e479e720e5e3c.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_176.jpg"><img height="283" src="../../../images/blog/9aeb7ebbd888c4c2a42d6046d18ffd1f1c8a776e70fdce39b5cabb88272cd36d.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+その他のアンノ作品関連フィギュアもありました。<br>
+<br>
+特別展会場を出るとぎょっとしました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_177.jpg">
+<img height="283" src="../../../images/blog/36bfd23bd5eeb9969647c37eaf84efbcbc646086996d7d352d2382fca6ed8c16.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_178.jpg"><img height="283" src="../../../images/blog/9f5668543fde8a504699152f03ade9f233b510a4f1e9491db6b85914eb9eee42.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+壁一面にプリントされたミニチュアフィギュア。<br>
+前のミュージアムにあった群集を思い出させます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_179.jpg">
+<img height="283" src="../../../images/blog/aa1368cf5ef4e8c58dc7f0a8ca2046df381945669e5d5b0c7a2bb216233f2986.webp" width="378" alt="海洋堂フィギュアミュージアム黒壁 リニューアルオープン その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+最後はエントランスのミュージアムショップ（展示品以外は撮影禁止）。<br>
+カプセルフィギュアもたくさん並んでいました。</td>
+</tr>
+<tr>
+<td class="comment">
+というわけで、満を持して再開したフィギュアミュージアム黒壁。<br>
+<br>
+果たしてあのステキ空間はどうなってしまったのか、ネイチャー系がおろそかになっていたらボロクソに書いてやろう（過激派）と意気込んでおりましたが、なかなかの優遇を受けていたので大満足であります。<br>
+<br>
+そしていつか、あの広い企画展エリアでネイチャーフィギュアの特別展が行われることを期待しましょう。</td>
 </tr>
 </tbody></table>

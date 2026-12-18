@@ -100,7 +100,7 @@ DINOLANDのマイアサウラやアンキロサウルスもいます。</td>
 <img height="284" src="../../../images/blog/3596bac9fccbcfbc66d5ce8eba2b1dd918950812e0305e642ebd64988098d568.webp" width="378" alt="海洋堂と恐竜フィギュア展：恐竜大行進"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2024_07_12/blog20240915_185.jpg"><img height="283" src="../../../images/blog/2c48c9fd5afd7fd545a0c44eaf4b74f8f790a3c252f70fb7ad7d1f02c7fa28f2.webp" width="378" alt="海洋堂と恐竜フィギュア展：恐竜大行進"></a></td>
 </tr>				<tr>
 <td class="comment">
-未組み立てのレジンキットは<a href="../../2021/2021-08-27-3/">海洋堂スペースファクトリー南国で展示されていました。</a></td>
+未組み立てのレジンキットは<a href="../../2021/2021-08-27/">海洋堂スペースファクトリー南国で展示されていました。</a></td>
 </tr>
 <tr>
 <td class="comment">

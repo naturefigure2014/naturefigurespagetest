@@ -1,205 +1,334 @@
 ---
-title: "【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"
+title: "【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"
 date: 2019-10-19
 category: "museum"
-legacyPath: "/blog/blog20191019.html"
-coverImage: "/images/blog/b2219a60cb87a38e1bf69d67178c4bbac75504594d4012897d8c381562aad60c.webp"
+legacyPath: "/blog/blog20191019_4.html"
+coverImage: "/images/blog/d50dc83db3f9397dd5378e68508192598e6d5b1b93956fd6a00424a68be00c80.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-夏といえば恐竜。今年の夏も例外ではない。<br>
+恐竜博２０１９のレポ。前のページはこちら→<a href="../2019-10-19/">ページ１</a>、<a href="../2019-10-19-2/">ページ２</a>、<a href="../2019-10-19-3/">ページ３</a><br>
 <br>
-というわけで先日、大好評のうちに終幕した恐竜博２０１９を振り返っておきましょう。<br>
+<span class="font_Bold">Chapter5 絶滅の境界を歩いて渡る</span><br>
 <br>
+最後は恐竜絶滅のお話。<br>
 <br>
+恐竜化石が発掘される白亜紀の地層と、恐竜が絶滅した後の時代の地層の境界は「K/Pg境界」と呼ばれます。<br>
 <br>
-数年に一度行われる、科博主催の恐竜博。<br>
-<a href="https://ninjaaquarium.web.fc2.com/go_out/kyoryuhaku2016">前回は２０１６年で、僕は大阪会場に行きました。</a><br>
-<br>
-今年の目玉は以下三つ。<br>
-・デイノニクスのホロタイプ標本<br>
-・謎の恐竜デイノケイルスの全身骨格<br>
-・神がかった保存状態の日本産恐竜カムイサウルス<br>
-<br>
-それぞれだけでちょっとした展示会が開けそうなレベルの題材が、３つもそろっているのです。<br>
-<br>
-<br>
-今年の恐竜博の特徴としては、とにかくプロモーションが上手かった印象。<br>
-<br>
-事前にNHKで放映された番組では、デイノケイルスに「ニコ」という名前をつけて物語の主人公として扱っていました。<br>
-これには賛否あったかもしれませんが、悲しいクライマックスは多くの視聴者に響いたでしょう。<br>
-<br>
-グッズは<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2016">前回</a>と同じく<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019">海洋堂のオフィシャルフィギュア</a>だけでなく、カワイイもの好き向け（？）として「すみっこぐらし」とコラボ。新たな層を呼び込むことにも成功しました（即完売して転売が賑わっていたのが気になったが）。<br>
-<br>
-今回はしっかり関連書籍を読み漁って予習済み。<br>
-<br>
-７月２７日（土）すなわち<a href="../2019-07-28-2/">ワンフェス</a>の前日、夕方に行ってきました。<br>
-あいかわらず前置きが長くなってしまいましたが、ﾈｲﾁｬｰﾌｨｷﾞｭｱ的レポート行ってみよう。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_001.jpg">
-<img height="283" src="../../../images/blog/b2219a60cb87a38e1bf69d67178c4bbac75504594d4012897d8c381562aad60c.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_002.jpg"><img height="283" src="../../../images/blog/9e7c4b76035408687b4e28c880c19eb47f4196f6c02dcbc3af57ad22aeddc47e.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-行ったのは土曜日でしたが、<span class="font_torikeshi">混んでいると嫌なので</span>キッズたちの邪魔をしてはいけないので夕方に入場。<br>
-僕は諦めてしまいましたが、きっとここに、未来の恐竜研究を担うキッズたちがいるのでしょう。</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">Chapter1 恐竜ルネサンス</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_004.jpg">
-<img height="283" src="../../../images/blog/a24a6e2b07bffc1c72748b587f6c6c18a046679b931ac42d43275b74609398d0.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_015.jpg"><img height="283" src="../../../images/blog/16c5bde08dcb5501a6aa06134940676f563f6222c07ca6c87f541238e5c8ee13.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-恐竜ルネサンスのきっかけとなった、デイノニクスのホロタイプ標本からスタート。今年は命名５０周年。<br>
-（そんなこともあり、昨年のワンフェスでは<a href="../../2018/2018-07-30/">ディノニクスのキットが再販</a>されていました。）<br>
-<br>
-写真に写っているチューブ状のガラスケースに展示されており、混んでいてもどこからでも見えるのでGood。<br>
-大英自然史博物館展のときの始祖鳥は地獄でしたから・・・。<br>
-<br>
-標本の返却時にはこの特注のケースをつけて返すそうなので、もしかしたら将来、海外でこの展示を見る機会があるかもしれない。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_016.jpg">
-<img height="283" src="../../../images/blog/d3448e6cfa524d0915854cc38c55d509a5c9aaee267dbe1946a65b991030798c.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_019.jpg"><img height="283" src="../../../images/blog/da2225022dd6f017723c6e4cce1e89ce24fe8702c4da47645c24fee3e9761873.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-恐竜ルネサンスから現代まで、当時の恐竜像を変えた新発見にちなんだ恐竜達をピックアップ。<br>
-<br>
-壁のLEDを追っていくと、時系列順に命名年を見ることが出来ます。こういうストーリーがあるのは良いですね。<br>
-単に「大きい！、かっこいい！」で終わるよりも印象に残りやすいです。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_021.jpg">
-<img height="283" src="../../../images/blog/d941026cce44e066d59137a28d9ec205dcba57502e747ac6b886951ba4b82a93.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_023.jpg"><img height="283" src="../../../images/blog/2384062b149d5b2b77a1394294a3cb257626da6829823839ccf8cdf797014e6a.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-最初はデイノニクスからスタート。<br>
-集団で狩りをする賢さがあったのか、それとも共食いをする程度に知能が低かったのか・・・それは今でも議論が続いているようです。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019/img/dino2019_014.jpg">
-<img height="283" src="../../../images/blog/ea4cd06baba2f1dfb65e1f01dfa42683830c854bc0068b1f6aeef8831bf0b91b.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a><a href="https://ninjaaquarium.web.fc2.com/dino/capq/8_exhibition/img/exhibition012.jpg"><img height="283" src="../../../images/blog/c4b82084b321f19d6d2db1d24688729d2278a421d3f62b5376a85262c98ba9fa.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019">会場で販売されたフィギュア</a>にはまさにこの飛び掛るシーン、同時期に発売された<a href="https://ninjaaquarium.web.fc2.com/dino/capq/8_exhibition">カプセルQ</a>では成体復元がラインナップ。個人的にはホロタイプ標本となった脚だけのフィギュアも欲しかったです。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_027.jpg">
-<img height="283" src="../../../images/blog/7b78d7f5218006d45d23754caa285ce6b52096b3bde72a4e7887e391fb3afbe8.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_030.jpg"><img height="283" src="../../../images/blog/e68a4bd69beb59cbeed8c8d041a00f3eea76ab9a7d4cb50542fe6e692a3a1eef.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-始祖鳥は以前科博にきたロンドン標本のレプリカ。<br>
-<br>
-デイノケイルスは一度前肢だけが登場。僕が子供のころ見ていた図鑑では、この前肢から想像された姿が載っていました。</td>
-</tr>
-<tr>
-<td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">デイノケイルスを見てみる。<br>学研の図鑑（2000年）では化石の写真のみ、小学館の図鑑NEO（2002年）では復元図が掲載。<br>当然、後者を想像していたため、恐竜博2019は衝撃的であった。 <a href="https://t.co/SMQnUQGAly">pic.twitter.com/SMQnUQGAly</a></p>— いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1161902574989008897?ref_src=twsrc%5Etfw">August 15, 2019</a></blockquote>
+このチャプターでは、そんな「K/Pg境界」がテーマになってきます。<br>
 </td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_040.jpg">
-<img height="283" src="../../../images/blog/ea4436ed84d80fe1c75158da20accd4ae58178ec956ac1e8f22ee8793c46ae57.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_038.jpg"><img height="283" src="../../../images/blog/20e80fd11ec892e95f7593d3521557b07e446944b304734c6c5dd58a46fbd554.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_190.jpg"><img height="283" src="../../../images/blog/d50dc83db3f9397dd5378e68508192598e6d5b1b93956fd6a00424a68be00c80.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>
+<tr>
+<td class="comment">
+このトリケラトプスの下あご（実物）は、K/Pg境界の5cm下から見つかった、現状世界で最も新しい恐竜化石。<br>
+隕石衝突の数百年前とのことですが、今から6500万年前の数百年なんて誤差に等しい。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_187.jpg">
+<img height="283" src="../../../images/blog/e9970bf7cf07f20dea450e501781f7a15fde0253b0859c5de51640a8e2dbdda8.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
 </tr>				<tr>
 <td class="comment">
-恐竜が子育てをしていたという学説のきっかけとなったマイアサウラ。「サウラ」は「サウルス」の女性形なんだとか。母親にふさわしい名前だったんですね。<br>
-<br>
-なお会場で購入した図録を読み返すと、卵の温め方（巣材の種類）について、ハドロサウルス類は植物の発酵熱を利用していたと記載してあった。<a href="https://ninjaaquarium.web.fc2.com/dino/dinotales3">１７年前の食玩</a>を見てみると・・・・。</td>
+日本でも白亜紀後期の化石が見つかっています。鹿児島県産のハドロサウルス類の大たい骨。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/dino/dinotales3/img/dino3_017.jpg">
-<img height="138" src="../../../images/blog/1bb96e7d0608b4126d4bb7f922499c19da487d75d59d44e9bd20035aa0a30791.webp" width="185" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_193.jpg">
+<img height="283" src="../../../images/blog/15b3528f2f073d8550dbfb244a8abfd2bb450740247e28327e3c042f486e86b6.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
 </tr>
 <tr>
 <td class="comment">
-確かに植物。恐るべし、海洋堂。<br>
-<br>
-続いて壁に沿って重要な研究を見ていくコーナー。</td>
+脈絡なく現れるティラノサウルス”スコッティ”。コイツも恐竜博2016で展示されていました。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_044.jpg">
-<img height="283" src="../../../images/blog/303a216a80830ad57687c6ab1155b6c2eb5f99c4373654c3bae6cff074423566.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019/img/dino2019_007.jpg">
+<img height="283" src="../../../images/blog/ba82dcd6510adae43c9882be36640c1bd85850ae7031e1b583d77a6fd296d884.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2016/img/kyoryu2016009.jpg"><img height="283" src="../../../images/blog/8efeedf701ddeef42fb7cfddd66256d6bd010c6430936d7f673bc4ce3ba710fc.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
 </tr>
 <tr>
 <td class="comment">
-&nbsp;</td>
+今回のガチャと前回のガチャ。やはり恐竜博ガチャにはティラノサウルスが外せないということですね。<br>
+今回に関しては、ティラノサウルスを入れなくても良かったような気がしますが（個人的にはデイノケイルスの全身骨格が良かった）。<br>
+<br>
+<br>
+以上で<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019/index.html">恐竜博限定ガチャ</a>が出揃ったわけですが、ネームプレートに注目してみるとなかなかバリエーションがあって面白い。<br>
+<br>
+「デイノケイルス」「デイノニクス」「ティラノサウルス」→学名で種まで記載<br>
+「モササウルス類」→学名は属まで記載<br>
+「むかわ竜」→愛称のみ<br>
+<br>
+一見、統一感のないネームプレートですが、これで正しいのだ。<br>
+やはり学術機関が監修しているからこそのこだわり。<br>
+<br>
+<br>
+このエリアのタイトル「絶滅の境界を渡る」は、スコッティ達が通過することが出来なかった境界をトンネルとして表現し、歩いて渡ろうというステキなコンセプト。<br>
+<br>
+残念ながら写真を撮り忘れたので、公式の写真を参照のこと。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_287.jpg">
-<img height="573" src="../../../images/blog/a3da60a39d9e0a6f9b6618b1f384ef383da77d540a0ac4fbbe555c1288524df9.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【恐竜博の裏側②】ティラノサウルスのスコッティの頭の内側！と、右サイド。これは中々レアな角度なはず。“噛む”に特化したフォルム����<a href="https://twitter.com/hashtag/%E6%81%90%E7%AB%9C%E5%8D%9A2019?src=hash&amp;ref_src=twsrc%5Etfw">#恐竜博2019</a> <a href="https://twitter.com/hashtag/%E5%86%85%E5%81%B4?src=hash&amp;ref_src=twsrc%5Etfw">#内側</a>　<a href="https://twitter.com/hashtag/FossilFriday%E3%81%BE%E3%81%A7%E5%BE%85%E3%81%A6%E3%81%AA%E3%81%84?src=hash&amp;ref_src=twsrc%5Etfw">#FossilFridayまで待てない</a>　<a href="https://twitter.com/hashtag/%E3%82%82%E3%81%AF%E3%82%84%E8%87%AA%E5%B7%B1%E6%BA%80?src=hash&amp;ref_src=twsrc%5Etfw">#もはや自己満</a> <a href="https://t.co/jEDd0dNfRv">pic.twitter.com/jEDd0dNfRv</a></p>— 恐竜博2019 公式 (@dinoexpo2019) <a href="https://twitter.com/dinoexpo2019/status/1184058520708079616?ref_src=twsrc%5Etfw">October 15, 2019</a></blockquote>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_202.jpg">
+<img height="283" src="../../../images/blog/966300bd6247112f4d546b254945f58645905f0f636d1af6c25d793260a78112.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
 </tr>				<tr>
 <td class="comment">
-恐竜マニアの間ではおなじみのディノサウロイドくん。グンマーから出張です。<br>
-恐竜が絶滅せずに進化したら・・・？という姿を実体化させたもの。<br>
-幼き日に図鑑で彼を見たときはトラウマモノでした。<br>
-今では恐竜は鳥に進化したというのは当たり前ですが、その仮説がまだ浸透していなかった当時だからこそ生まれた説なのです。<br>
-なお彼の先祖という設定のトロオドンは無効名になってしまいました。これ以上彼をいじめないで・・・。</td>
+トンネルを抜けると恐竜達とはさよなら。カメやワニ、鳥たちが展示されています。<br>
+<br>
+ここではK/Pg境界をLEDで表現し、白亜紀に生きた種と古第三紀に生きた種を比べることが出来ます。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_050.jpg">
-<img height="283" src="../../../images/blog/40779ea14860f7c31dbb38dfdcd2941728fc600fa330aa0fa47dfebad092dfc3.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a><a href="https://ninjaaquarium.web.fc2.com/dino/dinotales1_ver2/img/dino1ver2_027.jpg"><img height="138" src="../../../images/blog/f7713bd6105687ed12825ebc3bddd5f880f749bdbd8953e676c3c2d5db87efea.webp" width="185" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_210.jpg">
+<img height="283" src="../../../images/blog/f7e977bec4441e63e1b50b0a99b41627a4315a3b9fc31890c29ad175d540b5be.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_211.jpg"><img height="283" src="../../../images/blog/a2f6a754b151f71e8f18c9be91c57b8319f7e8a0a11dccb51cebe056afec672a.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
 </tr>
 <tr>
 <td class="comment">
-初めて発見された羽毛の生えた獣脚類、シノサウロプテリクスの美しい実物化石が来日。<a href="https://ninjaaquarium.web.fc2.com/dino/dinotales1_ver2">チョコラザウルス</a>を集めた人たちにはおなじみの種ですね。フィギュアと同じポーズですもの。</td>
+歯をもつ鳥、イクチオルニスは白亜紀に生息。<br>
+獣脚類の特徴と鳥類の特徴が混在しており、まさに進化の最中と言ったところか。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_056.jpg">
-<img height="283" src="../../../images/blog/9d8e16129e139ff5c82260fc1191301c5fa74134d24bab6b68cabe92e7a39326.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a><a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/kyoryuhaku2004/img/kyoryuhaku2004_004.jpg"><img height="283" src="../../../images/blog/29364c11f0754b765a3d99df8a0e6288d41e0ae00915215db774777e77334786.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_215.jpg">
+<img height="504" src="../../../images/blog/8ad6c029b1589f711149f5ace493add879beddca30f3db3ad488bacfc34c92b2.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/dino/dinotales1/img/dino1_070.jpg"><img height="138" src="../../../images/blog/0edbb6a25c94aa881dc174423c0adfffd8ffe622f8339fceb00bd8b2a55be9d8.webp" width="185" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
 </tr>				<tr>
 <td class="comment">
-こちらも<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/kyoryuhaku2004">海洋堂オタクおなじみ</a>のミクロラプトル。鳥への進化の過程において、後肢にも翼があった時代を経たのか、あるいは後肢に翼を持たないグループが鳥になったのか、どっちなんでしょうね。<br>
-<br>
-さらにミクロラプトルの色は黒だったという説が発表されています。<br>
-「恐竜の色は分からない」という常識は過去の話。いつの日か、どの図鑑を開いても恐竜の色は同じという時代が来るかもしれません。</td>
+大型は虫類が絶滅し、哺乳類もまだ小さかった頃、地上に現れたのは大きな鳥類。<br>
+チョコラザウルスでおなじみのディアトリマは、現在はガストルニスと呼ばれているようです。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_064.jpg">
-<img height="283" src="../../../images/blog/619c8a98eaf109f9082ec8bbb9ce514b604d999e0b2fe82129cbdc82428d1a11.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_218.jpg">
+<img height="283" src="../../../images/blog/aa035de69e239f8c82c086871fbb4d1b9c82a965086b7356fa0d45dbdec66652.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_219.jpg"><img height="283" src="../../../images/blog/985dd9ce6db5b6c411955ec94ac79b5026b1c2a63baff1b90e8a735eef150370.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
 </tr>
 <tr>
 <td class="comment">
-アンキオルニスも同じく後肢に翼を持つタイプの獣脚類。<br>
+最後の展示は白亜紀の鳥類ヴェガヴィス。<br>
+マイクロCTスキャン技術により、鳴き声が推定できたそうです。<br>
 <br>
-さっきあんなこと書きましたが、アンキオルニスに関しては画像検索してみると、もう大体同じ色です。</td>
+色や音といった、これまでは「化石では分からない」と言われていた要素が、技術の発展によって分かるようになってきました。<br>
+<br>
+次の恐竜博では、一体どんな展示があるんでしょうね。</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">エピローグ</span><br>
+<br>
+化石クリーニングラボではワニの化石をクリーニングしていました。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_060.jpg">
-<img height="283" src="../../../images/blog/1da81a03c7249d862cc5ed133e784571397de565b8f028218af1402e7aec9b27.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_222.jpg">
+<img height="283" src="../../../images/blog/2319ff607da0bdb6b980bbe29bde32738893a5d6ea5b9029acf26a1ab8ba2f97.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_223.jpg"><img height="283" src="../../../images/blog/05d6048e718c3871eb2dd73b29cde9eb45353054fcf1f7b332e166772aa07aaa.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>
+<tr>
+<td class="comment">
+こういうお仕事したかったなぁ。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_233.jpg">
+<img height="283" src="../../../images/blog/bdfe9ce982f2a5e3e4961f9161b51a5f18483d5ec44f9b854a3e8e839e0fee18.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
 </tr>				<tr>
 <td class="comment">
-抱卵状態のシチパチ。<a href="../2019-07-23/">ちーたんの館</a>の特別展で見たばかり。<br>
+図録に漫画を掲載している、荒川弘先生の生原稿。<br>
+中学～高校時代はハガレンにどっぷりはまりました。<br>
 <br>
-シチパチといえば科博の常設展でおなじみですね。<br>
-現生の鳥と同じ様に、オスが抱卵していた可能性も出てきたそうです。<br>
-展示はレプリカでしたが、図録には実物の写真が載っています。本物は持ってこられなかったのかな？</td>
+<br>
+最後はオフィシャルショップをチェック。<br>
+<br>
+ショップでは<a href="https://ninjaaquarium.web.fc2.com/nonmaker/CSModelDesign">C.S.Model Design のタナカさん</a>によるフィギュアが販売していました。<br>
+むかわ竜は品切れ。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_249.jpg">
+<img height="283" src="../../../images/blog/47cb2ef0b982df0672ba8b63f14b199b2362453e08da36f070767a69fe60a448.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_250.jpg"><img height="283" src="../../../images/blog/365bb4154be29d4a09735cdccf03a1d12d44cd8811cd56fdbf3cb79b482e6c5b.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">恐竜フィギュア3種の原型やら量産に関するアレコレやらを担当しました。<br><br>量産はいろいろトラブル続きでしたが、<br><br>たかちんさん<a href="https://twitter.com/takatinp?ref_src=twsrc%5Etfw">@takatinp</a> 、香月さん<a href="https://twitter.com/kouzukirio?ref_src=twsrc%5Etfw">@kouzukirio</a> が塗装で助けに入ってくれました。<br><br>シリコン型はじゃんぼたにしさん<a href="https://twitter.com/messa_ka?ref_src=twsrc%5Etfw">@messa_ka</a> が作ってくれて、なんとか量産続行中です！ <a href="https://t.co/KOIo9rwafb">pic.twitter.com/KOIo9rwafb</a></p>— C.S.Model Design (@CSModelDesign) <a href="https://twitter.com/CSModelDesign/status/1149926124337500160?ref_src=twsrc%5Etfw">July 13, 2019</a></blockquote>
+</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">昨夜の録画しておいたサラメシを観ていたら製作途中の原型の写真が・・・まだサフも吹いていない状態ですね。<br>地面なんてプラ板が反っちゃってるし恥ずかしいです。 <a href="https://t.co/zFIQv0O9HO">pic.twitter.com/zFIQv0O9HO</a></p>— C.S.Model Design (@CSModelDesign) <a href="https://twitter.com/CSModelDesign/status/1151378282119479296?ref_src=twsrc%5Etfw">July 17, 2019</a></blockquote>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_252.jpg">
+<img height="283" src="../../../images/blog/6704c515d1cba2859779fb02fc729a02c0e7a08358a7c55265678c896263e906.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_251.jpg"><img height="283" src="../../../images/blog/b5ce99b05597afc15d277d1949e527ce1c326c26a0dca42df37a61752c44b971.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>				<tr>
+<td class="comment">
+限定ゾイドと聞くと恐竜博2002を思い出します。昔はゾイダーだったので少し血が騒ぐ。<br>
+HMMのジェノブレイカーなら大学時代に組みました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_254.jpg">
+<img height="283" src="../../../images/blog/7104100cbe26f74171034509f8f389e004ae3414848d447cb832b63a8712ef81.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_255.jpg"><img height="283" src="../../../images/blog/5c65624b3b51f0523f65f32a6d47707db4e25ad50fc1306a2ac9ead6bd7a1115.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>				<tr>
+<td class="comment">
+各種メーカーによるフィギュアが並びます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_257.jpg">
+<img height="283" src="../../../images/blog/195db4d492cd8ccdde78a0380b365140db02d3630457646955eef21257eb3124.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_259.jpg"><img height="283" src="../../../images/blog/6467e1569f901b9b98b2fa0bf4078226cfc62987afe32bd843cbf7307ad97960.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>				<tr>
+<td class="comment">
+「鳥獣戯画」ならぬ、「恐竜戯画」。良いセンスです。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_258.jpg">
+<img height="283" src="../../../images/blog/a237d1116251e2907e07ec705fda835e1c904e4a649f0e8861913c575ae60384.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_261.jpg"><img height="283" src="../../../images/blog/2022afda708e8f24663c5734a1fefaa3f3e125dfad273929f23aa95bcae3c9ad.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>				<tr>
+<td class="comment">
+ぬいぐるみもたくさん。</td>
+</tr>
+<tr>
+<td>
+<img height="226" src="../../../images/blog/7730ba2bf268124629986ce76608d669599e52b3e6603e54a6ce48c608ca72cd.webp" width="760" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></td>
+</tr>				<tr>
+<td class="comment">
+もちろんオフィシャルカプセルフィギュアをゲット。販売の様子は<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019/index.html#shop">コチラ</a>。<br>
+<br>
+僕が行ったときも ものすごい勢いで売れており、閉幕間際には空のベンダーが並んだそうです。<br>
+結局、閉幕までに完売。</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">昨夜滑り込みでやっと恐竜博へ。ガチャはほぼ完売。 <a href="https://t.co/BgAhQSY9eh">pic.twitter.com/BgAhQSY9eh</a></p>— ピッコロの飼い主／宮畑 (@piccoro116) <a href="https://twitter.com/piccoro116/status/1182845251381121025?ref_src=twsrc%5Etfw">October 12, 2019</a></blockquote>
+</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【完売のお知らせ】<br><br>恐竜博2019×「海洋堂」カプセルフィギュアは完売いたしました。<br><br>次回の入荷はございません。 <a href="https://t.co/oOafxBLUcg">pic.twitter.com/oOafxBLUcg</a></p>— 恐竜博2019 公式 (@dinoexpo2019) <a href="https://twitter.com/dinoexpo2019/status/1183248317645344768?ref_src=twsrc%5Etfw">October 13, 2019</a></blockquote>
+</td>
 </tr>
 <tr>
 <td class="comment">
-恐竜温血説から始まった恐竜ルネサンス。子育て文化、羽毛の存在、鳥への進化、色の特定。少しずつその真の姿に迫りつつあります。<br>
-Chapter1でここ５０年をざっとお勉強したところで、恐竜学最前線を見ていこう。<br>
+これは間違いなく、次回も海洋堂ガチャはありますね。<br>
+アホみたいに回す信者もいますし。</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">恐竜博の戦利品<br>限定ガチャ×15<br>ブロンズカラー入りbox<br>図録 <a href="https://t.co/VeQinARgiC">pic.twitter.com/VeQinARgiC</a></p>— いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) <a href="https://twitter.com/aquarium_ninja/status/1155416917391265792?ref_src=twsrc%5Etfw">July 28, 2019</a></blockquote>
+</td>
+</tr>
+<tr>
+<td class="comment">
+以上、恐竜博２０１９レポでした。<br>
 <br>
-<a href="../2019-10-19/">ページ２に続く</a>。</td>
+間違いなく、近年まれに見る満足度の高い展示会だったと言っても過言ではないでしょう。<br>
+展示物、見せ方、プロモーションすべてにおいて手抜きなし。<br>
+<br>
+事前に予習できる書籍がたくさん出ていたのもよかったですね。<br>
+<br>
+次回の恐竜博はこれを超えられるのか、今から期待です。<br>
+<br>
+まずは次回の特別展「ミイラ」の予習でもしましょうか。<br>
+ところで写真撮影は大丈夫なのだろうか（ご遺体的な意味で）。<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<span class="font_Bold">エピローグその２</span><br>
+科博といえばかつて<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/kahaku_official">オフィシャルフィギュア</a>（ポリストーン製）や<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kokuritsu_capsule">カプセルフィギュア</a>がありました。<br>
+前者はまだ売れ残っていましたが、ついにパッケージを剥ぎ取られて簡易梱包で売られていました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_264.jpg">
+<img height="283" src="../../../images/blog/8f83bc49d552a45e691e43dcb5e2b9ab9c63e436db33d7ba3023dc8f68f65cb5.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_265.jpg"><img height="283" src="../../../images/blog/47abd6c3af853626983b442ee4a951f3ef91cb58e8da0ca71a8d0f582777ea9c.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>				<tr>
+<td class="comment">
+６００円なんて安すぎる。もし見つけたら確保すると良いでしょう。<br>
+なおオリジナル版のパッケージには"今後、第2、第3弾とシリーズを続けてまいります。ご期待ください。"と記載されていました。僕は期待しています。<br>
+<br>
+<br>
+<span class="font_Bold">エピローグその３</span><br>
+エピローグと言いつつ、恐竜博に行く少し前の時間のお話。<br>
+恐竜博は夕方からなので、お昼は秋葉をぶらぶら。<br>
+唯一（？）ネイチャー系が置いてあるショップに行きましたが、もはや食玩を扱うコーナーが消失。<br>
+商品はすべてガチャに突っ込まれたようです。<br>
+地雷は踏みに行くスタイル。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_345.jpg">
+<img height="212" src="../../../images/blog/0eba6681801fca408355fc81317f055558853088b10c6c9e0ccfe072368c9c6c.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_347.jpg"><img height="212" src="../../../images/blog/57ac82c2b12521500d4ae3f1935bfea2cf11e8028b651f027749a3b02f45bc42.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>
+<tr>
+<td class="comment">
+やたら高い魚ガチャ。僕の評価価格は５０円</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_346.jpg">
+<img height="212" src="../../../images/blog/880386f0da0921ffca3e9bf9ca6f26d3886fc9c75ffd5f6369380fb0e74112fb.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_348.jpg"><img height="212" src="../../../images/blog/59a3e92786e71535363e0db550e70bc7e19aa3382bf57494472922462c947930.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>				<tr>
+<td class="comment">
+鳥類ガチャ、意味不明。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_349.jpg">
+<img height="212" src="../../../images/blog/dfc9ac0e5b39649671bcb38ad5d4fd49e8070a8d6536d8576c9343f516d5863b.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ハンティング・トロフィーとかも見えたんですが、もうやりません。<br>
+<br>
+海洋堂ホビーロビーには<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/REVOGEO/001DaiouSasori">リボジオのダイオウサソリ</a>が蓄光版とともに、ジオラマチックに展示。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_350.jpg">
+<img height="212" src="../../../images/blog/0a45c580ec893c8a40f530afec8ac7871160b83977e207da23bae687766590a5.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_353.jpg">
+<img height="212" src="../../../images/blog/c42fb0a719748658025035d03d706af45dd62fe6765ecce61f2a5f0464724492.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_351.jpg"><img height="212" src="../../../images/blog/a20305e8dc32ba0d2ea7ff2e97b3a56ef81e395051cc89fe585cc2745da64180.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>				<tr>
+<td class="comment">
+恐竜博ガチャや、撮影日の２日後に発売の<a href="https://ninjaaquarium.web.fc2.com/dino/capq/8_exhibition">大恐竜博覧会</a>が展示。同ビル内のほかのショップではフラゲできてしまいましたが。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_354.jpg">
+<img height="212" src="../../../images/blog/f8db2eedd9e50e8739df438f80986aa7902a55cea126975f93e4f3d5e41f10eb.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ワンフェスで販売されたDGKも一足早く展示。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_352.jpg">
+<img height="212" src="../../../images/blog/3363e3655acdbeb679641eef6cdc7bb46ac19852a2d4ff24dd815c7248474629.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その４"></a></td>
+</tr>				<tr>
+<td class="comment">
+ワンフェス２０１９冬で販売された<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/dinoland/mamemodel/index.html#mamekit">DINOLANDのティラノサウルスとアンキケラトプス</a>も販売中。</td>
+</tr>
+<tr>
+<td class="comment">
+時系列的には、このあとに恐竜博に行き、一泊して次の日は<a href="../2019-07-28/">ワンフェス２０１９夏</a>。<br>
+<br>
+恐竜博のブログを書いたことで、ようやく僕の２０１９夏が終わりました。</td>
 </tr>
 </tbody></table>

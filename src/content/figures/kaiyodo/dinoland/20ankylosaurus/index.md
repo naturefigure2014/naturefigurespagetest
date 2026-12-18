@@ -41,17 +41,17 @@ topics:
     images:
       - "/images/blog/a0baf9735793d6fb609363c6fc1fae5b5e9a5dfaa7963ac24fbb80b88d2aa20e.webp"
     comment: |
-      出典：[海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１](/test/blog/2020-07-15-2/)
+      出典：[海洋堂フィギュアミュージアム黒壁 リニューアルオープン その１](/test/blog/2020-07-15/)
   - title: ""
     images:
       - "/images/blog/a11008bbaaac2fce535aa7a9040d14afabac282a94804b993a0960b17704cd64.webp"
     comment: |
-      出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04/)
+      出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04-2/)
   - title: ""
     images:
       - "/images/blog/50d69f1c396bc98793e0db67142330f6a8ddc4d88d42a6fd80b8f89f055b6cdd.webp"
     comment: |
-      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28-2/)
+      出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28/)
   - title: ""
     images:
       - "/images/blog/7501a8016ca25f49d43c3ad6f89ccd121196c24bbff7285975f4539f49307d03.webp"

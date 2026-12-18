@@ -14,7 +14,7 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "img/stego012.jpg"
+figureTopImage: "blog20240915_179.jpg"
 coverImage: "blog20240915_179.jpg"
 topics:
   - title: ""
@@ -44,12 +44,7 @@ topics:
       - "img/stego011.jpg"
       - "img/stego013.jpg"
     comment: |
-      骨板とスパイクパーツは左右対照ではないため、きちんと番号が振られています。
-  - title: ""
-    images:
-      - "../100mm_model/stegosaurus/img/stego001.jpg"
-    comment: |
-      完成品は名古屋に来たことがあります。
+      骨板とスパイクパーツは左右対照ではないため、きちんと番号が振られています
   - title: "海洋堂と恐竜フィギュア展"
     images:
       - "blog20240915_179.jpg"

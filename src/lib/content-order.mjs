@@ -16,6 +16,25 @@ export function sortContentById(entries) {
 }
 
 /**
+ * @param {{ id: string, data: { date?: Date } }} a
+ * @param {{ id: string, data: { date?: Date } }} b
+ */
+export function compareBlogChronology(a, b) {
+  const dateDiff = (a.data.date?.getTime() ?? 0) - (b.data.date?.getTime() ?? 0);
+  if (dateDiff) return dateDiff;
+
+  /** @param {string} id */
+  const sequence = (id) => id.match(/(?:^|\/)(\d{4}-\d{2}-\d{2})(?:-(\d+))?\/index(?:\.md)?$/);
+  const aMatch = sequence(a.id);
+  const bMatch = sequence(b.id);
+  if (aMatch && bMatch && aMatch[1] === bMatch[1]) {
+    const sequenceDiff = Number(aMatch[2] ?? 1) - Number(bMatch[2] ?? 1);
+    if (sequenceDiff) return sequenceDiff;
+  }
+  return compareContentId(a, b);
+}
+
+/**
  * @template {{ id: string, data: { date?: Date, contentType: string, titleId?: string } }} T
  * @param {readonly T[]} entries
  * @param {number} limit

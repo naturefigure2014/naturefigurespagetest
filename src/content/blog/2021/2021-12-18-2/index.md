@@ -2,163 +2,152 @@
 title: "フィギュアで日本一周"
 date: 2021-12-18
 category: note
-legacyPath: "/blog/blog20211218.html"
-coverImage: "/images/blog/2e5af238fa5b94671f73193f1ead2eeb4389204d23a0432e9c3bb815615f1e5e.webp"
+legacyPath: "/blog/blog20211218_2.html"
+coverImage: "/images/blog/63ab2162044536d27cca1df2bf85f6300f3014330585a743c14b38dae64870ff.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-ご存知のとおり本サイトは、海洋堂製ネイチャーフィギュアを中心に据えて突っ走ってきました。<br>
-<br>
-しかし、いつの日からか様々なジャンルのフィギュアに対しても面白さを見出し始め、海洋堂製カルチャーモノ、特にご当地モノフィギュアにも手を出しております。<br>
-<br>
-いつものごとくページを作成するうち、全国各地の文化を広く浅く知ることが出来ました。<br>
-今日はそんな日本一周旅行を振り返ります。<br>
-<br>
-<br>
-ちなみに「フィギュアみやげシリーズ」の発売元である「ケンエレファント」は、いまや人気ガチャメーカー。<br>
-食玩全盛期にはキャンペーン屋さんとして「物産展シリーズ」をはじめとした、多くの食玩に関わっていました。<br>
-</td>
+海洋堂製ご当地フィギュアを振り返る２ページ目。<br>
+<a href="../2021-12-18/">ページ１はコチラ</a>。</td>
 </tr>
 <tr>
 <td class="comment">
-<span class="font_Bold">■北海道</span></td>
+<span class="font_Bold">■関東～東海地方</span></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/bussanntenn/Hokkaido/">
-<img height="313" src="../../../images/blog/2e5af238fa5b94671f73193f1ead2eeb4389204d23a0432e9c3bb815615f1e5e.webp" width="760" alt="フィギュアで日本一周"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Joshinetsu">
+<img height="279" src="../../../images/blog/63ab2162044536d27cca1df2bf85f6300f3014330585a743c14b38dae64870ff.webp" width="760" alt="フィギュアで日本一周"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/bussanntenn/HokkaidoHuyu/">
-<img height="265" src="../../../images/blog/15066fa45aab335b31b944f81d4eb16949d17c70dff8828fa877f22795736869.webp" width="760" alt="フィギュアで日本一周"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Tokaido1">
+<img height="310" src="../../../images/blog/fc471143c6e26bf7234630b766033efcf7d102d75f5e5456735be9aa5409262c.webp" width="760" alt="フィギュアで日本一周"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Hokkaido1/">
-<img height="287" src="../../../images/blog/6c7f7cf8ba4a0aa1fd5141eaf260cfc50d9ebbbec9770e474d472b7661a471ab.webp" width="760" alt="フィギュアで日本一周"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Tokaido2">
+<img height="254" src="../../../images/blog/8b18c3f445150b39f1080070b994c0d040ff2de230a6ed2b7636047ac0706e5a.webp" width="760" alt="フィギュアで日本一周"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Hokkaido2/">
-<img height="184" src="../../../images/blog/be44672f5a91da6cc95575ecbf8d2b1f188d024b94154781bbb66060f2b8197b.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Hokkaido3/">
-<img height="235" src="../../../images/blog/002d710d10951f51a9e30de17655dafe70a96c2ed951e563652e746a1480d1f7.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Hokkaido4/">
-<img height="316" src="../../../images/blog/3932ecf966e629deb17ee6cb4366be0fc39fd7c72463c788ec8c48eb2b727518.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/HokkaidoALLSTARS/">
-<img height="374" src="../../../images/blog/10b07f2108ff4b53069ccb5da2ea22436647f7c48a205d3b46ca137b16e8638a.webp" width="760" alt="フィギュアで日本一周"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Shinsyu">
+<img height="325" src="../../../images/blog/063a3ad4d0b8a26981e39b8ba98bb70a5cbf5b78906f7a6da029a45e85e13c19.webp" width="760" alt="フィギュアで日本一周"></a></td>
 </tr>
 <tr>
 <td class="comment">
-海洋堂製ご当地モノフィギュアとしては、食玩全盛期の「[フィギュア版]物産展シリーズ」、そして現在も展開中の「フィギュアみやげシリーズ」があります。<br>
-<br>
-どちらのシリーズも北海道から始まりました。<br>
-</td>
+上信越と神奈川、長野。<br>
+北陸は「海洋堂製ではないご当地ガチャ」がケンエレファントより出されているため、望み薄。</td>
 </tr>
 <tr>
 <td class="comment">
-<span class="font_Bold">■東北地方</span></td>
+<span class="font_Bold">■近畿地方</span></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/bussanntenn/Michinoku/">
-<img height="298" src="../../../images/blog/0c85087eeb53f9bbab820886de12304158139e6b8343d76c97facebb986e7e9a.webp" width="760" alt="フィギュアで日本一周"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Kyoto">
+<img height="265" src="../../../images/blog/58582e30a59471182599d9c1f7961a9bd7e31070815ab15fc394f997e47bddd7.webp" width="760" alt="フィギュアで日本一周"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Michinoku1/">
-<img height="270" src="../../../images/blog/5cf3ab24303c095b79a90e02d1f1e80570b83bee2d66fd415496fe591ba4e0bd.webp" width="760" alt="フィギュアで日本一周"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Osaka">
+<img height="276" src="../../../images/blog/079473694d2ef1a47b2fd86e79f84f5d18d7b010afbaaebef2160d72aa907e58.webp" width="760" alt="フィギュアで日本一周"></a></td>
+</tr>
+<tr>
+<td class="comment">
+古都京都と商いの街・大阪。</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■中国・四国地方</span></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Michinoku2/">
-<img height="288" src="../../../images/blog/0ab441ea4395ed14c59763b4dc3cd110d11152272967821fd7013ce73a8ad6e1.webp" width="760" alt="フィギュアで日本一周"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/bussanntenn/Chugokushikoku/">
+<img height="231" src="../../../images/blog/c2428aac5e70dbf02722907b9b9feab32cb47d6bffc31e37c48c3e5e9e407e11.webp" width="760" alt="フィギュアで日本一周"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Michinoku3/">
-<img height="286" src="../../../images/blog/0b4c55ac5a85b4b27a57b672cda37aa7f6506d4f6ed1f2df99452e33ae2a58fa.webp" width="760" alt="フィギュアで日本一周"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Hiroshima">
+<img height="273" src="../../../images/blog/da6e90f87524da1db453e1ab44e31cd54ae8be54ced490e12a7aa6d31464afed.webp" width="760" alt="フィギュアで日本一周"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Yamaguchi">
+<img height="288" src="../../../images/blog/1fee8bd594ffcdf878da7c138b363b5db0b36e3aa94152c5f6b864af1c445542.webp" width="760" alt="フィギュアで日本一周"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Kochi">
+<img height="285" src="../../../images/blog/57dd50133119ba9162a437b373ddd8212eea3eef569dab97d390f8e6d7f0d3da.webp" width="760" alt="フィギュアで日本一周"></a></td>
+</tr>
+<tr>
+<td class="comment">
+物産展シリーズが出された後、フィギュアみやげシリーズで各県をフィーチャーしたものが展開。<br>
+やはり高知が強い。</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■九州地方</span></td>
+</tr>
+<tr>
+<td>
+<img height="239" src="../../../images/blog/cce235f6fa8a44b520977e045b63c804d080a52a375f26b529b61adf2608cb2f.webp" width="760" alt="フィギュアで日本一周"></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Kyoto">
+<img height="246" src="../../../images/blog/fe04f582d3e6ea4e331d9d9aab44bddf3e51ded7a6768b1ee4aff9fa88e7b6e6.webp" width="760" alt="フィギュアで日本一周"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Fukuoka">
+<img height="299" src="../../../images/blog/d274b142e10ba4d78c207f4c4416d2f51da177194dfe384d435502df04c5a097.webp" width="760" alt="フィギュアで日本一周"></a></td>
 </tr>				<tr>
 <td class="comment">
-東北地方も物産展、フィギュアみやげで展開されています。<br>
+九州テーマの物産展、そしてフィギュアみやげ。<br>
+さらに福岡にテーマを絞ったものも出ました。</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■沖縄</span></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/bussanntenn/Okinawa/">
+<img height="257" src="../../../images/blog/117d4c4187c2dacc836c53312a3bd0f551b5da702689b985f4a6f4dc398822fc.webp" width="760" alt="フィギュアで日本一周"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Okinawa">
+<img height="269" src="../../../images/blog/ff74276f975d80f45df30607a055766d4079c78c18d78dc0af6bc650b3d3155b.webp" width="760" alt="フィギュアで日本一周"></a></td>
+</tr>				<tr>
+<td class="comment">
+物産展、そして一部それを流用したフィギュアみやげが展開。<br>
+やはりカラフルな印象。</td>
+</tr>
+<tr>
+<td class="comment">
+以上、物産展とフィギュアみやげでした。<br>
+旅行の予習はOK。長い時間をかけて、実物を見てこようと思います。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+ネイチャーフィギュア的にはイマイチピンときませんが、現在ガチャブームが来ているといっても良いでしょう。<br>
 <br>
-</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■関東地方</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Ibaraki/">
-<img height="233" src="../../../images/blog/890f0b7788d9dda725ca5bece8eeedecd3f71c873ab895d29fe94cc695c8685f.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Tochigi">
-<img height="317" src="../../../images/blog/0a002e05e8d8fd04b745cf73b2a2afd9fe71781b2b4874d4ae1cedba9725c314.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Chiba">
-<img height="244" src="../../../images/blog/3d43554e12c0079c56024424bdd367e1e6a323576975aa1ae43e5912b7b91618.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td class="comment">
-茨城、栃木、千葉。</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■東京</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Tokyo">
-<img height="323" src="../../../images/blog/0a83b4c70cce999c1b5a6d9e83bab5ceddb2815f9949aa4173f098e583d34c77.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Kandamyojin">
-<img height="243" src="../../../images/blog/9c5ca3ab06f9727fbb2ab33f0439df8a29c5e8259cf27d3b11ce7810b28724ab.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Asakusa">
-<img height="357" src="../../../images/blog/1c014d7f9fbd151ddc8b62ed44e0805655ae7361537a59ef6f27ab96d7fbb674.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Ueno">
-<img height="311" src="../../../images/blog/9ff6e52d7d71f7f9e29fd4b326a5b146dea655de9c80e6c7310bd962a62b581a.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Yamanotesen">
-<img height="218" src="../../../images/blog/0407dcf5d9c35e17995a61529d17f9f20ef5b9ef1f582864aa79e42ecd447fa4.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/cap_miyage/Yamanotesen2">
-<img height="280" src="../../../images/blog/15464881cd0c2ee9a4ab1f4946e59ee46cbf834631eb5cca97d18ec75b535ed2.webp" width="760" alt="フィギュアで日本一周"></a></td>
-</tr>
-<tr>
-<td class="comment">
-東京をテーマにしたシリーズは多く、これからも増えていくでしょう。山手線シリーズは是非、全駅出し終えるまで続いて欲しい。</td>
-</tr>
-<tr>
-<td class="comment">
-<a href="../2021-12-18/">ページ２へ続きます。</a></td>
+大型の商業施設にはガチャ専門店が続々とオープンしています。<br>
+並ぶガチャは従来のようなキャラクター物だけでなく、キャンプギアや電化製品、食品パッケージのミニチュアといった、いわゆる「オトナむけガチャ」が多数並んでいます。<br>
+<br>
+また、フィギュアとは縁遠そうなオシャレな雑貨店でさえ、自社製品のミニチュアガチャを置いていることも少なくありません。<br>
+<br>
+「えっ、そんなものまでガチャにするの」という感覚は、２０年前の食玩ブームに通ずるところがあると思います。<br>
+<br>
+そんなブームに乗っかって、再びネイチャーフィギュアブームが来ることを願うのであった。</td>
 </tr>
 </tbody></table>
