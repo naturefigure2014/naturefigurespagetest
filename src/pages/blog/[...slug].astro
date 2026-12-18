@@ -8,15 +8,19 @@ import { cacheKeyFor } from "../../lib/cache-key.mjs";
 import { blogCategoryLabels } from "../../lib/blog-categories";
 
 export async function getStaticPaths() {
-  const entries = await getCollection("blog");
-  return entries.map((entry) => ({
+  const entries = (await getCollection("blog")).sort(
+    (a, b) => (a.data.date?.getTime() ?? 0) - (b.data.date?.getTime() ?? 0)
+  );
+  const nav = (e?: (typeof entries)[number]) =>
+    e ? { slug: e.id.replace(/\/index(?:\.md)?$/, ""), title: e.data.title, date: e.data.date } : undefined;
+  return entries.map((entry, i) => ({
     params: { slug: entry.id.replace(/\/index(?:\.md)?$/, "") },
-    props: { entry },
-    cacheKey: cacheKeyFor([entry])
+    props: { entry, prev: nav(entries[i - 1]), next: nav(entries[i + 1]) },
+    cacheKey: cacheKeyFor([entry, entries[i - 1], entries[i + 1]])
   }));
 }
 
-const { entry } = Astro.props;
+const { entry, prev, next } = Astro.props;
 const coverImage = resolveBlogCoverImage(entry.id, entry.data.coverImage);
 const { Content } = await render(entry);
 const hasTweets = /twitter-tweet|(?:twitter|x)\.com\/\w+\/status\//.test(entry.body ?? "");
@@ -30,6 +34,22 @@ const hasTweets = /twitter-tweet|(?:twitter|x)\.com\/\w+\/status\//.test(entry.b
     {coverImage && <img class="hero-image" src={coverImage} alt={entry.data.title} />}
     <Content />
   </article>
+  <nav class="blog-prevnext">
+    {prev ? (
+      <a class="blog-prevnext-prev" href={siteUrl(`/blog/${prev.slug}/`)}>
+        <span>← 前の記事</span>
+        <strong>{prev.title}</strong>
+        {prev.date && <small>{prev.date.toLocaleDateString("ja-JP")}</small>}
+      </a>
+    ) : <span />}
+    {next && (
+      <a class="blog-prevnext-next" href={siteUrl(`/blog/${next.slug}/`)}>
+        <span>次の記事 →</span>
+        <strong>{next.title}</strong>
+        {next.date && <small>{next.date.toLocaleDateString("ja-JP")}</small>}
+      </a>
+    )}
+  </nav>
   {hasTweets && <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>}
   <script>
     const overlay = document.createElement("div");

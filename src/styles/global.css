@@ -935,3 +935,9 @@ body.lightbox-open { overflow: hidden; }
   .species-detail-card b { right: 8px; top: auto; bottom: 8px; }
   .desktop-only { display: none; }
 }
+
+.blog-prevnext { display: flex; justify-content: space-between; gap: 16px; margin: 40px 0 8px; }
+.blog-prevnext a { display: flex; flex-direction: column; gap: 2px; max-width: 48%; padding: 12px 16px; border: 1px solid var(--border, #ddd); border-radius: 12px; text-decoration: none; color: inherit; }
+.blog-prevnext-next { text-align: right; align-items: flex-end; margin-left: auto; }
+.blog-prevnext span { font-size: .8rem; opacity: .7; }
+.blog-prevnext small { opacity: .7; }
