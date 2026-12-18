@@ -502,7 +502,7 @@ coverImage: "/images/blog/57a00003044b6c9d460a3d9934e7805f02f59a3061668a08216654
 </tr>
 <tr>
 <td>
-<img height="245" src="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/OkamotoTaro/masterpiece/img/okamoto001.jpg" width="760" alt="展覧会 岡本太郎"></td>
+<img height="122" src="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/OkamotoTaro/masterpiece/img/okamoto001.jpg" width="378" alt="展覧会 岡本太郎"></td>
 </tr>
 <tr>
 <td class="comment">
