@@ -16,7 +16,7 @@ export async function getStaticPaths() {
   return entries.map((entry, i) => ({
     params: { slug: entry.id.replace(/\/index(?:\.md)?$/, "") },
     props: { entry, prev: nav(entries[i - 1]), next: nav(entries[i + 1]) },
-    cacheKey: cacheKeyFor([entry, entries[i - 1], entries[i + 1]])
+    cacheKey: cacheKeyFor([entry, entries[i - 1], entries[i + 1]].filter(Boolean))
   }));
 }
 
