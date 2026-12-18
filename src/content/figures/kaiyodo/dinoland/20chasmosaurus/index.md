@@ -67,6 +67,11 @@ topics:
       - "/images/blog/f90c90fd252680481555503f9692f6fec2f97bee171a0d7e50795f8634b5b6df.webp"
     comment: |
       出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28/)
+  - title: ""
+    images:
+      - "/images/blog/56a0447dd3813b8db48d0898681cf017ef3ed285d4c17d7711b95a30328fa06a.webp"
+    comment: |
+      出典：[海洋堂ホビー館四万十：「海洋堂の軌跡」編](/test/blog/2024-08-20/)
 ---
 
 ### 概要
