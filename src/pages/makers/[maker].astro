@@ -155,6 +155,7 @@ const badgesForTitle = (section: (typeof entry.data.seriesSections)[number], tit
           <div>
             {entry.data.maker !== "海洋堂" && <p class="eyebrow">{entry.data.english ?? "MAKER"}</p>}
             <h1>{entry.data.maker}</h1>
+            {entry.data.maker === "海洋堂" && <p class="maker-detail-hero-english">{entry.data.english ?? "KAIYODO"}</p>}
             <p>{entry.data.pageDescription ?? `${entry.data.maker}のフィギュアを、シリーズやジャンルから探せます。`}</p>
           </div>
           {imageFor(entry.data.heroSourceId, entry.data.heroImage) && <img src={imageFor(entry.data.heroSourceId, entry.data.heroImage)} alt="" />}
