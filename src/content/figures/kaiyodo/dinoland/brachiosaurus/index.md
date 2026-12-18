@@ -53,4 +53,10 @@ topics:
       - "/images/blog/6ac5d5537e900111ad70329515d02efb0c93a28be1c1469af59a3c9f9af1549c.webp"
     comment: |
       出典：[フィギュアミュージアム黒壁 ジオラマワンダーランド](/test/blog/2021-01-21/)
+  - title: "松村しのぶ特別展"
+    images:
+      - "blog20250906_003.jpg"
+      - "blog20250906_069.jpg"
+    comment: |
+      出典：[松村しのぶ特別展：古生物・幻獣編](/test/blog/2025-09-21/)
 ---

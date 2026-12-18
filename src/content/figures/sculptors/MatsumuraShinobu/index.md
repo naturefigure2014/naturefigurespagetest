@@ -30,6 +30,8 @@ figureIds:
   - sculptors/MatsumuraShinobu/hohojiro
   - kaiyodo/naturetales/ryukyu-yamagame
   - kaiyodo/naturetales/semaruhakogame
+  - kaiyodo/naturetales/aoumigame
+  - kaiyodo/naturetales/orcaandsealinon
   - sculptors/MatsumuraShinobu/jackson-chameleon
   - sculptors/MatsumuraShinobu/oo-suzumebachi
   - sculptors/MatsumuraShinobu/tyrannosaurus5
@@ -43,12 +45,14 @@ figureIds:
   - kaiyodo/dinoland/velociraptor
   - kaiyodo/dinoland/barosaurus-allosaurus
   - kaiyodo/dinoland/brachiosaurus
+  - sculptors/MatsumuraShinobu/brachiosaurusfamily
   - kaiyodo/dinoland/apatosaurus
   - kaiyodo/dinoland/amargasaurus
   - kaiyodo/dinoland/diplodocus
   - sculptors/MatsumuraShinobu/seismosaurus
   - sculptors/MatsumuraShinobu/triceratops2
   - kaiyodo/dinoland/maiasaura
+  - sculptors/MatsumuraShinobu/lambeosaurus
   - sculptors/MatsumuraShinobu/pteranodon
   - sculptors/MatsumuraShinobu/rhamphorhynchus
   - kaiyodo/dinoland/elasmosaurus
@@ -61,8 +65,8 @@ figureIds:
   - sculptors/MatsumuraShinobu/ryuso
   - sculptors/MatsumuraShinobu/kappa
   - sculptors/MatsumuraShinobu/evangelion-unit-01
-coverImage: "afrikazou2/matsumura016.jpg"
-collectionImage: "afrikazou2/matsumura016.jpg"
+coverImage: "img/matsumura042.jpg"
+collectionImage: "img/matsumura042.jpg"
 lineupImages:
   kaiyodo/MegaSofubiAdvance/MSA-007AfricanElephant: "afrikazou1/go_out119.jpg"
 lineupGroups:
@@ -91,6 +95,8 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/hohojiro
       - kaiyodo/naturetales/ryukyu-yamagame
       - kaiyodo/naturetales/semaruhakogame
+      - kaiyodo/naturetales/aoumigame
+      - kaiyodo/naturetales/orcaandsealinon
       - sculptors/MatsumuraShinobu/jackson-chameleon
       - sculptors/MatsumuraShinobu/oo-suzumebachi
   - title: "恐竜・古代生物・その他編"
@@ -106,12 +112,14 @@ lineupGroups:
       - kaiyodo/dinoland/velociraptor
       - kaiyodo/dinoland/barosaurus-allosaurus
       - kaiyodo/dinoland/brachiosaurus
+      - sculptors/MatsumuraShinobu/brachiosaurusfamily
       - kaiyodo/dinoland/apatosaurus
       - kaiyodo/dinoland/amargasaurus
       - kaiyodo/dinoland/diplodocus
       - sculptors/MatsumuraShinobu/seismosaurus
       - sculptors/MatsumuraShinobu/triceratops2
       - kaiyodo/dinoland/maiasaura
+      - sculptors/MatsumuraShinobu/lambeosaurus
       - sculptors/MatsumuraShinobu/pteranodon
       - sculptors/MatsumuraShinobu/rhamphorhynchus
       - kaiyodo/dinoland/elasmosaurus

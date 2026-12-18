@@ -28,4 +28,10 @@ topics:
       - "/images/blog/a8177bf3456c184b9d24f03828b79efa44daff9654dde807c4580c155d22cd02.webp"
     comment: |
       出典：[海洋堂ホビーランド その３](/test/blog/2021-07-03-3/)
+  - title: "松村しのぶ特別展"
+    images:
+      - "blog20250906_005.jpg"
+      - "blog20250906_004.jpg"
+    comment: |
+      出典：[松村しのぶ特別展：古生物・幻獣編](/test/blog/2025-09-21/)
 ---
