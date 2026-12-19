@@ -49,6 +49,7 @@ const hasTweets = /twitter-tweet|(?:twitter|x)\.com\/\w+\/status\//.test(entry.b
       </a>
     )}
   </nav>
+  <p class="blog-back"><a href={siteUrl("/blog/")}>一覧に戻る</a></p>
   {hasTweets && <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>}
   <script>
     const overlay = document.createElement("div");
