@@ -3,7 +3,7 @@ title: "昆虫マニアック"
 date: 2026-07-22
 category: note
 legacyPath: "/blog/blog20260722.html"
-coverImage: "/images/blog/66117fb56287e743cd4294f378b8f15bd7ca31a6554b788ce63f164e069de34f.webp"
+coverImage: "/images/blog/cd370fcb974d73157a5a0c7c0fbdb4e6730ce197a0921f6d168997e71bec5774.webp"
 ---
 
 <table style="width: 100%">

@@ -3,7 +3,7 @@ title: "古田悟郎のいきもの展 ナゴヤレプタイルズワールド20
 date: 2026-08-11
 category: note
 legacyPath: "/blog/blog20260811.html"
-coverImage: "/images/blog/284a3f5bad390643d19b49c38d00acd50ff526f1c88924b86ab9d563ae727a0f.webp"
+coverImage: "/images/blog/4c0530e8dee61851a626f1af0e7450a83542476f45a1461a5cbf9f3589284dc9.webp"
 ---
 
 <table style="width: 100%">
