@@ -1,9 +1,9 @@
 ---
 title: "特別展 毒（名古屋会場）"
 date: 2024-12-11
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20241211.html"
-coverImage: "/images/blog/68904c5bb12900599decbcff4c9638d56e417901bb409aba3656fcbbfc464890.webp"
+coverImage: "/images/blog/722b297ce55aa575d954d4dac6572ce7b4b7c551541395569d39365a9da4b06c.webp"
 ---
 
 <table style="width: 100%">

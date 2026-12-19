@@ -1,9 +1,9 @@
 ---
 title: "海洋堂ホビー館四万十：松村さんの作品編"
 date: 2024-08-24
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240824.html"
-coverImage: "/images/blog/e6f70a168ec0cdebca6df2ea17e3266262c0b02af2ed4d75b1083c58908a4e8e.webp"
+coverImage: "/images/blog/01f219858bd334cc34786fb006d47f7b198dec96c9c1510acb449ee66886fb37.webp"
 ---
 
 <table style="width: 100%">
@@ -27,7 +27,7 @@ coverImage: "/images/blog/e6f70a168ec0cdebca6df2ea17e3266262c0b02af2ed4d75b1083c
 </tr>
 <tr>
 <td class="comment">
-（前回きたときの展示は<a href="../../2019/2019-07-21/">コチラ</a>。）</td>
+（前回きたときの展示は<a href="../../2019/2019-07-21-2/">コチラ</a>。）</td>
 </tr>
 <tr>
 <td class="comment">
@@ -213,7 +213,7 @@ coverImage: "/images/blog/e6f70a168ec0cdebca6df2ea17e3266262c0b02af2ed4d75b1083c
 </tr>
 <tr>
 <td class="comment">
-以前は<a href="../../2016/2016-10-17-2/">（移転前の）ホビーロビー門真に展示されていました</a>ね。</td>
+以前は<a href="../../2016/2016-10-17-3/">（移転前の）ホビーロビー門真に展示されていました</a>ね。</td>
 </tr>
 <tr>
 <td class="comment">

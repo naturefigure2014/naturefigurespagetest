@@ -1,9 +1,9 @@
 ---
 title: "海洋堂と恐竜フィギュア展：恐竜大行進"
 date: 2024-09-17
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240917.html"
-coverImage: "/images/blog/d99bc7557c37dc814984e1d8b43c1cca1e1f8075a1b65e789c1a9af199c907ac.webp"
+coverImage: "/images/blog/718edf271d7109c5b55f0126a75df207d7e0a6254bd230bf5ef39b8985b400ec.webp"
 ---
 
 <table style="width: 100%">
@@ -100,7 +100,7 @@ DINOLANDのマイアサウラやアンキロサウルスもいます。</td>
 <img height="284" src="../../../images/blog/3596bac9fccbcfbc66d5ce8eba2b1dd918950812e0305e642ebd64988098d568.webp" width="378" alt="海洋堂と恐竜フィギュア展：恐竜大行進"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2024_07_12/blog20240915_185.jpg"><img height="283" src="../../../images/blog/2c48c9fd5afd7fd545a0c44eaf4b74f8f790a3c252f70fb7ad7d1f02c7fa28f2.webp" width="378" alt="海洋堂と恐竜フィギュア展：恐竜大行進"></a></td>
 </tr>				<tr>
 <td class="comment">
-未組み立てのレジンキットは<a href="../../2021/2021-08-27-3/">海洋堂スペースファクトリー南国で展示されていました。</a></td>
+未組み立てのレジンキットは<a href="../../2021/2021-08-27/">海洋堂スペースファクトリー南国で展示されていました。</a></td>
 </tr>
 <tr>
 <td class="comment">

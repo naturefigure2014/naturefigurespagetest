@@ -1,9 +1,9 @@
 ---
 title: "四国水族館"
 date: 2024-08-14
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240814.html"
-coverImage: "/images/blog/0bc5f5ebc0ce0ebc901e0fa87845262d3ee3ba906428136fc08edd418c8d8609.webp"
+coverImage: "/images/blog/d48e17a9c008040c6d3a266806e9461a1715612f7db84e47ba94aebee2865495.webp"
 ---
 
 <table style="width: 100%">

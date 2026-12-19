@@ -1,9 +1,9 @@
 ---
 title: "愛媛県美術館 海洋堂展：古田さんの作品編"
 date: 2023-11-18
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231118.html"
-coverImage: "/images/blog/313846917126834dd66cd7e602c5f902fd0ebd3ef8fca0eb8129bb7f747673db.webp"
+coverImage: "/images/blog/ca6d7de023a5ce8a4731023e8e95c4f41a93e96b84673bc84864c5cd13dda535.webp"
 ---
 
 <table style="width: 100%">
@@ -38,7 +38,7 @@ coverImage: "/images/blog/313846917126834dd66cd7e602c5f902fd0ebd3ef8fca0eb8129bb
 </tr>
 <tr>
 <td class="comment">
-このアマルガサウルスも、以前<a href="../../2019/2019-07-21/">ホビー館四万十に展示されていました</a>ね。</td>
+このアマルガサウルスも、以前<a href="../../2019/2019-07-21-2/">ホビー館四万十に展示されていました</a>ね。</td>
 </tr>
 <tr>
 <td class="comment">

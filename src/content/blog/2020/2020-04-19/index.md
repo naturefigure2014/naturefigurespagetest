@@ -1,9 +1,9 @@
 ---
 title: "作業環境を整えよう その4 【エアブラシ編】"
 date: 2020-04-19
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20200419.html"
-coverImage: "/images/blog/470dccbddf59630c895db6c17d90fecaa27ed728845e28a01d4223cbd3620c48.webp"
+coverImage: "/images/blog/ce6c495321f4ed4520083e5331257025b93869c9bc8e7a2c80404075494c2582.webp"
 ---
 
 <table style="width: 100%">

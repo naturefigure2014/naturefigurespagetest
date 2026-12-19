@@ -1,9 +1,9 @@
 ---
 title: "夏休み2021③ 高知・足摺エリア＆海洋堂ホビー館四万十"
 date: 2021-08-20
-category: "kaiyodo-ex"
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20210820.html"
-coverImage: "/images/blog/50cd83123900d1b96b4f790d7e1d8f772674bf936e6c20c6da60926f63563137.webp"
+coverImage: "/images/blog/3560384baf5a907371351deca92a9e4815105ca5db2d4a25daba11026ec2a6ec.webp"
 ---
 
 <table style="width: 100%">
@@ -173,7 +173,7 @@ coverImage: "/images/blog/50cd83123900d1b96b4f790d7e1d8f772674bf936e6c20c6da6092
 海洋堂ホビー館四万十。今年で開館10周年だそうです。<br>
 <br>
 シンエヴァ公開ということで、令和版等身大アヤナミフィギュアが展示されていました。<br>
-常設展示は<a href="../../2019/2019-07-21-4/">2年前</a>と特に変わり無いようでしたので省略。</td>
+常設展示は<a href="../../2019/2019-07-21/">2年前</a>と特に変わり無いようでしたので省略。</td>
 </tr>
 <tr>
 <td>
@@ -214,7 +214,7 @@ coverImage: "/images/blog/50cd83123900d1b96b4f790d7e1d8f772674bf936e6c20c6da6092
 <tr>
 <td class="comment">
 ホビー館に行ったらば、当然かっぱ館へ。<br>
-こちらも<a href="../../2019/2019-07-21-3/">前回のブログ</a>参照。</td>
+こちらも<a href="../../2019/2019-07-21-4/">前回のブログ</a>参照。</td>
 </tr>
 <tr>
 <td>

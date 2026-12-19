@@ -1,9 +1,9 @@
 ---
 title: "海洋堂と恐竜フィギュア展：復刻キット"
 date: 2024-09-22
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240922.html"
-coverImage: "/images/blog/714208e60f37fd1f3610da0074d96a75dedc401d8dfe6e3e5b547dfcda7da510.webp"
+coverImage: "/images/blog/0a784df391e8e5e5037b08105907a7c59eb3759997585cbbdef94ebf193ac1dd.webp"
 ---
 
 <table style="width: 100%">

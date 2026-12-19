@@ -1,9 +1,9 @@
 ---
 title: "ワンフェス2024夏：海洋堂ブース"
 date: 2024-09-13
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240913.html"
-coverImage: "/images/blog/9ca9c691c2ab6b5cf0710990f9895c2e367f984c54ebd19b288d0c6081b4b46a.webp"
+coverImage: "/images/blog/699ec004d6a2adb817834b4cda93cc83636be8d606a1e6e6089a588fee38b679.webp"
 ---
 
 <table style="width: 100%">

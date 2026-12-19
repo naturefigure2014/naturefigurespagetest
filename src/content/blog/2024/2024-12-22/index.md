@@ -1,9 +1,9 @@
 ---
 title: "恐竜ミュージアム2024 ―恐竜時代の海と陸の支配者たち"
 date: 2024-12-22
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20241222.html"
-coverImage: "/images/blog/50f09f8b4787f47c62a7d819681990cdb780c1592793c28f4496a27228a366f1.webp"
+coverImage: "/images/blog/7a2aff716ffc53d78dab1cd846b75f0d0f93865d1f16c26aba27fb38ccf07a9f.webp"
 ---
 
 <table style="width: 100%">

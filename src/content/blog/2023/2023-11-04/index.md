@@ -1,9 +1,9 @@
 ---
 title: "恐竜＆地球の生きもの進化展【後編】荒木一成 恐竜模型の世界"
 date: 2023-11-04
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231104.html"
-coverImage: "/images/blog/8344b1c2d3fbbb7d587d5f1fad07cd9b91df3a8d8b9cab414bb5e4b81e31c0ad.webp"
+coverImage: "/images/blog/02cd4ac3dbf00cf514beb8f41a46ac91703d7e40eb2586bfb3ab2fea83f97737.webp"
 ---
 
 <table style="width: 100%">

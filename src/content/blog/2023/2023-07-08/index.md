@@ -1,9 +1,9 @@
 ---
 title: "石垣離島ターミナルとアニマルマグネット"
 date: 2023-07-08
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20230708.html"
-coverImage: "/images/blog/b82bb8457cac448494cd2ead1cf8a5dc69f1008b4e4f64d04eb4f26b0656d3a8.webp"
+coverImage: "/images/blog/d8006b893d086ef801d6d6f9955956a854037b33ce421ce54440d94b1d558b59.webp"
 ---
 
 <table style="width: 100%">

@@ -1,9 +1,9 @@
 ---
 title: "海洋堂と恐竜フィギュア展：常設展示"
 date: 2024-09-21
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240921.html"
-coverImage: "/images/blog/ce3d710a0efcb2b2dc15e58d9840be922256351501bc85d76767a2e4946ce906.webp"
+coverImage: "/images/blog/80de3224c177c719256ea5ff80a15ff9a10f2f41460faec4844a95b5e0ebe10d.webp"
 ---
 
 <table style="width: 100%">
@@ -27,7 +27,7 @@ coverImage: "/images/blog/ce3d710a0efcb2b2dc15e58d9840be922256351501bc85d76767a2
 </tr>
 <tr>
 <td class="comment">
-<a href="../../2022/2022-09-04-2/">「日本画と恐竜展」のときのブログ</a>にも書いた通り、ホビー館館長（センムのお父様）がアメリカの化石レプリカ製造会社から購入したものだと思われます。<br>
+<a href="../../2022/2022-09-04/">「日本画と恐竜展」のときのブログ</a>にも書いた通り、ホビー館館長（センムのお父様）がアメリカの化石レプリカ製造会社から購入したものだと思われます。<br>
 企画展の間だけの展示なのか、常設展示になっているのかは不明です。</td>
 </tr>
 <tr>

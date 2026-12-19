@@ -1,243 +1,251 @@
 ---
-title: "福井県立恐竜博物館 その１"
+title: "福井県立恐竜博物館 その３"
 date: 2020-11-27
-category: "museum"
-legacyPath: "/blog/blog20201127.html"
-coverImage: "/images/blog/e697a0e391a888c71a5545652919175d87abb6f0966eccfb9531470617655bcd.webp"
+categories: ["museum"]
+legacyPath: "/blog/blog20201127_3.html"
+coverImage: "/images/blog/d45b502bb8b5e16472a1aeb025b03c49cdb5bd914d2456fb487022b74dfa25bd.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-行こう行こうと言い続けて、なかなか行けなかった福井県立恐竜博物館（以下、FPDM）。<br>
+FPDM探訪記の３ページ目。その１は<a href="../2020-11-27/">こちら</a>。その２は<a href="../2020-11-27-2/">こちら</a>。<br>
 <br>
-雪が降る前にと、車を走らせ行ってきました。<br>
+さてようやくここまで来られました。<br>
+ネイチャーフィギュア的には外せない、恐竜の系統樹のコーナー。<br>
 <br>
-行くなら平日と決めていたので有休取得。おかげでスイスイです。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_008.jpg">
-<img height="283" src="../../../images/blog/e697a0e391a888c71a5545652919175d87abb6f0966eccfb9531470617655bcd.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_011.jpg"><img height="283" src="../../../images/blog/b54b374a24156704c9d8f829f4523c3cb850779de29207b11f49f553cfcdaaea.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_010.jpg">
-<img height="283" src="../../../images/blog/32113ed0422c83ddb85e44521c1362beb05d9c46921535ccbd472674e55b9492.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-こんなご時勢ですので当然FPDMも厳重な感染症対策。<br>
-チケットは午前or午後の予約制でした。<br>
+なんとここには海洋堂のキット（と同型のモデル）が使用されているのです。<br>
 <br>
-僕が以前来たのは「恐竜エキスポふくい2000」のとき（ほとんど覚えてないけど）。実に20年ぶりに入館でございます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_018.jpg">
-<img height="283" src="../../../images/blog/710e0316601f6ed38782cc843a2ec87e29dce03e9f089bea2c19934d51768729.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_019.jpg"><img height="283" src="../../../images/blog/280485582f36f43ea54e0ef4fef05090a1c579e0398c72ae33bf2e81a23ec88e.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-FPDMといえば荒木先生の復元モデル。展示模型だけでなく、看板やポスター、おみやげのパッケージなど館内いたるところで見ることが出来ます。<br>
-さすがレジェンド。<br>
-<br>
-出入り口は3F、地下1Fまでエスカレーターで下り、展示を見ながら上っていく構成になっています。<br>
-<br>
-<span class="font_Bold">■B1F：ダイノストリート</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_020.jpg">
-<img height="283" src="../../../images/blog/a3abe764adc9ae7b1e641b19c4fe9b991758cb75f6fb4dae71ee435b8564057e.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_023.jpg">
-<img height="283" src="../../../images/blog/2728591806cb95f8df0cbf0e3e5739f7d4135d8fd9126f1c413deb2449d1fff8.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_024.jpg"><img height="283" src="../../../images/blog/30ea89b5740795e17005915bd8e6ba1d13ec86e8c6584c2a102a3d6ae97afa94.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-美術館のように美しい化石が展示されています。<br>
-<br>
-つきあたりにはカマラサウルスのボーンベッド。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_027.jpg">
-<img height="283" src="../../../images/blog/63386e7511fbc32066779b16f0667991f4f89862035548ab5cbb7aec9bb1ddf2.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_030.jpg"><img height="283" src="../../../images/blog/f2e3558aac9d10eebf72f4988a63793eccb2e6b444e05662a96687d5325903cd.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-組み立てられた化石はこのあと現れます。<br>
-<br>
-階段を上るとメインフロア。<br>
-<br>
-<span class="font_Bold">■1F：恐竜の世界</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_031.jpg">
-<img height="283" src="../../../images/blog/0feafb9a6747da7be0dcbe91dc2cd5f46ebffbfbc409eb22bd0ddaee5f57ee92.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_034.jpg">
-<img height="283" src="../../../images/blog/6ae4d23fadbf6e30637abf091e2137bf5fecef4d37bdf5498b44ab1cea30dab0.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_045.jpg"><img height="283" src="../../../images/blog/7999dd7239534d096dc6bb0f4509e3aaeb7e7f5f0faddf9db057e7ad6e16abab.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-ガシガシ動くティラノサウルス。スケールは2/3だそうです。<br>
-ファイティング・ダイナソーもありました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_038.jpg">
-<img height="283" src="../../../images/blog/58338a5fd87a88310e8ac6e8641bf1cf0eb446087c77b3b611d994cd5ad642bc.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_046.jpg"><img height="283" src="../../../images/blog/6819a46e70ccca128360eeee5de493f5db2ede2e0b9adb2515b4864dae56e149.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-ティラノサウルスのまわりには「恐竜のからだとくらし」をテーマに展示が並びます。<br>
-<br>
-ずらりと並ぶ恐竜骨格を見て行きましょう。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_324.jpg">
-<img height="283" src="../../../images/blog/f87b44d86550e653697bdf2c48ca40ca8d07d5a239013f1569c20af316d508b1.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_085.jpg"><img height="283" src="../../../images/blog/45a240b347ab247d781500260b8bdd3eb7ba65f339327c7f899cdfac2297df2d.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-これほど多くの全身骨格が一堂に会すると圧巻です。<br>
-最初は竜盤目のコーナー。<br>
+以前から噂には聞いていましたが、具体的にどのモデルが使用されているのか、かねてからこの目で確かめてみたいと思っていました。<br>
 </td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_082.jpg">
-<img height="283" src="../../../images/blog/7569bf686bbb828c38f99dafe9ea55138d822abd7c76b59144ef29da473f069d.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_083.jpg"><img height="283" src="../../../images/blog/0fc3678e039d52163915b175ee68c0860be65fe8fa8b7b834642ed6b6c8790ad.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">前にも紹介しましたが、福井県立恐竜博物館の秘密のスポットを。<br>２階 「生命の歴史」の壁面上部にある系統樹にある立体モデルは、開館当時に協力した海洋堂の恐竜キットが使われています。キット改造のもの、私のオリジナル模型もあります。<br>見逃してる方も多いと思いますので訪問時には是非！ <a href="https://t.co/6oPmxWfQnU">pic.twitter.com/6oPmxWfQnU</a></p>— 荒木一成 恐竜工房 (@araki_kazuyan) <a href="https://twitter.com/araki_kazuyan/status/1019939501232148481?ref_src=twsrc%5Etfw">July 19, 2018</a></blockquote>
+</td>
 </tr>
 <tr>
 <td class="comment">
-タルボサウルス。名古屋にも来たことのあるタイプの骨格ですね。<br>
-モンゴル産の恐竜の骨は大体白いイメージ。<br>
+これまで各地で撮影してきたものと見比べながら見ていこう。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_266.jpg">
+<img height="283" src="../../../images/blog/3ad2cbb30b7332aaceb2995475beca597324ca7a62b2bbb4bd701cd1e33b5848.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_249.jpg"><img height="283" src="../../../images/blog/996202358b970b332dc53c29aab2b623aefcbbfb77165f5edb0d7cccdd2ab90e.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+壁の高いところにあります。首を痛めないようにご注意を。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_252.jpg">
+<img height="283" src="../../../images/blog/9db58c635b16dedd00f164ce9e601cc095e6fb75e4f292c9c63f690c89906ddd.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+まずはジュラ紀の連中。<br>
 <br>
-ついつい骨格に目が行ってしまいますが、骨格の足元にも注目。<br>
-すべての骨格には荒木先生による復元模型も添えられています。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_074.jpg">
-<img height="283" src="../../../images/blog/48fcdb0710e9d2caac1b9c8ce863c9357bdb6df1fa19859bd5986e37e05fe427.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_079.jpg"><img height="283" src="../../../images/blog/2a3eba3fb95a6970ea89f03a0f27999227567eae28237be4bb4d61d0129e17ce.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-アロサウルスは実骨。捕食シーンでしょうか。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_092.jpg">
-<img height="283" src="../../../images/blog/e609af7d4eccb3c446f8fced8cf947662a116d268fcc11ca23c12ff4e49224c8.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_093.jpg"><img height="283" src="../../../images/blog/a035d1fe57ae9757bde57c44adebd77ac42e2d05bd4aabf7e0beb40d013de0e6.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-ディノニクス。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_095.jpg">
-<img height="283" src="../../../images/blog/d99e7fa82665837ee235b406ade1b892104d99f046b9cd40ea68564853967055.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_094.jpg"><img height="283" src="../../../images/blog/20bd7c8dde6cbf302ee26e44639c10a99127760a21c854af149da6ed29b26a67.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-ティラノサウルスはタルボサウルスのとなりにいました。両方いるなんて贅沢。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_096.jpg">
-<img height="283" src="../../../images/blog/7d553e990f9d9059ba90d0ad46107d30f69fd00536ac571a8852effac359e73a.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_102.jpg"><img height="283" src="../../../images/blog/3d14f0f3b65cb33eb7c6a7ed875ebc2ca069a8cbe9c01640eb29e1ff9598646c.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-ブラキオサウルスの全身骨格は初めて見ました。<br>
-高さのある恐竜なので、並みの自然史博物館には入らなさそう。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_117.jpg">
-<img height="283" src="../../../images/blog/1dc7ec516601d309c76f4fdaf1d00db53ada6941fe83e4d5bb5ddf939200452d.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_110.jpg"><img height="283" src="../../../images/blog/f4eaf8cbffc0ae7b27596515bd53cd6d7c57411425890d658bc944b7b3a259cb.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-さっきの産状化石からクリーニングされたカマラサウルス。<br>
+ブラキオサウルスはDINOLANDの1/20スケールキット。<br>
+学術的な正しさを優先させるためか、首が修正されています。<br>
+ちょっとムリヤリ感がありますね。<br>
 <br>
-一旦、中国四川省のジオラマコーナーに入ります。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_128.jpg">
-<img height="283" src="../../../images/blog/e1f1d6fb03e6a882bde12f622ce6ad8c19c9471f21db10cd058344a23a4a4ed3.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_137.jpg"><img height="283" src="../../../images/blog/83f284099d5966dda5044d152b2fa5bd631b8b2e51ebfc842224fdebf2ee5204.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_138.jpg">
-<img height="283" src="../../../images/blog/6894802ffa6e75f88f2b3bcd9d7f21961d7ddfda71843badad5f2834d2d5fb0e.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_139.jpg"><img height="283" src="../../../images/blog/a58806be41828e90527af2625b1e4bfb07e37f875d866187a4402ae4df9b11c2.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-実寸大で立体化された恐竜たち。<br>
-なかなか年季を感じられる模型たちですが、かっこいい。<br>
+その手前は同シリーズの<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/dinoland/35camarasaurus">カマラサウルス</a>。<br>
 <br>
-続いて鳥盤目のコーナー。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_140.jpg">
-<img height="283" src="../../../images/blog/53310d500f3ad37cb29185cec4d607260d89af9339d70f4dfe75453a0155a8b1.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_141.jpg"><img height="283" src="../../../images/blog/49be395e44978642adfd71c80bf272e5f079bdced09dfd860c61edeb78b1e28e.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-エドモントサウルスのミイラ化石。<br>
-豊橋では専用ルームが設けられていましたが、ここではワンオブゼム。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_146.jpg">
-<img height="283" src="../../../images/blog/8e329f4853128d34baa0e4f8bdb94e024337856b3aaa55cf0451843e2b6e67ad.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_147.jpg"><img height="283" src="../../../images/blog/5dad8e68e35c2c08264c88faa05ddaa5d6c8848f0f8ea060219259fc6a1d6b50.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-プロサウロロフスの実物化石。復元模型の塗装がステキ。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_156.jpg">
-<img height="283" src="../../../images/blog/2b025b61098612ba067ffd53bbfa28582b736ae6a27314e8108f33836773d95b.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-アルバータケラトプスは改修中。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_166.jpg">
-<img height="283" src="../../../images/blog/8744d3b8f1d0071a7fc65a7a30cdab0ac4e5eb00cffc95567f3d0970193e4310.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_167.jpg"><img height="283" src="../../../images/blog/6d263466bcf810317ff340c388d475288d330186ab9efdd0e1f87014f1a6e84e.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-エドモントニアの一種。実物化石。<br>
-実物化石を支えるフレームは当然、化石を傷つけないような造りになっていますが、ヨロイ竜のフレームには職人の技術を感じます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_173.jpg">
-<img height="283" src="../../../images/blog/3fedfc2f5a01e9ed992d9bbcd8b46add2cf47fc2128098720be8681003514721.webp" width="378" alt="福井県立恐竜博物館 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_174.jpg"><img height="283" src="../../../images/blog/9bbcb58470455944feda57a821d47f5272be054c139bb6aa81cb3bdedf6c301c.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-ヘスペロサウルスの実物化石。<br>
-この模型、名古屋ハンズのイベントで荒木先生が作業してた気がする・・・。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_323.jpg">
-<img height="283" src="../../../images/blog/95be5c5de5c00c78298dc7ff98d2cf0444afd0c76098cec2cc4dd15f9985fb3e.webp" width="378" alt="福井県立恐竜博物館 その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-科博の地下や豊橋もそうなのですが、恐竜に特化したエリアはライティングが綺麗です。<br>
-壁に写る影もカッコいいですよね。<br>
+ごくわずかしか販売されなかったディプロドクスが使用されいる点には驚きました。<br>
 <br>
-FPDMではさらに、ドーム状の壁に映る青空もあいまって独特の雰囲気になっています。<br>
-このエリアはぜひ人が少ないときにゆっくりご覧いただきたい。<br>
+一番奥は最近まで<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/dinotales_sofubi/2012">復刻品が販売</a>され、まだ記憶に新しいアロサウルス。<br>
+これらは松村さんによるもの。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/masterarts/matsumura/img/matsumura090.jpg">
+<img height="283" src="../../../images/blog/cd72d18665c4b936d7b9cff104804cdce2264d0fb499a78184f202141502886c.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/masterarts/matsumura/img/matsumura092.jpg"><img height="283" src="../../../images/blog/c46f87927370daaef9dde7d09153587bf21a6cfb34e3b31329000bb6b7c02fbd.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_nagoya/img/go_out125.jpg">
+<img height="283" src="../../../images/blog/bef48a6f0e727f41044c86f4b10fb6182fc30108dcf9fd306ff91a4bbcdc8d86.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/go_out/kaiyodo_HLK/img/HLK014.jpg"><img height="283" src="../../../images/blog/17f2d1b37199287419e592d74ac37954c6c8a8bb562536cca800c4aa21059a2f.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_255.jpg">
+<img height="283" src="../../../images/blog/0e807e899fcf848dc71ecc1b10b17e43d70527ce2e89b7bc3ce1e8231ca033ea.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/masterarts/etc/img/anonymous001.jpg"><img height="283" src="../../../images/blog/996ce33caf7d268bf9d4e3d3988ccbbd4ae74b95578fe69c322886b3ae52b4d1.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+荒木先生原型のステゴサウルス。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_331.jpg">
+<img height="283" src="../../../images/blog/20626f3dc85b6b161ff7a870d1697749484840907ee6ccddf391e56d3482a731.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_330.jpg"><img height="283" src="../../../images/blog/bb64a2d60729f30d8f737c757b03fc5402685fdace1b8052552f8ead8cd37ad3.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+このあたりは心当たりのないモデルばかりかな、と思いきやディノニクスは<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/shimanntofactory/Deinonychus">コレ</a>っぽい。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/shimanntofactory/Deinonychus/img/dino_009.jpg">
+<img height="283" src="../../../images/blog/81ada0c536a593b05ea1cd617e4b92a02676db0fdad77b0b8153476da56bb02e.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_258.jpg">
+<img height="283" src="../../../images/blog/f86fb21c4d6fe6543d162abaae2d42fd8fae27788196beac90bb826447e4808b.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+白亜紀終盤のエリア。<br>
 <br>
-<a href="../2020-11-27/">その２に続きます</a>。</td>
+荒木先生のトリケラトプス、サルタサウルス、<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/dinoland/20ankylosaurus">アンキロサウルス</a>、松村さんのマイアサウラ、カスモサウルス、<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/dinoland/20tyrannosaurs">ティラノサウルス</a>がいました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/masterarts/araki/img/araki008.jpg">
+<img height="283" src="../../../images/blog/fe179bd2e57876a79d5415f64dade4069e9c2cf590abdc00979d4988fa0fdf54.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/masterarts/araki/img/araki003.jpg"><img height="283" src="../../../images/blog/fd0d261aa97b570fd81873b2c4033c139469d1a0981b5ed6f0d449962ec936cf.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/masterarts/matsumura/img/maia.jpg"><img height="283" src="../../../images/blog/b28105deaf3b9e11870a73a39f1d1eb79eb809621269651bf65b38cf112af34b.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/masterarts/matsumura/img/matsumura061.jpg"><img height="283" src="../../../images/blog/d45b502bb8b5e16472a1aeb025b03c49cdb5bd914d2456fb487022b74dfa25bd.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/masterarts/matsumura/img/matsumura013.jpg"><img height="283" src="../../../images/blog/d3f31b8da8d5a9c5373802252fc0a2f5dedb3a43785606ddb9edf961db60d03a.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+このように、FPDMは荒木先生の復元モデルだけでなく、海洋堂のレアキットまで集結している激アツスポットなのです。<br>
+</td>
+</tr>
+<tr>
+<td class="comment">
+地上の展示に戻ります。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_261.jpg">
+<img height="283" src="../../../images/blog/be5b449332dca846db4f2f76b6defdd4827606a38e796647dfb06fdc0bdf4274.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_250.jpg"><img height="283" src="../../../images/blog/aa5c8059719f09e17802679985962d2c48c1b939e49562b35de538e95adbe2c0.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+鳥に近づいてゆく恐竜達の展示が並び、時代は新生代へ。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_344.jpg">
+<img height="283" src="../../../images/blog/ddcaeff8fe9a4bcdd67d4b9b88f37063d4c120f80e9109f2a5b01391c2099123.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_348.jpg"><img height="283" src="../../../images/blog/551b96e8466233b194225a58e5e47d1ba454dd1cc4d86e31b7351708a816d02f.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_352.jpg">
+<img height="283" src="../../../images/blog/dd0a38bdee724e4134f07822367b74331d5562e11dfac0f85f246e0261f926ad.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_355.jpg">
+<img height="283" src="../../../images/blog/bccd7fc4976d07593d96b6b5ae98fa7be9a7b6edb2fb384e992d94787506354c.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_360.jpg"><img height="283" src="../../../images/blog/8f2f13920d8a11fe47c083ca7ded657d6131c3679f13102a876d9de2aa0e5223.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+FPDMといえば恐竜！なイメージですが、それ以外の展示もかなり充実していました。<br>
+<br>
+出口に向かいます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_372.jpg">
+<img height="283" src="../../../images/blog/155bf45aa503f6a897f110b286197160eb3faa5485180201bf8ad501828cefe0.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+異国の文化、ジャパニーズ・ポップカルチャー、ウィルス対策でぐちゃぐちゃ。<br>
+彼は何を思うのか。<br>
+<br>
+最後はミュージアムショップです。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_371.jpg">
+<img height="283" src="../../../images/blog/a773a8e2710649e600dc35e1aaae71389b7a81c01ad2b45479105fc710af5355.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_373.jpg"><img height="283" src="../../../images/blog/282b0165562af9ef24d29a8d88d60a947e9bd592644954511155e8d569331881.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ポスターにも書いてあるとおり、とにかくフィギュアの種類が多いショップ。<br>
+食品や小物系のおみやげは外に追いやられるほど。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_374.jpg">
+<img height="283" src="../../../images/blog/1013a769883c581ebd70370a1ae06fa27cc2df03e437e2186e2b612d60199f14.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_378.jpg"><img height="283" src="../../../images/blog/c8f215ea293d6f7c5f2971f87a4bcbab5cd1ae38b98704a550d9f1bc1d61b74e.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+フェバリット社をはじめ、各社のフィギュアが並びます。<br>
+FPDM限定のフクイサウルスとフクイラプトルは何度かリニューアルされていますが、現在はフェバリット製のものが販売中。原型は当然荒木先生。<br>
+<br>
+ちなみに2006年～は海洋堂製でした。<br>
+詳細は<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/kyoryuhaku_fukui">コチラ</a>。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/kyoryuhaku_fukui/img/fukui003.jpg">
+<img src="../../../images/blog/dde550252bbd44a505ecc7c49b31a16b1338919a811a38d039659fcac683cd60.webp" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20161103_01.jpg"><img height="283" src="../../../images/blog/80c0293a43c5f220493653970c06b2c60984fbbc06d20e253bbfd7439c8ec046.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+これらは2013年に名古屋市科学館にフクイリュウが出張してきた際、ミュージアムショップにフィギュアも売っていたので購入できました。<br>
+以下は当時の写真。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_383.jpg">
+<img height="283" src="../../../images/blog/f04c7be1566e9df219fe5a4625b2c17bbcff7413bbef68b050dbbd21bac94af2.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_384.jpg"><img height="283" src="../../../images/blog/57c24b54693200954d88c4d039615db8fbe482c02730ff0da07d1dc3faa8be9a.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ちなみにサインは<a href="../../2016/2016-11-03/">ハンズのイベント</a>で荒木先生が名古屋に来たときにもらいました。<br>
+全部名古屋で済ませてますね。<br>
+<br>
+FPDMのミュージアムの話に戻ります。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_376.jpg"><img height="283" src="../../../images/blog/decb7fde30f721e0e086ccf301870041a1bf4e9cf71c074393fe5a64e5c93ab6.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_379.jpg"><img height="283" src="../../../images/blog/ef9c4024df557cce2a80b642986ddad7824d5685d283d77a6b63ad78313743fe.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+Prime1スタジオの安価なシリーズのほか、<a href="../../2019/2019-02-10/">ワンフェスで展示されていた</a>高価なものもありました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_370.jpg">
+<img height="283" src="../../../images/blog/a26825a5489b376cd21770e7dad06c5f00eeaf74c77571f5e87a2d7bfb628e69.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/etc/FOR/CAP_DINO/img/capdino010.jpg"><img height="283" src="../../../images/blog/eb89b7a5c751e09afa0b28adacddebb1934f65d7758cdb960b7024e620d9fb85.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>				<tr>
+<td class="comment">
+ガチャは<span class="css-901oao css-16my406 r-gwet1z r-ad9z0x r-bcqeeo r-qvutc0">COUNT
+BLUE三浦さんの「<a href="https://ninjaaquarium.web.fc2.com/etc/FOR/CAP_DINO">カプセル恐竜フィギュア</a>（フォーコーポレーション）」。<br>
+全国で限られた場所にしか設置されていないので要チェック。<br>
+僕は豊橋で回しました。</span></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_367.jpg">
+<img height="283" src="../../../images/blog/3e2c6170f09469e4e57cc1fbb28d902ece4a65ce7cd4751a18fd762e25b082d3.webp" width="378" alt="福井県立恐竜博物館 その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20201127_368.jpg"><img height="283" src="../../../images/blog/58a473c30b50bf5b862c8f099a445cd914200d3c605702a8197f6b847f6d5e5e.webp" width="378" alt="福井県立恐竜博物館 その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+ここにもPrime1スタジオ製フィギュアがありました。<br>
+<br>
+<br>
+さらに、隣接する「ジオターミナル」には荒木先生の一点モノも販売されているのでお見逃し泣く（撮り忘れた）。</td>
+</tr>
+<tr>
+<td class="comment">
+以上、日本最大の恐竜博物館、FPDMでした。<br>
+<br>
+全身骨格の数に圧倒されてしまったので、購入した図録を熟読してからリベンジしたいと思います。<br>
+次は世の中が落ち着いたらですね。<br>
+<br>
+今回は日帰りで博物館のみ駆け足で見てきましたが、駅前や道の駅にも恐竜達がいるようなので、次回は泊まりでそのあたりもゆっくり見てこようかなと思います。</td>
 </tr>
 </tbody></table>

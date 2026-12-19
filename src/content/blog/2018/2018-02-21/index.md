@@ -1,7 +1,7 @@
 ---
 title: "「ワンフェス2018冬まとめ」"
 date: 2018-02-21
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20180221.html"
 ---
 

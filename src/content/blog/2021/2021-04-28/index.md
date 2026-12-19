@@ -1,9 +1,9 @@
 ---
 title: "終わる施設② 瑞浪市地球回廊 編"
 date: 2021-04-28
-category: "museum"
+categories: ["museum"]
 legacyPath: "/blog/blog20210428.html"
-coverImage: "/images/blog/f3a1dba8c6cbb06a202a0dd0e13f91d3b8e6b6e8910b669ed13b9e9d9eef0ea5.webp"
+coverImage: "/images/blog/0c0b1942f014cfe26d90031a2c2fc3caca62a8958ef58441f551b12eacbb437b.webp"
 ---
 
 <table style="width: 100%">

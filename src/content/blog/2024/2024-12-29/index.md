@@ -1,9 +1,9 @@
 ---
 title: "いきもにあ2024 【後編】現生生物多め編"
 date: 2024-12-29
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20241229.html"
-coverImage: "/images/blog/787a22599b31db98087dbffce41eefb939e9ef874814850f27097e8ab954dc53.webp"
+coverImage: "/images/blog/4b515de006a307066ea28f63fcffb5f9df9e6c75d58220a31f12b7aab7e45f7a.webp"
 ---
 
 <table style="width: 100%">

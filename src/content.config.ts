@@ -54,10 +54,12 @@ const figures = defineCollection({
     seriesName: z.union([z.string(), z.array(z.string())]).optional(),
     releaseStart: z.string().optional(),
     collectionStatus: z.enum(["owned", "notOwned", "exibition"]).optional(),
+    speciesImagePriority: z.number().optional(),
     salesPeriod: z.string().regex(/^\d{4}\.\d{2}\.\d{2}-\d{4}\.\d{2}\.\d{2}$/).optional(),
     figureIds: z.array(z.string()).default([]),
     lineupHeading: z.string().optional(),
     lineupLayout: z.enum(["large"]).optional(),
+    lineupShowEyebrow: z.boolean().optional(),
     lineupImages: z.record(z.union([z.string(), z.number()])).default({}),
     lineupGroups: z.array(z.object({
       title: z.string().default(""),
@@ -96,6 +98,10 @@ const figures = defineCollection({
     // 画像は 1 / "001" / "001.jpg" / "/figures/.../001.jpg" のいずれでも指定可能。
     coverImage: z.union([z.string(), z.number()]).optional(),
     workIds: z.array(z.string()).default([]),
+    // 関連するタイトルとして表示するページID（contentType: figure も可、複数可）。
+    relatedTitles: z.array(z.string()).default([]),
+    // 関連するフィギュアとして明示表示するページID（複数可）。未指定なら非表示。
+    relatedFigures: z.array(z.string()).default([]),
     topics: z.array(z.object({
       title: z.string(),
       images: z.array(z.union([z.string(), z.number()])).default([]),
@@ -130,7 +136,7 @@ const blog = defineCollection({
   loader: contentLoader("blog"),
   schema: z.object({
     ...common,
-    category: z.enum(["diary", "event", "kaiyodo-ex", "zoo-aquarium", "museum", "outing", "figure-info", "note"]).default("note"),
+    categories: z.array(z.enum(["diary", "event", "kaiyodo-ex", "zoo-aquarium", "museum", "outing", "figure-info", "note"])).default(["note"]),
     relatedTitles: z.array(z.string()).default([]),
     relatedFigures: z.array(z.string()).default([]),
     relatedWorks: z.array(z.string()).default([]),

@@ -6,30 +6,50 @@ import { siteUrl } from "../../lib/site-url";
 import { resolveBlogCoverImage } from "../../lib/blog-images";
 import { cacheKeyFor } from "../../lib/cache-key.mjs";
 import { blogCategoryLabels } from "../../lib/blog-categories";
+import { compareBlogChronology } from "../../lib/content-order.mjs";
 
 export async function getStaticPaths() {
-  const entries = await getCollection("blog");
-  return entries.map((entry) => ({
+  const entries = (await getCollection("blog")).sort(compareBlogChronology);
+  const nav = (e?: (typeof entries)[number]) =>
+    e ? { slug: e.id.replace(/\/index(?:\.md)?$/, ""), title: e.data.title, date: e.data.date } : undefined;
+  return entries.map((entry, i) => ({
     params: { slug: entry.id.replace(/\/index(?:\.md)?$/, "") },
-    props: { entry },
-    cacheKey: cacheKeyFor([entry])
+    props: { entry, prev: nav(entries[i - 1]), next: nav(entries[i + 1]) },
+    cacheKey: cacheKeyFor([entry, entries[i - 1], entries[i + 1]].filter(Boolean))
   }));
 }
 
-const { entry } = Astro.props;
+const { entry, prev, next } = Astro.props;
 const coverImage = resolveBlogCoverImage(entry.id, entry.data.coverImage);
 const { Content } = await render(entry);
 const hasTweets = /twitter-tweet|(?:twitter|x)\.com\/\w+\/status\//.test(entry.body ?? "");
 ---
 <BaseLayout title={`${entry.data.title} | NATURE FIGURE`} description={entry.data.description}>
   <div class="breadcrumb"><a href={siteUrl("/blog/")}>BLOG</a> / {entry.data.title}</div>
-  <p class="eyebrow">{blogCategoryLabels[entry.data.category] ?? entry.data.category}</p>
+  <p class="eyebrow">{entry.data.categories.map((c) => blogCategoryLabels[c] ?? c).join(" / ")}</p>
   <h1>{entry.data.title}</h1>
   {entry.data.date && <p class="meta">{entry.data.date.toLocaleDateString("ja-JP")}</p>}
   <article class="detail legacy-blog-content">
     {coverImage && <img class="hero-image" src={coverImage} alt={entry.data.title} />}
     <Content />
   </article>
+  <nav class="blog-prevnext">
+    {prev ? (
+      <a class="blog-prevnext-prev" href={siteUrl(`/blog/${prev.slug}/`)}>
+        <span>← 前の記事</span>
+        <strong>{prev.title}</strong>
+        {prev.date && <small>{prev.date.toLocaleDateString("ja-JP")}</small>}
+      </a>
+    ) : <span />}
+    {next && (
+      <a class="blog-prevnext-next" href={siteUrl(`/blog/${next.slug}/`)}>
+        <span>次の記事 →</span>
+        <strong>{next.title}</strong>
+        {next.date && <small>{next.date.toLocaleDateString("ja-JP")}</small>}
+      </a>
+    )}
+  </nav>
+  <p class="blog-back"><a href={siteUrl("/blog/")}>一覧に戻る</a></p>
   {hasTweets && <script is:inline async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>}
   <script>
     const overlay = document.createElement("div");

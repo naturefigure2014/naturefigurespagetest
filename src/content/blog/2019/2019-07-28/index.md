@@ -1,373 +1,304 @@
 ---
-title: "【レポ】ワンフェス2019夏 その２"
+title: "【レポ】ワンフェス2019夏 その１"
 date: 2019-07-28
-category: "event"
-legacyPath: "/blog/blog20190728_2.html"
-coverImage: "/images/blog/4e8b62e70a52533efc1937c35732795dd2c581b2774b17bf3a4d50f39f40b35c.webp"
+categories: ["event"]
+legacyPath: "/blog/blog20190728.html"
+coverImage: "/images/blog/5b52c53ed6228b991edc475eb3e2f6695eb2962bd56b441663aef0801d97fbb6.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-ワンフェスのレポート、2ページ目です。<a href="../2019-07-28-2/">1ページ目はこちら</a>。<br>
+今年もやってきました、フィギュアの祭典、ワンダーフェスティバル。<br>
+まだ<a href="../2019-02-10/">前回</a>の戦利品のすべてを完成させていないのに、もう来てしまった。<br>
 <br>
-ここで一旦、企業ブースから一般ディーラーに移動します。<br>
-掲載している写真以外にもたくさん見せていただいたのですが、すべて載せきれないので一部を紹介。<br>
-<br>
-■生物部、蟹蟲修造さん</td>
+この週は<a href="../2019-07-20/">高知旅行</a>に行ったり、前日に恐竜博に行ったりと（恐竜博のブログは会期終了後あたりにアップします）散財をしまくっている週ですが、今回もこの機会を逃す手はありません。というわけでまずは今回の目玉商品はコチラ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_034.jpg">
-<img height="283" src="../../../images/blog/4e8b62e70a52533efc1937c35732795dd2c581b2774b17bf3a4d50f39f40b35c.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">( ˘ω˘ )&lt;WF2019夏 物販情報その①<a href="https://twitter.com/hashtag/%E6%9D%BE%E6%9D%91%E3%81%97%E3%81%AE%E3%81%B6%E5%8E%9F%E5%9E%8B?src=hash&amp;ref_src=twsrc%5Etfw">#松村しのぶ原型</a> の <a href="https://twitter.com/hashtag/%E3%82%B5%E3%83%BC%E3%83%90%E3%83%AB%E3%82%AD%E3%83%A3%E3%83%83%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw">#サーバルキャット</a> でございます。1991年8月号ホビージャパンで発表されたものの復刻版です 「たーのしー!」の子ではなくて超リアルなサーバルちゃんです こちらは <a href="https://twitter.com/hashtag/%E3%83%AC%E3%82%B8%E3%83%B3%E3%82%AD%E3%83%83%E3%83%88?src=hash&amp;ref_src=twsrc%5Etfw">#レジンキット</a> と完成品の2パターン なお完成品は限定10個な模様… ฅ^•ﻌ•^ฅ <a href="https://t.co/FqU9BlYAL9">pic.twitter.com/FqU9BlYAL9</a></p>— 海洋堂ホビー館四万十_公式 (@hobbykan) <a href="https://twitter.com/hobbykan/status/1154787944818831361?ref_src=twsrc%5Etfw">July 26, 2019</a></blockquote>
+</td>
+</tr>
+<tr>
+<td class="comment">
+前々回のディノニクス、前回の<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/aqualand/AQM058meganekaiman">メガネカイマン</a>に続き、今回も過去の名作、サーバルが復刻。しかもそれだけではない。</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">ワンフェススタートのデジタルガレージキット 恐竜も準備<br><br>松村しのぶ大型サイズのティラノサウルス <a href="https://t.co/zhkm3vRaF5">pic.twitter.com/zhkm3vRaF5</a></p>— 宮脇修一　海洋堂センム (@sennmusann) <a href="https://twitter.com/sennmusann/status/1152606656917753856?ref_src=twsrc%5Etfw">July 20, 2019</a></blockquote>
+</td>
+</tr>
+<tr>
+<td class="comment">
+松村さんの大型新作のDGKも発売。この時点で計50,000円近く使用することが確定してしまった。<br>
+海洋堂のネイチャーモデルに対する姿勢は本物だ。だったらそれにこちらも応えることにしましょう。（金で）。<br>
+<br>
+というわけで今回も快く撮影に応じていただいたディーラーの皆さんと、ご同行いただいた<a href="https://twitter.com/piccoro116/status/1160810159532232705" target="_blank">ピッコロの飼い主/宮畑さん</a>に感謝しつつ、ざっくりレポートいきましょう。<br>
+</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_158.jpg">
+<img height="212" src="../../../images/blog/0cc94f2173d29222ed2e11ab41abb05d6193c98a20c5876be9fb9506ce496301.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
+</tr>
+<tr>
+<td class="comment">
+今回も8時ごろ到着。どうやら台風の影響で、直前までシャレにならないレベルの豪雨だったらしい。高知旅行に引き続き、天気に恵まれないなぁ。<br>
+<br>
+台風の影響のゴタゴタで開場が30分程度遅れました。蒸し暑い中の待機列はつらいですね。次回は着替えを持っていこう。<br>
+<br>
+まずは海洋堂ブース。前回はショーケース方式でしたが、今回は開けた展示スペースになっていました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_105.jpg">
+<img height="283" src="../../../images/blog/352ab2e506befa2a93a223116c16a0040e9a2a8afcdc7658eed378abf40a89ce.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_114.jpg"><img height="283" src="../../../images/blog/987825be248c17f9debaae8d04672033870aa53132146dd822c4afbcd4302a2c.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-<a href="https://ninjaaquarium.web.fc2.com/nonmaker/kanimushi/index.html#abronia">アブロニア</a>を購入。<br>
-<br>
-■アクアプラント、守亜さん</td>
+DGKの販売ブースにすでに行列が出来始めていたので、先に購入します。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_035.jpg">
-<img height="283" src="../../../images/blog/493c6029973b56171c86973a8afdce160e5fae790e884b3ed986f2d34198fda4.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_036.jpg"><img height="283" src="../../../images/blog/167f24e19f4452370233fd794ba1b82f544cddec8c0e2eeb9fc9823ac07c8f0e.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_136.jpg">
+<img height="283" src="../../../images/blog/e55ec683b4f9fb045df0b0e45ea532ae59c70b2228bd4c9596238b469b9ce071.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_004.jpg"><img height="283" src="../../../images/blog/e4a816ddaf79c2c4f247179ff68ff7dee70192838f0b504dbcaf31061ada72d5.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_037.jpg">
-<img height="283" src="../../../images/blog/82b7326d01d1788d9d684d24e1e8bd3e534d1b255b93315e753e09c1e44e0059.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-<a href="https://ninjaaquarium.web.fc2.com/nonmaker/aquaplant/index.html#wanigamekit">ワニガメ</a>とオオアタマガメを購入。<br>
-<br>
-■たばZ、猪岡さん</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_005.jpg">
+<img height="283" src="../../../images/blog/b61676a72dadc6c8c146f28f8ca7d02f84d59cdd1d609cd0135e29d0b21afd73.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_099.jpg">
-<img height="283" src="../../../images/blog/9079a884444986a61c732665836f5fbbe1b6c2b9f9808a524a2c4ca7c3c3b92b.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_039.jpg"><img height="283" src="../../../images/blog/618dc2f518f976e1f886b06c5f208e51f199623e92f96ae9aa4ad099f09aa370.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_044.jpg">
-<img height="283" src="../../../images/blog/984afc4f7c36156c863a7bdab44f2e8637171e61145228fd813d5381a7333fd7.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_043.jpg"><img height="283" src="../../../images/blog/d4a01459094d2cccab5816243f76f6d1cd403b282da29508898da01040306d1b.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-<a href="https://ninjaaquarium.web.fc2.com/nonmaker/inoka/index.html#ojirowashi">オジロワシ</a>のキットを購入。<br>
-<br>
-■SHINZENさん</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_045.jpg">
-<img height="283" src="../../../images/blog/c2e8ff0a1da914dfd90c4696a38aea3247db82d1e5f7d03ed301c18fb4ea389a.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_046.jpg"><img height="283" src="../../../images/blog/0741c338ffacacb05c411cf462391b30a7bcb91ff34010247c79328e09ddda64.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_047.jpg">
-<img height="283" src="../../../images/blog/c0ce596327497d94f5226974bbca5b4df671a86b6b7509a72098cda13feede57.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_048.jpg"><img height="283" src="../../../images/blog/9ddaf32fd2b8f6218a83913aebf7648d71c0966d884c2682b4cda10c698ff5d0.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_049.jpg">
-<img height="283" src="../../../images/blog/a1ab0d35bdf42e014401c1ce5d1c101faacdc81b192cee9408ddb16252cb7c1b.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/DGK/Tyrannosaurs/img/DGK_Tyranno020.jpg">
+<img height="283" src="../../../images/blog/befe114e6f8b9fe76552ad883b48e58eaf74807401051b9793f456100590ce8a.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/DGK/Tyrannosaurs/img/DGK_Tyranno021.jpg"><img height="283" src="../../../images/blog/3a60dc8014247dcd5b943ab21262787fcd48bbea791e69f615974e14a0ce9989.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-目の前で新作のヤギが完売。次回購入することにしましょう。<br>
+ラインナップが多いので、番号をレジで伝えるor注文票を渡す方式でした。<br>
+入手したティラノサウルスは<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/DGK/Tyrannosaurs">コチラ</a>。<br>
 <br>
-ナイルワニはワンフェスで購入すると持ち帰りが大変になると思い、事前通販で購入済。<br>
-当日はすぐに完売したようなので、結果的に正解でした。<br>
-<br>
-■オルドビスさん</td>
+無事にお目当てをゲットできたので、展示を見て行きましょう。<br>
+なおこのブースは逆光？の影響か、写真がめちゃくちゃ暗くなってしまったため、ムリヤリ修正している。<br>
+きれいな画像が見たい人は別のサイトを見てみると良いでしょう。→<a href="https://hobby.dengeki.com/event/810538/" target="_blank">電撃ホビー</a>、<a href="https://figsoku.net/blog-entry-164354.html" target="_blank">fig速</a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_050.jpg">
-<img height="283" src="../../../images/blog/00ee0a44e01a1dfccd7d462757d478642643d2e24766c13cf6bb10f43d6dac8b.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_051.jpg"><img height="283" src="../../../images/blog/b58a6bc8f580edc869cf104d34852759937d903af8c188cdcf74659d976df47f.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_031.jpg">
+<img height="283" src="../../../images/blog/c3e47980b4fd6cbb195d0b32519766251cbfa9cadc27c884fc0c0fa014c09797.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_053.jpg">
-<img height="283" src="../../../images/blog/659c06cd98977bd934e4b8a4ccc3c5dbfcc871782a07d82ea6d279e1b078dcec.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-シーラカンスはいつ見ても素晴らしい出来。<br>
-<br>
-■タートルブレイクさん</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_012.jpg">
+<img height="283" src="../../../images/blog/4be611569496111de96a838b1352ba107483313235f8fdb18a4332c5f6d37432.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_013.jpg"><img height="283" src="../../../images/blog/9d2d1742003a267ea6bf47f2c1b5367d3263d8178068ce3d24f646b9452502c6.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_054.jpg">
-<img height="283" src="../../../images/blog/5ec40dc8ea979e07047ce7fd6a04439d1e153e7fb2bb22999c707768b249f8b8.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_055.jpg"><img height="283" src="../../../images/blog/f3012614a44afd04bfc4acb9d0d54aebfc5d8f352ba68e22ffe1a06752605cd0.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_014.jpg">
+<img height="283" src="../../../images/blog/f629d3dcd770b38288cd3311c715026183f6598e0652f237bfdbe07a31481557.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_015.jpg"><img height="283" src="../../../images/blog/27e3ca30c2e82e9eb56766e3f1c7aca1535895bfb18de8ab0906c77927684ca1.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-現代美術二等兵ふじわらさん、今回もアーケロンが完売。<br>
+■リボジオ　オオスズメバチ<br>
+原型制作：吉良かずや　可動加工：大津敦哉　価格：未定　（'20年5月発売予定）<br>
 <br>
-■<a href="https://twitter.com/sootanghobby" target="_blank">SOOTANG
-HOBBY</a></td>
+秋発売予定のスズメバチ、半年遅れて来年の5月になりました。かなり力が入っているようです。非常に楽しみですね。そして第4弾はギラファで確定。ザリガニはどうなったのかなぁ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_057.jpg">
-<img height="283" src="../../../images/blog/f5daab186f07eb8ab45f0ffb96d95e7ca225f2c7c5b19674356ed24d5d742b1a.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_058.jpg"><img height="283" src="../../../images/blog/bb04aa04b634d1e82f268a069f4634901dd5e6c4fc5380144c225d5b450ad991.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-<br>
-■TOKYOMODELINGさん</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_059.jpg">
-<img height="283" src="../../../images/blog/f8c0f7e1986883695f5e9ed1064fde616f8fba20154ec45f5f766686ff608d5c.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_060.jpg"><img height="283" src="../../../images/blog/899cc7872171cfbec5902c9fb758d3dab34e022ec441cbcbf3d0dcfb2f68699a.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_118.jpg">
+<img height="504" src="../../../images/blog/9163f159cecfc0d108414a47e66dd5fba3f159bea6df77e40214b39deb16f0b7.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-魅力的なラインナップ。<br>
-<br>
-■頭足人さん</td>
+今回からリボジオ専用のジョイントに変わるようです。<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/REVOGEO/001DaiouSasori">ちょっと気になる十字マーク</a>や、嫌に硬いジョイントが改善されるようです。もしかしてリボジオも終わってしまうのか・・・？という不安がありましたが、むしろパワーアップではありませんか。非常に楽しみ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_061.jpg">
-<img height="283" src="../../../images/blog/fe68bfad476297a5aef2c4e5286767d0574f09d28fa405a462d31f409f9c68cf.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_106.jpg">
+<img height="283" src="../../../images/blog/69a4a3d33ece3bdd252d20fdc97d7e9c56777f92669607fd068cde5b2d6b9b3c.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_107.jpg"><img height="283" src="../../../images/blog/77e1fe7fa9aedd9e8444dbc4990ebe2be18c3e76b8f64b53583651e5e412f23b.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_108.jpg">
+<img height="283" src="../../../images/blog/bde2870acc0676c5172f0dec510ea9a1ede092a4343c785d51459d54b3d5afdb.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_109.jpg"><img height="283" src="../../../images/blog/5b52c53ed6228b991edc475eb3e2f6695eb2962bd56b441663aef0801d97fbb6.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-<a href="https://ninjaaquarium.web.fc2.com/nonmaker/tosokujin">ティラノ</a>の造形がめちゃくちゃ自分好みなのです。<br>
-<br>
-■絶滅屋さん</td>
+■DGK スペースレース　ソ連セット（仮）・米国セット（仮）<br>
+原型制作：海洋堂兵器局　価格：未定　（'19年発売予定）</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_063.jpg">
-<img height="283" src="../../../images/blog/0713ed4fbb50c20de236d76e4643528cff60b60b09f34df9538da4ddfa60ab65.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_064.jpg"><img height="283" src="../../../images/blog/9b5d5bd6630d5fcba3dfb4993ed56344c75edcabf7b515f472efc8bda1e8a5cd.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-超・マニアックなラインナップ。素晴らしい。<br>
-<br>
-■my favorite animalsさん</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_067.jpg">
-<img height="283" src="../../../images/blog/731ca3d67923f013982862f22e3ff444d66fb5e29274f8b079ade92789f4dc5b.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_068.jpg"><img height="283" src="../../../images/blog/40a987b3b4c69d49c6844603439144decdd6313c2812a02d47b4e15d3be203ff.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_017.jpg">
+<img height="504" src="../../../images/blog/393178f4b2599ab2ca14056187ca0148fb1afeb833c99a91b83f051a5cbbf8d2.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-今回の新作はチョウザメなど。<br>
-<br>
-■SILVER WOLF MODELSさん</td>
+月面着陸50周年記念に、アメリカ・ソ連の宇宙開発関連のフィギュアセットをDGKにて展開。一部は<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_syokugann/ouritsu1">王立科学博物館</a>の原型を使用しているようです。<br>
+アメリカセットを塗装したものが展示されていました。<br>
+原型制作の「海洋堂兵器局」は、カプセルQワールドタンクディフォルメで戦車の原型を作成しているようです。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_072.jpg">
-<img height="283" src="../../../images/blog/b76d8f590f0c8615204c08af273c139bf2b0e94d72abade203d7532c7500d894.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_073.jpg"><img height="283" src="../../../images/blog/7ea0f414bd96a0486d6e8bea05aed7c9bd0b6cd16930e108afb1232c8b27a24e.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_021.jpg">
+<img height="283" src="../../../images/blog/e96fcdbde7ab9da3aa3ec1753932d50fc9e469f40c760a9902848d9b1473bbcd.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_112.jpg"><img height="283" src="../../../images/blog/fd5e25208969a9a6d625cbca612938d010a9385ca9fe4ce2779e5ef4f7762170.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>
 <tr>
 <td class="comment">
-頭骨フィギュアのレプリカを販売。気になってひとつ購入しました。<br>
+■カプセルQ　お財布ガエル２<br>
+制作総指揮：松村しのぶ　原型制作：田熊勝夫/寺岡邦明　価格：300円　（'20年1月発売予定）<br>
 <br>
-■<a href="https://nf0028.wixsite.com/3d-model" target="_blank">アーク倶楽部</a>さん</td>
+恐竜発掘記とワイルドラッシュ以外のネイチャー系、超久々の新作。前回よりもディフォルメ具合が弱くなっており、自分的にかなり好みの造形。<br>
+<br>
+■miniQ 河鍋暁斎(かわなべきょうさい)　画鬼盆景<br>
+原型制作：村田明玄　価格未定　鋭意製作中<br>
+<br>
+発売が遅れていますが、タイトルが決まったようです。<br>
+<br>
+そして待望の、ワイルドラッシュ新作。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_074.jpg">
-<img height="283" src="../../../images/blog/adedc4c9240503e345d976acc1ca19ac04bacd73c7e470f3994ad65b60dcbba3.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_075.jpg"><img height="283" src="../../../images/blog/562a7f52c3fffeca6250d9ef59381c5419311a0e64acd7059d3f79d7ae1d34e0.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_030.jpg">
+<img height="283" src="../../../images/blog/1da94accbd96f966b9c5408c38ec036f554bfe3d347c66994ae0415b73a00c46.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_023.jpg"><img height="283" src="../../../images/blog/7bb882956107d21c56f7bb6f3fe4e7fa1504a678481aab5193aee40f60a1b17f.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_024.jpg">
+<img height="283" src="../../../images/blog/06b0fce8a121487d1d1f67e131b04151d3d5b4fde3065948f968c9703656b768.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_025.jpg"><img height="283" src="../../../images/blog/c10918304a0841325ffc1d0badabfdaead5e87f63243ac8ddeb5119431eb9f01.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_026.jpg">
+<img height="283" src="../../../images/blog/9f5dc4f4b1edd1ee81468032fd788e77fc81214c825fe3c18cd46f7ca29bcf3c.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_027.jpg"><img height="283" src="../../../images/blog/05740fda829327fab22e6956609888350e2097663ab236013e94e89060926dae.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
-戦艦大和の主砲をメインに、恐竜の骨格も作成。<br>
+■カプセルQ　WILD RUSH 真・世界動物誌Ⅳ アジア・熱帯編<br>
+制作総指揮：松村しのぶ　原型制作：松村しのぶ/木下隆志/菅谷中　価格：400円　（'19年12月発売予定）<br>
 <br>
-■NOAHS CRATEさん</td>
+しばらく続報がなく、けもフレ騒動で飛び交う憶測、続編を心配していました。<br>
+せめて原型展示をと思っていましたが、（おそらく）デコマスの展示です。<br>
+<br>
+ラインナップはコモドオオトカゲ、コツメカワウソ、オランウータン、スマトラトラ、アジアゾウ。<br>
+アジアゾウは松村さんによる初めての３D原型だそうです。<br>
+<br>
+今回はワイルドラッシュ側の展示だけでしたが、けもフレ側も引き続き展開されるのでしょうか。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_080.jpg">
-<img height="283" src="../../../images/blog/2e478d7b296e91c7f83861c0d157af2094589cf16fde734fa9d160c7215166c1.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_081.jpg"><img height="283" src="../../../images/blog/aa89face94337387fe1eb106e90bf93841d2d81917d2ae094f8f177fe8028adb.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_082.jpg">
-<img height="283" src="../../../images/blog/7c51ef91dd24b07fa4545eb3afdcf533dc4deba1fa7687adb1cb3cf65e664299.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_028.jpg">
+<img height="283" src="../../../images/blog/cb7ffa9f0c8bcb9182851db0b845d1e1162aa96ad8b8a0d3c92ac3dfdf939894.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_121.jpg"><img height="283" src="../../../images/blog/ea112812243853870d2991d9b692fa330fd49ca92aa01ec8217ee6399c4d6576.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>
 <tr>
 <td class="comment">
-台湾の作家さんですね。<br>
+■miniQ　恐竜発掘記　<a href="https://ninjaaquarium.web.fc2.com/dino/capq/8_exhibition">恐竜造形大博覧会</a><br>
+制作総指揮：松村しのぶ　原型制作：松村しのぶ/木下隆志/菅谷中　価格：400円(税抜き)　（'19年9月発売予定）<br>
 <br>
-■森口修さん</td>
+会場ではカプセルQ版が発売中であるのに、その記載は特に無し。公式サイト・Twitterもカプセル版の宣伝は特に無し。なぜ？<br>
+<br>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019">恐竜博限定ガチャ</a>の展示もされていました。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_093.jpg">
-<img height="283" src="../../../images/blog/3231968323bd802024db66fc97dab1a9f8725f5e2353aaa15a2a92a96b883b7c.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-最近は「ねこぶそう」が人気です。<br>
-<br>
-■kame houseさん</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_100.jpg">
-<img height="283" src="../../../images/blog/75b3b91ffac594dc15595e4dc13d731661f17aaf42d8a2aea4d63d27eefd23d0.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_101.jpg"><img height="283" src="../../../images/blog/a2fd3f5a30f8cc7f0fe06c3cd70be08240f605386b4a0979c3b73ffbba63beff.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-<br>
-■サカマタ商事さん</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_094.jpg">
-<img height="283" src="../../../images/blog/f34a3408dad92da8f0eefb10a9597e843661875fea59160d30ba0526114282f5.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_096.jpg"><img height="283" src="../../../images/blog/f0bc966bec087d9388e500faa2025d8c4baae7b78f707b7bf9e56c59c6667dc3.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-<br>
-■eishiki360さん</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_083.jpg">
-<img height="283" src="../../../images/blog/cc1d35c4f17d2d3f7a57802e15b5a3a8bc19730eca8c4a07c889cecfa43f091f.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_085.jpg"><img height="283" src="../../../images/blog/7d95ea5d571d84f3863371cc92b95410ae438eeab2c35abb8f52dbb84932ae8e.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-<br>
-■RET modelsさん</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_103.jpg">
-<img height="283" src="../../../images/blog/d1ede51dd060fb97f3d34d39b2d361c3de72b8331cccd76166716f5f769fa5fa.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-一見普通の鳥居ですが、機械化されているのです。<br>
-<br>
-毎回デザインされる、ワンフェスのキャラクター、ワンダちゃん。今回でプロジェクト終了なのだとか。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_104.jpg">
-<img height="283" src="../../../images/blog/49cf254dd19fe71655a445a3b00c04739ec04bd22f48548fd806cae4c3c08df5.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_117.jpg">
+<img height="283" src="../../../images/blog/6e9dd9d79b4e493f5c4a98bb00690a0f96c10654137b3a3df22295207735bd22.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_115.jpg"><img height="283" src="../../../images/blog/b0949feef463d07bfe7ab2657af76b3cad374a642ca59fcc12226fe3920aaf9d.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
+■メガソフビアドバンス　アフリカ象　リデコVer.<br>
+原型制作：松村しのぶ　価格：16,800円　（'19年8月10日発売予定）<br>
 <br>
-今回は頑張って企業ブースも見てみましょう。<br>
-企業ブースに戻り、まずは海洋堂ブースとなりのエヴァブース。<br>
+なぜに漢字表記？（「象」）<br>
+評判の良い<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/MegaSofubiAdvance/MSA-007AfricanElephant">アフリカゾウ</a>、在庫が無くなったなぁと思ったらリペイント版で再販。欲しいが、そろそろ置き場に困ります・・・。<br>
+「リペイント」ではなく「リデコ」の意味とはいったいなんなのだろうか。<br>
 <br>
-エヴァは新作の公開日が発表され、特設ブースが設営されていました。</td>
+■コールドキャスト塗装済み完成品　「国宝」京都仁和寺所蔵　阿弥陀如来像<br>
+原型制作：studio蓮　価格未定　（'19年発売予定）<br>
+<br>
+仏像系は相変わらずポリストーン製で新作がコンスタントに発売されています。アクアテイルズもなんとかならないかなぁ。<br>
+<br>
+オオスズメバチとワイルドラッシュの発売を期待しつつ、次の目的地、奇想天外ブースへ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_137.jpg">
-<img height="283" src="../../../images/blog/6344cafa9e61fc72ee193a15bbe22521eb26799f8e3ed3d41ee95c95a1c6b1f8.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_138.jpg"><img height="283" src="../../../images/blog/5a32d4bfb597ed71d980840b80710a876f398ce3076060329412664061997248.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_139.jpg">
-<img height="283" src="../../../images/blog/9e3a9b754e879125de94f916f29b62040bc7e0d7223ec8db50f07c02f41df9c9.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_127.jpg">
+<img height="283" src="../../../images/blog/530f6a471f8c697cebf8626c1079d70d952073a34d42d512235c54eb583cce0d.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_001.jpg"><img height="283" src="../../../images/blog/217d7c0f4d46534931b27524197146444a33b4db4506d1936edc8e050297620d.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>
 <tr>
 <td class="comment">
-松村さんの初号機もありました。<br>
+前回と同じく、ガラスケースにてサーバルが展示されていました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_126.jpg">
+<img height="504" src="../../../images/blog/64294b02b6776e0a3e826451f0309e35c42204e16bae82dfecfc1d0c66438d5e.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
+</tr>
+<tr>
+<td class="comment">
+同一ケース内の宣伝では、海洋堂展（池袋パルコ）にて販売中の陶器風フィギュア「デジタルアートフィギュアリン」のお品書き。<br>
+上海ワンフェスにて販売されたものですね。<br>
 <br>
-リボルテックも特設ブースがありました。</td>
+・南天雄鶏図（胸像）　\51,840<br>
+・向日葵雄鶏図　\51,840<br>
+・カワセミ　\34,560<br>
+・ニホンザル　\31,320<br>
+<br>
+やはり日本よりもフィギュアへの関心が高い、中国向けに作られたためか、かなり高額。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_132.jpg">
-<img height="283" src="../../../images/blog/bfb378969d42a284552105094aa23d31962fa444c8687feeca63640bc3cea2bb.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_134.jpg"><img height="283" src="../../../images/blog/aac36bad4fb1632964ebc031b8d6b6338c3ab0138550391e9961d0c640b10a4f.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_129.jpg">
+<img height="283" src="../../../images/blog/ec23f755849f3aec0f16c5b7c116451b56ede80b0a74d45d3ca6226eaacf43bf.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_130.jpg"><img height="283" src="../../../images/blog/96db3a7502bfa289182b328532fca185404893532730c8164800af61197374d4.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
+</tr>
+<tr>
+<td class="comment">
+松村さんのまめゴジラも販売。夏らしいカラーでした。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_135.jpg">
-<img height="283" src="../../../images/blog/6a1c58ac60f91d994df0fd9080d6bf9e0984e49e2548991d0575699789b1f5ba.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_006.jpg"><img height="283" src="../../../images/blog/f87b6f443d88e9eb39a1578241e030a2b9138ada36c52372f17ccfc989d8347c.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
+</tr>
+<tr>
+<td class="comment">
+無事に<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/shimanntofactory/ServalCat">サーバル</a>を購入。レジには吉良さんがいらっしゃいました。<br>
+<br>
+続いてはフィギュアミュージアム黒壁のブース。<br>
+なんと、ジオラマ教室でしか入手できないアクアランドが、ジオラマキットとして販売しているではないか。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_007.jpg">
+<img height="283" src="../../../images/blog/c4b7f728c8710cffbae170128702a830f27ecc29b78b9e9f550459ce0de688fc.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>				<tr>
 <td class="comment">
+まだもっていなかった<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/aqualand/AQS096bandoiruka">バンドウイルカ</a>を購入。ようやく3種類そろいました。<br>
 <br>
-プライム１スタジオは昨年もいた、JWのブルーフィギュア。</td>
+ジオラマも出張。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_145.jpg">
-<img height="283" src="../../../images/blog/78f1a7c09bd0e0fa6fd5acd0035e44e206ad75142a9d0cc71ecd50ad32807f08.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_146.jpg"><img height="283" src="../../../images/blog/53feb9ce6daa38a0c5c29511b5362257f03c7c63a838a56c34549c0d9d50d313.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_142.jpg">
-<img height="504" src="../../../images/blog/730b0c0ca62a58da5dbf7931219b15022b525e4657bff6dbcb4af685970a0cd0.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_010.jpg">
+<img height="283" src="../../../images/blog/80bd265f5de7837a584c6bb6e3c9463ed2e6476e3928748cd98a7d47dc8d5f31.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_009.jpg"><img height="283" src="../../../images/blog/03f592714355a6481511a8406fbe8b266b9be42187862706b2a76550b02045de.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>
 <tr>
 <td class="comment">
-プライム１オリジナルデザインのエヴァ初号機もいました。<br>
+死ぬまでに欲しいキットでおなじみ、モンゴリアン・ヴェロキラプトル。<a href="../2019-07-21-2/">ホビー館四万十</a>で見たばかりなのに、運命を感じます（？）<br>
 <br>
-<br>
-<br>
-これはどこのブースだったか忘れましたが、圧倒的な存在感の等身大フィギュア。</td>
+ケンエレファントのブース。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_147.jpg">
-<img height="283" src="../../../images/blog/af205103b24062030bc76bc8b8c7702a18eb4cf61126387a161158f32dd8148a.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_148.jpg"><img height="283" src="../../../images/blog/7fa5c48826959e8dc227e1bec1211fa737f576f5dd819ad51e6d0d8ae4bafb50.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_089.jpg">
+<img height="283" src="../../../images/blog/4fe11d054c6c27f1c6e2f7cf4bba743e4d93fea154fea16d0b497c4d8a9e1e18.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_091.jpg"><img height="283" src="../../../images/blog/6baf93a1a945d048bb3cb7794f942ac20ed8c897c8423771b97c836486dec7a5.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_092.jpg">
+<img height="283" src="../../../images/blog/96a8f4b44e2719c40a225e6d80085214759fc5252892366fd613600ac1d83176.webp" width="378" alt="【レポ】ワンフェス2019夏 その１"></a></td>
 </tr>
 <tr>
 <td class="comment">
-マクロスFはリアタイでしたがもう10年前。<br>
-<br>
-大きなバンブルビーは映画「バンブルビー」仕様の丸っこいデザイン。ディテールは印刷されたハリボテでした。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_140.jpg">
-<img height="283" src="../../../images/blog/ed29cbde8859566c8381e412405c289f698f9752c8df81137409c64f54e1c8ab.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_141.jpg"><img height="283" src="../../../images/blog/0e2c805311a9de298343769414e14533a29e9eb2791ef0b9fd97c522bf978074.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>				<tr>
-<td class="comment">
-<br>
-SEGAの接待クレーンゲーム。やたらアームが強いらしい。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_149.jpg">
-<img height="283" src="../../../images/blog/f50cd7814638c1e43d836783ff93caf4b2ff446c6c7f7104ac22fc5574835137.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
+開催中のマンモス展のガチャ。巡回展らしいので、名古屋に来た時に残っていたら回しましょう。<br>
+フィギュアみやげシリーズの新作には動物はいませんでしたが、花やしきのヴィネットがすごそう。</td>
 </tr>
 <tr>
 <td class="comment">
-プライズ品は販売することが出来ないため、このような体裁らしい。<br>
+ここで一旦、一般ディーラーブース。<br>
 <br>
-前回気付きませんでしたが、ガチャコーナーがありました。カプセルQも大量出展。<br>
-先行発売の恐竜発掘記もあります。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_150.jpg">
-<img height="283" src="../../../images/blog/2c02f61a4c028d3cbd40ac7617a94c37c71348f278fd3dfb60981fb01cf75b2a.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_151.jpg"><img height="283" src="../../../images/blog/ad722365dcf8d79ec5faec8db871822fbbb3b8e6381aa22383d2e95ebb04a60c.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_152.jpg">
-<img height="283" src="../../../images/blog/b19125b16d4d317cec40e1f4d3cf7f9b8cc921bc0a554648c3b886294e94938c.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_153.jpg"><img height="283" src="../../../images/blog/d928561cf323ce6f38bc2e4d16fc44269205ac5343c1fecb8a00d4492a73c503.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>				<tr>
-<td class="comment">
-ここにもワイルドラッシュが展示されていました。残念ながら倒れていました・・・。<br>
-<br>
-他にも造形・塗装ツールや中古フィギュアの販売などなど面白そうなブースはたくさんありましたが、体力が持ちません。<br>
-<br>
-このあたりで撤退。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190728_157.jpg">
-<img height="283" src="../../../images/blog/2bb80036ff59a9a6fb903257bc5b510c129a774f5888957e23db03e595bfe677.webp" width="378" alt="【レポ】ワンフェス2019夏 その２"></a></td>
-</tr>
-<tr>
-<td class="comment">
-今回の戦利品。海洋堂・奇想天外の2点だけでかなりかかったため、抑え目に・・・と思ったが、こうしてみるとそうでもないな。<br>
-<br>
-キットがどんどんたまってくので、塗装を頑張りましょう。<br>
-<br>
-夏のワンフェスは初めてでしたが、やはり暑さとの戦い。しかしその暑さにも負けない、ディーラー達のアツい熱意がそこにありました（うまくまとまった）。</td>
+<a href="../2019-07-28-2/">2ページ目</a>に続きます。</td>
 </tr>
 </tbody></table>

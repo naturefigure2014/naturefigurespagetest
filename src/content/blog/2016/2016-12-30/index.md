@@ -1,9 +1,9 @@
 ---
 title: "2016年のコレクション総括"
 date: 2016-12-30
-category: "figure-info"
+categories: ["figure-info"]
 legacyPath: "/blog/blog20161230.html"
-coverImage: "/images/blog/47c6cf73ccf269ea3dd60482373d9284ea7f8baf257812f75676087f18268f2f.webp"
+coverImage: "/images/blog/7919149984665e4602c437591ad1689de888db0bd078b912454668331e1e780a.webp"
 ---
 
 <table width="100%">

@@ -1,9 +1,9 @@
 ---
 title: "ウェブワンフェス2021冬"
 date: 2021-02-07
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20210207.html"
-coverImage: "/images/blog/85ca4b4471668435c90166dfd5954402effedf3d7448ee7632b6cce35571039d.webp"
+coverImage: "/images/blog/454a5ad7228e379805a2de3c640e50f4ebcfe8c4cb3e4137efecab52182d8641.webp"
 ---
 
 <table style="width: 100%">
@@ -13,7 +13,7 @@ coverImage: "/images/blog/85ca4b4471668435c90166dfd5954402effedf3d7448ee7632b6cc
 <br>
 急激に進んだテレワーク環境や、いたるところに置かれるアクリルパネルに戸惑いながらも、なんとかやってきました。<br>
 <br>
-<a href="../../2020/2020-02-09-2/">1年前のワンフェスのブログ</a>を見ると、まさかこんな事態になるとは思ってなかったようですね。<br>
+<a href="../../2020/2020-02-09/">1年前のワンフェスのブログ</a>を見ると、まさかこんな事態になるとは思ってなかったようですね。<br>
 <br>
 そして今年のワンフェス。<br>
 <br>

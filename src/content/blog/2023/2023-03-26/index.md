@@ -1,7 +1,7 @@
 ---
 title: "【不参加】ワンフェス2023冬まとめ"
 date: 2023-03-26
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20230326.html"
 ---
 

@@ -1,173 +1,216 @@
 ---
-title: "【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"
+title: "【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"
 date: 2019-10-19
-category: "museum"
-legacyPath: "/blog/blog20191019_3.html"
-coverImage: "/images/blog/3f5a97dbbf69fffc141d9615175b2be90057a143e5f84832b7199475307159dc.webp"
+categories: ["museum"]
+legacyPath: "/blog/blog20191019_2.html"
+coverImage: "/images/blog/a3b175061de16330ed1eb14ccbceb4cfc6824d433f3f5943e08a349e8dc19ef9.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-恐竜博２０１９のレポ。前のページはこちら→<a href="../2019-10-19-4/">ページ１</a>、<a href="../2019-10-19/">ページ２</a><br>
+恐竜博２０１９のレポ。<a href="../2019-10-19/">ページ１はこちら</a>。<br>
 <br>
-<span class="font_Bold">Chapter3 「むかわ竜」の世界<br>
+<span class="font_Bold">Chapter2 ベールを脱いだ謎の恐竜<br>
 </span><br>
-恐竜博２０１９の三本柱の最後の一つ、むかわ竜がついにお目見え。<br>
+いよいよ最新の恐竜研究、デイノケイルスの全身骨格が登場。<br>
 <br>
-発見されたのが海の地層ということで、海に棲んでいた日本産の大型は虫類とともに展示されています。</td>
+デイノケイルスは様々な恐竜の特徴を持った「キメラ的な」恐竜といわれています。<br>
+まずはその比較のため、他の恐竜を見てみようというコーナーから始まります。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_329.jpg">
-<img height="212" src="../../../images/blog/3f5a97dbbf69fffc141d9615175b2be90057a143e5f84832b7199475307159dc.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
-</tr>
-<tr>
-<td class="comment">
-ブルーの背景がいいですね。左に上にと忙しい展示室。</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_070.jpg">
+<img height="283" src="../../../images/blog/e1ecffebd8f153c2391aaded8180f5fb93a0890b9989535316dba66a236262ad.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_337.jpg">
-<img height="212" src="../../../images/blog/c3fe6798c559ea33362328bfabc7cb657cf50298f1cc1c82b3f70ce4a180a573.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_331.jpg"><img height="212" src="../../../images/blog/a66d5e219daa96a501bb8c46c17caf186d7f4968345fcb0bbcd0d0839703aaa9.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_291.jpg">
+<img height="212" src="../../../images/blog/0959ed1ce04c3bbe5dfdde67a59395fd42da49ba231d67dcb869790c11ba47b8.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_292.jpg"><img height="212" src="../../../images/blog/22749897036b039efb1fc3097be65a5ff7a1fa8d6c8255cd64d223f5b8ff19de.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_074.jpg">
+<img height="283" src="../../../images/blog/13c0f3da6cc017060b307839cd3fb68c246b77ce78cf2aea5451243982cde4ea.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_079.jpg"><img height="283" src="../../../images/blog/60dc089b140fe5b72c63683e08f02e71afec570da4be673fea2e53e2e5dbcc38.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-むかわ竜と同じ地域（北海道むかわ町）から発掘されたホベツアラキリュウ。</td>
+頭骨はハドロサウルス類のようなクチバシ、スピノサウルス類のように長い下あご。<br>
+<br>
+背中にはスピノサウルスのような帆、巨大化のために空洞化された脊椎はまるで竜脚類。足の指の先端は湿地帯を歩くのに適した形。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_333.jpg">
-<img height="212" src="../../../images/blog/f8d5dff77366a23345c3a23db648fb7203f982878032b3adf817e6d38bf86342.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_335.jpg"><img height="212" src="../../../images/blog/860e2acdda52224f1c54555b058a03b4a89ef829dc7f4cb27ffb59517b84bd9a.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2016/img/kyoryu2016010.jpg">
+<img height="283" src="../../../images/blog/b9c8d70c11fbe5cbb679941092d780e56cb466aa969d1d88b7bf8fddc5e7e7fb.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+スピノサウルスと言えば前回の恐竜博の主役。前回の主役が今回の主役を引き立てるために使用されるとは、なかなか粋な計らい。<br>
+そんなことを考えていると、ついにデイノケイルスの実物化石が現れます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_085.jpg">
+<img height="283" src="../../../images/blog/4eae568139135e8c64e1bdd3cfe9d3b88338cba2d789ce6df556795a0c754b27.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-こちらもむかわ町から発掘されたフォスフォロサウルス。頭骨がほとんど変形を受けずに化石化したのだとか。</td>
+ガラスに映る全身骨格が、なかなかよいではないか。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_165.jpg">
-<img height="283" src="../../../images/blog/f3062668164771ec04803ef49f2895943c86f37eebb0b0e78247f9d7fd61b20d.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_294.jpg">
+<img height="212" src="../../../images/blog/6f97b710a3275a0c27cc21c3fe8c5f937874610e33ebddeb7e1a6a2e3a768cba.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_297.jpg"><img height="212" src="../../../images/blog/f0e5120dff051a4392b3dafaa7e08f56d14453b6f5a9f08b8fd32c5ae3d21ea4.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_298.jpg">
+<img height="212" src="../../../images/blog/01647bf3805540b6a331fe16900d3e7c68d4d2e45362cf4874b3c3d85d706594.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_300.jpg"><img height="212" src="../../../images/blog/e2a51d87af891ce32418c69b4fc97a6add529627a54f41e5e44cd92c162bf1f3.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-和歌山県産のモササウルス類は産状のレプリカと、それをクリーニングした実物化石を展示。</td>
+ずらりと並んだ実物化石たち。<br>
+あの巨大なウデが見つかった場所を写真から特定する作業、盗掘された部位の返還・・・。いろいろな関連書籍を読んでから見ると、そのドラマ性からなかなか感慨深いものがあります。<br>
+<br>
+いよいよ全身骨格とご対面。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_341.jpg">
-<img height="212" src="../../../images/blog/254744ac093247b4e710ffdd9dd198b2f900e346f7d995eeb0c6bb38fbb7fa0a.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_339.jpg"><img height="212" src="../../../images/blog/2b35a3eb93acbca12fcc80d6043a7d1a10c0cb437561ec800610abd2e031b8e0.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_338.jpg">
-<img height="212" src="../../../images/blog/3f4fcc6d765b4fa17bcda92d83082bf92c3b1c0c490c8d0752e923b7c784efe8.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_304.jpg">
+<img height="212" src="../../../images/blog/a3b175061de16330ed1eb14ccbceb4cfc6824d433f3f5943e08a349e8dc19ef9.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-立体的な頭骨の展示が素晴らしい。前ヒレが頭よりも大きいことが特徴なのだとか。<br>
-なおこの化石は恐竜博閉幕後、和歌山県立自然史博物館に帰っていきました。</td>
+タルボサウルスと睨み合うように配置されていました。</td>
 </tr>
 <tr>
 <td>
-<iframe src="https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FWakayamaPref.Mus.NaturalHistory%2Fposts%2F2399888700129246&amp;width=500" width="100%" height="695" style="border:none;overflow:hidden" scrolling="no" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
-</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_306.jpg">
+<img height="212" src="../../../images/blog/ea4c50a9b873e3174d4513f012b1b9ffb29ba3d4d40fd003cc99d459286569cb.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_319.jpg"><img height="212" src="../../../images/blog/6373fc37ebd57e1bdbc4e4ae713aaaba6d4be8b5fd762541610e8a5c8db18ddd.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019/img/dino2019_011.jpg">
-</a><a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019/img/dino2019_010.jpg">
-<img height="283" src="../../../images/blog/6da979c7f8ae2da6fb6b805a5f6d8c740cfec6d896a191e68606a48efd5228d1.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a><img height="283" src="../../../images/blog/5f0d5e637bfa63ee3eb0991ea2d567bf67175cd45dcb283df3f0e5fb0c0a6749.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_314.jpg">
+<img height="622" src="../../../images/blog/727ef78e37cffe3e2a101784ed6a15936a594a82069e0f7f48001a93aceb9b9f.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>				<tr>
 <td class="comment">
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019">限定ガチャ</a>にもラインナップ。ネームプレートが「モササウルス類」となっているのは、まだ種の同定ができていないという現状を反映しているのでしょう。<br>
+全身骨格が見られる日が来ようとは。それにしてもデカイ。やはりウデのデカさは伊達じゃない。<br>
+しかしながらその学名、「恐ろしい手」のイメージに反して、魚なども食べる雑食性だったとか。<br>
 <br>
-なおこのフィギュアのみ、恐竜博閉幕後も和歌山県立自然史博物館で購入できるそうです。<br>
-限定ガチャがこのような形態で再販されるのは珍しいですね。<br>
-<br>
-どのような仕様になるか、今から楽しみ。<br>
-<br>
-<br>
-会場にはありませんでしたが、2018年には<a href="https://www.shizenhaku.wakayama-c.ed.jp/mosa/about.html" target="_blank">古田さんが復元模型を制作</a>していました。</td>
+塗装は実物化石に合わせて、モンゴルっぽい（？）明るい色。</td>
 </tr>
 <tr>
 <td>
-<blockquote class="instagram-media" data-instgrm-captioned="" data-instgrm-permalink="https://www.instagram.com/p/Bgi1ngJhHUo/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="12" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:540px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"><div style="padding:16px;"> <a href="https://www.instagram.com/p/Bgi1ngJhHUo/?utm_source=ig_embed&amp;utm_campaign=loading" style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank"> <div style=" display: flex; flex-direction: row; align-items: center;"> <div style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;"></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;"></div></div></div><div style="padding: 19% 0;"></div> <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top: 8px;"> <div style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;"> この投稿をInstagramで見る</div></div><div style="padding: 12.5% 0;"></div> <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;"><div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);"></div> <div style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;"></div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);"></div></div><div style="margin-left: 8px;"> <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;"></div> <div style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left: auto;"> <div style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);"></div> <div style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);"></div> <div style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);"></div></div></div></a> <p style=" margin:8px 0 0 0; padding:0 4px;"> <a href="https://www.instagram.com/p/Bgi1ngJhHUo/?utm_source=ig_embed&amp;utm_campaign=loading" style=" color:#000; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px; text-decoration:none; word-wrap:break-word;" target="_blank">#モササウルス#和歌山#有田川町</a></p> <p style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; line-height:17px; margin-bottom:0; margin-top:8px; overflow:hidden; padding:8px 0 7px; text-align:center; text-overflow:ellipsis; white-space:nowrap;"><a href="https://www.instagram.com/gorow.f/?utm_source=ig_embed&amp;utm_campaign=loading" style=" color:#c9c8cd; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:normal; line-height:17px;" target="_blank"> 古田 悟郎</a>(@gorow.f)がシェアした投稿 - <time style=" font-family:Arial,sans-serif; font-size:14px; line-height:17px;" datetime="2018-03-20T12:03:33+00:00">2018年 3月月20日午前5時03分PDT</time></p></div></blockquote>
-</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_105.jpg">
+<img height="283" src="../../../images/blog/a969956168efa660963125d54854f81bc0115623a71aacd8e332edb873f5cd92.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>
 <tr>
 <td class="comment">
-これは博物館でも展示されたようです。→荒木先生のブログ<a href="http://dinomodel.cocolog-nifty.com/dinosaurs/2015/02/post-9031.html" target="_blank">「進撃のモササウルス展」に行く</a><br>
-<br>
-（なおモササウルス産状レプリカが恐竜博に出張中の間は、<a href="https://wakayama.keizai.biz/headline/1378/" target="_blank">古田さんのスピノサウルス</a>が、発掘された歯の化石とともに展示されていました。）<br>
-<br>
-次の恐竜化石ホットスポットは和歌山ですね。いつか行かねば。<br>
-<br>
-そしていよいよ「むかわ竜」のコーナー。<br>
-</td>
+膝には胃石がくっついています。このような形で発掘されたようです。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_157.jpg">
-<img height="283" src="../../../images/blog/74b0205ad3eb621289acd42a692742174a842e5de6b49a47890ac56b36f0913d.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_177.jpg"><img height="283" src="../../../images/blog/4ebec7c0434fb9f17e69b07b65f8c7d85a1b4c73f356aabaaee9ba3eb4f1a26b.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019/img/dino2019_001.jpg">
+<img height="283" src="../../../images/blog/fe1a97fd59d279f3fc13727b2f2d81f7cc4746fd1c692f14e51cedea845ecb6f.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>
 <tr>
 <td class="comment">
-ガラスの壁ごしに、復元骨格と実物化石が展示。<br>
+限定ガチャにもちろん収録。色は本特別展で使用されているCGに近い色でした。<br>
 <br>
-天井を見上げると鏡張りになっており、床に置かれた実物化石を見られます。</td>
+というのも、先に挙げた「<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2016">恐竜博２０１６オフィシャルガチャ</a>」のスピノサウルスは、<a href="https://twitter.com/aquarium_ninja/status/1188833804791607296?ref_src=twsrc%5Etfw%7Ctwcamp%5Eembeddedtimeline%7Ctwterm%5Eprofile%3Aaquarium_ninja%7Ctwcon%5Etimelinechrome&amp;ref_url=http%3A%2F%2Fninjaaquarium.web.fc2.com%2FTwitter%2Findex.html" target="_blank">展示や図録に使用されたCG・イラストと全然色が違っていました。</a><br>
+そういう意味では、今回のオフィシャルガチャはきちんとオフィシャルしているのだ。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_269.jpg">
-<img height="212" src="../../../images/blog/bef6e2c7883f4abfc8c66a274fbaafdedc61c7ad24e0a45567ebe8ef32e588fd.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_112.jpg">
+<img height="283" src="../../../images/blog/7153c4f3039b4924590d6807c846abf97560dfe3bf1f5c057ddd92c3e0aa7be0.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+睨み合うのはタルボサウルス。NHKスペシャルでは死闘を繰り広げていました。<br>
+このタルボサウルスは、かつて科博の日本館に展示されていたものだそうです。<br>
+<br>
+科博の大型獣脚類はしゃがみがち。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_159.jpg">
-<img height="283" src="../../../images/blog/6a6ffc43cb64e38191e073ab01f373741367fe78b0e17b69d505b6b65b9215e5.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_163.jpg"><img height="283" src="../../../images/blog/6b83876ea28a64ff9cabd44f25fda79d1ef2ea90d06ef9a781db8d3f8cceca7a.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/production/dinotales_repaint/img/saizen004.jpg">
+<img height="283" src="../../../images/blog/e3b4aa76b9da07b40065b95fecb29ce62f4167ff1005007ee399b6ebf93fd0f4.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>
 <tr>
 <td class="comment">
-日本でこれほどの全身骨格が出るとは、夢にも思っていませんでした。</td>
+北アメリカでは角竜類たちがティラノサウルスたちに襲われていたように、モンゴルではデイノケイルスたちが襲われていたのでしょう（フィギュアはサウロロフスが食われてますが）。<br>
+<br>
+そんな天敵がいたからこそ、これだけ身体をデカくし、見るからにヤバめな「恐ろしい手」を獲得したのですね。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_179.jpg">
-<img height="283" src="../../../images/blog/5c8ee3aafd2070790fea187ab7d2b1380845feaa827a0db9a93ca13c5f86beef.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_317.jpg">
+<img height="212" src="../../../images/blog/fb214935dea6220302137378ddc69a758bc9cf12324021891500a295ead2e410.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>
 <tr>
 <td class="comment">
-むかわ竜が新種であると考えられる理由のひとつが、この胴椎神経棘が前傾している点なのだそうです。<br>
-きっと今後、どこかのメーカーが骨格フィギュアを出してくれるはずなので、その際は要チェックだ。<br>
-<br>
-<br>
-なお「むかわ竜」は会期中に学名「カムイサウルス・ジャポニクス」が決まったため、展示にも反映されました。</td>
-</tr>
-<tr>
-<td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr">【㊗️「むかわ竜」学名決定！】<br>恐竜博2019で大注目の「むかわ竜」がこの度、正式に新属新種と認定され、学名が決まりました‼️<br>その名も…<br>＿人人人人人人人人人人人人人人人＿<br>＞カムイサウルス・ジャポニクス　＜<br>￣Y^Y^Y^Y^Y^Y^Y^Y^YY^Y^Y^Y^Y^Y￣<br>学名の由来は『日本の恐竜の神』です����おめでとう���� <a href="https://t.co/TWhFzjX1ir">pic.twitter.com/TWhFzjX1ir</a></p>— 恐竜博2019 公式 (@dinoexpo2019) <a href="https://twitter.com/dinoexpo2019/status/1169626247887867905?ref_src=twsrc%5Etfw">September 5, 2019</a></blockquote>
+「一般的なオルニトミモサウルス類はこんなのですよ」という対比のために配置されたアンセリミムス。弓なりのボディラインが美しいこの展示、実物化石だそうです。<br>
+デイノケイルスがどれだけへんてこなオルニトミモサウルス類かわかりますね。<br>
 </td>
 </tr>
 <tr>
 <td>
-<blockquote class="twitter-tweet"><p lang="ja" dir="ltr"><a href="https://twitter.com/hashtag/%E3%82%AB%E3%83%A0%E3%82%A4%E3%82%B5%E3%82%A6%E3%83%AB%E3%82%B9?src=hash&amp;ref_src=twsrc%5Etfw">#カムイサウルス</a> の展示で名前の表記以外にも変わった所が。<br>実は、復元骨格の頭骨の部分がちょっとだけ変わっています( ´ﾉД｀)<br><br>わかんないよっ！って人はぜひ違いを確かめに来てください～����<a href="https://twitter.com/hashtag/%E6%81%90%E7%AB%9C%E5%8D%9A2019?src=hash&amp;ref_src=twsrc%5Etfw">#恐竜博2019</a> <a href="https://twitter.com/hashtag/%E3%82%80%E3%81%8B%E3%82%8F%E7%AB%9C?src=hash&amp;ref_src=twsrc%5Etfw">#むかわ竜</a> <a href="https://t.co/welxYIcx7y">pic.twitter.com/welxYIcx7y</a></p>— 恐竜博2019 公式 (@dinoexpo2019) <a href="https://twitter.com/dinoexpo2019/status/1170501993820901377?ref_src=twsrc%5Etfw">September 8, 2019</a></blockquote>
-</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_121.jpg">
+<img height="283" src="../../../images/blog/c34a35379b575ef9d3d87b5bdce4c525c57754a9d5cd8ce13b63070b969cc685.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_125.jpg"><img height="283" src="../../../images/blog/d68cb8ab6c6479be647b529f629d8361440752d60584206fe63b679cd3b638e5.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+さらに、モンゴルで発見されたテリジノサウルス類。カギ爪を覆うケラチン質が残る珍しい化石。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/kyoryuhaku2019/img/dino2019_004.jpg">
-<img height="283" src="../../../images/blog/cdc993548d384f2420ad80453675cc98e9af43df51376eeb32783131580e07c9.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/dino/capq/8_exhibition/img/exhibition017.jpg">
+<img height="283" src="../../../images/blog/c22903d76bc424f27676d0110160f3e6bf89174923bc7530b0fe3b915743f75d.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
 </tr>
 <tr>
 <td class="comment">
-限定ガチャにもあるように、頭には小さなトサカがあったようです。学名が記載された展示プレートと同様に、それを反映した頭骨に差し替えられました。<br>
-フィギュアのネームプレートも自作しようかなぁ。<br>
-<br>
-恐竜研究は日々進歩しているということを、肌で感じることの出来る特別展ですね。<br>
+テリジノサウルスといえば３本指のイメージですが、この化石のテリジノサウルスは２本指の新種。<br>
+チョコラ４弾→カプセルQで羽毛表現に変更された<a href="https://ninjaaquarium.web.fc2.com/dino/capq/8_exhibition">このフィギュア</a>も、今度は２本指に改修されてフィギュア化されるかも？<br>
 <br>
 <br>
+<span class="font_Bold">Chapter3 最新研究からみえてきた恐竜の一生</span><br>
 <br>
+展示もようやく折り返し。<br>
+ここではタマゴや幼体の化石を通して、恐竜の一生に迫ります。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_129.jpg">
+<img height="283" src="../../../images/blog/534301b254fa2caf21db6d1779cbd959d64bf241fbe5e1082a23426797d39c99.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+オヴィラプトロサウルス類のタマゴ。<br>
+写真じゃ伝わらないこのデカさ。展示は2メートル四方、タマゴの長さは40～60センチはあります。<br>
 <br>
-そして次が最後のチャプター。<br>
+タマゴは２つずつ生まれるため、よくみると配置もそのようになっています。また、鳥に近い恐竜の卵ほど、形は楕円に近づくそうです（科学館に来ていた巡回展で学んだ）。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_131.jpg">
+<img height="283" src="../../../images/blog/191c9b4d953e7346d81585083995d80f88f5517966cc264a3e2762dd0dd87592.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
+</tr>
+<tr>
+<td class="comment">
+実物化石が並びます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_323.jpg">
+<img height="212" src="../../../images/blog/bb24fdd5c6f6bbca979dc0b0339d36e4e614df7eddd2be89726f7e72e0819a83.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_326.jpg"><img height="212" src="../../../images/blog/7f4096503428cd949a81644f0043b04ac4149bb555fe3c5ca1ae7f32ced3188a.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20191019_328.jpg">
+<img height="212" src="../../../images/blog/61075c515c35a1f25f949675df1965dc20b300e8f3222ecaea1ef7b79c7deb07.webp" width="378" alt="【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その２"></a></td>
+</tr>				<tr>
+<td class="comment">
+オルニトミムスの幼体、カーンのオスとメス（かもしれない）。巣で体を寄せ合うオヴィラプトロサウルス類。<br>
+産状化石は美しいですね。<br>
 <br>
-<a href="../2019-10-19-3/">ページ４へつづく</a>。<br>
-</td>
+それぞれがどのように学術的に素晴らしいかは、各自図録を見るなり、古生物クラスタのブログを見るなりすると良いでしょう。<br>
+<br>
+<a href="../2019-10-19-3/">ページ３に続きます</a>。</td>
 </tr>
 </tbody></table>

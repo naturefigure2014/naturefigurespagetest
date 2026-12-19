@@ -1,7 +1,7 @@
 ---
 title: "Tweetを振り返ってみる"
 date: 2018-11-10
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20181110.html"
 ---
 

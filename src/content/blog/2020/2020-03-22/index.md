@@ -1,9 +1,9 @@
 ---
 title: "作業環境を整えよう その１"
 date: 2020-03-22
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20200322.html"
-coverImage: "/images/blog/98e80f18eee0e75d814dd341c837b002d0b30442cdda289b7d1756c79ced993b.webp"
+coverImage: "/images/blog/d1e9c87e24515c0cef0221502f7538a4a450f78ee152aba6d9eda220f46d9e87.webp"
 ---
 
 <table style="width: 100%">

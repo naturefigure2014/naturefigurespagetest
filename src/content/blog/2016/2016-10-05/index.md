@@ -1,9 +1,9 @@
 ---
 title: "「チョコラザウルスの思い出」"
 date: 2016-10-05
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20161005.html"
-coverImage: "/images/blog/6612855d1183476cd1e079b5e6fbe86bb4c3c58036528366f4d1dab00616eb4c.webp"
+coverImage: "/images/blog/39370aab5c907677a0f18d14d15aa9d4e0980dde29c5d9baebafeba7aa18437c.webp"
 ---
 
 <table width="100%">

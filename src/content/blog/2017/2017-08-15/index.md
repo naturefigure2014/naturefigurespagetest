@@ -1,7 +1,7 @@
 ---
 title: "フィギュアINチバ"
 date: 2017-08-15
-category: event
+categories: ["event"]
 coverImage: "/images/blog/go_out/figure_in_chiba/chiba063_small.jpg"
 ---
 

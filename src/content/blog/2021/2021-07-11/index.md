@@ -1,9 +1,9 @@
 ---
 title: "探検、梅田スカイビル"
 date: 2021-07-11
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20210711.html"
-coverImage: "/images/blog/39087ec6452b6ba728250aff40ebb353af8b6392187893c99544a43bf48abb8a.webp"
+coverImage: "/images/blog/5baaf1d52c71f1bb753ff32fd1ae6bbd5841c2ba014223ad62d78438f5036c15.webp"
 ---
 
 <table style="width: 100%">

@@ -1,9 +1,9 @@
 ---
 title: "いきもにあ2023 【後編】現生生物多め編"
 date: 2023-12-30
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231230.html"
-coverImage: "/images/blog/9dc0441a65c145e3222f33492af7b592cf8b687b9a947ec65f2e5382fdd7b77b.webp"
+coverImage: "/images/blog/3433239ccfaf03c5fda06c9bfec1ec870c2449f0de6b430c54ad87b3138c4bda.webp"
 ---
 
 <table style="width: 100%">

@@ -1,9 +1,9 @@
 ---
 title: "フィギュアオタクのお引越し"
 date: 2022-12-11
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20221211.html"
-coverImage: "/images/blog/b7ee84a25680f6dc25c5fb94e7fd486e077de8527cbf4a7e87ea7933fb6b6f33.webp"
+coverImage: "/images/blog/d024882301b571a61adf547f8fca4d153f6130ebd5ded8e986d9c0d15628c8c8.webp"
 ---
 
 <table style="width: 100%">

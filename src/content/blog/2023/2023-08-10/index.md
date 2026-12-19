@@ -1,9 +1,9 @@
 ---
 title: "西表野生生物保護センター"
 date: 2023-08-10
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20230810.html"
-coverImage: "/images/blog/fd023f6729906902a97108f8def71eaa426b26f18fa14721db1813fbc1689fe3.webp"
+coverImage: "/images/blog/36d62cddeeb275c69d4b3b8c197d34ded9476805c73ae2e161d28f588fc1e677.webp"
 ---
 
 <table style="width: 100%">

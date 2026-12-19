@@ -1,117 +1,123 @@
 ---
-title: "「9月21日・22日 研究室旅行」"
+title: "「ナゴヤレプタイルズワールド 2016」"
 date: 2016-09-24
-category: note
-legacyPath: "/blog/blog20160924.html"
-coverImage: "/images/blog/cdd90406d74c2500dc72d7fbfec316a05aa34839103626d117c599bc9a7432b5.webp"
+categories: ["note"]
+legacyPath: "/blog/blog20160924_2.html"
+coverImage: "/images/blog/46fb500f6658e05a47001775b176af01b7082410a624a45d73c840395c544fc5.webp"
 ---
 
 <table width="100%">
-<tbody><tr><td colspan="2">
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_001.jpg">
-<img height="283" src="../../../images/blog/cdd90406d74c2500dc72d7fbfec316a05aa34839103626d117c599bc9a7432b5.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
+<tbody><tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_001.jpg">
+<img height="283" src="../../../images/blog/5edc7957a713e9eb4cfbd0997f912a5306f1eb5bb3ce64911114605748620e41.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
 </tr>
-<tr><td class="comment" colspan="2">
-毎年恒例の大学のゼミ旅行に行ってきました。<br>
-<br>
-今年の行き先は長野です。そういえば去年は沼津の深海魚水族館に行きました。それについてはそのうち語りましょう。<br>
-<br>
-バスに揺られること3時間、松本に到着しました。<br>
-<br>
-まずは松本城へ。内部は超急勾配の階段のオンパレード、現代的には実用に乏しい建物でした(失礼)。<br>
-<br>
-松本城のすぐ近くの縄手通はカエルの像がたくさん。となりを流れている川に昔、カジカガエルがたくさんいたからだとか。今は上流のほうに行ってしまったようです。</td>
-</tr>
-<tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_004.jpg">
-<img height="283" src="../../../images/blog/4588b2cc940c77ab3d2a158e20b36b5a0605a864d44a373bb01b1aa9e4ccc71c.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_005.jpg">
-<img height="283" src="../../../images/blog/438da5334426b1454f3f2e3ed1bd285d9ed3c8b7f31d000f6b3dc6d66bc059ae.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td></tr>
 <tr><td class="comment">
-「カエル大明神」</td>
-<td class="comment">
-いたるところにカエルが。</td></tr>
-<tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_002.jpg">
-<img height="283" src="../../../images/blog/7ce980ab085155c4e7e8b933ad70f630de6129981eb99443037a9aabb66493eb.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
-<td class="comment">
-商店街にはカエルグッズ専門店が。<br>
-中にはたくさんのカエルグッズ。</td></tr>
-<tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_024.jpg">
-<img height="283" src="../../../images/blog/d697e8accf09ac0a09a72bb5f91a47dea66982987c020856308fd31397ff3b3a.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_023.jpg">
-<img height="283" src="../../../images/blog/05bd180b141f17d761da5c4f2d1c0606c8aff9caa7d695b318ab8dc8d99a68e0.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td></tr>
-<tr><td class="comment" colspan="2">
-クリアファイルと<a href="https://ninjaaquarium.web.fc2.com/nonmaker/kaerukobo">カエル工房のオオサンショウウオ</a>を購入。</td>
+今年もやってきました。ナゴヤレプタイルズワールド。会場は家から自転車で10分という好立地。フィギュアばっかりでなく、たまには本物も大事です。<br>
+<br>
+10時開場ということで10時ぴったりに到着。しかし、油断しました。なんと長蛇の列が500～1000人くらい？(ガバガバ)。すんごいひとでした。<br>
+<br>
+会場内も人でせめぎあっていますが、販売物が見えなくなるほどではありませんでした。でもちょっとせまいなあ。<br>
+<br>
+ここでは写真をどばーっと貼っときます。</td>
 </tr>
 <tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_006.jpg">
-<img height="283" src="../../../images/blog/2e1daacda35350792bf3b51ac90b8272c95950c7e119e536442c4bc1a61e0808.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
-<td class="comment">その次は時計博物館。ちょうど「博物館の日で」入館料が無料でした。</td></tr>
-<tr><td class="comment" colspan="2">
-さらにバスで1時間半、上高地付近の旅館へ。<br>
-到着後、夕食まで少し時間があったので付近を数名で散策。<br>
-<br>
-ひたすら山の中、前日の台風の影響で川は増水してすさまじい轟音を響かせていました。<br>
-川を横目に歩くと突然大きな建物「沢渡ナショナルパークゲート」が。<br>
-国立公園の上高地はマイカー・観光バスが規制されているため、ここでタクシーやシャトルバスに乗り換えるようです。<br>
-<br>
-施設では上高地の最近の情報が入手できます。</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_015.jpg">
+<img height="283" src="../../../images/blog/2fa35650ccafe740c7666bf699c7ec256e5de3f0a9b87efeae9f81764782aa19.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_017.jpg"><img height="283" src="../../../images/blog/c9fb54cc978ce6e2267035cd7852e909f49936412d8ed9056346baef28dbcbff.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
 </tr>
 <tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_007.jpg">
-<img height="283" src="../../../images/blog/5d6eada6af47e6d6d7fc91e2f6aa103ddcbbf6963e3e526111a27b72e2236759.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
-<td><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_011.jpg">
-<img height="283" src="../../../images/blog/96a5047172c9df36e2c44d4cb47093d501c0c2534be858dda80258d5859f744a.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td></tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_032.jpg">
+<img height="504" src="../../../images/blog/b3ed6ba08800a7da5f756f5eb3fd04e22658ae8fa0cb00edbcccb562f2256a58.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_018.jpg"><img height="283" src="../../../images/blog/8675f45aa1951af08badcaf6d10f0f383aa1b1007d9a8617d668a02d6828a450.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
 <tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_010.jpg">
-<img height="283" src="../../../images/blog/c9f7e498d0e8239ca17989e7790398aa8e4df16716e402910471e08e8b5ddb1a.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
-<td><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_014.jpg">
-<img height="283" src="../../../images/blog/e8fbd462dd5e239184d89eebe83d8be50729807309d1b3fc1ffd086d0c82559f.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td></tr>
-<tr><td class="comment">
-絶妙なクオリティのツキノワクマの剥製。</td>
-<td class="comment">最近の情報が網羅された掲示板。<br>
-手書きのあたたかみがあります。</td></tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_012.jpg">
+<img height="283" src="../../../images/blog/602e7a85e2f85dd4693a17e607b0a2175c2812a410876d9c379c4847351045f2.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_011.jpg"><img height="283" src="../../../images/blog/e5a0c8f0a297870d9d1566de3407971ae7f3c5a512752202f3f1702b51beee9f.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
 <tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_016.jpg">
-<img height="283" src="../../../images/blog/85a90b40dcbd84c946184eb79c2736ee754bbbbcd762bbf84aed6359ac9ed42a.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
-<td><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_019.jpg">
-<img height="283" src="../../../images/blog/2a9d72813b143bd5d41c3f3459235bda2189dfea6cad8e4d5021521330c653d2.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td></tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_037.jpg">
+<img height="504" src="../../../images/blog/6a1e05dda27424a6e69214faf9e20f6392aa60b7fb9411527c77a4b92e62e1ab.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_013.jpg"><img height="283" src="../../../images/blog/4849bbeb389269bd67405e724449d898527db3235d7d594e60dc8150c49c6d48.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_014.jpg">
+<img height="283" src="../../../images/blog/b3355f10bbadd538e971757b7ef209292c4bfefe84eb7ec016bdde19df8022b4.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_019.jpg"><img height="283" src="../../../images/blog/ea2dfcd575033c4d0d416ff0ff6d3bf8df685ea0d64feb8a4a79dd91d7e14951.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_031.jpg">
+<img height="283" src="../../../images/blog/3529e4f9594e5ebcc5e91ed36f0b07211b45eaebfe9eac1015f0887991e5dba2.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
 <tr><td>
 &nbsp;</td>
-<td>&nbsp;</td></tr>
-<tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_026.jpg">
-<img height="283" src="../../../images/blog/b092a558a635cf9d3cb4901fa1ef80e06882a7dc5831b8eea4221a074ba753e3.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
-<td><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_025.jpg">
-<img height="283" src="../../../images/blog/e9a8f9c828ee72c71d581a4fde3928c5b75ccc56bf8c413ac45975fcc031f65f.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td></tr>
-<tr><td class="comment" colspan="2">
-山の日クリアファイルを無料配布していました。台風さえなければこんなにきれいな川だったのか。<br>
-自分的には今回の旅の中で一番の激アツスポットでした。</td>
-</tr>
-<tr><td class="comment" colspan="2">
-その後はずんずん森に入りましたが、無人の発電所があったくらい。</td>
 </tr>
 <tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_020.jpg">
-<img height="283" src="../../../images/blog/37487aa18107620f826691efdf995ae2f0ca832af20f70ca2771eec08246109c.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
-<td><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_021.jpg">
-<img height="283" src="../../../images/blog/ae7a0fc406c797bfb286e399215b8023ce6480ea6b871fa5a11edfb62d5e5a16.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td></tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_021.jpg">
+<img height="504" src="../../../images/blog/46fb500f6658e05a47001775b176af01b7082410a624a45d73c840395c544fc5.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_029.jpg"><img height="504" src="../../../images/blog/289cef31cb3fc44e49a6f353597fb682d856552595e4cf44ef447288383a899a.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
 <tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_022.jpg">
-<img height="283" src="../../../images/blog/78b0737abf717dfd06cbda0845af828c9be2b991aa4ade8a763cd253c0d2583b.webp" width="378" alt="「9月21日・22日 研究室旅行」"></a></td>
-<td class="comment">雨のせいか生き物には出会えませんでした。</td></tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_028.jpg">
+<img height="504" src="../../../images/blog/abf0847a2b8f844691d488fd5f37f31698bed03d6e3b4ef94d20199a179180c4.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_030.jpg"><img height="283" src="../../../images/blog/5eaeaa0f9be1448eae6717a19315c8a03408508b5fea9304210df69582e66e9f.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
+<tr><td class="comment">
+近い！水族館よりも近い！やはりこれが多くの人を集める理由でしょう。ハコガメやマタマタが触れる距離にいるんですから。自分のような哺乳類より魚類・爬虫類・両生類が好きな人種にはそのへんの動物園よりも楽しめるでしょう。</td>
+</tr>
+<tr><td class="comment">
+300円でさまざまなどうぶつとふれあい放題のゾーン。</td>
+</tr>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_002.jpg">
+<img height="283" src="../../../images/blog/9f5e428be05fd3d604928daabd17bbb72b23adb4154972edda04d9b1d444664d.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_042.jpg"><img height="283" src="../../../images/blog/4e90098854984c3a105d35f915d5cef636144f283a58f398a031ded513714007.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_041.jpg">
+<img height="504" src="../../../images/blog/6ad96a529ef9996175c18c3c8d0b92e7233ac8d8e3c72e2f2eb93d71113da8b1.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
+<tr><td class="comment">
+手の上でちょろちょろうごくレオパ、かわいいですね。ぜひ飼いたい。フトアゴはちょっと大きいかな。<br>
+他に大きなボールパイソンを首に巻いたりしてみました。<br>
+テレビで芸人が大きなリアクションしてましたがそんなに怖くないですね。<br>
+ハリネズミは人気で抱けませんでした。</td>
+</tr>
+<tr><td class="comment">
+恒例、ゲテモノグルメゾーン。ピラルク丼は去年食べました。</td>
+</tr>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_022.jpg">
+<img height="283" src="../../../images/blog/4099db2abaf6107804c02566377c5f67f8639ad3309adf89c35cd04a882e4a64.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_023.jpg"><img height="283" src="../../../images/blog/8ebc17d58d044f32432bb141ed87e3acc14d62a89700e7466d6cc5476d199119.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_024.jpg">
+<img height="283" src="../../../images/blog/e4796b6dd6c188080a9501328ff3fc2af91976d2c38f7e8b60a5847805aaa540.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_025.jpg"><img height="283" src="../../../images/blog/eb00153603a683670ff181e3543d4d5436e6d7217ad02d6fc4e25cf6e6263deb.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_026.jpg">
+<img height="283" src="../../../images/blog/670a8a79f397ebf8e86aaf9c65545facb440206510f720be9a36ef3709163e8e.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_027.jpg"><img height="283" src="../../../images/blog/3eeaec854ac1d3dcd8d33ef4a28e300e5dc757d80769a014f1f5aa0c51d2cd29.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
+<tr><td class="comment">
+今年はワニのisobe揚げ(600円)を食べてみました。食感は鶏肉、でもなんだか風味が違います。</td>
+</tr>
+<tr><td class="comment">
+おまちかねガチャコーナー。</td>
+</tr>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_009.jpg">
+<img height="283" src="../../../images/blog/9a439dcd793e6b1cee16de716dd3406391f2c80328c1b81207fd6e2cdbaee683.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_008.jpg"><img height="283" src="../../../images/blog/82ca4b647aede263ea30cfa45656bbb4a0b9ed6791c2dbf6d8a72156f772a0a5.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_044.jpg">
+<img height="283" src="../../../images/blog/cb83cda47347cfc6b2ed5ce04260b41165a2289f881dc4da94b66c3b560b74c5.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_043.jpg"><img height="283" src="../../../images/blog/a1a525356c1087d66af55d3adc3442b6f39556ff81e56c515350fd82f0a5dd06.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
+<tr><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20160924_2_045.jpg">
+<img height="283" src="../../../images/blog/b4d9b69c08d4dec61b920149105f63a1d26a197f77121c78f0b39045e334f44a.webp" width="378" alt="「ナゴヤレプタイルズワールド 2016」"></a></td>
+</tr>
 </tbody></table>
 <table width="100%">
 <tbody><tr>
 <td class="comment">
-二日目は善光寺へ行き帰宅。帰りのバスで観たジュラシックワールドが面白かったです。しかし「ジュラシック」シリーズ、そろそろネタ切れですかね。遺伝子組み換え恐竜よりもTレックス大暴れが観たいんですよ僕は。<br>
+目的の樹脂標本のガチャ。ユージンのものよりも質が高い。(そのうち上げます)<br>
 <br>
-以上、長野旅行でした。次はちゃんとネイチャーウォッチングをしに来たいですね。カモシカやリスがいるそうです。<br>
-ウチのゼミにありがちなのですが、とりあえず行き先を城・寺・神社にしてしまいます。あんまり日本の古い建物には興味ないんですよね。まあ幹事も行き先を決めるのが大変だと思いますが。<br>
-</td>
+グッズ出展では<a href="https://ninjaaquarium.web.fc2.com/nonmaker/masakoubou/index.html">真工房さんのオオヒルヤモリ</a>を購入。去年のナゴレプやクリエーターズマーケットで欲しい欲しいと思っていましたがようやく購入できました。<br>
+<br>
+2階では今年もアニマルクリエーターズカーニバルへ潜入。<a href="https://ninjaaquarium.web.fc2.com/nonmaker/tochigiyakobo">栃木屋工房さんのカワセミの羽根</a>を購入しました。<br>
+<br>
+以上、ナゴレプ2016でした。来年から会社の寮に引っ越すので次回は自転車じゃ来れませんね。もっと早くから参加していればよかった。</td>
 </tr>
 </tbody></table>

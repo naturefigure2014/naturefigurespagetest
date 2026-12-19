@@ -1,9 +1,9 @@
 ---
 title: "兵庫県立歴史博物館 海洋堂と博物館：ジオラマ編"
 date: 2023-12-14
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231214.html"
-coverImage: "/images/blog/41d7b8cdf0ea7316ae9244c01eba48140b1038732c7a32773f5380164f48501c.webp"
+coverImage: "/images/blog/bee391ebc911c80045ac304467fe968a0d96b5a2eed00d315f75738f9fb58c02.webp"
 ---
 
 <table style="width: 100%">

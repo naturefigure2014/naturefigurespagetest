@@ -1,9 +1,9 @@
 ---
 title: "さらば海洋堂ホビーランド"
 date: 2026-07-11
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20260711.html"
-coverImage: "/images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d045e501abb2.webp"
+coverImage: "/images/blog/1411d5cd96a1a6144b5704209b5238795497a7cae6d4456349fd15ffa311b86f.webp"
 ---
 
 <table style="width: 100%">
@@ -33,8 +33,8 @@ coverImage: "/images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d0
 </tr></tbody></table>
 <table style="width: 100%">
 <tbody><tr><td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_181.jpg">
-<img height="283" src="../../../images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d045e501abb2.webp" width="378" alt="さらば海洋堂ホビーランド"></a></td><td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210703_003.jpg">
+<img height="283" src="../../../images/blog/8d77994c1dbe29b7787e957d945d551ea00d9ff22998452c2dd6a941cb1c6f3d.webp" width="378" alt="さらば海洋堂ホビーランド"></a></td><td>
 <a href="https://ninjaaquarium.web.fc2.com/blog/img2020_07_12/blog20200715_015.jpg"><img height="283" src="../../../images/blog/dc6d48c3ad170bc1ceda55b37a14421b75bf0952c7186a1f55c659f276a6b23e.webp" width="378" alt="さらば海洋堂ホビーランド"></a></td></tr>
 </tbody></table>
 <table style="width: 100%">
@@ -55,7 +55,7 @@ coverImage: "/images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d0
 当時のブログは以下。</td>
 </tr></tbody></table>
 <table style="width: 100%">
-<tbody><tr><td style="width:65%" class="blog_left"><span class="font_small">2020/07/15</span><br><a href="../../2020/2020-07-15-2/">海洋堂フィギュアミュージアム黒壁 リニューアルオープン</a></td>		<td class="blog_right"><img height="75" src="../../../images/blog/4c9f7033f236fe10802e72cd86ce02430b249454f3f3603ccdc48d2f68266c8e.webp" width="100" alt="さらば海洋堂ホビーランド"></td></tr>
+<tbody><tr><td style="width:65%" class="blog_left"><span class="font_small">2020/07/15</span><br><a href="../../2020/2020-07-15/">海洋堂フィギュアミュージアム黒壁 リニューアルオープン</a></td>		<td class="blog_right"><img height="75" src="../../../images/blog/4c9f7033f236fe10802e72cd86ce02430b249454f3f3603ccdc48d2f68266c8e.webp" width="100" alt="さらば海洋堂ホビーランド"></td></tr>
 </tbody></table>
 <table style="width: 100%">				<tbody><tr>
 <td class="comment">
@@ -144,7 +144,7 @@ coverImage: "/images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d0
 </tr>
 </tbody></table>
 <table style="width: 100%">
-<tbody><tr><td style="width:65%" class="blog_left"><span class="font_small">2022/05/08</span><br><a href="../../2022/2022-05-08-3/">海洋堂と虫虫展 in 海洋堂ホビーランド、松村さん講演会</a></td>	<td class="blog_right"><img height="75" src="../../../images/blog/6e7f522b607d6572a9e204712ca0cc1d936f84efc0bf56f8c7a58b22eac538ab.webp" width="100" alt="さらば海洋堂ホビーランド"></td></tr>
+<tbody><tr><td style="width:65%" class="blog_left"><span class="font_small">2022/05/08</span><br><a href="../../2022/2022-05-08/">海洋堂と虫虫展 in 海洋堂ホビーランド、松村さん講演会</a></td>	<td class="blog_right"><img height="75" src="../../../images/blog/6e7f522b607d6572a9e204712ca0cc1d936f84efc0bf56f8c7a58b22eac538ab.webp" width="100" alt="さらば海洋堂ホビーランド"></td></tr>
 </tbody></table>
 <table style="width: 100%">
 <tbody><tr>
@@ -184,7 +184,7 @@ coverImage: "/images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d0
 </tbody></table>
 <table style="width: 100%">
 <tbody><tr><td style="width:65%" class="blog_left"><span class="font_small">2022/09/04</span><br>
-<a href="../../2022/2022-09-04-2/">「日本画と恐竜」展 in 海洋堂ホビーランド</a></td>	<td class="blog_right"><img height="75" src="../../../images/blog/5d01e46442ef25d8300e1a0f3141f7d7e25f99460022bd6be56bdd36f6f1c595.webp" width="100" alt="さらば海洋堂ホビーランド"></td></tr>
+<a href="../../2022/2022-09-04/">「日本画と恐竜」展 in 海洋堂ホビーランド</a></td>	<td class="blog_right"><img height="75" src="../../../images/blog/5d01e46442ef25d8300e1a0f3141f7d7e25f99460022bd6be56bdd36f6f1c595.webp" width="100" alt="さらば海洋堂ホビーランド"></td></tr>
 </tbody></table>
 <table style="width: 100%">
 <tbody><tr>

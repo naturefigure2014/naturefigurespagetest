@@ -1,9 +1,9 @@
 ---
 title: "海洋堂ホビーランド その４"
 date: 2021-07-03
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20210703_4.html"
-coverImage: "/images/blog/a4106a6207d777955081f05a08ef0b0e18bc5abfe6fe35d3a025350d0ed68d1e.webp"
+coverImage: "/images/blog/df0b04ac2daaa0836754a4551e1df289fa0ddcfd7b9783330a57510bef0daa5b.webp"
 ---
 
 <table style="width: 100%">
@@ -23,7 +23,7 @@ coverImage: "/images/blog/a4106a6207d777955081f05a08ef0b0e18bc5abfe6fe35d3a02535
 <td class="comment">
 入り口付近から続く実物大プリント。マチカネワニのサイズ感が体感できます。<br>
 <br>
-実物化石が見たいなら<a href="../../2020/2020-11-14/">阪大の博物館へ行く</a>のも手です。</td>
+実物化石が見たいなら<a href="../../2020/2020-11-14-2/">阪大の博物館へ行く</a>のも手です。</td>
 </tr>
 <tr>
 <td>
@@ -33,7 +33,7 @@ coverImage: "/images/blog/a4106a6207d777955081f05a08ef0b0e18bc5abfe6fe35d3a02535
 <tr>
 <td class="comment">
 長浜にいたティラノじゃないか。<br>
-<a href="../../2020/2020-07-15-2/">リニューアル</a>で大阪に帰ったと聞いていましたが、ここにいたとは。</td>
+<a href="../../2020/2020-07-15/">リニューアル</a>で大阪に帰ったと聞いていましたが、ここにいたとは。</td>
 </tr>
 <tr>
 <td>

@@ -1,9 +1,9 @@
 ---
 title: "探しものたち"
 date: 2017-12-24
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20171224.html"
-coverImage: "/images/blog/4d28d2d2af93cc8315289712e942c70132bf7cb9a69fcd5ac4ceaabccb56c34d.webp"
+coverImage: "/images/blog/f79c6196d129ba3888fdcec269358b4284bbac90b2fb2c92ba27ead6be5af3e2.webp"
 ---
 
 <table style="width: 100%">

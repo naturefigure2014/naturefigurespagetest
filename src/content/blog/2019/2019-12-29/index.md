@@ -1,9 +1,9 @@
 ---
 title: "2019年のコレクション総括"
 date: 2019-12-29
-category: "figure-info"
+categories: ["figure-info"]
 legacyPath: "/blog/blog20191229.html"
-coverImage: "/images/blog/fae1ccb9b65134e105c7234d6a8ea02389f7b732261f4dc60ed146220e9bb1df.webp"
+coverImage: "/images/blog/eb780b7a3627d9f67f266faaa698b37919584793878a0d97252ab6883cc04cf7.webp"
 ---
 
 <table style="width: 100%">
@@ -53,7 +53,7 @@ coverImage: "/images/blog/fae1ccb9b65134e105c7234d6a8ea02389f7b732261f4dc60ed146
 </tr>
 <tr>
 <td class="comment">
-特筆事項としては、初めて<a href="../2019-02-10-2/">ワンフェス</a>に参加。再販された<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/aqualand/AQM058meganekaiman">メガネカイマン</a>ほか、多くのガレージキットを入手しました。</td>
+特筆事項としては、初めて<a href="../2019-02-10/">ワンフェス</a>に参加。再販された<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/aqualand/AQM058meganekaiman">メガネカイマン</a>ほか、多くのガレージキットを入手しました。</td>
 </tr>
 <tr>
 <td>
@@ -141,7 +141,7 @@ SO-TAのヘラクレスオオカブトはまったくノーマークでしたが
 </tr>
 <tr>
 <td class="comment">
-<a href="../2019-07-28-2/">夏のワンフェス</a>では「<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/shimanntofactory/ServalCat">サーバル</a>」が復刻。そしてDGKとして松村さんの<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/DGK/Tyrannosaurs">ティラノサウルス</a>が販売されました。</td>
+<a href="../2019-07-28/">夏のワンフェス</a>では「<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/shimanntofactory/ServalCat">サーバル</a>」が復刻。そしてDGKとして松村さんの<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/DGK/Tyrannosaurs">ティラノサウルス</a>が販売されました。</td>
 </tr>				<tr>
 <td class="comment">
 <span class="font_Bold">10月～12月</span></td>

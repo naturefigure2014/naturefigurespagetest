@@ -1,9 +1,9 @@
 ---
 title: "松村しのぶ特別展：日本の動物ペイントマスター編"
 date: 2025-09-06
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20250906.html"
-coverImage: "/images/blog/88545a3b55bb2190d98a3c6c0e4a74eee64ba793c7275593516e91e4d5c3351e.webp"
+coverImage: "/images/blog/f96a3eb88742fc1ec5790ebb1cd9721862f41e1c4cb3e7ae37baf696351f2bd9.webp"
 ---
 
 <table style="width: 100%">

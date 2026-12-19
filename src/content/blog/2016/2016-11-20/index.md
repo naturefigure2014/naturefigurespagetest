@@ -1,9 +1,9 @@
 ---
 title: "「マンモスフリーマーケット再び・お引越しの準備」"
 date: 2016-11-20
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20161120.html"
-coverImage: "/images/blog/9fc64634d95ee887edb9ca41e320560d986d325bbc5d71238275fd9eec7b87e6.webp"
+coverImage: "/images/blog/32be7761a5bea42a23dab48028ac7039b6dda4c90f9351041af4d2e836c9a6e7.webp"
 ---
 
 <table style="width: 100%">

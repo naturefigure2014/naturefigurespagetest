@@ -1,9 +1,9 @@
 ---
 title: "夏休み2019④諦められない仁淀ブルー、そして桂浜へ"
 date: 2019-07-22
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20190722.html"
-coverImage: "/images/blog/3acb039bb9b128a6c0f931f1bd2c24d5db72c085deb68dc4baf7e2a1d4920a63.webp"
+coverImage: "/images/blog/8ef43964a12020c2b0c090559cfcb09234be5e432deb02c47bfc3f0e9db0c8dc.webp"
 ---
 
 <table style="width: 100%">

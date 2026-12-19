@@ -1,9 +1,9 @@
 ---
 title: "いきもにあ2025：古生物多め編"
 date: 2025-12-13
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20251213.html"
-coverImage: "/images/blog/fb0bf1ac7baf90c8c96564c6f2b90c57ff2d48ac4a9843b13104128b3101187d.webp"
+coverImage: "/images/blog/8306d3059fbb9638d334a86c77840970c9dd616f510570e44226b9a8f5a0d23e.webp"
 ---
 
 <table style="width: 100%">
@@ -13,8 +13,8 @@ coverImage: "/images/blog/fb0bf1ac7baf90c8c96564c6f2b90c57ff2d48ac4a9843b1310412
 <tr><td class="comment">なお、過去のいきもにあのブログは以下です。<br>
 </td></tr>
 <tr><td class="comment"><a href="../../2018/2018-12-02/">いきもにあ2018&gt;&gt;</a><br>
-<a href="../../2019/2019-12-01-2/">いきもにあ2019&gt;&gt;</a><br>
-<a href="../../2022/2022-12-18-2/">いきもにあ2022&gt;&gt;</a><br>
+<a href="../../2019/2019-12-01/">いきもにあ2019&gt;&gt;</a><br>
+<a href="../../2022/2022-12-18/">いきもにあ2022&gt;&gt;</a><br>
 <a href="../../2023/2023-12-29/">いきもにあ2023&gt;&gt;</a><br>
 <a href="../../2024/2024-12-28/">いきもにあ2024&gt;&gt;</a></td></tr>
 <tr><td class="comment">年々フィギュア系の出展が増えているような気がしています。<br>

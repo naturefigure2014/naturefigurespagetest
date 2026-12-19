@@ -1,9 +1,9 @@
 ---
 title: "夏休み2021④ 高知・南国エリア 龍河洞・珍鳥センター"
 date: 2021-08-21
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20210821.html"
-coverImage: "/images/blog/a04e154a7ff32b0a5ef870b296289a18f22776ccec429f09183e5bbe97bea00a.webp"
+coverImage: "/images/blog/0481161b23f3a96e2347518a3284506960569870eac7d027a3d6f15527c92bef.webp"
 ---
 
 <table style="width: 100%">

@@ -1,7 +1,7 @@
 ---
 title: "「東急ハンズ名古屋 地球研究室 クリエーターズワールド」"
 date: 2016-11-03
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20161103.html"
 coverImage: "/images/blog/c241737be2da428189008996204b9c610dd4d7f5c8d5c220c15ed2b41e41e654.webp"
 ---

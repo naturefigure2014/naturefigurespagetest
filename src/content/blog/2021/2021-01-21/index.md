@@ -1,9 +1,9 @@
 ---
 title: "フィギュアミュージアム黒壁 ジオラマワンダーランド"
 date: 2021-01-21
-category: "kaiyodo-ex"
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20210121.html"
-coverImage: "/images/blog/dbefbb2e3486552e11408785aba9397d90b5087aec1b7742d9a6ac76b1216c70.webp"
+coverImage: "/images/blog/8a95919b14493fa02a9fb435639e9f365384c122f3d1fc03b132d552fdd11827.webp"
 ---
 
 <table style="width: 100%">
@@ -12,7 +12,7 @@ coverImage: "/images/blog/dbefbb2e3486552e11408785aba9397d90b5087aec1b7742d9a6ac
 2度目の緊急事態宣言中。<br>
 ネタもないので10月のお話（忘れ去ってた）。<br>
 <br>
-<a href="../../2020/2020-07-15-2/">7月にリニューアルオープンした海洋堂フィギュアミュージアム黒壁</a>でしたが、エヴァの企画展が終わり、「ジオラマワンダーランド」が始まったとのことで行ってきました。</td>
+<a href="../../2020/2020-07-15/">7月にリニューアルオープンした海洋堂フィギュアミュージアム黒壁</a>でしたが、エヴァの企画展が終わり、「ジオラマワンダーランド」が始まったとのことで行ってきました。</td>
 </tr>
 <tr>
 <td>

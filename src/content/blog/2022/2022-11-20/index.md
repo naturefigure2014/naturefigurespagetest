@@ -1,16 +1,16 @@
 ---
 title: "夏休み2022②あぶくま洞 ほか"
 date: 2022-11-20
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20221120.html"
-coverImage: "/images/blog/4c9f8c5ca0f41d6db98110b6625222421cbb74d0f232c5ef85e0acedf7fbde8f.webp"
+coverImage: "/images/blog/b0c36f204b57ebc4302e453d066b38a2224a59bf55e9e676e05cc1a9dfb4779a.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
 東北旅行2日目。<br>
-<a href="../2022-11-05-2/">前日は憧れの地、アクアマリンふくしまへ</a>行きましたが、福島県にはもう一か所、行ってみたい施設がありました。<br>
+<a href="../2022-11-05/">前日は憧れの地、アクアマリンふくしまへ</a>行きましたが、福島県にはもう一か所、行ってみたい施設がありました。<br>
 <br>
 いわき市の「いわき市石炭・化石館」です。<br><br>
 いわき市と言えばフタバサウルス（フタバスズキリュウ）の産地。</td>
@@ -405,6 +405,6 @@ SAで発見。</td>
 そんなわけで２日目は終わり。<br>
 次は宮城県へ向かいます。<br>
 <br>
-<a href="../2022-11-27-2/">3日目へ続く</a>。</td>
+<a href="../2022-11-27/">3日目へ続く</a>。</td>
 </tr>
 </tbody></table>

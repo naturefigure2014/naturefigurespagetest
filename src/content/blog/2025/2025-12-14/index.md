@@ -1,9 +1,9 @@
 ---
 title: "いきもにあ2025：現生生物多め編"
 date: 2025-12-14
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20251214.html"
-coverImage: "/images/blog/28cf675eff93b15a2b5f9796ecd737171ca62c8e63c6a30131ceeacc402d2064.webp"
+coverImage: "/images/blog/125fee67cbcac9f6713a05fed833973a52ac7c397b17dc96cfaf4eed23695388.webp"
 ---
 
 <table style="width: 100%">

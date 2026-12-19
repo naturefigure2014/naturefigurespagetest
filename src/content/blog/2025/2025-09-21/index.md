@@ -1,9 +1,9 @@
 ---
 title: "松村しのぶ特別展：古生物・幻獣編"
 date: 2025-09-21
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20250921.html"
-coverImage: "/images/blog/bd8a5066bad5798f446e938c2ade6c4660f76785a86b02587ee8b856fd631416.webp"
+coverImage: "/images/blog/9dfc4f4adf507395b4d700a6014b016014ced0b6013d1f7280984666d4ba5c67.webp"
 ---
 
 <table style="width: 100%">

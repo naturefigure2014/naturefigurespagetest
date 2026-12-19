@@ -1,9 +1,9 @@
 ---
 title: "兵庫県立歴史博物館 海洋堂と博物館：はじまり編"
 date: 2023-12-10
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231210.html"
-coverImage: "/images/blog/c0dbe815834fa53d68deff1be41b745a9e1e083918b53cf235af83959122ec84.webp"
+coverImage: "/images/blog/e02bc6e1d5d7e2a60aaebbf578209200e684559c5f577c5d4dab3456607a4dab.webp"
 ---
 
 <table style="width: 100%">
@@ -70,7 +70,7 @@ coverImage: "/images/blog/c0dbe815834fa53d68deff1be41b745a9e1e083918b53cf235af83
 <td class="comment">
 ネイチャーモノは「海洋生物のガレージキット」として、アクアランドのジンベエザメ、チャチ、アオウミガメが展示されていました。<br>
 <br>
-フィギュアミュージアム黒壁の所蔵品のため、<a href="../../2022/2022-08-28-2/">見たのことある</a>組み合わせ。</td>
+フィギュアミュージアム黒壁の所蔵品のため、<a href="../../2022/2022-08-28/">見たのことある</a>組み合わせ。</td>
 </tr>
 <tr>
 <td class="comment">

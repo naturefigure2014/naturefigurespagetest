@@ -1,9 +1,9 @@
 ---
 title: "「天王寺ガチャ発売記念、てんず～いきものフェス、松村さん講演会」"
 date: 2018-09-23
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20180923.html"
-coverImage: "/images/blog/8ca86aa2a17243f38ddc9187334043ad1de4c356c35eb5e67ae7957de9afcd54.webp"
+coverImage: "/images/blog/e951a4b01ea166b3b93ee49ab619d86686e1fc50b2f55a3eb928d6d674ee482a.webp"
 ---
 
 <table style="width: 100%">
@@ -170,7 +170,7 @@ ZOO」が発売となりました。関東にも関西にも近い（？）と�
 <tr>
 <td class="comment">
 夜行性動物舎のキーウィ。<br>
-ここで飼育されていることを知りませんでした（<a href="../../2016/2016-10-17-3/">前回来たときは見た覚えが</a>ない）。<br>
+ここで飼育されていることを知りませんでした（<a href="../../2016/2016-10-17/">前回来たときは見た覚えが</a>ない）。<br>
 <br>
 てんず～いきものフェスにて剥製が展示されていました。</td>
 </tr>

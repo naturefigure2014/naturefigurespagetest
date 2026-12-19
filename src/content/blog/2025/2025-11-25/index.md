@@ -1,9 +1,9 @@
 ---
 title: "古田悟郎のいきもの展：爬虫類など"
 date: 2025-11-25
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20251125.html"
-coverImage: "/images/blog/3432c44d12ba39fd2507fde0e5c583d053d47e98dc79f7394e2082a0fa47f718.webp"
+coverImage: "/images/blog/cac551da71caca3e0b6220a59b8f956bcec4b3a760d97ca48fcf5e176f773542.webp"
 ---
 
 <table style="width: 100%">
@@ -49,7 +49,7 @@ coverImage: "/images/blog/3432c44d12ba39fd2507fde0e5c583d053d47e98dc79f7394e2082
 クリアカラーが美しい。</td></tr>
 <tr><td><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_057.jpg"><img height="283" src="../../../images/blog/7b61e8cb9d4c9fed6e2883d6cf196b2573b537385d9963cb514fd1dfed8a95ba.webp" width="378" alt="古田悟郎のいきもの展：爬虫類など"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_058.jpg"><img height="283" src="../../../images/blog/2f5c6f167c608e069f41e00d39b971b237f62f36f6f73d57fafb638bbd220d87.webp" width="378" alt="古田悟郎のいきもの展：爬虫類など"></a></td></tr>
 <tr><td class="comment"></td></tr>
-<tr><td class="comment">ヤマアラシのようなスティラコサウルス。2022年の「<a href="../../2022/2022-09-04-2/">日本画と恐竜展in海洋堂ホビーランド</a>」の新作でした。<br>
+<tr><td class="comment">ヤマアラシのようなスティラコサウルス。2022年の「<a href="../../2022/2022-09-04/">日本画と恐竜展in海洋堂ホビーランド</a>」の新作でした。<br>
 走るのが速そうな古代ワニ、テレストリスクス。現代人の我々から見ると違和感しかないですね。</td></tr>
 <tr><td><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_064.jpg"><img height="283" src="../../../images/blog/e27b50dd1dd2063b35cd455b6d9772cc55098fe457e44edac69f2a123e2ea515.webp" width="378" alt="古田悟郎のいきもの展：爬虫類など"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2025_07_12/blog20251122_065.jpg"><img height="283" src="../../../images/blog/12ff9122923518347d705f467e2ae5af26298bb9390dd2cb1e9eb5dcff7c00a6.webp" width="378" alt="古田悟郎のいきもの展：爬虫類など"></a></td></tr>
 <tr><td class="comment"></td></tr>

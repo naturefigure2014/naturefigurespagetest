@@ -1,7 +1,7 @@
 ---
 title: "「ホームページプチリニューアルの件」"
 date: 2018-10-27
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20181027.html"
 ---
 

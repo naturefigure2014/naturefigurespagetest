@@ -1,9 +1,9 @@
 ---
 title: "愛媛県美術館 海洋堂展：ARTPLAとお蔵入りフィギュア"
 date: 2023-12-02
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231202.html"
-coverImage: "/images/blog/4b7bf35f427687b6560114f31866437432c56ea6eb634b7f5c38fa4a550e8ea8.webp"
+coverImage: "/images/blog/2992b83954b0c2fdc14a89ddd75e230f184e0d2655df10adc52409d2d34375ee.webp"
 ---
 
 <table style="width: 100%">

@@ -1,9 +1,9 @@
 ---
 title: "太陽の塔・生命の樹"
 date: 2024-07-15
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240715.html"
-coverImage: "/images/blog/3dc214b347b2234a67407a5c80e19bb070448dd4b6bb9343417f7381c1ec4fe4.webp"
+coverImage: "/images/blog/f0e63d1dc670230ec84f28e89efd0f782157de5da883f30560f53719ca66ad7f.webp"
 ---
 
 <table style="width: 100%">

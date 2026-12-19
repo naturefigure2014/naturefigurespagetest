@@ -1,7 +1,7 @@
 ---
 title: "「就活」"
 date: 2016-06-05
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20160605.html"
 ---
 

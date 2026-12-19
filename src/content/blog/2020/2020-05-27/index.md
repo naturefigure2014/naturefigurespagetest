@@ -1,9 +1,9 @@
 ---
 title: "【魔改造】新説スピノ"
 date: 2020-05-27
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20200527.html"
-coverImage: "/images/blog/108775c93d55b1e290f2a9a3bf8dea09eff8519c96164e0a7f06b83992c2b54a.webp"
+coverImage: "/images/blog/5cbcdb64b537301a7639a85c4b49b605bac9e319a6c3145569a2bd0177178667.webp"
 ---
 
 <table style="width: 100%">

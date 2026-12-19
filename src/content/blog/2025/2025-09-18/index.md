@@ -1,9 +1,9 @@
 ---
 title: "松村しのぶ特別展：デザイン画編"
 date: 2025-09-18
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20250918.html"
-coverImage: "/images/blog/9defa409bab5408ee6872e1bff24dc38c6ee0dfb0a97ef6684f4458c5e4448dc.webp"
+coverImage: "/images/blog/26279584d3f345f1a15aade9bc7f4161449de06a3a834810a616e9e2938f59fd.webp"
 ---
 
 <table style="width: 100%">
@@ -234,7 +234,7 @@ vol.5 ホッキョクグマ<br>
 ・東山動物園カプセルズー シャバーニ<br>
 ・東山動物園カプセルズー ユキヒョウ・ラーテル<br>
 ・天王寺動物園カプセルズー<br>
-・<a href="../../2019/2019-08-27/">天王寺動物園カプセルズー ヨウスコウワニ・キウイー</a>★<br>
+・<a href="../../2019/2019-08-27-2/">天王寺動物園カプセルズー ヨウスコウワニ・キウイー</a>★<br>
 ・
 サンシャイン水族館フィギュアコレクション<br>
 ・深海生物(2017)★<br>

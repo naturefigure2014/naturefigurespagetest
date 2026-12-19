@@ -1,9 +1,9 @@
 ---
 title: "静岡③ 熱川バナナワニ園"
 date: 2021-12-04
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20211204.html"
-coverImage: "/images/blog/c9a4697bb953e027d26c38ae40eba4fdaee6537322aa0502f36457cab5c95f8e.webp"
+coverImage: "/images/blog/1fccd1e5332952b39713b6e48b42e249dc693fa37d5ed384a08dadcdb0735f3d.webp"
 ---
 
 <table style="width: 100%">
@@ -314,6 +314,6 @@ coverImage: "/images/blog/c9a4697bb953e027d26c38ae40eba4fdaee6537322aa0502f36457
 <tr>
 <td class="comment">
 そんなわけでバナナワニ園でした。<br>
-お昼からは<a href="../2021-12-11-2/">沼津へ向かいます</a>。</td>
+お昼からは<a href="../2021-12-11/">沼津へ向かいます</a>。</td>
 </tr>
 </tbody></table>

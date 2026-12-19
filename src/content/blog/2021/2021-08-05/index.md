@@ -1,9 +1,9 @@
 ---
 title: "夏休み2021② 愛媛・別子銅山跡、愛媛県総合科学博物館"
 date: 2021-08-05
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20210805.html"
-coverImage: "/images/blog/c654c4a7adeb6d7b2ec3e421ecf5d8ec299755cc836e8b19b13b2b8af053b3ff.webp"
+coverImage: "/images/blog/7c2149e58698553c7d9eb3f0f1b6bdbe2f999a951bd6b041c88fce68d9ab9758.webp"
 ---
 
 <table style="width: 100%">

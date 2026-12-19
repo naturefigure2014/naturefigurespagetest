@@ -1,9 +1,9 @@
 ---
 title: "海洋堂ホビーロビー東京：ソフビキットとARTPLA"
 date: 2024-01-28
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240128.html"
-coverImage: "/images/blog/dcc34d2cf45c3da04cebb0e7a41ea3dbaa500fec39571db5ec5f7381fc996d9b.webp"
+coverImage: "/images/blog/78f39bc5173e9223a7badcc46647da3f3c999a60977c36846ece23f37b1a3a09.webp"
 ---
 
 <table style="width: 100%">
@@ -34,7 +34,7 @@ coverImage: "/images/blog/dcc34d2cf45c3da04cebb0e7a41ea3dbaa500fec39571db5ec5f73
 </tr>
 <tr>
 <td class="comment">
-<a href="../../2016/2016-09-06-2/">2016年にここで購入した</a>拡大版<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/shimanntofactory/nihonnzaru">ニホンザル</a>は現在も販売中。<br>
+<a href="../../2016/2016-09-06/">2016年にここで購入した</a>拡大版<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/shimanntofactory/nihonnzaru">ニホンザル</a>は現在も販売中。<br>
 <a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/dinoland/mamemodel">
 DINOLANDまめモデル</a>も並びます。</td>
 </tr>

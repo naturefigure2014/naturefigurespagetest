@@ -1,9 +1,9 @@
 ---
 title: "大地のハンター展 名古屋会場"
 date: 2022-06-12
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20220612.html"
-coverImage: "/images/blog/293a1a28c8b4adc4dff64d9226722e51227ac3d350bbcba65018cac386a245cc.webp"
+coverImage: "/images/blog/ffed19b99863295466f1d3c3992489ae727e87769a99ed256e5cb8a315a6ddd8.webp"
 ---
 
 <table style="width: 100%">

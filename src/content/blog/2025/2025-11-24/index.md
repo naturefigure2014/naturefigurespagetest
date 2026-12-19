@@ -1,9 +1,9 @@
 ---
 title: "古田悟郎のいきもの展：古今東西のカメたち"
 date: 2025-11-24
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20251124.html"
-coverImage: "/images/blog/d033dafd91c7533b2fef575fc42751de076884268bd3785c88128b26b0eb7635.webp"
+coverImage: "/images/blog/c6036708040e842128fe55bcefd41aa54696b659b325983c1bda2660f6f81d80.webp"
 ---
 
 <table style="width: 100%">

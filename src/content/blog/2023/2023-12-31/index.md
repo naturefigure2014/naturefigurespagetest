@@ -1,9 +1,9 @@
 ---
 title: "2023年のコレクション総括"
 date: 2023-12-31
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231231.html"
-coverImage: "/images/blog/e56740689b7f3219320d933c1727fa99d727c5e2de4ccfa887727c9a3e4b4eb1.webp"
+coverImage: "/images/blog/9e122fe22d74696a26b97beaff4ccb2b8eab6ccc5c8b26e430f315f6bd9da2ec.webp"
 ---
 
 <table style="width: 100%">

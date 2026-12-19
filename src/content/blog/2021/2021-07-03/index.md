@@ -1,9 +1,9 @@
 ---
 title: "海洋堂ホビーランド その１"
 date: 2021-07-03
-category: outing
+categories: ["outing"]
 legacyPath: "/blog/blog20210703_1.html"
-coverImage: "/images/blog/35d33a34e484ba484f922f203233af6120a93c8554d311e867519adc63cab48d.webp"
+coverImage: "/images/blog/16038713614c57314eb848a36427bdc4f2cd249734b133f2cf9a31d399cc7e14.webp"
 ---
 
 <table style="width: 100%">
@@ -89,7 +89,7 @@ coverImage: "/images/blog/35d33a34e484ba484f922f203233af6120a93c8554d311e867519a
 </tr>
 <tr>
 <td class="comment">
-<span class="font_small">↑<a href="../../2019/2019-07-21-4/">ホビー館四万十</a>にて撮影</span></td>
+<span class="font_small">↑<a href="../../2019/2019-07-21/">ホビー館四万十</a>にて撮影</span></td>
 </tr>
 <tr>
 <td class="comment">
@@ -285,7 +285,7 @@ coverImage: "/images/blog/35d33a34e484ba484f922f203233af6120a93c8554d311e867519a
 </tr>				<tr>
 <td class="comment">
 河童モチーフの造形物たち。<br>
-<a href="../../2019/2019-07-21-3/">四万十のかっぱ館</a>で見た物もありました。</td>
+<a href="../../2019/2019-07-21-4/">四万十のかっぱ館</a>で見た物もありました。</td>
 </tr>
 <tr>
 <td class="comment">

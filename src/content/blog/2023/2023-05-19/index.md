@@ -1,9 +1,9 @@
 ---
 title: "「いきもの大図鑑」の大図鑑"
 date: 2023-05-19
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20230519.html"
-coverImage: "/images/blog/010d52599b1cf198a5564bb7596a1984adc9e3c1ac8de3f19d77c3b2800ccabb.webp"
+coverImage: "/images/blog/1c373816baed9e6ac07dbc1a1d261c102670fae91b2ea7b4f81d42b0fe31df48.webp"
 ---
 
 <table style="width: 100%">

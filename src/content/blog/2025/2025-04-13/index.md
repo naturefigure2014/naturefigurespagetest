@@ -1,9 +1,9 @@
 ---
 title: "竹島水族館 既存棟のカワウソとサンゴ水槽"
 date: 2025-04-13
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20250413.html"
-coverImage: "/images/blog/0948a8eb35a4dff607a892ade6e9f5557a04f0709e4138dd4ea750e6adde6a41.webp"
+coverImage: "/images/blog/63f91454a036423798184862784dc810d009175ea797dbb470d93303dae02fd4.webp"
 ---
 
 <table style="width: 100%">

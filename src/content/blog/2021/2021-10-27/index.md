@@ -1,9 +1,9 @@
 ---
 title: "豊橋の昆虫展"
 date: 2021-10-27
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20211027.html"
-coverImage: "/images/blog/2782284f6eedac72539bfce3cd45982f59ed69853c49548342ba9ffad6d27498.webp"
+coverImage: "/images/blog/7cb9b62cf4f98505f699fb9da92469760f0db13c3e4693cdfe86b416f80d3f79.webp"
 ---
 
 <table style="width: 100%">

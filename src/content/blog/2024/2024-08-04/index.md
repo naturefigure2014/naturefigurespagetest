@@ -1,9 +1,9 @@
 ---
 title: "地球のお宝大集合！博物マニア"
 date: 2024-08-04
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240804.html"
-coverImage: "/images/blog/9b77bf911d9a14b07321e8ffe8590e4370fb79b6c4053728d13274f028e6e824.webp"
+coverImage: "/images/blog/d7ca86dc3075637b7bb85510b1ffb7a12b9809f953e05fcd21063401d722deab.webp"
 ---
 
 <table style="width: 100%">

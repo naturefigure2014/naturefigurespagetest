@@ -1,7 +1,7 @@
 ---
 title: "最近塗ったフィギュアたち"
 date: 2019-10-05
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20191005.html"
 coverImage: "/images/blog/9966c4d1e3eb6d0adbdb7718b02556f2438b6322fd028d36486075fd95c65eca.webp"
 ---
@@ -13,7 +13,7 @@ coverImage: "/images/blog/9966c4d1e3eb6d0adbdb7718b02556f2438b6322fd028d36486075
 <br>
 気付けば10月。ワンフェスで入手した未塗装キットをガンガン塗ってきましたが、すっかり振り返りを忘れていました。（2019冬の前半戦は<a href="../2019-03-18/">コチラ</a>）<br>
 <br>
-<a href="../2019-07-28-2/">夏のワンフェス</a>の分もだいたい終わったので、まとめて振り返っておきましょう。</td>
+<a href="../2019-07-28/">夏のワンフェス</a>の分もだいたい終わったので、まとめて振り返っておきましょう。</td>
 </tr>
 <tr>
 <td>

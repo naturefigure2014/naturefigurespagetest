@@ -1,9 +1,9 @@
 ---
 title: "門真お宝発見伝！（４周年）"
 date: 2019-11-02
-category: "kaiyodo-ex"
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20191102.html"
-coverImage: "/images/blog/2803e79216472612f488c4a9260780e23c78cb3514a7da031aee00191d431d1f.webp"
+coverImage: "/images/blog/580891377d5248baf19f36c3752833dc8ae0820c33212cd6dfcc287d14f4af67.webp"
 ---
 
 <table style="width: 100%">
@@ -36,7 +36,7 @@ coverImage: "/images/blog/2803e79216472612f488c4a9260780e23c78cb3514a7da031aee00
 </td>
 </tr>				<tr>
 <td class="comment">
-以前ブログで<a href="../2019-10-17-2/">「原型スキャン品が一般販売される日が来るかもしれない」的なことを書きましたが</a>、こんなに早く実現するとは。
+以前ブログで<a href="../2019-10-17/">「原型スキャン品が一般販売される日が来るかもしれない」的なことを書きましたが</a>、こんなに早く実現するとは。
 <br>
 ならばこれに行かない理由はありません。今月もまた関西へ（今回はケチって特急で）。
 <br>

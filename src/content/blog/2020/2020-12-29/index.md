@@ -1,9 +1,9 @@
 ---
 title: "2020年のコレクション総括"
 date: 2020-12-29
-category: "figure-info"
+categories: ["figure-info"]
 legacyPath: "/blog/blog20201229.html"
-coverImage: "/images/blog/7935719b8bf5a12bc1406c279eda8474594ab1bf6bfeb9014e97644d3937b005.webp"
+coverImage: "/images/blog/27f38763e5213fdedeb9006afd70fa49e70af85941113b01bf70156fb068fd9f.webp"
 ---
 
 <table style="width: 100%">
@@ -148,7 +148,7 @@ coverImage: "/images/blog/7935719b8bf5a12bc1406c279eda8474594ab1bf6bfeb9014e9764
 </tr>
 <tr>
 <td class="comment">
-１１月に開催された「<a href="../2020-11-14-2/">海洋堂塗装原型師 いきもの展</a>」では清水ゆう子さんの新作、<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/originalfigure/Shimizu">ホウセキカナヘビ</a>が販売されました。<br>
+１１月に開催された「<a href="../2020-11-14/">海洋堂塗装原型師 いきもの展</a>」では清水ゆう子さんの新作、<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/originalfigure/Shimizu">ホウセキカナヘビ</a>が販売されました。<br>
 <br>
 なお、当初はオリンピックの影響で11月に開催予定だったワンフェス2020秋は、５月の時点で中止が決定されました。</td>
 </tr>

@@ -1,9 +1,9 @@
 ---
 title: "西表島 上陸"
 date: 2023-07-30
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20230730.html"
-coverImage: "/images/blog/760d2d1b2e2915fe214595431cef809dfbfbd44463e32ad658c10a508da78a88.webp"
+coverImage: "/images/blog/4080fae7724914d82eaded1cd4681c4f6a3ec5097e653b3587f6b972bd3cb227.webp"
 ---
 
 <table style="width: 100%">

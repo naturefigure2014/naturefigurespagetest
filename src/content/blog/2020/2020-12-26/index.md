@@ -1,9 +1,9 @@
 ---
 title: "秋～冬の名古屋のイベントまとめて"
 date: 2020-12-26
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20201226.html"
-coverImage: "/images/blog/7afc743b3fb15500de2ea00f5ef4b7370ab727921f223a9870145e30a1109a2d.webp"
+coverImage: "/images/blog/7652b6b47093b2a50491f2afbf97c6f748bf48d99034341ad5029cb661d47a8c.webp"
 ---
 
 <table style="width: 100%">

@@ -1,9 +1,9 @@
 ---
 title: "驚異の部屋 長谷川善和コレクション"
 date: 2023-10-28
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231028.html"
-coverImage: "/images/blog/246b296218706dc3dadf5d07047051357545c3517b768d77e231f02d31773a79.webp"
+coverImage: "/images/blog/ccd7b25789fbb09379592bf395de1cd1f557207c8bff480e2152448d8600a481.webp"
 ---
 
 <table style="width: 100%">

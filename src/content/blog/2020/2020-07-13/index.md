@@ -1,9 +1,9 @@
 ---
 title: "夏休み2020③アドベンチャーワールド"
 date: 2020-07-13
-category: "zoo-aquarium"
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20200713.html"
-coverImage: "/images/blog/78fc7e618d91df8926eb4094823fe58215a68a21ba33fc91deecdbfd26821e5d.webp"
+coverImage: "/images/blog/c6af35940845f5ac8f8128b53ce9997209a23e8a6bdbf83d94f03b96bb7ea00c.webp"
 ---
 
 <table style="width: 100%">

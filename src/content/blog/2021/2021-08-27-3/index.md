@@ -1,236 +1,225 @@
 ---
-title: "夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"
+title: "夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"
 date: 2021-08-27
-category: "kaiyodo-ex"
-legacyPath: "/blog/blog20210827.html"
-coverImage: "/images/blog/885ba67fa8178d691916c0432d9e3cb18c3ba3976182433cf5e8ed75d06d8bd5.webp"
+categories: ["kaiyodo-ex"]
+legacyPath: "/blog/blog20210827_3.html"
+coverImage: "/images/blog/843cc06eadaba7e7c609fbd7a380faba021b5062e6e955436c725e4ba9fd661d.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-四国旅行、最後の目的地は今年オープンしたばかりの「海洋堂スペースファクトリーなんこく」。<br>
+高知・海洋堂スペースファクトリーなんこくの潜入レポ2ページ目。<br>
+1ページ目は<a href="../2021-08-27/">コチラ</a>。<br>
 <br>
-その名のとおり、宇宙船のような外観の建物は1階が海洋堂のソフビフィギュア工場、2階は南国市の産業に関する展示・ショップ・工房となっています。<br>
+ソフビの量産に欠かせない金型。<br>
+その製作過程を学びます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827121.jpg">
+<img height="283" src="../../../images/blog/49055d693e37044a57e422a905d2a565e131292422bc112125b882ff4f3b2bbd.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827117.jpg"><img height="283" src="../../../images/blog/a5cbe716a7cd5ca6fa3ac835df15826bbe2fcb7d203735d102fc4ed333aeed97.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+先ほどのレジン複製をさらにワックス、すなわち蝋（ろう）で複製します。<br>
+これに<span>嵌着（かんちゃく・関節のこと）をつけて複製元の準備は完了。<br>
 <br>
-新たな海洋堂関連施設に潜入することにしましょう。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827001.jpg">
-<img height="283" src="../../../images/blog/885ba67fa8178d691916c0432d9e3cb18c3ba3976182433cf5e8ed75d06d8bd5.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-近未来的な外観。<br>
+これに銅メッキを施します。<br>
+ワックス原型を熱で溶かし、取っ手を取り付ければ金型の完成。<br>
 <br>
-周りは無料駐車場になっています。</td>
+この金型に、ゾルと呼ばれるソフビの元を金型に流し込むことで、ソフビフィギュアが量産されます。</span></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827003.jpg">
-<img height="283" src="../../../images/blog/13373bf494de31dd28cef3ebd0060c4e6de93bbc446bebcb035c6b649f244784.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827120.jpg">
+<img height="283" src="../../../images/blog/adf85ad5b9631e719808034d180078e08356005366f7da5c9a422b79b32ad306.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
 <td class="comment">
-エントランスで最初に目に付くのは松村さんによる高さ4メートルの「生命の塔」。<br>
+そんな工程を通じて、ソフビフィギュアは量産されます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827136.jpg">
+<img height="283" src="../../../images/blog/fca3fa5ea61cf1d9856851e5fdcf2be94a046dfc1d86e38ca952a78c60aab6f9.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827137.jpg">
+<img height="283" src="../../../images/blog/5b8de227cc445c8bd42117ee65582713c7442e6d80ac29588ac1cb4742353573.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827245.jpg"><img height="283" src="../../../images/blog/4636ca72753cde3eec3e539c2e7c4b453d7af9f8b9fb0000932fa105892aca52.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+塗装過程の解説にはマンチカンのペイントマスターが展示されています。<br>
+ペイントマスターの方がキリッとした猫目ですね。<br>
 <br>
-コレに関しては2021年3月21日のオープン記念に開催された「南国フェスティバル」にて、センムと松村さんのトークショーで詳細が語られていました。<br>
-オンラインで配信されていたので以下トークショーより抜粋。<br>
+2016～2018に展開されたソフビトイボックスシリーズでしたが、シリーズを重ねるごとに価格が上がっていき、おそらくコストの問題で新作のリリースが止まってしまいました。<br>
 <br>
-■制作背景<br>
-近年のデジタル技術の進歩によって、既存フィギュアのデータ化のハードルが下がったため、これまで松村さんが携わったフィギュアが、すべてスキャンしてアーカイブ化されたそうです。<br>
+この施設にソフビ工場が出来たことによって、状況が変わることを願いましょう。</td>
+</tr>
+<tr>
+<td class="comment">
+ここまでで、一般的なソフビフィギュアの製造工程を学んできました。<br>
+一方、海洋堂では「メガソフビアドバンス」シリーズがあります。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/MegaSofubiAdvance/MSA-004BlueWhale/img/bluewhale004.jpg">
+<img height="283" src="../../../images/blog/9be95ea29c626a4b02e8c702dc646eea9237cb1bee1a8ebc2f0b25195f47ee2a.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+一体何がアドバンスだったのか、今一度パッケージの説明を見てみる。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827247.jpg">
+<img height="283" src="../../../images/blog/2829fa599e60fb04db64d4596cbf05d4ae2042c98398c126e049eca9d78494d5.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827248.jpg"><img height="283" src="../../../images/blog/343b3331635863ab9ae39650f54ba61b61123177e53c2628ac0fac7f5a26ffb2.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+センムも解説していました。</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet" data-conversation="none"><p lang="ja" dir="ltr"><a href="https://twitter.com/sennmusann?ref_src=twsrc%5Etfw">@sennmusann</a> レジンからソフビ金型にする方法は通常の原型～蝋型反転～銅メッキ～蝋を加熱して溶かしソフビ金型仕上がりと言うやり方を原型～レジン複製～銅メッキまでは同じ方法でその後レジンも熱に弱いので火にかけて焼きだしするのですがレジンは加熱すると有毒ガスが発生します。</p>— 宮脇修一　海洋堂センム (@sennmusann) <a href="https://twitter.com/sennmusann/status/692264825741770752?ref_src=twsrc%5Etfw">January 27, 2016</a></blockquote>  &nbsp;</td>
+</tr>
+<tr>
+<td>
+<blockquote class="twitter-tweet" data-conversation="none"><p lang="ja" dir="ltr"><a href="https://twitter.com/sennmusann?ref_src=twsrc%5Etfw">@sennmusann</a> そのため殆どの業者さんでは使われない技法ですがその仕上がりはレジン原型そのままのリアルな仕上がりになります、ちなみに８０年代後半マックスファクトリーさんがソフビガレージキット生産で行ったと私は聞きました。</p>— 宮脇修一　海洋堂センム (@sennmusann) <a href="https://twitter.com/sennmusann/status/692266756623196160?ref_src=twsrc%5Etfw">January 27, 2016</a></blockquote>  &nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+つまり、ワックス複製ではなくレジン複製を使って金型を作ることにより、より原型に近い複製が出来るということなのですね。<br>
+ただデカイ訳ではないのだ。アドバンス。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827099.jpg">
+<img height="283" src="../../../images/blog/ec34efde44d523477a070f41687f58f99e3bb3b8c71a3b9885fc7343516a0958.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+さらに、上には金型と製造されたソフビフィギュアが展示されています。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827100.jpg">
+<img height="283" src="../../../images/blog/843cc06eadaba7e7c609fbd7a380faba021b5062e6e955436c725e4ba9fd661d.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827101.jpg"><img height="283" src="../../../images/blog/542d4f58ba60e99cfe4e75962ba87d1ee664e77b235dfe5f8f04851cb3a71f23.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827102.jpg">
+<img height="283" src="../../../images/blog/681ecc80d2e4bfa23654383d056b87e9899539b243392d29bcee3f22b130594d.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+再販希望。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827172.jpg">
+<img height="283" src="../../../images/blog/d3a73cc174d689ec3342c23efa22d64de16f40d33fad2537854a0b7fe35cf244.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827173.jpg"><img height="283" src="../../../images/blog/76e192679185ae593441abedef71341c6478cfec256491e71018983c7cfa7c4d.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+これは・・・！<br>
+お蔵入りになったソフビトイボックスのブタ！</td>
+</tr>
+<tr>
+<td class="comment">
+工場内ではソフビフィギュアだけでなく、デジタルガレージキットも製造しており、海洋堂御用達のFormlabs製3Dプリンタが並んでいました。<br>
 <br>
-その技術を駆使し、「これまでに単品で出してきた作品の集大成」、「時代を超えて、生息場所（空/陸/海）でまとめる」ことをコンセプトとし、制作されたのがこの「生命の塔」でした。<br>
+工場内だったため撮影できませんでしたが、作例としてティラノ（センムが上げてたやつ）、ゴリラ（WRに載っていたうつ伏せで寝そべったやつ）、古田さんのディプロカウルス、ﾚｯﾄﾞﾃﾞｰﾀｱﾆﾏﾙｽﾞのチーター、チョコラザウルスのハルキゲニア、松村さんのサーバルなどが無造作に置かれていました。<br>
 <br>
-松村さんもすっかりデジタル造形を使いこなしており、デジタル造形の利点である拡大縮小・左右反転を生かしながら制作したそうです。<br>
+ほとんどのフィギュアがすでにデジタルデータになっているってことですね。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827180.jpg">
+<img height="283" src="../../../images/blog/c6fdba25b395928de9ca3a2b2cee68bacd267a34786f968b2826477b40e5ffc2.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+3Dプリント国内最大級のDMM.makeと海洋堂のコラボによる等身大の十代目 松本幸四郎のフィギュア。</td>
+</tr>
+<tr>
+<td class="comment">
+2階には南国市の産業を紹介するコーナーがあります。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827183.jpg">
+<img height="283" src="../../../images/blog/3191ac8107dc062151414e53b240dd3d2f77a20d6ad8439a593d9b2c1a651ad1.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827187.jpg"><img height="283" src="../../../images/blog/8e384e124994246d9afeeb0c3ca4be3cc0cd7688bd038ffb4b1ca739504628c7.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+海洋堂のショップと、ガチャもあり。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827188.jpg">
+<img height="283" src="../../../images/blog/4e5f5f3556c2934484fb3b78f3d9a39ab8ddac17128606f36405e8223d1b1c09.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827189.jpg"><img height="283" src="../../../images/blog/0bf6aeb9be3af9c6248133fde4f92e9d2366442c2663ab664571385baa1d4781.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+塗装ワークショップもあります。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827207.jpg">
+<img height="283" src="../../../images/blog/4bac9d3fc44ac339ce4fa46d16c0ee6373f90aa7d346b45d4c014ac8ee08f63d.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+3階は今のところ、一般開放されていないようでした。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827217.jpg">
+<img height="283" src="../../../images/blog/ee52ffafb9dc40f3901a23bbe764eae42286576351b2304f5bcdd443a6fa3707.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827218.jpg"><img height="283" src="../../../images/blog/f65929e8a32ceca351d397afde6dcf3eb5d40e92a1e289ee9f8a49cfeac7ed5f.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+外で売っていたいも天アイスが安くて美味い。<br>
 <br>
-■ラインナップ<br>
-ティラノサウルスは最初から決めており、高知で見られる生き物としてクジラ・カツオ・ヤイロチョウ・カワウソ・アカメが選出されました。<br>
+以上が海洋堂スペースファクトリーなんこくでした。<br>
+今後のソフビキット製品の展開に期待しましょう。<br>
 <br>
-■テーマ<br>
-生き物たちがあふれ出すイメージ。<br>
-当初は彩色しようと思ったが、説明的（幼稚）になるためやめたとのこと。<br>
-空/陸/海でざっくり色分けされたブロンズ調となっています。<br>
+高知の目的地はすべてクリアしたので、四国を脱出します。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827221.jpg">
+<img height="283" src="../../../images/blog/2480674ed88edb52a7c5abcd98997e4717c5b4e60a12d6ac6655c0f847ddc708.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+しばらくサカナが続いたので、徳島ラーメンで塩分補給。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827246.jpg">
+<img height="283" src="../../../images/blog/29de9a11fc5ec36710888b749aaef96ae6c0711466c60574a5698bcb2d4df91c.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
+</tr>
+<tr>
+<td class="comment">
+最後に泊まったホテルは徳島の先っちょ、徳島と淡路島を結ぶ鳴門海峡大橋がロビーから見える高級リゾートホテル・・・の海が見えない部屋の素泊まり激安プラン。<br>
 <br>
-そんな背景を思い出しながら下段から見て行きましょう。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827005.jpg">
-<img height="283" src="../../../images/blog/26d985fde9131aadeb0b26f3f73cf760e1675074dd9b74f24a92cdccafa7ddc2.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827006.jpg"><img height="283" src="../../../images/blog/df189036799c9aed0b02db63adaf2b89b4fe34eeef1aad7fc58edce6b3c96c1e.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827013.jpg">
-<img height="283" src="../../../images/blog/bef9f3499302f17f8f578177cf8d1f8a669a65604e966dd4e44e1f98665f2475.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827011.jpg"><img height="283" src="../../../images/blog/2d1ccb130acbe5082e1356d4e45461a069cf394969dc22b7711d62ee3c6c4f4f.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-まず目立つのが一番大きく作られたティラノ。<br>
-このティラノは具体的に（これまでの作品の）どのティラノかは分かりませんでした。<br>
+ちなみに潮風の問題で露天風呂はありませんでした。<br>
 <br>
-ホオジロザメは作品展用に作られ、一度はデジタルガレージキットとして販売されそうになったもの。<br>
-カワウソはのいち動物公園にもいたやつですね。<br>
-松本さんのUMA大全の河童があるように、松村さん原型縛りというわけではないようです。</td>
+渦潮見えないかな、とホテルから歩いて展望台へ。<br>
+見えなかったけど。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827008.jpg">
-<img height="283" src="../../../images/blog/6b41eb3eb85223a9ae82c148aff1dbb702955e9304b3003c2cb093e8616d0e65.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827012.jpg"><img height="283" src="../../../images/blog/071748804c12951c7dd25c8f16406a0a30781332dabb9ddc4b5117daed0428a8.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-中段にはワイルドラッシュや東山カプセルズーなど、最近の作品が目立ちます。<br>
-鳥たちは風の流れに乗って上空へ。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827010.jpg">
-<img height="283" src="../../../images/blog/d687f320db358fda9c21c048e8ef2a20bea4d44d4b7f256cea1024c26b903696.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-てっぺんにはプテラノドンがいました。<br>
-<br>
-大きさに圧倒されるだけでなく、このフィギュアはあのシリーズ・・・と思い出しながら見るのも面白い。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827017.jpg">
-<img height="283" src="../../../images/blog/c141846fff062d704dc524889375bc2a621eb1d28f2221cf037f5906d226b341.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827019.jpg"><img height="283" src="../../../images/blog/ec9394f50197f1b3e0d374153b1ad736af0ed240ed7dc8af1ec7ebeb418c6b4e.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-エントランスには古田さんの南天雄鶏図や竹谷さんのシンゴジラもありました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827023.jpg">
-<img height="283" src="../../../images/blog/b56e414c151350bfb8ff90cfff4c0fe516a2960cd227b6f8cb0e03dce5561763.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-受付には小サイズの生命の塔が置いてあります。<br>
-このサイズで販売して欲しい・・・。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827029.jpg">
-<img height="283" src="../../../images/blog/00eec203c3b63ff471739f13f3d185ddb1d413d227b37b7e17a3b5bc26dfaf26.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827027.jpg"><img height="283" src="../../../images/blog/5fade728cca037357695b8464b8de8cf51c3fd8227beae42f9ea7ebbc134bd20.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-他にも、大型模型たち。<br>
-<br>
-ここからソフビ工場見学通路へ向かいます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827030.jpg">
-<img height="283" src="../../../images/blog/cff497f32fd990de93f132d67dc2d718574f42a9159e793e1eb2e8203f3a36ac.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827237.jpg">
+<img height="283" src="../../../images/blog/63ee083d68336409815190b384132c3b3b663016ab007f2842979c98af2cb02a.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827241.jpg"><img height="283" src="../../../images/blog/93ec32e9044491ab87d17963acbfb3ca47c8c851b4675042677b90093c816c64.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３"></a></td>
 </tr>
 <tr>
 <td class="comment">
-右手がソフビ工場となっており、窓から中を覗くことができる（撮影禁止）ほか、工場内カメラを操作して好きな工程を見ることも出来ました。<br>
-<br>
-通路右側はソフビフィギュアが出来るまでの過程解説、左側は歴代海洋堂製品とジオラマの展示となっています。<br>
-<br>
-まずは左から見ていきましょう。<br>
-</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827049.jpg">
-<img height="283" src="../../../images/blog/92684bcf62328d54b3ff3020bb08ba992bc7ffd33b22a9c2060f0befc5eb39ff.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-おなじみネイチャーモデルたち。<br>
-各地のミュージアムとは違い、すべてこれまでに製品としてリリースされたものです。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827052.jpg">
-<img height="283" src="../../../images/blog/97a484444de93efa4cb2a35516d4f2a6206b385efe2dffcba610add0cea139eb.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827051.jpg"><img height="283" src="../../../images/blog/dcd377f24a82ad18bdcf65d85f7078ad1329a3b74e54e2bfa8642c68fd8a1f79.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-海生生物たち。<br>
-セマルハコガメが「アクアランド」表記されていましたが見なかったことにしよう。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827050.jpg">
-<img height="283" src="../../../images/blog/b265fee572210943501ddb6df357b71f84589cc21d43760216b4dbcd0d1841ad.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827057.jpg"><img height="283" src="../../../images/blog/2adeb58f1825b8af027b1232bd90807ccbc0b8228ab9bd239ae536a08c2ac295.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-DINOLANDシリーズ。2012年に再販された方もあり。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827056.jpg">
-<img height="283" src="../../../images/blog/a2524fb519e44a75ad2a883070fcdc954f384a82ceedbe609c28f88644bd4710.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827055.jpg"><img height="283" src="../../../images/blog/d86eab8e767b9457d80030bfeb30049e0f921edbb719a313bc3568d4b5c28276.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-おそらく意図的に、荒木先生の作品はまとめられていました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827053.jpg">
-<img height="283" src="../../../images/blog/e90bb5f94dd0fc0cdee0b1374295d0bcc90c863927e69131d6a103d46d514c00.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827054.jpg"><img height="283" src="../../../images/blog/caf41708ecf4f945b34a81352c9e4e4237eddb0fedac78fe69a098e5d0eb4db3.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-ダイノ「テイルズ」のゴルゴサウルス、ワンパーツキットのネコ、アカネズミ。<br>
-名作「ライオンとハイエナ」の未塗装組み立て品が見えるのも貴重。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827058.jpg">
-<img height="283" src="../../../images/blog/bc2b3d920dc6412b0666a4528d053b803905ea8cbf38da21fa6734b799b5feee.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827062.jpg"><img height="283" src="../../../images/blog/99b848031238ec55c8eed5eb744f8985835c153778cef48fc20e9b436019a355.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827242.jpg">
-<img height="283" src="../../../images/blog/ef6730d610b62999e6920ebf5a09a1afa108c4e0843d597eb53ba7d8a9dc86d8.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-「アルバートサウルス&amp;パキケファロサウルス」はネットでも取引されているところを見たことがありません。<br>
-販売数がほぼ無いに等しいくらいではないかと、フォロワーさんに教えていただきました。<br>
-完成品掲載は「恐竜学最前線①」（1992・学研）にあり。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827064.jpg">
-<img height="283" src="../../../images/blog/0f527a5d182c3d1dced9802cb9e45020d29ef96a17fad667cbacf0072c5f9662.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827063.jpg"><img height="283" src="../../../images/blog/ee736570ce9232a832ce564b9ad8059678f2f93fc3ad5cf4eb8da29b4f99778f.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-小型～中型のアクアランドたち。ブロンズっぽい色で塗られているのが気になる。<br>
-「陶器マスコット」は「<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/aqualand/caricature">カリカチュアシリーズ</a>」として販売されたもの。<br>
-<br>
-ここだけでお宝がたくさんですね。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827075.jpg">
-<img height="283" src="../../../images/blog/b22ddd0df1375fdda6af208491dc4795bb249f61fedf8a2753bf1f488a8bddbb.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-ネイチャー以外の歴代ガレキも展示されています。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827112.jpg">
-<img height="283" src="../../../images/blog/76d6593f17521eeaaadd2450b1bab3dc4010ac1700a363287c559338847faa82.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827130.jpg"><img height="283" src="../../../images/blog/d2f7abf5b61dbc06842a062e1f2465d9737204b599bd9977cd89d0abe408e506.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>
-<tr>
-<td class="comment">
-～2000年代くらいの版権フィギュア、食玩フィギュア。<br>
-これらのヒットがあったからこそ、今の海洋堂があるといえよう。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827145.jpg">
-<img height="283" src="../../../images/blog/a47ffc41aaace8d3cef5aa3871b568b75565a9a1a68753c9ca3bcabe9ee14a26.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2021_07_12/blog20210827146.jpg"><img height="283" src="../../../images/blog/18f618c051a20ddff14c159012b460c9ca0dc77ccb1dd90bd1677a6d8d0ca4c7.webp" width="378" alt="夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１"></a></td>
-</tr>				<tr>
-<td class="comment">
-割と最近のアクションフィギュア・カプセルフィギュア。<br>
-<br>
-<a href="../2021-08-27/">その２へ続きます</a>。</td>
+走行距離1,000kmを走破して今年の遠征は終わり。<br>
+来年はどこに行こうか。</td>
 </tr>
 </tbody></table>

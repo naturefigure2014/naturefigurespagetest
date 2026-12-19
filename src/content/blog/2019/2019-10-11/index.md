@@ -1,9 +1,9 @@
 ---
 title: "ぶりくら2019と限定フィギュア"
 date: 2019-10-11
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20191011.html"
-coverImage: "/images/blog/6bac54da60dedc1420e86497e1919488daa9db9634f1c63ba542c18842eb1986.webp"
+coverImage: "/images/blog/0359b454e67334072d0fbbe5890340890ae9245b2db60f3670c33baf55890812.webp"
 ---
 
 <table style="width: 100%">
@@ -115,7 +115,7 @@ coverImage: "/images/blog/6bac54da60dedc1420e86497e1919488daa9db9634f1c63ba542c1
 確か残っていたのは（これから僕が買う分も含めて）<br>
 ディプロカウルスが２つ、ムカシトカゲが１つ、ウミイグアナは不明（在庫確認をしなかった）。<br>
 <br>
-ほっとしながら、長時間の時間外労働で入手した日本銀行券をフィギュアにコンバート（<a href="../2019-07-28-2/">WF2019夏</a>ぶり）。<br>
+ほっとしながら、長時間の時間外労働で入手した日本銀行券をフィギュアにコンバート（<a href="../2019-07-28/">WF2019夏</a>ぶり）。<br>
 <br>
 無事入手。<br>
 <br>
@@ -175,9 +175,9 @@ coverImage: "/images/blog/6bac54da60dedc1420e86497e1919488daa9db9634f1c63ba542c1
 <br>
 【１】３D出力された過去の名作の販売<br>
 <br>
-<a href="../2019-02-10-2/">今年のWF</a>から本格的に始動している海洋堂のDGK。ネイチャーモノとしては夏に松村さんの<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/DGK/Tyrannosaurs">ティラノサウルス</a>が販売されましたが、あれは最初からデジタル造形（のはず）。<br>
+<a href="../2019-02-10/">今年のWF</a>から本格的に始動している海洋堂のDGK。ネイチャーモノとしては夏に松村さんの<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Kit_Prepaint/DGK/Tyrannosaurs">ティラノサウルス</a>が販売されましたが、あれは最初からデジタル造形（のはず）。<br>
 <br>
-予告されていた<a href="../2019-02-10-2/">マチカネワニや南天雄鶏図</a>など、過去の名作が３Dスキャンされ復活するのを心待ちにしていましたが、ついにその日が来ました。<br>
+予告されていた<a href="../2019-02-10/">マチカネワニや南天雄鶏図</a>など、過去の名作が３Dスキャンされ復活するのを心待ちにしていましたが、ついにその日が来ました。<br>
 <br>
 （ちなみに上海ワンフェスではすでに発売されたものもあるが、ノーカンで。）<br>
 <br>

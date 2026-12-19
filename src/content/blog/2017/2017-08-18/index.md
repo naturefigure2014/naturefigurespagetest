@@ -1,9 +1,9 @@
 ---
 title: "「待ってましたネイチャーテクニカラー」"
 date: 2017-08-18
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20170818.html"
-coverImage: "/images/blog/058c691f45e05cd7fe44fddd0a49f1cbd8c7feac6d1c34262c5788b143cc9946.webp"
+coverImage: "/images/blog/ca9df4968ef0e4143bd91b6068d321502bbb95e5dcc3bab4cd7c33f025e41c26.webp"
 ---
 
 <table style="width: 100%">

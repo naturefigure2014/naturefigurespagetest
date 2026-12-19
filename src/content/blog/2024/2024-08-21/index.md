@@ -1,9 +1,9 @@
 ---
 title: "海洋堂ホビー館四万十：「おまけフィギュア」編"
 date: 2024-08-21
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240821.html"
-coverImage: "/images/blog/a0d3706bb36470c6c030dd084803b9ad85e39805b8b12707506087e7d22e40f2.webp"
+coverImage: "/images/blog/f06b9d8f8388fc63dfeb432f43a0e9b75fa5e559f0f2a94a563f277bdbdbe58f.webp"
 ---
 
 <table style="width: 100%">

@@ -1,9 +1,9 @@
 ---
 title: "作業環境を整えよう その3 【塗装ブース・排気システム編】"
 date: 2020-04-11
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20200411.html"
-coverImage: "/images/blog/5c7b32f907b1ffa79150e3f7c0d1ede464b1c7b359b04ef97f3ef3aff0d5bb8c.webp"
+coverImage: "/images/blog/6ae276111ab6af3145819784ec77de0666373ed3e06943a3aa925dbcab1b8ea7.webp"
 ---
 
 <table style="width: 100%">

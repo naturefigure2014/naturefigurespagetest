@@ -1,9 +1,9 @@
 ---
 title: "下関市立しものせき水族館「海響館」：色々なフグたち"
 date: 2024-06-09
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240609.html"
-coverImage: "/images/blog/b6746b1c22dc4819b7547a5ee93d98d5ad62d1ebc70fff3e0c48976f079012d8.webp"
+coverImage: "/images/blog/07424c99e830a3a7c7540f88612e4f07a4cb00632c7fb982d0cd2b10d59c5ac9.webp"
 ---
 
 <table style="width: 100%">

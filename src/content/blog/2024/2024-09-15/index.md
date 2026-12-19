@@ -1,9 +1,9 @@
 ---
 title: "海洋堂と恐竜フィギュア展：荒木先生のトークショー"
 date: 2024-09-15
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240915.html"
-coverImage: "/images/blog/7cd27f9a6c278096a68731487aaab6c89c60d58374ab1bf10c9b18180d5d6eb5.webp"
+coverImage: "/images/blog/2f12a8a7e233c62d6e6e9ac31633cff9cba5ff630c84c1039eecc8bccfe93189.webp"
 ---
 
 <table style="width: 100%">
@@ -28,7 +28,7 @@ coverImage: "/images/blog/7cd27f9a6c278096a68731487aaab6c89c60d58374ab1bf10c9b18
 <tr>
 <td class="comment">
 久々のホビーランド。<br>
-前回は<a href="../../2022/2022-09-04-2/">2022年の企画展「日本画と恐竜」展のために来ています</a>。<br>
+前回は<a href="../../2022/2022-09-04/">2022年の企画展「日本画と恐竜」展のために来ています</a>。<br>
 <br>
 ホビーランドのエントランスには、海洋堂60周年記念にちなんだ展示がありました。
 &nbsp;</td>
@@ -174,7 +174,7 @@ MODEL KITS CATALOG '86」、そして「DINOLANDのパッケージに貼られ�
 </tr>
 <tr>
 <td class="comment">
-<span class="font_small">参考：<a href="../../2020/2020-11-27-3/">福井県立恐竜博物館に展示されていた</a>荒木先生の復元模型。</span></td>
+<span class="font_small">参考：<a href="../../2020/2020-11-27/">福井県立恐竜博物館に展示されていた</a>荒木先生の復元模型。</span></td>
 </tr>
 <tr>
 <td class="comment">

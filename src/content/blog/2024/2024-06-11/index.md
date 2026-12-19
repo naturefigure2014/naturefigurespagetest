@@ -1,9 +1,9 @@
 ---
 title: "下関市立しものせき水族館「海響館」：シロナガスクジラ"
 date: 2024-06-11
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240611.html"
-coverImage: "/images/blog/bcb8386c1b1ec56dba3b714dfd0dd2663887d66ac744a800e67be0b532e705fc.webp"
+coverImage: "/images/blog/cb96a76e885b8b758635dd7c685ee9c3429e0905fc057ae8e33c2307a722e467.webp"
 ---
 
 <table style="width: 100%">
@@ -18,7 +18,7 @@ coverImage: "/images/blog/bcb8386c1b1ec56dba3b714dfd0dd2663887d66ac744a800e67be0
 </tr>
 <tr>
 <td class="comment">
-さかのぼること4年前、<a href="../../2020/2020-07-14-2/">和歌山県の「くじらの博物館」でシロナガスクジラの全身骨格（複製）を見学したのでした</a>。</td>
+さかのぼること4年前、<a href="../../2020/2020-07-14/">和歌山県の「くじらの博物館」でシロナガスクジラの全身骨格（複製）を見学したのでした</a>。</td>
 </tr>
 <tr>
 <td>

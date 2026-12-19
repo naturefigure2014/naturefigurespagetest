@@ -1,9 +1,9 @@
 ---
 title: "展覧会 岡本太郎"
 date: 2023-04-12
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20230412.html"
-coverImage: "/images/blog/57a00003044b6c9d460a3d9934e7805f02f59a3061668a082166546b7203c2dd.webp"
+coverImage: "/images/blog/65f03a2be2c3423b6853c530ab91c77dc9ec8fd7dcc5eb8dd4dd19f0822c5b8f.webp"
 ---
 
 <table style="width: 100%">
@@ -32,7 +32,7 @@ coverImage: "/images/blog/57a00003044b6c9d460a3d9934e7805f02f59a3061668a08216654
 </tr>
 <tr>
 <td class="comment">
-<span class="font_small">画像は <a href="../../2022/2022-08-14-2/">「海洋堂の小さなフィギュア展」(2022.08)</a>より。</span></td>
+<span class="font_small">画像は <a href="../../2022/2022-08-14/">「海洋堂の小さなフィギュア展」(2022.08)</a>より。</span></td>
 </tr>
 <tr>
 <td class="comment">
@@ -502,7 +502,7 @@ coverImage: "/images/blog/57a00003044b6c9d460a3d9934e7805f02f59a3061668a08216654
 </tr>
 <tr>
 <td>
-<img height="245" src="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/OkamotoTaro/masterpiece/img/okamoto001.jpg" width="760" alt="展覧会 岡本太郎"></td>
+<img height="122" src="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/OkamotoTaro/masterpiece/img/okamoto001.jpg" width="378" alt="展覧会 岡本太郎"></td>
 </tr>
 <tr>
 <td class="comment">

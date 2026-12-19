@@ -1,9 +1,9 @@
 ---
 title: "巨大恐竜展：メイン展示編"
 date: 2024-12-14
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20241214.html"
-coverImage: "/images/blog/5a344963515f4078ac637a2293cca6054557485e5a2e1c55d7a5500f6897f339.webp"
+coverImage: "/images/blog/73e14625ac9af002a9904c1ea3fc341a86355a3783d3c5c7d3d0c9cc40e35d1f.webp"
 ---
 
 <table style="width: 100%">

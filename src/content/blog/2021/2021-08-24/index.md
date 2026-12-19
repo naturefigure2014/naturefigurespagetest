@@ -1,9 +1,9 @@
 ---
 title: "夏休み2021⑤ 高知・南国エリア のいち動物公園"
 date: 2021-08-24
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20210824.html"
-coverImage: "/images/blog/8770745d1ca5cc648e9795b092122402f017730a7654f05806d8b2fb0c465660.webp"
+coverImage: "/images/blog/5157d216d8dcca7b04c95e11415555be9d685bf3924dc5678ce5a64e92cc18d4.webp"
 ---
 
 <table style="width: 100%">

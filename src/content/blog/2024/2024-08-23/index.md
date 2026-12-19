@@ -1,9 +1,9 @@
 ---
 title: "海洋堂ホビー館四万十：恐竜編"
 date: 2024-08-23
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240823.html"
-coverImage: "/images/blog/e2e7911c1048f82367bec5b22d1d4fbdf88be051b6c61050a254f12808a674bc.webp"
+coverImage: "/images/blog/176fc2d0bd7c10944947386f9e1320fd0c01b3ad56746dd8995da1402b0cba2b.webp"
 ---
 
 <table style="width: 100%">

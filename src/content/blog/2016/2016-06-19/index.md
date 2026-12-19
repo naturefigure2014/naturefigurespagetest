@@ -1,7 +1,7 @@
 ---
 title: "「クリエイターズマーケット」"
 date: 2016-06-19
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20160619.html"
 coverImage: "/images/blog/963c5421e32114608f9e84d96b3c0c352b4b6ac17831a8dc893486e536537b80.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "海洋堂フィギュアワールド名古屋会場"
 date: 2015-12-14
-category: event
+categories: ["event"]
 coverImage: "/images/blog/go_out/kaiyodo_nagoya/go_out122_small.jpg"
 ---
 

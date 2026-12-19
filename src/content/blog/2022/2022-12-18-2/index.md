@@ -1,90 +1,103 @@
 ---
 title: "いきもにあ2022"
 date: 2022-12-18
-category: event
-legacyPath: "/blog/blog20221218.html"
-coverImage: "/images/blog/c7b9571e6b7a283a704934022f74e2e469292e6e13f12587dec4340249f4a02e.webp"
+categories: ["event"]
+legacyPath: "/blog/blog20221218_2.html"
+coverImage: "/images/blog/8aa7a5229154234e0c5791cb504375d5aee3472f01a8669b4241a618204a12b3.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-10月29日～30日。<br>
-生き物好きたちが集うイベント、「いきもにあ」が３年ぶりに現地開催されました。<br>
-<br>
-（<a href="../../2019/2019-12-01-2/">2019年のブログ</a>、<a href="../../2018/2018-12-02/">2018年のブログ</a>）<br>
-<br>
-久々のリアル開催のイベント、フィギュアを求めて京都へ。</td>
+いきもにあ2022の振り返りの2ページ目。<br>
+1ページ目は<a href="../2022-12-18/">こちら</a>。</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■小雑貨魚屋（こざかなや） さん</span></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_006.jpg">
-<img height="283" src="../../../images/blog/c7b9571e6b7a283a704934022f74e2e469292e6e13f12587dec4340249f4a02e.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_100.jpg"><img height="283" src="../../../images/blog/23161b3cc6b7bf624f3ea88383d0784c62014a98e68e099348eff107e5ffdd58.webp" width="378" alt="いきもにあ2022"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_102.jpg">
+<img height="283" src="../../../images/blog/4d0934b2ca2d8ce18d41a02c6bce10bda7110bc9810b271ab92269ed0f309801.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_103.jpg"><img height="283" src="../../../images/blog/7b7ace58e3b6cb475c40b83c55d36c758cf16baa0bd65925571829971b27aab0.webp" width="378" alt="いきもにあ2022"></a></td>
 </tr>
 <tr>
 <td class="comment">
-同士が集うこの光景、久しぶりに見ました。<br>
-今回もいくつかブースをご紹介。</td>
+作品も、ブース名も素敵です。</td>
 </tr>
 <tr>
 <td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■SHINZEN造型研究所 さん</span></td>
+<span class="font_Bold">■galvanic さん</span></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_012.jpg">
-<img height="283" src="../../../images/blog/20b93d1af637eec1f31a3dfe3a3b1ef153f9ed07ee1229637ade08ff81ac359e.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_023.jpg"><img height="283" src="../../../images/blog/d01c2850c6aae4be84e78d8d53a12361ac4d4f0615294249d2950e7a2e6995cb.webp" width="378" alt="いきもにあ2022"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_041.jpg">
+<img height="283" src="../../../images/blog/70edbe707ddc4af869ed9ebeb5ce6ac2129ede7ade5ebb9e22b69ccf2c04d9ed.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_042.jpg"><img height="283" src="../../../images/blog/2bb7b7bbffe4c312cde1aed284e4bca9b96037a536d66486e5634b2d0286e1c4.webp" width="378" alt="いきもにあ2022"></a></td>
 </tr>
 <tr>
 <td class="comment">
-今回のしんぜんさんのブースは恐竜多めでうれしい。<br>
-「粘土で作る! いきもの造形 恐竜編」に掲載された新作が多数展示してあります。</td>
+標本やレプリカがズラリ。</td>
 </tr>
 <tr>
 <td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-今回のお目当てのひとつでもある、新作ゴルゴサウルス。<br>
-久々の恐竜キットです。</td>
+<span class="font_Bold">■蟲骨プパ さん</span></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_020.jpg">
-<img height="283" src="../../../images/blog/e1864ec4f9ea45282686f32d9991c052afc8e9c846bb7d3dd7a728645d3b1dcd.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>
-<tr>
-<td class="comment">
-なんと、開場３０分以内に完売していました。<br>
-まさか、高額キットがこんなに早く売れてしまうとは誤算。<br>
-<br>
-結局１２月の通販で購入しましたが、それも通販開始初日に売り切れるという人気っぷりです。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-トリケラトプスと、ティラノのバストモデルも新作。</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_055.jpg">
+<img height="283" src="../../../images/blog/e3778486a8d09813679b0c4a6321139d896755adcb11482b3318f56d76d37d2e.webp" width="378" alt="いきもにあ2022"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_014.jpg">
-<img height="283" src="../../../images/blog/84e30056d8bc279decef93888dc30d443252f949c39ec4bf8233e3fadaa02940.webp" width="378" alt="いきもにあ2022"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_052.jpg">
+<img height="283" src="../../../images/blog/fca672c3a7237ed843943934ce482f3d85edb5ef11713a64581a3c281a2f9dd5.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_054.jpg"><img height="283" src="../../../images/blog/1ddfba62db7f98099fa9afbea02ba59ef0cf7f0be484a0a7ee71bf03afc35de1.webp" width="378" alt="いきもにあ2022"></a></td>
+</tr>
+<tr>
+<td class="comment">
+魅力的なヤモリがたくさん。</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■ホエールアートミュージアム さん</span></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_027.jpg"><img height="283" src="../../../images/blog/46cea45928cc15da0d9b30ba579743854837aabfd2b07ccfbdec9bb9e4f46078.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_009.jpg"><img height="283" src="../../../images/blog/797378b6aed9060afcbcf06d19371c5a528e5372f81b90e9458aa960a6c6176c.webp" width="378" alt="いきもにあ2022"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_080.jpg">
+<img height="283" src="../../../images/blog/5bb9565d635078e82d23f4625261cd2849b5b2f40442ba0d743cfe049f3a5fe3.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_078.jpg"><img height="283" src="../../../images/blog/3c9023762f85280b19780175bd05ada18cf2510b61dd6f7cccafa26e3859beab.webp" width="378" alt="いきもにあ2022"></a></td>
+</tr>
+<tr>
+<td class="comment">
+クジラ愛に満ち溢れている。</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■イワシ金属化 さん</span></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_081.jpg">
+<img height="283" src="../../../images/blog/3949b41ab792fb48a6163803eb714a0e77a5d4cc5d2e302e4c96294242cb036c.webp" width="378" alt="いきもにあ2022"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_083.jpg">
+<img height="283" src="../../../images/blog/f9feb82c56662f95114bbd2b5cc634fa98751c17dad28c9c8a020699e95e5a84.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_085.jpg"><img height="283" src="../../../images/blog/8aa7a5229154234e0c5791cb504375d5aee3472f01a8669b4241a618204a12b3.webp" width="378" alt="いきもにあ2022"></a></td>
 </tr>				<tr>
 <td class="comment">
-バストモデルに埋め込まれている、頭骨モデルも見せていただきました。<br>
-これも販売してほしいな。</td>
+アロワナスプーンがめちゃくちゃカッコいいのです。</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■うろこのせかい さん</span></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_114.jpg">
+<img height="283" src="../../../images/blog/5304721063c675575b9978a8d98e16acd0d7379ca724e39b75d51d4cb7904a42.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_118.jpg"><img height="283" src="../../../images/blog/0883fa319c01b03b25ceb5e70b2aa888d41d278ef5bc0d9d5df447b110824e51.webp" width="378" alt="いきもにあ2022"></a></td>
+</tr>
+<tr>
+<td class="comment">
+強制労働させられるウーパールーパーは、ぜひ<a href="https://twitter.com/Alcitrus/status/1586179226549751809" target="_blank">動画で見てほしい</a>。</td>
 </tr>
 <tr>
 <td class="comment">
@@ -92,16 +105,37 @@ coverImage: "/images/blog/c7b9571e6b7a283a704934022f74e2e469292e6e13f12587dec434
 </tr>
 <tr>
 <td class="comment">
-トラのキットは2020年のオンライン版いきもにあで購入しました。<br>
-まだ組み立てていないため、完成品を見るのは初めて。</td>
+まだまだ魅力的なブースはたくさん。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_024.jpg">
-<img height="283" src="../../../images/blog/f7fff4cd7223bd731792c28a7aad9d6957c1169a9d940d6dbcc52120fc905536.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_018.jpg"><img height="283" src="../../../images/blog/52cc63238c71b8b04eef903f92e701bf3e55183b3217ea46adafbd96eb4c4353.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>				<tr>
-<td class="comment">
-今回はチャンプソサウルスとスズメを購入しました。</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_064.jpg">
+<img height="283" src="../../../images/blog/930174d4bd76ce3436fac1796ceb5b3f0073cde0d5e9c5730c4d19ee84571091.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_088.jpg"><img height="283" src="../../../images/blog/b2ca3300ade2f44afb97acbb2f610e15aa29e786ce92bc9002cf46ce5ddbe21c.webp" width="378" alt="いきもにあ2022"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_099.jpg">
+<img height="283" src="../../../images/blog/2c86b112b43f9be6d7270b3ba29830dd1b13acb9ac08e5bcedf2b156fbc9f4fa.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_106.jpg"><img height="283" src="../../../images/blog/61b736812a035e766d4be214a9126c4451f0a32eb0a93dd61b89e6c97acf53af.webp" width="378" alt="いきもにあ2022"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_108.jpg">
+<img height="283" src="../../../images/blog/da21c2ef9dbe84bc0648e0f14b8adb01a93336e67d82716dfe27ab2c2124bbfe.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_114.jpg"><img height="283" src="../../../images/blog/5304721063c675575b9978a8d98e16acd0d7379ca724e39b75d51d4cb7904a42.webp" width="378" alt="いきもにあ2022"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_120.jpg">
+<img height="283" src="../../../images/blog/1c78b4f73c0bbb875eab6e013417464f9c19ce3bf73e15fba997f4d7a2202e12.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_121.jpg"><img height="283" src="../../../images/blog/d952682b17f435d06419f1d1fd1cc350c54d1b73183eabcbb8f792f3596ee232.webp" width="378" alt="いきもにあ2022"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_124.jpg">
+<img height="283" src="../../../images/blog/3d59c02a9fc4bc9e5cf009c3d6637b51de6e87fff2dd7c1e2d69aec4d7ef599f.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_086.jpg"><img height="283" src="../../../images/blog/ddae1d7f4dfaad97b90af7ca7f3d370f6389b49a58774629188ff8785308b882.webp" width="378" alt="いきもにあ2022"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_130.jpg">
+<img height="283" src="../../../images/blog/74d0bdd995d4301815a03003570d42282160fea3313922ce573c67220dbe747e.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_131.jpg"><img height="283" src="../../../images/blog/ce05d47124d40d57fea0ace8f70283b6879d8997de1da4583ad30d79175ce603.webp" width="378" alt="いきもにあ2022"></a></td>
 </tr>
 <tr>
 <td class="comment">
@@ -109,16 +143,8 @@ coverImage: "/images/blog/c7b9571e6b7a283a704934022f74e2e469292e6e13f12587dec434
 </tr>
 <tr>
 <td class="comment">
-<span class="font_Bold">■生物部 さん</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_036.jpg">
-<img height="283" src="../../../images/blog/6eef28f1353b04eca0f3400bb37a91af803f535568315dd4066734bb38de603b.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_034.jpg"><img height="283" src="../../../images/blog/585b5a165950d3c9c4a2f8dd4ae075b1c620ac873cfdf28123180943353314fc.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>				<tr>
-<td class="comment">
-蟹蟲修造さんが所属する生物部さんのブース。<br>
-フィギュア販売だけでなく、巨大なカニのはく製など、様々な展示が面白い。</td>
+<a href="../../2019/2019-12-01/">前回</a>、<a href="../../2018/2018-12-02/">前々回</a>出店していた海洋堂は、今回は出店がなく残念。<br>
+また戻ってきてくれるとうれしいですね。</td>
 </tr>
 <tr>
 <td class="comment">
@@ -126,223 +152,22 @@ coverImage: "/images/blog/c7b9571e6b7a283a704934022f74e2e469292e6e13f12587dec434
 </tr>
 <tr>
 <td class="comment">
-新作、ハリスホーク。<br>
-キットは売り切れだったのでまたの機会に。</td>
+久々のリアルイベントを堪能して帰宅。<br>
+今回の戦利品、というお決まりの記念撮影も当然久しぶり。</td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_048.jpg">
-<img height="283" src="../../../images/blog/b1cf94f13c4a82a84a3e983f81157325c7604c67284053d8db64b65d44b6b970.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_049.jpg"><img height="283" src="../../../images/blog/9967d06ca04483a4197a3e1ed76931f47ac8b51c46b64a6740cebab34c318823.webp" width="378" alt="いきもにあ2022"></a></td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_138.jpg">
+<img height="283" src="../../../images/blog/255c711633d3f8ac2cb06bf964a3e47a1f90694620e662ddf40818e280fdfe05.webp" width="378" alt="いきもにあ2022"></a></td>
 </tr>
 <tr>
 <td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_050.jpg">
-<img height="283" src="../../../images/blog/5a3950348ffcb66ef691f67087051f7040d021ab1648d3f7dafb4e03e458a8ce.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>				<tr>
-<td class="comment">
-ようやく待望のマタマタを入手できました。</td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_139.jpg">
+<img height="283" src="../../../images/blog/eff533afa8062a682f1be188eeecc763f1e4f56b73e0d8830c3af3b9bae9d22d.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_140.jpg"><img height="283" src="../../../images/blog/03725db0efdba1d33b2bfba8d4440f8e61bc48cd6ece2e268aa26272dcd31b2c.webp" width="378" alt="いきもにあ2022"></a></td>
 </tr>
 <tr>
 <td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■はにわや工房 さん</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_039.jpg">
-<img height="283" src="../../../images/blog/464dcbaf60a1433bc3a576ee824507777e3795f1914a8f9b6364acddc45a3c52.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_045.jpg"><img height="283" src="../../../images/blog/60629cf139bc271036dd5fb51f6859821ff0bf533447525390d0d81612fd4ec3.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>				<tr>
-<td class="comment">
-レジンで驚きのギミックを実現することでおなじみのはにわや工房さん。<br>
-<br>
-話題のヤドカリフィギュア。<br>
-すっぽり貝殻に収まっていてすごい。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-はにわや工房さんもワンフェス・いきもにあの常連なので毎回チェックしていますが、３Dプリンターで出力されたフィギュアが増えてきましたね。<br>
-<br>
-骨格フィギュアは３Dプリントとの相性がとても良いことがわかります。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_044.jpg"><img height="283" src="../../../images/blog/f24b1b570932098862636578eb4a04ee4729cbca538335a7f1e92988a0fe10ae.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_046.jpg"><img height="283" src="../../../images/blog/a32b5c9a20ea5b7eee85cf1f7feab98fe9c6f45da4b2e7a715d250b3805cc011.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>
-<tr>
-<td class="comment">
-ツノゼミ、恐ろしいほどの高密度でした。<br>
-翅は透明レジンになっています。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_043.jpg">
-<img height="283" src="../../../images/blog/bf061897a90787f5ffa8db6c6730405cea1b884b7433ec75f68f05e967409c29.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>				<tr>
-<td class="comment">
-新作のミヤコヒキガエルとシュレーゲルアオガエル。<br>
-３D造型されたものですが、販売はレジンキットでした。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■玩具箱 さん</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_059.jpg">
-<img height="283" src="../../../images/blog/77740de6548580e0efd58ce6382d7eb453ce426fa34dde5bc10e7c00b82cce2a.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_060.jpg"><img height="283" src="../../../images/blog/7b947ece65a4c718a93f0164cbc781385466f92c5b53025ba0342bb7ef95d840.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_061.jpg"><img height="283" src="../../../images/blog/8c14567df8c7fe7bb2a16ad2f1fbf06c4d6bad3cc591952954510532979e3c81.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_062.jpg"><img height="283" src="../../../images/blog/8a4fd14ee5235d908c44190560ccdb75e75ecca4586d56d16516caa285da1644.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>
-<tr>
-<td class="comment">
-玩具箱の樹山さんといえば<a href="https://ninjaaquarium.web.fc2.com/kaiyodo_Capsule/higashiyama">東山ガチャ</a>のユキヒョウですが、今回は大きなユキヒョウの展示がありました。<br>
-<a href="https://twitter.com/kiyama_tb/status/1579086503631761408" target="_blank">
-SUM ARTの依頼で制作した</a>そうです。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_057.jpg"><img height="283" src="../../../images/blog/d9172efd12b342585146e36c933c160a81bd8760bc66fb4c9c0cf4eef690bfbd.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_056.jpg"><img height="283" src="../../../images/blog/b7ecc877cdb851c077584d22e7633f2b64281106c7b6c56ef0fdacd55f61fd3b.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■KAME HOUSE さん</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_065.jpg">
-<img height="283" src="../../../images/blog/33f9abc1db36288e6c29a31ccbc2f0bbff6974e8425c0469bf4eb02abdf83bc1.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_066.jpg"><img height="283" src="../../../images/blog/89a4127c8bfe3097b006cc2bda81e1df801293eb598bd4dc74eeb20f5c8ad6b7.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>
-<tr>
-<td class="comment">
-手ごろなサイズの甲羅キーホルダー。<br>
-塗装がめちゃめちゃリアルですね。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_069.jpg">
-<img height="283" src="../../../images/blog/11056928875f716257854ce67c5dff3846d34d98f6d5343ba016ec328fb081cd.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_070.jpg"><img height="283" src="../../../images/blog/f30b6ccef4ce01ea7af2abeb2fbe606fbca069bfc30c3b308645d7824271b221.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>				<tr>
-<td class="comment">
-イシガメたち。<br>
-はるか昔に<a href="https://ninjaaquarium.web.fc2.com/nonmaker/kamehouse">僕も塗った</a>ことを思い出したり・・・。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■パインヴィレッジ さん</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_132.jpg">
-<img height="283" src="../../../images/blog/fb2e1ad8b4c1e675b186f0376c4600dd4d1cb4b18eca51d439e45a052c22404f.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_003.jpg"><img height="283" src="../../../images/blog/40d3d65bb2b91ee28d6f7980a62a6c60782007c085b5126a0ffbabe65ea56449.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>
-<tr>
-<td class="comment">
-新作エラスモテリウム。<br>
-毛の立体感がいいですね。<br>
-<br>
-古いブログを漁ったところ、<a href="../../2018/2018-12-02/">グリプトドンを購入したのは2018年</a>でした。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■GET AWAY FUTOAGO さん</span></td>
-</tr>
-<tr>
-<td class="comment">
-人気イラストレーターのツク之助さんと、恐竜骨格図でおなじみのG.Masukawaさんによるユニット。<br>
-<br>
-お目当てはモササウルスの本と、山本聖士さんのイラストが載った恐竜図鑑。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_030.jpg">
-<img height="283" src="../../../images/blog/83c97afdb7e18b0e062266736f63918e28bc1afcb75622634ea40c985ec1a519.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_031.jpg"><img height="283" src="../../../images/blog/b8d63e1ca766b623e7eb7dc8a556435f25a1294fc91287248d5914db3458df85.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-可愛らしいイラストと精密な骨格図を、「カミナリでホネがスケスケ」という古典的なシチュエーションでうまく融合しており、アイディアに感心しました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_032.jpg">
-<img height="283" src="../../../images/blog/d66b50d6da00f2647db249f247c936c5832fcb62b0935fd2efd7f43e0ca4f406.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■STUDIO D'ARTE CORVO さん</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_072.jpg">
-<img height="283" src="../../../images/blog/f8decb0a54edbb03a12228966c7e0af5d6bcd65c16674fb99cae940a39df88f0.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_073.jpg"><img height="283" src="../../../images/blog/62d55d23dfbf09a4f4d886751a24a9ece9ec07584a772a46ef364bb96476d68b.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>				<tr>
-<td class="comment">
-小田隆さんのブース。<br>
-<br>
-シーラカンスは2019年のいきもにあ同時開催の、<a href="../../2019/2019-12-01/">神戸神保町ヴンダーカンマーで展示されていました</a>。<br>
-当時購入したシーラカンスのカードは今でも飾っています。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■カエル工房 さん</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_092.jpg">
-<img height="283" src="../../../images/blog/3f35835c5572e4c1fbe8b106d962070cf56ce51a4775c987a3c7cff80ecc4252.webp" width="378" alt="いきもにあ2022"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_093.jpg"><img height="283" src="../../../images/blog/219389af8172cc525bea6caf65967376acb0caa7d7213d8d9720b4c2d5ba64dd.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2022_07_12/blog20221218_094.jpg">
-<img height="283" src="../../../images/blog/afdf41a3e242734f078353220e2ce4f8ab19d311b0ef8f7f950ceab465eae7a3.webp" width="378" alt="いきもにあ2022"></a></td>
-</tr>				<tr>
-<td class="comment">
-ジオラマ多めのカエル工房さん。</td>
-</tr>
-<tr>
-<td class="comment">
-<a href="../2022-12-18/">2ページ目</a>へ続きます。</td>
+コロナ禍でオンラインイベントが普及したけれども、やはりリアルイベントで得られる体験は替え難いものであります。<br>
+来年も行けるといいな。</td>
 </tr>
 </tbody></table>

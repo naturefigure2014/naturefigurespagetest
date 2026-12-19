@@ -2,19 +2,19 @@
 import "../../styles/global.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getSortedCollection as getCollection } from "../../lib/content";
-import { compareContentId } from "../../lib/content-order.mjs";
+import { compareBlogChronology } from "../../lib/content-order.mjs";
 import { siteUrl } from "../../lib/site-url";
 import { resolveBlogCoverImage } from "../../lib/blog-images";
 import { blogCategoryLabels, blogCategoryOrder } from "../../lib/blog-categories";
 
 const items = (await getCollection("blog"))
-  .sort((a, b) => (b.data.date?.getTime() ?? 0) - (a.data.date?.getTime() ?? 0) || compareContentId(a, b));
+  .sort((a, b) => compareBlogChronology(b, a));
 const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 
 const categoryLabels = blogCategoryLabels;
 
 const years = [...new Set(items.map((item) => item.data.date?.getFullYear()).filter(Boolean))] as number[];
-const categories = [...new Set(items.map((item) => item.data.category))]
+const categories = [...new Set(items.flatMap((item) => item.data.categories))]
   .sort((a, b) => blogCategoryOrder.indexOf(a) - blogCategoryOrder.indexOf(b));
 ---
 
@@ -58,18 +58,6 @@ const categories = [...new Set(items.map((item) => item.data.category))]
         </label>
       </div>
 
-      <section class="filter-section">
-        <h2>カテゴリー</h2>
-        <div class="filter-list">
-          <button class="filter-button is-active" type="button" data-category="all">すべて <span>{items.length}</span></button>
-          {categories.map((category) => (
-            <button class="filter-button" type="button" data-category={category}>
-              {categoryLabels[category] ?? category} <span>{items.filter((item) => item.data.category === category).length}</span>
-            </button>
-          ))}
-        </div>
-      </section>
-
       <section class="filter-section archive-section">
         <h2>年別アーカイブ</h2>
         <div class="archive-list">
@@ -78,6 +66,18 @@ const categories = [...new Set(items.map((item) => item.data.category))]
           ))}
         </div>
         <button class="archive-all" type="button" data-year="all">すべての年</button>
+      </section>
+
+      <section class="filter-section">
+        <h2>カテゴリー</h2>
+        <div class="filter-list">
+          <button class="filter-button is-active" type="button" data-category="all">すべて <span>{items.length}</span></button>
+          {categories.map((category) => (
+            <button class="filter-button" type="button" data-category={category}>
+              {categoryLabels[category] ?? category} <span>{items.filter((item) => item.data.categories.includes(category)).length}</span>
+            </button>
+          ))}
+        </div>
       </section>
     </aside>
 
@@ -102,7 +102,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
             <article
               class="blog-card"
               data-id={normalizeId(item.id)}
-              data-category={item.data.category}
+              data-category={item.data.categories.join(" ")}
               data-year={year ?? ""}
               data-title={item.data.title.normalize("NFKC").toLowerCase()}
               data-description={(item.data.description ?? "").normalize("NFKC").toLowerCase()}
@@ -113,7 +113,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
                   <time datetime={item.data.date?.toISOString()}>{date}</time>
                   <h2>{item.data.title}</h2>
                   <div class="blog-tags">
-                    <span>{categoryLabels[item.data.category] ?? item.data.category}</span>
+                    <span>{item.data.categories.map((c) => categoryLabels[c] ?? c).join(" / ")}</span>
                     {item.data.tags.slice(0, 2).map((tag) => <span>{tag}</span>)}
                   </div>
                   {item.data.description && <p>{item.data.description}</p>}
@@ -140,6 +140,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
 
 <script>
   const cards = Array.from(document.querySelectorAll<HTMLElement>(".blog-card"));
+  const cardOrder = new Map(cards.map((card, index) => [card, index]));
   const buttons = Array.from(document.querySelectorAll<HTMLButtonElement>(".filter-button"));
   const yearButtons = Array.from(document.querySelectorAll<HTMLButtonElement>("button[data-year]"));
   const search = document.querySelector<HTMLInputElement>("#blog-search");
@@ -150,8 +151,28 @@ const categories = [...new Set(items.map((item) => item.data.category))]
   const count = document.querySelector<HTMLElement>("#blog-count");
   const empty = document.querySelector<HTMLElement>("#blog-empty");
 
-  let activeCategory = "all";
-  let activeYear = "all";
+  const params = new URLSearchParams(location.search);
+  let activeCategory = params.get("category") ?? "all";
+  let activeYear = params.get("year") ?? "all";
+  if (search && params.get("q")) search.value = params.get("q") ?? "";
+  if (sort && params.get("sort")) sort.value = params.get("sort") ?? "new";
+
+  function syncUrl() {
+    const next = new URLSearchParams();
+    if (activeCategory !== "all") next.set("category", activeCategory);
+    if (activeYear !== "all") next.set("year", activeYear);
+    if (search?.value) next.set("q", search.value);
+    if (sort && sort.value !== "new") next.set("sort", sort.value);
+    const query = next.toString();
+    history.replaceState(null, "", query ? `?${query}` : location.pathname);
+  }
+
+  function syncControls() {
+    buttons.forEach((b) => b.classList.toggle("is-active", b.dataset.category === activeCategory));
+    if (categorySelect) categorySelect.value = activeCategory;
+    yearButtons.forEach((b) => b.classList.toggle("is-active", b.dataset.year === activeYear && activeYear !== "all"));
+    if (yearSelect) yearSelect.value = activeYear;
+  }
 
   // 本文検索インデックスは、検索欄が使われたタイミングで遅延取得する。
   // 取得前・取得失敗時はタイトルと概要だけを対象にする。
@@ -179,7 +200,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
       .split(/\s+/)
       .filter(Boolean);
     const visible = cards.filter((card) => {
-      const categoryOk = activeCategory === "all" || card.dataset.category === activeCategory;
+      const categoryOk = activeCategory === "all" || (card.dataset.category ?? "").split(" ").includes(activeCategory);
       const yearOk = activeYear === "all" || card.dataset.year === activeYear;
       const haystack = searchIndex?.get(card.dataset.id ?? "")
         ?? `${card.dataset.title} ${card.dataset.description}`;
@@ -188,7 +209,8 @@ const categories = [...new Set(items.map((item) => item.data.category))]
     });
 
     const sorted = [...visible].sort((a, b) => {
-      const diff = Number(a.dataset.date ?? 0) - Number(b.dataset.date ?? 0);
+      const diff = Number(a.dataset.date ?? 0) - Number(b.dataset.date ?? 0)
+        || (cardOrder.get(b) ?? 0) - (cardOrder.get(a) ?? 0);
       return sort?.value === "old" ? diff : -diff;
     });
 
@@ -200,6 +222,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
 
     if (count) count.textContent = `全${cards.length}件中 ${sorted.length}件を表示`;
     if (empty) empty.hidden = sorted.length !== 0;
+    syncUrl();
   }
 
   buttons.forEach((button) => button.addEventListener("click", () => {
@@ -234,5 +257,6 @@ const categories = [...new Set(items.map((item) => item.data.category))]
     render();
   });
   sort?.addEventListener("change", render);
+  syncControls();
   render();
 </script>

@@ -1,9 +1,9 @@
 ---
 title: "【ガレキ組立】ディノニクス と2018年の回顧録"
 date: 2020-08-08
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20200808.html"
-coverImage: "/images/blog/90760b1b975045fa02cdf7c9f6301216663c3d5411e8373586f908210e70d2f8.webp"
+coverImage: "/images/blog/08ae1bc780a027af4f670841c6cc350300f4c8eed984cfe9dd810e5719a346e5.webp"
 ---
 
 <table style="width: 100%">

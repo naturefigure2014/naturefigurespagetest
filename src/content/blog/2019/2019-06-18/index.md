@@ -1,9 +1,9 @@
 ---
 title: "大哺乳類展２ その４"
 date: 2019-06-18
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20190618.html"
-coverImage: "/images/blog/6391a7f2a8f28b23d2b72b6680cf6cd17f3f78a0cbacccb2060d541cc0d4a096.webp"
+coverImage: "/images/blog/7241d75ebc9c383ce82fe33f80dca24f98a4ca95d2870f7c413802aa7dc6b185.webp"
 ---
 
 <table style="width: 100%">

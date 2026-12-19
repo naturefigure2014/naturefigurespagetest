@@ -1,9 +1,9 @@
 ---
 title: "海洋堂ホビーランド その２"
 date: 2021-07-03
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20210703_2.html"
-coverImage: "/images/blog/0320e1e0c9cb38e2dfae533d4030a9cd7a73c2dc6d6d051603131d6c2a978dfa.webp"
+coverImage: "/images/blog/58a5e8e85a3909434812093870168b4db09e8da5295f27933bda60d5e431ff75.webp"
 ---
 
 <table style="width: 100%">

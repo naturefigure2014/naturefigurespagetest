@@ -1,273 +1,334 @@
 ---
-title: "岐阜県博物館特別展 パレオアート作品展（前編）"
+title: "岐阜県博物館特別展 パレオアート作品展 （後編）"
 date: 2023-03-25
-category: note
-legacyPath: "/blog/blog20230325.html"
-coverImage: "/images/blog/d8b80650e4bac08859ef99858032584a6cb10d4122152127a946dc778db2b8d7.webp"
+categories: ["note"]
+legacyPath: "/blog/blog20230325_2.html"
+coverImage: "/images/blog/7dddf8b77ff7187db6291595938fe2f1ae23451fb2b65a8ec71858e0ba1d1e87.webp"
 ---
 
 <table style="width: 100%">
 <tbody><tr>
 <td class="comment">
-冬に開催された、岐阜県博物館（以下、けんぱく）の特別展の回顧録。<br>
+岐阜県博物館の特別展の後編。<br>
+<a href="../2023-03-25/">前編はコチラ</a>。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■第３章 古生物の復元模型</span></td>
+</tr>
+<tr>
+<td class="comment">
+ここからは徳川さんのコーナー。<br>
+復元模型がずらりと並びます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_140.jpg">
+<img height="283" src="../../../images/blog/44065953e37bcb9aa0c13571632b08b903b19aa9ff36aa2f454108a28e6c22ea.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_058.jpg"><img height="283" src="../../../images/blog/b136a2951b8df4cae1a3823c46665d7cbf76f282fd33ea25a629c445c5a39c7f.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td class="comment">
+徳川さんの作品は兵庫県<a href="../../2019/2019-07-23/">丹波市の施設でいくつか見ることができました</a>が、これほどたくさん一度に見られるのはうれしい。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+まんべんなくピックアップしましょう。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+古生物たちはグループでまとめて展示されていました。<br>
+最初は獣脚類たち。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_059.jpg">
+<img height="283" src="../../../images/blog/8d15425b0cdc4a344f53e40d2ac7dc0478f3f7fc7bb9c52adbc040325d6e0fa8.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_060.jpg"><img height="283" src="../../../images/blog/9cde193a7c64f214bbdf6f11039a0ccdf642141b0cbc17b58a4591e9e1341c1e.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_062.jpg">
+<img height="283" src="../../../images/blog/ad288a3fdb107d3c597efd685801f18d94f55622e565368579a208505172b60c.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_063.jpg"><img height="283" src="../../../images/blog/aa8f3e88cbf160db4f02aad79f0a17595c953c5a8f21eaabd4f49ad046676095.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+ティラノはオールドスタイルで造型。カッコいい。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_065.jpg">
+<img height="283" src="../../../images/blog/452640451d63c097b0714cd5e19cce7c9831deea5d4a8b5d64f4897607916249.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_068.jpg"><img height="283" src="../../../images/blog/5f5cf2b06892c7c91e881088fe8c78ddbc106ce58f5355f92d8c37c91bb5dc11.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_066.jpg">
+<img height="283" src="../../../images/blog/dee8a2577d219d2829f435e5445064a5344ec8c847441169ee057c7da761bb56.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>				<tr>
+<td class="comment">
+会期中に展示入れ替えがあったようで、成長段階を表現した「ティラノサウルス３体」はこのとき見られませんでした。残念。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+ラプトルの塗装が、なんとかく「ブルー」っぽい。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_069.jpg">
+<img height="283" src="../../../images/blog/92cafeb4401f72c61951d26b67a901a63c7d19942cdaa52d1106136aad78081a.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_071.jpg"><img height="283" src="../../../images/blog/13b537ff61ddea743ca1e1d98102385d55687c387c135ec91c44f5ef41bd1535.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+竜脚類たち。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_072.jpg">
+<img height="283" src="../../../images/blog/dbf38556e40758904e3765cb5dfd10d1982e3d667475c9e0afbd472cc51e23be.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_075.jpg"><img height="283" src="../../../images/blog/57afaf5aa265615e57cb7ac86d5297c4914b252590b257f5afc13e06e45dc3c6.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_078.jpg">
+<img height="283" src="../../../images/blog/3a8e22d5a83c4cff3445552be6d647d7b23df1142748292bd3f9120421561976.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_080.jpg"><img height="283" src="../../../images/blog/07769c356b70ad2d6ea8d5218e7b0d6a61cb2d63ef0a22cf4d21421ed9e3dc17.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+まだまだ続きます。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_083.jpg">
+<img height="283" src="../../../images/blog/78f7860eb3fdea59ddbfc6d26bc79666294ba6bca7f93e7a58847b9e9a2903af.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+剣竜類たち。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_084.jpg">
+<img height="283" src="../../../images/blog/b45ce41d55218f4ef267b2eba0221906201e48323fa847b7307bff93fa2d9428.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_086.jpg"><img height="283" src="../../../images/blog/817667ca3edb826c5cc0533ed73ff68c53668cebf37e877f3ba3027566a62b46.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+イグアノドン類やハドロサウルス類。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_087.jpg">
+<img height="283" src="../../../images/blog/7dddf8b77ff7187db6291595938fe2f1ae23451fb2b65a8ec71858e0ba1d1e87.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_089.jpg"><img height="283" src="../../../images/blog/fb545f3696c8d28fd9a77f375fbb31760d9cb96828f96430352748f1379d0477.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_090.jpg"><img height="283" src="../../../images/blog/52ea30117e739c6a9d1b58980d143e0ab59f038b91b8069bb3aba49de8bbce5b.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_092.jpg"><img height="283" src="../../../images/blog/0fd7ab778d163ca6c0dda25108c1c02ef0e70afe79d023a19f5f672875a518b7.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+角竜など。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_094.jpg">
+<img height="283" src="../../../images/blog/bb53d352e773fe23832a23c0449abf3a71b68fe3cf3ab3f67d42e96d630ed3e1.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_095.jpg"><img height="283" src="../../../images/blog/86efb778c6bcc5d291fc7d5f79acdfd8df9400c54c460118472945480e22ff35.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_096.jpg">
+<img height="283" src="../../../images/blog/b8227f8ac4acd1abe1518a9463b993428f8f5c4d53d85ba987d723c0870c5e96.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_097.jpg"><img height="283" src="../../../images/blog/6613aca9047c43f1f0feda7b5be69522f62be2dda23832897deb232ea4a19cce.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_098.jpg">
+<img height="283" src="../../../images/blog/9be78dc00a7ffbb67eaaa7e8ffc5900b6deb3f0430b94e25e669e0d78324d8b9.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+古生物ごった煮のコーナー。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_099.jpg">
+<img height="283" src="../../../images/blog/6ac4457afd4dc40eb4cc96fe8b9a2b6ac52cc3e70eabfed1d1e9bf9924ab1960.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_100.jpg">
+<img height="283" src="../../../images/blog/5d82256be7a2c848f8fa9ec6825d4d33590b3db6913fade032c9ca198f27bf3d.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_102.jpg"><img height="283" src="../../../images/blog/4ec874172444e17ed65737d1840474ec8b8e81c7f48b0544992152adf54c625e.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>				<tr>
+<td class="comment">
+ハルキゲニアは新旧スタイル両方展示。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+海の爬虫類たち・・・、かと思いきや、アノマロケリスはリクガメだったようです。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_105.jpg">
+<img height="283" src="../../../images/blog/42e1f1087e97f1488709ecae3db628d4184bb05982a24021fada9a9f34d532b4.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_152.jpg">
+<img height="283" src="../../../images/blog/3e62c5b2a83e8fd69b9ad9188160665be2497617c0dcc2ea29f75b55c0b8b635.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_106.jpg"><img height="283" src="../../../images/blog/945970d5e06a98f783da1f02f104504579ff02d3fb7dc4e7d1aff89b5ffd580e.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_112.jpg">
+<img height="283" src="../../../images/blog/59ae7bffad6b9b7365cad62e334152a1e73993e95957b737411d54aa61ed4d67.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_149.jpg"><img height="283" src="../../../images/blog/a8bc7ce7488b94c7c3dc07aefdddcbdabd2696be896013baa8499ce93f912c80.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>				<tr>
+<td class="comment">
+ドレパノサウルス、素晴らしい塗装。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+絶滅哺乳類たち。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_119.jpg"><img height="283" src="../../../images/blog/bf246163427357945df8703c64cb6401fbb3bfc85634077a4c6aed9f4af0e97b.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_151.jpg"><img height="283" src="../../../images/blog/feb38a69b2b9f08392b6ed7b040412a73c7283e1fe2b6d216810cc82ad725b8a.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+最後は鳥類で締めくくり。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_125.jpg">
+<img height="283" src="../../../images/blog/6512c992bba0790e3d527df1e3dd85e69c0fb968dc58d0152d29879e4aa6824a.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_153.jpg">
+<img height="283" src="../../../images/blog/91dbc720a4754bf75078ca8b32b83fc59e572ead24f00a7f7b20eaef5da9eb90.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_129.jpg"><img height="283" src="../../../images/blog/f1a143341f61aef07d7b2d1ceb5ec293026415154c78b1503c7ae20f3d7e8e34.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+<span class="font_Bold">■エピローグ 最新復元模型製作</span></td>
+</tr>
+<tr>
+<td class="comment">
+特別展の最後は、けんぱくのために作り下ろされた「トロオドン科」恐竜の制作過程を紹介していました。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_136.jpg">
+<img height="283" src="../../../images/blog/b148fe4e46ace30b5becf168d4ea65818443a9ad6ab35a62bf6bb91d74838fdd.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_138.jpg"><img height="283" src="../../../images/blog/146b3320e4785b325fa7fa7575a40d8af6a212dd65085f4094593f45809c737c.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_134.jpg"><img height="283" src="../../../images/blog/fe5c800ba9b559b9160969e2707108c3f8fc4fdfd2da7f596feaae431d26d20c.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_132.jpg"><img height="283" src="../../../images/blog/211ee6ea2f1e6b5d3849a94c83153b70b0d5f46419c7458084505b13365efa18.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td class="comment">
+「所蔵：岐阜県博物館」になっているので、常設展示されるかもしれません。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2019/blog20190723_172.jpg"><img height="283" src="../../../images/blog/296ee58b7b491b07a7139e7f431e94da3110ec51565bfce13218aed9e0076995.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td class="comment">
+実は塗装が、<a href="../../2019/2019-07-23/">「太古の生きもの館」に展示しているトロオドン類</a>とよく似ています。</td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+図録を購入し、帰宅。<br>
+展示にはなかった、作品の解説もあったりします。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_154.jpg">
+<img height="503" src="../../../images/blog/00d3d918e2f635c0a33c0c564bb17873d013f3ff6faa8bfba81c5db686cdd5ca.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>
+<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+我が家の徳川さんグッズはまだまだ開拓中。</td>
+</tr>
+<tr>
+<td>
+<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_150.jpg">
+<img height="284" src="../../../images/blog/dd6cb84d36e7f0271fc5b607f283fa5c7520a7cecc23fc2e9ebfb982543573f4.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展 （後編）"></a></td>
+</tr>				<tr>
+<td class="comment">
+&nbsp;</td>
+</tr>
+<tr>
+<td class="comment">
+古生物の復元は、新たな学説で姿が変わったり、アーティストさんによって表現が異なったりする点がおもしろい。<br>
 <br>
-パレオアート（古生物の復元作品）をテーマとし、第一線で活躍する小田隆さん、徳川広和の作品が集結しました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_001.jpg">
-<img height="283" src="../../../images/blog/d8b80650e4bac08859ef99858032584a6cb10d4122152127a946dc778db2b8d7.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td class="comment">
-夏の特別展<a href="../../2022/2022-08-17-2/">「蔵出し！骨のあるやつ」で来たばかり</a>でしたが、再び特別展会場へやってきました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_004.jpg">
-<img height="283" src="../../../images/blog/5d4535c5aa6889f8528bcfb08058114d8938fcee31123fcb9089e9c012f64bc2.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_002.jpg"><img height="283" src="../../../images/blog/960a3a153902ea5f1c71739dbc597d71f73e5c2d3312dccdd3382a771d69d538.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td class="comment">
-展示会場入り口横では、小田さんによる巨大なカマラサウルスの絵が来場者を迎えます。<br>
-有名な産状化石をモチーフにしたものでしょうか。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■プロローグ　化石とパレオアート</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_005.jpg">
-<img height="283" src="../../../images/blog/eff6715688450d5a995d1bcced46a44480afbd8c9692d11740ea05a756ae8c6a.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td class="comment">
-導入パート。<br>
-<br>
-カブトガニなど、現代でも見られる生き物たちであれば、化石の復元は現生種が大いに参考になります。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_006.jpg">
-<img height="283" src="../../../images/blog/af7453cf4639f0149a63e2a18a4a316f48293e35dc1a89bfaac8f4a296fb1a5b.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_007.jpg"><img height="283" src="../../../images/blog/f6a73fb8a3b95c70cb86a5bb52e677f43f1aeaf09a74d5efe9e54e9a4041baaf.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>				<tr>
-<td class="comment">
-一方で、恐竜たちの復元には様々な視点からの検討が必要。<br>
-<br>
-色を復元する手がかりの一つとして、色素の痕跡が見つかったシノサウロプテリクスが紹介されていました。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-そしてその復元を担う、パレオアーティストのお仕事紹介。<br>
-小田さんの復元画が展示されていました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_008.jpg">
-<img height="283" src="../../../images/blog/ec46b72f1830962a88cd3803519c2298554b2bc196f9a25a274ef03c3e5c473b.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td class="comment">
-2020年のけんぱくの特別展のために制作されたものですね。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■第１章 二人のパレオアーティスト</span></td>
-</tr>
-<tr>
-<td class="comment">
-小田さん、徳川さんの紹介コーナー。<br>
-これまでに携わった書籍やフィギュアが並んでいました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_014.jpg"><img height="283" src="../../../images/blog/59e5e1eda6cba9f65aac41ba9a22ec4f120d3e2a858ec590bdbac0eda714b8b5.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_018.jpg">
-<img height="283" src="../../../images/blog/200f172ec7fe7ce7faf350d3337a5bc12e7bb8ef7bec69ae073d75b5c801f431.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_019.jpg"><img height="283" src="../../../images/blog/29bbdef62ab8fef35e317f29ec8665a2e33b2af49171c79d6766c994d5aad8a7.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>				<tr>
-<td class="comment">
-けんぱくには、以前から<a href="../../2022/2022-08-17/">小田さんの復元画が多く展示</a>してありました。<br>
-また、2021年には けんぱく主催で徳川さんの展示が岐阜大学図書館で実施されています。<br>
-<br>
-そんなつながりで本展が開催されたということですね。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-<span class="font_Bold">■第２章 古生物の復元画</span></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_021.jpg">
-<img height="283" src="../../../images/blog/677e9255efeacd2045d23841235bae8f8f12c3deaae7e1a92fe5ef9147135abd.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>				<tr>
-<td class="comment">
-最初は小田さんのコーナー。<br>
-古生物の復元画がずらりと並びます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_023.jpg">
-<img height="283" src="../../../images/blog/ef3154c4013bf017f7119135a360a612f38fa196c5d463c68944d2c5ad62be47.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_024.jpg"><img height="283" src="../../../images/blog/a8a1d10ee315d517b51403c224f217530947e4fac1235cdace1222fc8f16cff5.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>				<tr>
-<td class="comment">
-一つひとつ素晴らしい。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-ライブドローイングイベントで描かれた、大きなものもありました。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_051.jpg">
-<img height="283" src="../../../images/blog/1069c3cf94de7b53ff6e3b5fd79c0bb790ba9c5d2a73401313a021616beab2cb.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_029.jpg">
-<img height="283" src="../../../images/blog/776d64c43cedeb04968521d9e2312df72e8367d746d5faf8774aa77ae863cf06.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_032.jpg"><img height="283" src="../../../images/blog/3c0c3aad08078d3e198a361c9eec62d5f6cf711ade534eb45b02d992316c0648.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-カラフルで見ていて楽しいですね。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_030.jpg">
-<img height="283" src="../../../images/blog/8972256ab3d51c7c389aff96a253fb4ba2775975753379fd43709c33811e9b97.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_031.jpg"><img height="283" src="../../../images/blog/e3acc7ca8f832479b7ec5f6bc8786cacab5cef870486028e7a58f04457cc1222.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_141.jpg">
-<img height="283" src="../../../images/blog/07079ff00054deec35b13b02842f748fa87671432ec2f835d32d9c4f856b628b.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_142.jpg"><img height="283" src="../../../images/blog/afd2010b0850ed8c023e68f2057622836cb9a05982afe313e3db238880c6eac6.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-どれも緻密に描かれており、息を呑みます。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_038.jpg">
-<img height="283" src="../../../images/blog/b67964e59a21696cb9be0b5aba61ca7abd04cb1e59964f6d36aee6f7b963b526.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_037.jpg"><img height="283" src="../../../images/blog/81eb227b343a872f003355f3baf37dfd25172ee5afc22f9ef2db3a356d536f3d.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_147.jpg">
-<img height="283" src="../../../images/blog/d22cac05d0550d9baeb5c50205940af8d36b31d599ed37d0a597adfecb804013.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_148.jpg"><img height="283" src="../../../images/blog/ae6e1983a505502b08b79dbf4d80438c6523edf380762d5a1811ef4181fdcccd.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-良書、「カメのきた道」の表紙絵や挿絵じゃないか！<br>
-ちょっとテンションが上がる。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_041.jpg">
-<img height="283" src="../../../images/blog/1332c8fcae914021ef433d27c4133074e17cc1222b8b206ef39faa728e8cc5da.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_042.jpg"><img height="283" src="../../../images/blog/d23cd6c1b52978a64a894953ec82370497d2c566ef2345331fc90eafb74b8aa4.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_045.jpg">
-<img height="283" src="../../../images/blog/758730cc1dc74faccd6770b622c7b8e82f7da99f66d34a4bec607493ec038376.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_043.jpg"><img height="283" src="../../../images/blog/60d80addf5e692381bb14830c342da44b15d0bd1d0a204ad8d98767de36923b6.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-作品に関連した標本も展示されています。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_048.jpg">
-<img height="283" src="../../../images/blog/929f5d74ef311222ca51f3c20cc12cf51e879533c925a6d9d78cb3ce3caac23c.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_049.jpg"><img height="283" src="../../../images/blog/45c3ec72cc4c0f70fdcd3674f2a5aad873d6e0ceeec80a9e84e2be086d0a21b1.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>				<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td class="comment">
-ここはヨロイ竜多め。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_054.jpg">
-<img height="283" src="../../../images/blog/69aba899b323797ebd4a053f001a25343acd1a4c32890ca5ebd5e35b841d2e5a.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_055.jpg"><img height="283" src="../../../images/blog/b926813556ed0456babdabefbd647a87d72eae024c6bc66278c2399db02acd1b.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_050.jpg">
-<img height="283" src="../../../images/blog/68f9bb838e0da11f2046cfe0c05c89a2cb5b2c4f22c5dd03e3ce8ea296aeb9fe.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_053.jpg"><img height="283" src="../../../images/blog/63b611dff552481a49d3139829c5e32c4797e397c761c3c9a61c9396cc6f02da.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>
-<tr>
-<td class="comment">
-修正痕が見えるのは原画ならでは。</td>
-</tr>
-<tr>
-<td class="comment">
-&nbsp;</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_057.jpg">
-<img height="283" src="../../../images/blog/8020cd02a8de3001d04412dfbda24808dc892201c672a285af1aea02cb813a0f.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>				<tr>
-<td class="comment">
-展示室のちょうど折り返し地点で、小田さんの展示はここまで。</td>
-</tr>
-<tr>
-<td class="comment">
-特別展後半戦に行く前に、我が家の小田さんグッズを振り返っておきましょう。</td>
-</tr>
-<tr>
-<td>
-<a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_145.jpg">
-<img height="284" src="../../../images/blog/b6d23936ca3a1ede6700983f664a8151b9f13716a00877231289e0bdb95ffe4b.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a><a href="https://ninjaaquarium.web.fc2.com/blog/img2023_01_06/blog20230325_146.jpg"><img height="284" src="../../../images/blog/bc7f76bf90e1a9b62a2b72d6b1301132c7d0148175105e2bdceaec8bde522d79.webp" width="378" alt="岐阜県博物館特別展 パレオアート作品展（前編）"></a></td>
-</tr>				<tr>
-<td class="comment">
-クリアファイルやカード。<br>
-「カメのきた道」もおススメです。</td>
-</tr>
-<tr>
-<td class="comment">
-<a href="../2023-03-25/">後編に続きます</a>。</td>
+またこんな特別展、お待ちしてます。</td>
 </tr>
 </tbody></table>

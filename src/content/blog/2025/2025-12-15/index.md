@@ -1,9 +1,9 @@
 ---
 title: "いきもにあ2025：海洋堂ブース編"
 date: 2025-12-15
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20251215.html"
-coverImage: "/images/blog/7ec1c34d811e480b131777ccb50dcc1413dc443daea6c462cebf46b40ae54ce6.webp"
+coverImage: "/images/blog/255a8f28421707ff7126fde3fcbc1ae96ef48e809adb17a3a6f5ca1eea62fcf5.webp"
 ---
 
 <table style="width: 100%">
@@ -54,7 +54,7 @@ coverImage: "/images/blog/7ec1c34d811e480b131777ccb50dcc1413dc443daea6c462cebf46
 <tr><td>
 <a href="https://ninjaaquarium.web.fc2.com/blog/img/blog20181202_040.jpg"><img height="212" src="../../../images/blog/63ac44381ed49f8f0fcacf62c455739dce13c622098492e130d2337be8c40709.webp" width="378" alt="いきもにあ2025：海洋堂ブース編"></a></td></tr>
 <tr><td class="comment">&nbsp;</td></tr>
-<tr><td class="comment"><span class="font_small">[参考]<a href="../../2019/2019-12-01-2/">いきもにあ2019</a>の海洋堂ブース<br>
+<tr><td class="comment"><span class="font_small">[参考]<a href="../../2019/2019-12-01/">いきもにあ2019</a>の海洋堂ブース<br>
 マニア向けの根付製品と、一般向けのブラインドボックスフィギュアが並んでおり、幅広いターゲットに対応できる（？）商品展開。</span></td></tr>
 <tr><td>
 <a href="https://ninjaaquarium.web.fc2.com/blog/img2019/20191201_013.jpg">
