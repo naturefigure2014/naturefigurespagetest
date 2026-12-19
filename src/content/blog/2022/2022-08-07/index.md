@@ -3,7 +3,7 @@ title: "京都水族館ほか"
 date: 2022-08-07
 category: note
 legacyPath: "/blog/blog20220807.html"
-coverImage: "/images/blog/c646ad9e3fba48e806e793b94d023c3f3e9464dfe94839e3b46da8320c19f4d7.webp"
+coverImage: "/images/blog/36793c37bb546561e7363deabcfc40aacdfefee59f09c1a29737c1cfe331df46.webp"
 ---
 
 <table style="width: 100%">

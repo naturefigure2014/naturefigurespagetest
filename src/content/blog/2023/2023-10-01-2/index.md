@@ -3,7 +3,7 @@ title: "大町山岳博物館"
 date: 2023-10-01
 category: note
 legacyPath: "/blog/blog20231001_2.html"
-coverImage: "/images/blog/946eafda1d1170d20aafb2ceb1a303c9933b969d0b85293084b857911224f870.webp"
+coverImage: "/images/blog/c39296643d2b1127f7340b8e3e77b240099f8c367ec86d64604d56f483d8261f.webp"
 ---
 
 <table style="width: 100%">

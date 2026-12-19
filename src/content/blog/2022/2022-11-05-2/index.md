@@ -3,7 +3,7 @@ title: "夏休み2022① 福島・アクアマリンふくしま その２"
 date: 2022-11-05
 category: note
 legacyPath: "/blog/blog20221105_2.html"
-coverImage: "/images/blog/a747fa31707ba4f8442eb1423e98fab9209fc82b4acd4b6068916484aa0600bf.webp"
+coverImage: "/images/blog/df3229dc2502271c373756529b3305ad49d1939e780e45dbdd56c0a9ac018a24.webp"
 ---
 
 <table style="width: 100%">

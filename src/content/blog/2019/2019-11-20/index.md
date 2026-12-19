@@ -3,7 +3,7 @@ title: "山梨へ"
 date: 2019-11-20
 category: note
 legacyPath: "/blog/blog20191120.html"
-coverImage: "/images/blog/bb97e3af7fc42fd203595c082b6e8d8992855a6bdd5def63677027eb088ad3e6.webp"
+coverImage: "/images/blog/751e1fae39e2bc772c686e41f8116bb02e6b7ad657bb2c49bb7f4fac6454538d.webp"
 ---
 
 <table style="width: 100%">

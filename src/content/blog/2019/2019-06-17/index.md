@@ -3,7 +3,7 @@ title: "大哺乳類展２ その３"
 date: 2019-06-17
 category: note
 legacyPath: "/blog/blog20190617.html"
-coverImage: "/images/blog/2b48eccce4e4904c5e44d2a162e095663c3759c6311a764e2ea2998ca7b8b79a.webp"
+coverImage: "/images/blog/8592ef527ac7b461f36cb75f32cbf1fb430840b1b532dbf52e8b8b4f78e1258e.webp"
 ---
 
 <table style="width: 100%">

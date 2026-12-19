@@ -3,7 +3,7 @@ title: "海洋堂と恐竜フィギュア展：常設展示"
 date: 2024-09-21
 category: note
 legacyPath: "/blog/blog20240921.html"
-coverImage: "/images/blog/ce3d710a0efcb2b2dc15e58d9840be922256351501bc85d76767a2e4946ce906.webp"
+coverImage: "/images/blog/80de3224c177c719256ea5ff80a15ff9a10f2f41460faec4844a95b5e0ebe10d.webp"
 ---
 
 <table style="width: 100%">

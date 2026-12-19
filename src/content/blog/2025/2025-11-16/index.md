@@ -3,7 +3,7 @@ title: "いのちめぐる冒険"
 date: 2025-11-16
 category: note
 legacyPath: "/blog/blog20251116.html"
-coverImage: "/images/blog/ceae9048d36f69a0e4e6ce88bebc8a81e281ab089324ca5731dbc155f2a0cecf.webp"
+coverImage: "/images/blog/c2793583a8ad7dbb4f7c0508a0c936c5db9587cbc5d4bca7a5a08499dd1362ef.webp"
 ---
 
 <table style="width: 100%">

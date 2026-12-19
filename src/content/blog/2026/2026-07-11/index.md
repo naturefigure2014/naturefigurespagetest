@@ -3,7 +3,7 @@ title: "さらば海洋堂ホビーランド"
 date: 2026-07-11
 category: note
 legacyPath: "/blog/blog20260711.html"
-coverImage: "/images/blog/8d77994c1dbe29b7787e957d945d551ea00d9ff22998452c2dd6a941cb1c6f3d.webp"
+coverImage: "/images/blog/1411d5cd96a1a6144b5704209b5238795497a7cae6d4456349fd15ffa311b86f.webp"
 ---
 
 <table style="width: 100%">

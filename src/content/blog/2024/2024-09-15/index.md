@@ -3,7 +3,7 @@ title: "海洋堂と恐竜フィギュア展：荒木先生のトークショー
 date: 2024-09-15
 category: note
 legacyPath: "/blog/blog20240915.html"
-coverImage: "/images/blog/7cd27f9a6c278096a68731487aaab6c89c60d58374ab1bf10c9b18180d5d6eb5.webp"
+coverImage: "/images/blog/2f12a8a7e233c62d6e6e9ac31633cff9cba5ff630c84c1039eecc8bccfe93189.webp"
 ---
 
 <table style="width: 100%">

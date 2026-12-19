@@ -3,7 +3,7 @@ title: "岐阜県博物館の恐竜たち"
 date: 2022-08-17
 category: note
 legacyPath: "/blog/blog20220817_2.html"
-coverImage: "/images/blog/d8b72f2f0138dd26cd408e14a3b201218bd83f5f93493fda273c8f7d5ace8d55.webp"
+coverImage: "/images/blog/383dfc0bbf77d2cd157494959a8354f2933aca458271d35f00b994d59d3f92ab.webp"
 ---
 
 <table style="width: 100%">

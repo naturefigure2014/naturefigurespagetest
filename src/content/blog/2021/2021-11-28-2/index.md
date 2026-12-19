@@ -3,7 +3,7 @@ title: "静岡② 伊豆ジオパークめぐりとiZoo"
 date: 2021-11-28
 category: note
 legacyPath: "/blog/blog20211128_2.html"
-coverImage: "/images/blog/50de10016096d55489be7dfab1ae5fa02dd40f741b506a5149b219147b026eab.webp"
+coverImage: "/images/blog/e92f54ad979f936bb886e265c08eebd9df4daf3ca0289224d113fbe2a9f5605e.webp"
 ---
 
 <table style="width: 100%">

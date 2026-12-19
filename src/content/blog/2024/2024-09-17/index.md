@@ -3,7 +3,7 @@ title: "海洋堂と恐竜フィギュア展：恐竜大行進"
 date: 2024-09-17
 category: note
 legacyPath: "/blog/blog20240917.html"
-coverImage: "/images/blog/d99bc7557c37dc814984e1d8b43c1cca1e1f8075a1b65e789c1a9af199c907ac.webp"
+coverImage: "/images/blog/718edf271d7109c5b55f0126a75df207d7e0a6254bd230bf5ef39b8985b400ec.webp"
 ---
 
 <table style="width: 100%">

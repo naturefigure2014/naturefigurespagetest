@@ -3,7 +3,7 @@ title: "福井から恐竜たちがやってきた"
 date: 2023-03-04
 category: note
 legacyPath: "/blog/blog20230304.html"
-coverImage: "/images/blog/73dff3a006acf344a0205382328d7108563ee9dfcbc583b699da3a10cb780b98.webp"
+coverImage: "/images/blog/5d247bc260c4c27b94d14574b4ac04a18a9e432bf1ba6d3eb4d7022d1d8a4a3f.webp"
 ---
 
 <table style="width: 100%">

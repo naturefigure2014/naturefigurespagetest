@@ -3,7 +3,7 @@ title: "「ナゴヤレプタイルズワールド 2016」"
 date: 2016-09-24
 category: note
 legacyPath: "/blog/blog20160924_2.html"
-coverImage: "/images/blog/5edc7957a713e9eb4cfbd0997f912a5306f1eb5bb3ce64911114605748620e41.webp"
+coverImage: "/images/blog/46fb500f6658e05a47001775b176af01b7082410a624a45d73c840395c544fc5.webp"
 ---
 
 <table width="100%">

@@ -3,7 +3,7 @@ title: "作業環境を整えよう その２ 【モーターツール編】"
 date: 2020-03-28
 category: note
 legacyPath: "/blog/blog20200328.html"
-coverImage: "/images/blog/e0ba35c243512134811e0dcca62996ca45da5d02d08c80c2c22849424753a179.webp"
+coverImage: "/images/blog/9d33df36dd883e6e10771637074890b9b19f0ac43bd1c78f01e9e02f57452138.webp"
 ---
 
 <table style="width: 100%">

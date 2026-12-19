@@ -3,7 +3,7 @@ title: "名古屋・ジュラシック大恐竜展"
 date: 2021-10-01
 category: note
 legacyPath: "/blog/blog20211001.html"
-coverImage: "/images/blog/02d282b1012df46f4814519dcbb5a2ba65f78ecb78a77fbeb4084f07337b807f.webp"
+coverImage: "/images/blog/06e6d0715412d0dfcbf7e65209da0cb480ebeefcccff7a9bd0a28d1242d2bb3c.webp"
 ---
 
 <table style="width: 100%">

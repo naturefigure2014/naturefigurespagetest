@@ -3,7 +3,7 @@ title: "展覧会 岡本太郎"
 date: 2023-04-12
 category: note
 legacyPath: "/blog/blog20230412.html"
-coverImage: "/images/blog/57a00003044b6c9d460a3d9934e7805f02f59a3061668a082166546b7203c2dd.webp"
+coverImage: "/images/blog/65f03a2be2c3423b6853c530ab91c77dc9ec8fd7dcc5eb8dd4dd19f0822c5b8f.webp"
 ---
 
 <table style="width: 100%">

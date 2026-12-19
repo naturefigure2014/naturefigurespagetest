@@ -3,7 +3,7 @@ title: "古田悟郎のいきもの展：爬虫類など"
 date: 2025-11-25
 category: note
 legacyPath: "/blog/blog20251125.html"
-coverImage: "/images/blog/3432c44d12ba39fd2507fde0e5c583d053d47e98dc79f7394e2082a0fa47f718.webp"
+coverImage: "/images/blog/cac551da71caca3e0b6220a59b8f956bcec4b3a760d97ca48fcf5e176f773542.webp"
 ---
 
 <table style="width: 100%">

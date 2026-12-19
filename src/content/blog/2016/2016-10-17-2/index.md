@@ -3,7 +3,7 @@ title: "京都・大阪旅行② 恐竜博2016"
 date: 2016-10-17
 category: "museum"
 legacyPath: "/blog/blog20161017_2.html"
-coverImage: "/images/blog/33289e1376348fa1cbd31e87cd61f5f5bbe5bc854d79a523e050a2ffccc401e6.webp"
+coverImage: "/images/blog/f4f97b03c8867fc3f366b5d7db1c885cc6ea1b43f1378039a4fcd1613a05ee0c.webp"
 ---
 
 <table style="width: 100%">

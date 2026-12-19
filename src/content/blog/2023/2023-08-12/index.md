@@ -3,7 +3,7 @@ title: "「サメ博士の部屋」とサメの歯ガチャ"
 date: 2023-08-12
 category: note
 legacyPath: "/blog/blog20230812.html"
-coverImage: "/images/blog/a0fbb480149d64b84b7f4a67dc3d7ea2c0031cb807ff54d138bb624c7d9dac9d.webp"
+coverImage: "/images/blog/5ee1297dcef8559a3e3d8d28d0e81898e255f9ae1dcb4cf85a5b6ef19ee2381d.webp"
 ---
 
 <table style="width: 100%">

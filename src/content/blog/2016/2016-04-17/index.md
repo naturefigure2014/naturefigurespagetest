@@ -3,7 +3,7 @@ title: "コレクション大量入手！"
 date: 2016-04-17
 category: note
 legacyPath: "/blog/blog20160417.html"
-coverImage: "/images/blog/3e2291d3b9d2d8099290083fd8f6a296ae647542136ee1fc3a8aa196d845efb2.webp"
+coverImage: "/images/blog/7a7ad9627551d1a9b811f83502b8bac439af9eced9a681090f13e3910ece4d28.webp"
 ---
 
 <table style="width: 100%">

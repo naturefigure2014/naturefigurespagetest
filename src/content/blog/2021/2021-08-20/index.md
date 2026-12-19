@@ -3,7 +3,7 @@ title: "夏休み2021③ 高知・足摺エリア＆海洋堂ホビー館四万�
 date: 2021-08-20
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20210820.html"
-coverImage: "/images/blog/50cd83123900d1b96b4f790d7e1d8f772674bf936e6c20c6da60926f63563137.webp"
+coverImage: "/images/blog/3560384baf5a907371351deca92a9e4815105ca5db2d4a25daba11026ec2a6ec.webp"
 ---
 
 <table style="width: 100%">

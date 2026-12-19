@@ -3,7 +3,7 @@ title: "いきもにあ2022"
 date: 2022-12-18
 category: event
 legacyPath: "/blog/blog20221218.html"
-coverImage: "/images/blog/c7b9571e6b7a283a704934022f74e2e469292e6e13f12587dec4340249f4a02e.webp"
+coverImage: "/images/blog/60629cf139bc271036dd5fb51f6859821ff0bf533447525390d0d81612fd4ec3.webp"
 ---
 
 <table style="width: 100%">

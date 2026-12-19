@@ -3,7 +3,7 @@ title: "フィギュアで日本一周"
 date: 2021-12-18
 category: note
 legacyPath: "/blog/blog20211218_2.html"
-coverImage: "/images/blog/63ab2162044536d27cca1df2bf85f6300f3014330585a743c14b38dae64870ff.webp"
+coverImage: "/images/blog/c2428aac5e70dbf02722907b9b9feab32cb47d6bffc31e37c48c3e5e9e407e11.webp"
 ---
 
 <table style="width: 100%">

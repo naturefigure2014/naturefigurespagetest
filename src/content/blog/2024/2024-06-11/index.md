@@ -3,7 +3,7 @@ title: "下関市立しものせき水族館「海響館」：シロナガスク
 date: 2024-06-11
 category: note
 legacyPath: "/blog/blog20240611.html"
-coverImage: "/images/blog/bcb8386c1b1ec56dba3b714dfd0dd2663887d66ac744a800e67be0b532e705fc.webp"
+coverImage: "/images/blog/cb96a76e885b8b758635dd7c685ee9c3429e0905fc057ae8e33c2307a722e467.webp"
 ---
 
 <table style="width: 100%">

@@ -3,7 +3,7 @@ title: "松村しのぶ特別展：ホビーロビー門真編"
 date: 2025-10-02
 category: note
 legacyPath: "/blog/blog20251002.html"
-coverImage: "/images/blog/27187509ce92f23ed36317327a3fc763a223b8ed911048fa5c147c92a0ae255f.webp"
+coverImage: "/images/blog/2b5fc3b27efbfc7a1cbe933ce56c3400efce8f5bb0ee34b67fc144bf02a53b92.webp"
 ---
 
 <table style="width: 100%">

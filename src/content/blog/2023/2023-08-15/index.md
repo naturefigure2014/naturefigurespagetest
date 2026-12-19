@@ -3,7 +3,7 @@ title: "ムラサキオカヤドカリ"
 date: 2023-08-15
 category: note
 legacyPath: "/blog/blog20230815.html"
-coverImage: "/images/blog/60337e7a0355d9f7151d0ce3dd626129735cfba6af03c377ddd3f2ef4d41fa5f.webp"
+coverImage: "/images/blog/fff6fc771384fe210740624061a0fbcd0edc9376fb273461ef7f4cb868d7823b.webp"
 ---
 
 <table style="width: 100%">

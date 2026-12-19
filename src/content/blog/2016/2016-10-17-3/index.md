@@ -3,7 +3,7 @@ title: "京都・大阪旅行③ 海洋堂ホビーロビー門真"
 date: 2016-10-17
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20161017_3.html"
-coverImage: "/images/blog/4a8e9e950ca6e7338aab68f3841a4603e7668c6496641b15e0f21248345069dd.webp"
+coverImage: "/images/blog/ed3ebf554083765b2184298249ffb03a2b4a20de3b3969c285b57c711c36c74f.webp"
 ---
 
 <table style="width: 100%">

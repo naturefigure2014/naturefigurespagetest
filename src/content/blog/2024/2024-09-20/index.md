@@ -3,7 +3,7 @@ title: "海洋堂と恐竜フィギュア展：まだまだ続く作品たち"
 date: 2024-09-20
 category: note
 legacyPath: "/blog/blog20240920.html"
-coverImage: "/images/blog/1a71f1b194438b851a803520bd15ec0767f8e05b92f242d9859b4fe0d37802ef.webp"
+coverImage: "/images/blog/da25587041215eb14fac088ec2d5ce87560ffa1959de82e14aa9a3b6df6ca663.webp"
 ---
 
 <table style="width: 100%">

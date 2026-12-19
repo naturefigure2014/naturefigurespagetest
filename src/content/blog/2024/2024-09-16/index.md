@@ -3,7 +3,7 @@ title: "海洋堂と恐竜フィギュア展：ガレージキットたち"
 date: 2024-09-16
 category: note
 legacyPath: "/blog/blog20240916.html"
-coverImage: "/images/blog/fcc7652762b46491ddfd8524b2954d90866c4d0a2cc275ddc45410c1be1b9637.webp"
+coverImage: "/images/blog/9f1d15008f69d8f359e91336828363ab940be70a3103680b02a013a3129937cf.webp"
 ---
 
 <table style="width: 100%">

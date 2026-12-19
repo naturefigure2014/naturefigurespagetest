@@ -3,7 +3,7 @@ title: "ネイチャーテクニカラー、お待ちかねの新作"
 date: 2017-03-13
 category: note
 legacyPath: "/blog/blog20170313.html"
-coverImage: "/images/blog/707ab73fd6dc559bcd878c13e127e10b244051567cd0fe65b8416a42cf73790e.webp"
+coverImage: "/images/blog/50a9187ed1c93d44fe7e78b399c0d8aaa0edb8b2684279ff1c41169dd8d41223.webp"
 ---
 
 <table width="100%">

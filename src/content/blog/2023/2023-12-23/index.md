@@ -3,7 +3,7 @@ title: "兵庫県立歴史博物館 海洋堂と博物館 ：博物館フィギ�
 date: 2023-12-23
 category: note
 legacyPath: "/blog/blog20231223.html"
-coverImage: "/images/blog/332a30543a748fb3413c6f3a2cf66776dacb442933739f594c4451f18653f5c4.webp"
+coverImage: "/images/blog/6d04a9adb08e4e5e3d2a43d8a8609a54a4de417a18976464a8fb7d9fbd10509e.webp"
 ---
 
 <table style="width: 100%">

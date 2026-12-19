@@ -3,7 +3,7 @@ title: "アクアトト企画展 新ヒキガエルのすすめ"
 date: 2023-03-12
 category: note
 legacyPath: "/blog/blog20230312.html"
-coverImage: "/images/blog/52d094cfea05a475fe41832c0c0a1554cadd9f933e37b493dcf7338a4da628c5.webp"
+coverImage: "/images/blog/7b86db8a0eb06e33868bb4ec13fbcc91e548966787f5c1bff643e30222cf343e.webp"
 ---
 
 <table style="width: 100%">

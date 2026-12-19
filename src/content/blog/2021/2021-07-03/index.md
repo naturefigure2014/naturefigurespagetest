@@ -3,7 +3,7 @@ title: "海洋堂ホビーランド その１"
 date: 2021-07-03
 category: outing
 legacyPath: "/blog/blog20210703_1.html"
-coverImage: "/images/blog/35d33a34e484ba484f922f203233af6120a93c8554d311e867519adc63cab48d.webp"
+coverImage: "/images/blog/16038713614c57314eb848a36427bdc4f2cd249734b133f2cf9a31d399cc7e14.webp"
 ---
 
 <table style="width: 100%">

@@ -3,7 +3,7 @@ title: "夏休み2022③仙台うみの杜水族館 その2"
 date: 2022-11-27
 category: note
 legacyPath: "/blog/blog20221127_2.html"
-coverImage: "/images/blog/66d08116bdb2503d6965fa253f0170a1cfca8961b332d3f1ccee450619951a92.webp"
+coverImage: "/images/blog/efb44349ecd798ade78f01a94c4117ee6cbcc9553c33f4b161dbfec130d52a56.webp"
 ---
 
 <table style="width: 100%">

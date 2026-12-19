@@ -3,7 +3,7 @@ title: "アニマルペイント2020コンテスト受賞しました"
 date: 2020-10-11
 category: note
 legacyPath: "/blog/blog20201011.html"
-coverImage: "/images/blog/c1375e9063874cbb6d8be9011ff84ee9248e3cddb2b6aaa2a175f764693cdb43.webp"
+coverImage: "/images/blog/5a4af2747edfddb38de9172ee3f1145f9b096b2dd16d509e73108e5bd110ebee.webp"
 ---
 
 <table style="width: 100%">

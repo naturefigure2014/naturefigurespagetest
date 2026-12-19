@@ -3,7 +3,7 @@ title: "松村しのぶ特別展：デザイン画編"
 date: 2025-09-18
 category: note
 legacyPath: "/blog/blog20250918.html"
-coverImage: "/images/blog/9defa409bab5408ee6872e1bff24dc38c6ee0dfb0a97ef6684f4458c5e4448dc.webp"
+coverImage: "/images/blog/26279584d3f345f1a15aade9bc7f4161449de06a3a834810a616e9e2938f59fd.webp"
 ---
 
 <table style="width: 100%">

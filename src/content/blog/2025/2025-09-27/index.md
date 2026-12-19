@@ -3,7 +3,7 @@ title: "松村しのぶ特別展：過去の製品編"
 date: 2025-09-27
 category: note
 legacyPath: "/blog/blog20250927.html"
-coverImage: "/images/blog/6acc605e6ec108d8e8582c71ce2b47a10251d7a6769b94bef873bc418ea40abf.webp"
+coverImage: "/images/blog/53a9cf987bdb32aebb6ed7cee4efa2eff887f6c9aa2635fda10fe6d204eac802.webp"
 ---
 
 <table style="width: 100%">

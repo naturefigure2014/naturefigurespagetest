@@ -3,7 +3,7 @@ title: "琵琶湖博物館 ヨコエビと修理中のナマズ水槽"
 date: 2024-05-26
 category: note
 legacyPath: "/blog/blog20240526.html"
-coverImage: "/images/blog/dd5507a8555c393eb60195b89fe451d9f42dc6591cf4cda834a3a56acaef798e.webp"
+coverImage: "/images/blog/44de42520deb639cd57e1931227e88b9c389f370add8713d80e08fa34b7b67c7.webp"
 ---
 
 <table style="width: 100%">

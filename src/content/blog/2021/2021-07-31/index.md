@@ -3,7 +3,7 @@ title: "夏休み2021① 香川・四国水族館、銭型砂絵"
 date: 2021-07-31
 category: note
 legacyPath: "/blog/blog20210731.html"
-coverImage: "/images/blog/79bd3c5a2aeba42414bbc201fd31e70018a870d3a865a10ab0d9499b324fd952.webp"
+coverImage: "/images/blog/745f09ebf52eabdcb4cd318c7920813076f3a72754fb30cd5162a891bb685fc6.webp"
 ---
 
 <table style="width: 100%">

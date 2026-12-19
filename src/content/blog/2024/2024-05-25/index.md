@@ -3,7 +3,7 @@ title: "琵琶湖博物館 古代ゾウと琵琶湖の自然"
 date: 2024-05-25
 category: note
 legacyPath: "/blog/blog20240525.html"
-coverImage: "/images/blog/cbd50503dde537d355c46be5ddc510b86ba3b881a5494a4dc5a8d567206d2bce.webp"
+coverImage: "/images/blog/9ae4c4874810735554cab30ae3aba87f07440f6b48379c705c9684b77d4cebc3.webp"
 ---
 
 <table style="width: 100%">

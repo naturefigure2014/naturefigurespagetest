@@ -3,7 +3,7 @@ title: "2020年のコレクション総括"
 date: 2020-12-29
 category: "figure-info"
 legacyPath: "/blog/blog20201229.html"
-coverImage: "/images/blog/7935719b8bf5a12bc1406c279eda8474594ab1bf6bfeb9014e97644d3937b005.webp"
+coverImage: "/images/blog/27f38763e5213fdedeb9006afd70fa49e70af85941113b01bf70156fb068fd9f.webp"
 ---
 
 <table style="width: 100%">

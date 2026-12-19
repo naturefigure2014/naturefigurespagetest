@@ -3,7 +3,7 @@ title: "ライチョウに会いに行く"
 date: 2023-10-01
 category: note
 legacyPath: "/blog/blog20231001.html"
-coverImage: "/images/blog/975097b6e155fcfc9886de998ac307fb455c8dde1be8b27b9d037f2398534240.webp"
+coverImage: "/images/blog/3d6f52dbe50e40e7df6a95c77294838c35f459b0596a7395861aac9e2d627d07.webp"
 ---
 
 <table style="width: 100%">

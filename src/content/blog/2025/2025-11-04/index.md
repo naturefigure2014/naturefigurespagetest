@@ -3,7 +3,7 @@ title: "いのち球"
 date: 2025-11-04
 category: note
 legacyPath: "/blog/blog20251104.html"
-coverImage: "/images/blog/ceae9048d36f69a0e4e6ce88bebc8a81e281ab089324ca5731dbc155f2a0cecf.webp"
+coverImage: "/images/blog/f22103da5c1bf64bcac39a7b1b0b1404e17a00cabd7f90702c7eb65e708ab303.webp"
 ---
 
 <table style="width: 100%">

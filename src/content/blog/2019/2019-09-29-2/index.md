@@ -3,7 +3,7 @@ title: "絶滅動物研究所 その２"
 date: 2019-09-29
 category: "museum"
 legacyPath: "/blog/blog20190929_2.html"
-coverImage: "/images/blog/124ac02a63f2e9a00f7f71c95c7d1655854fd48bf8df45c471c96a48272ae072.webp"
+coverImage: "/images/blog/89ba07cdfc86a3d0c5806487dde8ddcc47cb1d8bfe294481b2f7784fde044a92.webp"
 ---
 
 <table style="width: 100%">

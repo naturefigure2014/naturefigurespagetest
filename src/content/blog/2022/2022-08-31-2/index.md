@@ -3,7 +3,7 @@ title: "わけあって絶滅しました。展 【フィギュア編】"
 date: 2022-08-31
 category: outing
 legacyPath: "/blog/blog20220831_2.html"
-coverImage: "/images/blog/ec0a77ff8f40e9618f6bf98b0973d366812b650c98cd45c980bd3edee2ba3320.webp"
+coverImage: "/images/blog/c1cf09b8bc545a557c24f477a1dfff55868b95933793950958036121e2e83626.webp"
 ---
 
 <table style="width: 100%">

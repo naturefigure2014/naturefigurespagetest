@@ -3,7 +3,7 @@ title: "2022年のコレクション総括"
 date: 2022-12-31
 category: note
 legacyPath: "/blog/blog20221231.html"
-coverImage: "/images/blog/8d295b5d0fe05105e4172048ecc3005944743bdcfe5c2d1e57f98b27791f3861.webp"
+coverImage: "/images/blog/77b18c321b421bacc3f5b7c3f716f71d4da936f4ec10ae81daa260086701b599.webp"
 ---
 
 <table style="width: 100%">
