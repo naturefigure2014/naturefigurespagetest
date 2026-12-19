@@ -3,7 +3,7 @@ title: "松村しのぶ特別展：ネイチャーテイルズペイントマス
 date: 2025-09-13
 category: note
 legacyPath: "/blog/blog20250913.html"
-coverImage: "/images/blog/7952569f0957b4a5309ad62eafe984cec4af3a41c0f8ad12a21b46b7ad6ff799.webp"
+coverImage: "/images/blog/0960b164cea7ced31d96d2441dd1efb062ba6a2aff8b6681e12aefe49feed453.webp"
 ---
 
 <table style="width: 100%">

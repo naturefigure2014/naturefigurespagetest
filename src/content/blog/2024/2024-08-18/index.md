@@ -3,7 +3,7 @@ title: "道の駅 キラメッセ室戸"
 date: 2024-08-18
 category: note
 legacyPath: "/blog/blog20240818.html"
-coverImage: "/images/blog/8d72b4522ca49a7cf7f5b9f3d8b0809096ffc39bcd85c6bf81018c237241715c.webp"
+coverImage: "/images/blog/642ad08b70050fcfa86bcb2e23cae4d3f8f1433b66cac34fb8f5ed930585f8e1.webp"
 ---
 
 <table style="width: 100%">

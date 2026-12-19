@@ -3,7 +3,7 @@ title: "静岡① 東海大学海洋学部博物館と三保の松原"
 date: 2021-11-27
 category: note
 legacyPath: "/blog/blog20211127.html"
-coverImage: "/images/blog/745df45547f8d3f9c98a7f060ab32663fc3dc2b307da4e7a56506ed10bf84e54.webp"
+coverImage: "/images/blog/751871254f0724ee83fea8466648a36cd9ece70b37db02cfeeb904e364b52067.webp"
 ---
 
 <table style="width: 100%">

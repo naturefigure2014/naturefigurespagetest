@@ -3,7 +3,7 @@ title: "海洋堂ホビー館四万十：松村さんの作品編"
 date: 2024-08-24
 category: note
 legacyPath: "/blog/blog20240824.html"
-coverImage: "/images/blog/e6f70a168ec0cdebca6df2ea17e3266262c0b02af2ed4d75b1083c58908a4e8e.webp"
+coverImage: "/images/blog/01f219858bd334cc34786fb006d47f7b198dec96c9c1510acb449ee66886fb37.webp"
 ---
 
 <table style="width: 100%">

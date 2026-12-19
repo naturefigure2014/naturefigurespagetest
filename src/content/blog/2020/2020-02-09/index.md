@@ -3,7 +3,7 @@ title: "【レポ】ワンフェス2020冬 その１"
 date: 2020-02-09
 category: event
 legacyPath: "/blog/blog20200209.html"
-coverImage: "/images/blog/3ba0c5c170aa2ceb5a9da12be800eab654ecf445d3c1ecd699709a59644f649b.webp"
+coverImage: "/images/blog/895405c6a2230f84b8e2f818a6c2de9d487e518a111a942fe3f3ae071bc379f1.webp"
 ---
 
 <table style="width: 100%">

@@ -3,7 +3,7 @@ title: "「海洋堂2019福箱（福袋） 着弾」"
 date: 2019-01-09
 category: note
 legacyPath: "/blog/blog20190109.html"
-coverImage: "/images/blog/c9e31263bceee2e53f6839e6ed9e784fee7d6fa38b9a5d0adb58cd9eaa4ee6dc.webp"
+coverImage: "/images/blog/503afecd87e074ee7c651d5181e5519e9e6557778077b4a1d1e594993f8462cc.webp"
 ---
 
 <table style="width: 100%">

@@ -3,7 +3,7 @@ title: "海洋堂ホビー館四万十：「海洋堂の軌跡」編"
 date: 2024-08-20
 category: note
 legacyPath: "/blog/blog20240820.html"
-coverImage: "/images/blog/8f7527d9771f0640c987eb154ede656916cf618c9000853d88a0cf530dd8af14.webp"
+coverImage: "/images/blog/c958519db7aceebaaf39c39caa9e7fe78d42fa8a783d979f9de2f5cad441c17c.webp"
 ---
 
 <table style="width: 100%">

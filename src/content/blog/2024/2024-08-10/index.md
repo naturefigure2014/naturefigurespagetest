@@ -3,7 +3,7 @@ title: "赤目滝水族館"
 date: 2024-08-10
 category: note
 legacyPath: "/blog/blog20240810.html"
-coverImage: "/images/blog/6ca8a7355223416633147a3ecf4db2b2a22161ffea9cd902b2a31764f0b2a530.webp"
+coverImage: "/images/blog/6ed6ee60a05771aa67625df8c9ae924e686e4dabd610853db36866ddca8785db.webp"
 ---
 
 <table style="width: 100%">

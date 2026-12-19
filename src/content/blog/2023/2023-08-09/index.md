@@ -3,7 +3,7 @@ title: "由布島"
 date: 2023-08-09
 category: note
 legacyPath: "/blog/blog20230809.html"
-coverImage: "/images/blog/cc5dec39c6c659ac3b8fb6083e2af554e61bf8c084ed51589799e235fdc60792.webp"
+coverImage: "/images/blog/7c3a54fa73f53f866c8e5c11d11f32dfe888717d6c5034f95dbd24ac27a1f22e.webp"
 ---
 
 <table style="width: 100%">

@@ -3,7 +3,7 @@ title: "愛媛県美術館 海洋堂展：松村さんのスケッチ編"
 date: 2023-11-15
 category: note
 legacyPath: "/blog/blog20231115.html"
-coverImage: "/images/blog/f216aa0dbfc718f96d6378838cc686bf6592a3f69650f800cd03ecf552f332ce.webp"
+coverImage: "/images/blog/24f3b731586f00fd4b700a9919d6d5ccff66aaff407b595ccf41d56714080af3.webp"
 ---
 
 <table style="width: 100%">

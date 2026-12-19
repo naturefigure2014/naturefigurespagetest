@@ -3,7 +3,7 @@ title: "「春休みその6(終)：フィギュアミュージアム黒壁ふた
 date: 2017-04-01
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20170401.html"
-coverImage: "/images/blog/38edf7bc63af3459ddbbeaf4a51e6dfd2a2f55475f74f9cf233c066f844a89d3.webp"
+coverImage: "/images/blog/a12358ada9112cba6f618df336af40f925f4b35c14918ea5cd6e1d53cb411cc9.webp"
 ---
 
 <table style="width: 100%">

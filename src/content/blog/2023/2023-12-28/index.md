@@ -3,7 +3,7 @@ title: "特別展 ネコ -にゃんと！クールなハンターたち-"
 date: 2023-12-28
 category: note
 legacyPath: "/blog/blog20231228.html"
-coverImage: "/images/blog/1bead4b4806dada7a8ba04c5e5973905804a6ef28d67adef239158d6a58b4b5e.webp"
+coverImage: "/images/blog/e94474b3cf27f8b8ce907ebec6fcc238a2e1d226c5ca1c7ad9c2f664decf5da2.webp"
 ---
 
 <table style="width: 100%">

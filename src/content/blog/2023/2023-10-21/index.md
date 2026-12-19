@@ -3,7 +3,7 @@ title: "化石ハンター展（大阪会場）"
 date: 2023-10-21
 category: note
 legacyPath: "/blog/blog20231021.html"
-coverImage: "/images/blog/fc952571d0c78a14b4a10d30a26780c9ab27202046a170fcd4f709fb0442fbbd.webp"
+coverImage: "/images/blog/61936c76b87973cd986d803b4fd417cd043d0f5e3b4d6db6977fdcf1bf9e7bcb.webp"
 ---
 
 <table style="width: 100%">

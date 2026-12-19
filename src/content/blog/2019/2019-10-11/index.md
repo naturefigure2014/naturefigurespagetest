@@ -3,7 +3,7 @@ title: "ぶりくら2019と限定フィギュア"
 date: 2019-10-11
 category: event
 legacyPath: "/blog/blog20191011.html"
-coverImage: "/images/blog/6bac54da60dedc1420e86497e1919488daa9db9634f1c63ba542c18842eb1986.webp"
+coverImage: "/images/blog/0359b454e67334072d0fbbe5890340890ae9245b2db60f3670c33baf55890812.webp"
 ---
 
 <table style="width: 100%">

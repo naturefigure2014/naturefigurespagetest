@@ -3,7 +3,7 @@ title: "「天王寺ガチャ発売記念、てんず～いきものフェス、
 date: 2018-09-23
 category: event
 legacyPath: "/blog/blog20180923.html"
-coverImage: "/images/blog/8ca86aa2a17243f38ddc9187334043ad1de4c356c35eb5e67ae7957de9afcd54.webp"
+coverImage: "/images/blog/e951a4b01ea166b3b93ee49ab619d86686e1fc50b2f55a3eb928d6d674ee482a.webp"
 ---
 
 <table style="width: 100%">

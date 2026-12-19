@@ -3,7 +3,7 @@ title: "三重県総合博物館"
 date: 2023-09-24
 category: note
 legacyPath: "/blog/blog20230924.html"
-coverImage: "/images/blog/bb2e2f644600bc306ee5685ff66d1bd1fa20766983bca96a8d016f01dd63e19e.webp"
+coverImage: "/images/blog/95509cd6bac8862176ab82b58ec50a89fc0798c9cf9bceac102623c99b17edef.webp"
 ---
 
 <table style="width: 100%">

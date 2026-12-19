@@ -3,7 +3,7 @@ title: "愛媛県美術館 海洋堂展：松村さんの造形作品編"
 date: 2023-11-16
 category: note
 legacyPath: "/blog/blog20231116.html"
-coverImage: "/images/blog/1ba392c28a53c337d3b6dfe63b13ba733e350c0dc41773bb44d986152e8f7abb.webp"
+coverImage: "/images/blog/7844a2d7986bfe3150b4dca04e82aa8ee47b0a4d6c7b720ccee1d004e37fdbe0.webp"
 ---
 
 <table style="width: 100%">

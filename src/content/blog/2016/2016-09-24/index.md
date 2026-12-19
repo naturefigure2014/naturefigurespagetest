@@ -3,7 +3,7 @@ title: "「9月21日・22日 研究室旅行」"
 date: 2016-09-24
 category: note
 legacyPath: "/blog/blog20160924.html"
-coverImage: "/images/blog/cdd90406d74c2500dc72d7fbfec316a05aa34839103626d117c599bc9a7432b5.webp"
+coverImage: "/images/blog/5d6eada6af47e6d6d7fc91e2f6aa103ddcbbf6963e3e526111a27b72e2236759.webp"
 ---
 
 <table width="100%">

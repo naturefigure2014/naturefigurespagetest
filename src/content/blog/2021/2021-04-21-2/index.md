@@ -3,7 +3,7 @@ title: "終わる施設①志摩マリンランド編 その２"
 date: 2021-04-21
 category: "zoo-aquarium"
 legacyPath: "/blog/blog20210421_2.html"
-coverImage: "/images/blog/75c1f4bc7f772075f0d8dc5f867a29024f8c0788247273683425abbb433148b9.webp"
+coverImage: "/images/blog/4aef564a70f1286397586fc37b8bddab39c1713d34757715995756618044cc50.webp"
 ---
 
 <table style="width: 100%">

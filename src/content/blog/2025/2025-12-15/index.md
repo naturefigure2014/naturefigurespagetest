@@ -3,7 +3,7 @@ title: "いきもにあ2025：海洋堂ブース編"
 date: 2025-12-15
 category: note
 legacyPath: "/blog/blog20251215.html"
-coverImage: "/images/blog/7ec1c34d811e480b131777ccb50dcc1413dc443daea6c462cebf46b40ae54ce6.webp"
+coverImage: "/images/blog/255a8f28421707ff7126fde3fcbc1ae96ef48e809adb17a3a6f5ca1eea62fcf5.webp"
 ---
 
 <table style="width: 100%">

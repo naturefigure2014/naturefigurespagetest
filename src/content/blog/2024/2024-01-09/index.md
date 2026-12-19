@@ -3,7 +3,7 @@ title: "滋賀サファリ博物館"
 date: 2024-01-09
 category: note
 legacyPath: "/blog/blog20240109.html"
-coverImage: "/images/blog/c5d451342d78afd3bee62c181ca80af3b69582ecf02369215a667ecdadf6935f.webp"
+coverImage: "/images/blog/9e0923a0cd198b4b389a383f09c6c2bde90569312a7f1f5c2832dce8b07bf20c.webp"
 ---
 
 <table style="width: 100%">

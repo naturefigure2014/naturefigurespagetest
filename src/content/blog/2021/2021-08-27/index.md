@@ -3,7 +3,7 @@ title: "夏休み2021⑥ 高知・南国エリア 海洋堂スペースファク
 date: 2021-08-27
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20210827.html"
-coverImage: "/images/blog/885ba67fa8178d691916c0432d9e3cb18c3ba3976182433cf5e8ed75d06d8bd5.webp"
+coverImage: "/images/blog/5fade728cca037357695b8464b8de8cf51c3fd8227beae42f9ea7ebbc134bd20.webp"
 ---
 
 <table style="width: 100%">

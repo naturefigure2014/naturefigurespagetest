@@ -3,7 +3,7 @@ title: "海洋堂フィギュアミュージアム黒壁 リニューアルオ�
 date: 2020-07-15
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20200715.html"
-coverImage: "/images/blog/13dbcd4574e8ce0185f6b523b0c05b3a78f3103b4fe056826cc7d045e501abb2.webp"
+coverImage: "/images/blog/7267a74f7de8561517c556fd7c501dbe338b6281b8ec9d72befaa42e9799e696.webp"
 ---
 
 <table style="width: 100%">

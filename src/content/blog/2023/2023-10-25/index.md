@@ -3,7 +3,7 @@ title: "カイジュウ博2023"
 date: 2023-10-25
 category: note
 legacyPath: "/blog/blog20231025.html"
-coverImage: "/images/blog/5dd5331918f8e08f547c9a9d5ccdf39a6b99857fb7986dcaad875f9c47142f0c.webp"
+coverImage: "/images/blog/f2d2fea44d100dfa61c996b60fa3bebe009079db51c6ac123c2dde7be562e361.webp"
 ---
 
 <table style="width: 100%">

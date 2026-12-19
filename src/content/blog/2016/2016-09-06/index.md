@@ -3,7 +3,7 @@ title: "関東へ① 海洋堂ホビーロビー東京"
 date: 2016-09-06
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20160906.html"
-coverImage: "/images/blog/0071da2193d589379a631bd0143bf9ceef79ad7d90a52a33279e1838f7073a89.webp"
+coverImage: "/images/blog/636a50c2f01ad2ea77969ed3db8bfa742f483082666516715cb31971f5b563b3.webp"
 ---
 
 <table width="100%">

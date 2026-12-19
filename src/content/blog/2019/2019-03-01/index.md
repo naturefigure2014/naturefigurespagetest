@@ -3,7 +3,7 @@ title: "【特集】「恐竜全身骨格」"
 date: 2019-03-01
 category: note
 legacyPath: "/blog/blog20190301.html"
-coverImage: "/images/blog/3763a92f0ebea2a299fd8f9a4badf731d18d31a0b804428a4ecdd8c90aaa62bb.webp"
+coverImage: "/images/blog/c41ea38e09c031e102e2bb9fa9876b8cc467b466b1a9091b2fe11d03270a8063.webp"
 ---
 
 <table style="width: 100%">

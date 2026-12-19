@@ -3,7 +3,7 @@ title: "大阪めぐりなど"
 date: 2020-11-14
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20201114_2.html"
-coverImage: "/images/blog/42b7638a5038d7a1f23d6f75b3345580551985964605089d625fb7e4ba9e8681.webp"
+coverImage: "/images/blog/aa58b6d636ecc81daf99eaf30a8fb644fcf2adc35c4163939ec459ca8a0effa3.webp"
 ---
 
 <table style="width: 100%">

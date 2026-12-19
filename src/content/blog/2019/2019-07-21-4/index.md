@@ -3,7 +3,7 @@ title: "夏休み2019③ 海洋堂かっぱ館と四万十観光"
 date: 2019-07-21
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20190721_4.html"
-coverImage: "/images/blog/52ca50caada12922c9963a6407c77ebcc5044bfb18fbf822a39853c34dfffb6b.webp"
+coverImage: "/images/blog/0d79e95c642a039b2c3c457a415cf9203e77837dcbdf2713a9f33fc31441bc27.webp"
 ---
 
 <table style="width: 100%">

@@ -3,7 +3,7 @@ title: "自粛明け施設めぐり② アクアトト編"
 date: 2020-06-26
 category: "zoo-aquarium"
 legacyPath: "/blog/blog20200626.html"
-coverImage: "/images/blog/c21b01306d93f5a5b62eff68a3d740aa83882e3248bc91bf4b97fec5fa916769.webp"
+coverImage: "/images/blog/64b31c16f7000440e128da8fe2d8dc9ac518fbb25dd98331bd7f575ee26cd8fb.webp"
 ---
 
 <table style="width: 100%">

@@ -3,7 +3,7 @@ title: "DMMかりゆし水族館"
 date: 2023-06-22
 category: note
 legacyPath: "/blog/blog20230622.html"
-coverImage: "/images/blog/4c5128642d745ef3810d54add39b70437a0548145c863a3ebc53575d2ba75581.webp"
+coverImage: "/images/blog/9c3ff3bf2ead377f16e51001bfae9db76e3ad08e6da89e8f1e8e20189d6a7c46.webp"
 ---
 
 <table style="width: 100%">

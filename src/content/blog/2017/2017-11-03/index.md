@@ -3,7 +3,7 @@ title: "「ホビーロビー門真 ２周年記念 門真お宝発見伝！」"
 date: 2017-11-03
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20171103.html"
-coverImage: "/images/blog/59b70c39404938e09b91625ac3e4c5a9cf174f913ee91d9eb23dfbc3be28d09a.webp"
+coverImage: "/images/blog/465df67d4fec0cc50cddbe4b9207bd28d01095e67676a034f18933039d9577bb.webp"
 ---
 
 <table style="width: 100%">

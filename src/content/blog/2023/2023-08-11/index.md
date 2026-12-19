@@ -3,7 +3,7 @@ title: "沖縄美ら海水族館"
 date: 2023-08-11
 category: note
 legacyPath: "/blog/blog20230811.html"
-coverImage: "/images/blog/814f2d4530d0b9348584a30ffbb6488eca5ce9dc859baa2d2ec66d1b0d82f617.webp"
+coverImage: "/images/blog/a0fbb480149d64b84b7f4a67dc3d7ea2c0031cb807ff54d138bb624c7d9dac9d.webp"
 ---
 
 <table style="width: 100%">

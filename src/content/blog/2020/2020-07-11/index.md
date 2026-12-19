@@ -3,7 +3,7 @@ title: "夏休み2020①和歌山県立自然博物館ほか"
 date: 2020-07-11
 category: "museum"
 legacyPath: "/blog/blog20200711.html"
-coverImage: "/images/blog/893b52bcc084870f3a3902a39f3c878c377c76fb88e2eb0cc6c0e761ca766d27.webp"
+coverImage: "/images/blog/347216d9f7066001d1827f59acb1b0434f8bb969ca30cfd60b141b0f7ea33765.webp"
 ---
 
 <table style="width: 100%">

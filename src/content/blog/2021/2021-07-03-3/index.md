@@ -3,7 +3,7 @@ title: "海洋堂ホビーランド その３"
 date: 2021-07-03
 category: note
 legacyPath: "/blog/blog20210703_3.html"
-coverImage: "/images/blog/7eeaace795abacc48067886aa1f5c7cd2a568c4c31968d991f4137c00ecc9ae0.webp"
+coverImage: "/images/blog/557645868f8d68e01176611a557aad26546506f2d6d6a319898ff3ead5f40807.webp"
 ---
 
 <table style="width: 100%">

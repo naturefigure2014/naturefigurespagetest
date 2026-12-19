@@ -3,7 +3,7 @@ title: "始まりました2020"
 date: 2020-01-04
 category: "figure-info"
 legacyPath: "/blog/blog20200104.html"
-coverImage: "/images/blog/4768b8c32dc19ef8a6e57850626ba352efec6c443c9e567ce6e9a164538e8e6e.webp"
+coverImage: "/images/blog/b7c34ca1316c07079a79431b57ba8a27879c737c4876544a5026c90bfa3506ef.webp"
 ---
 
 <table style="width: 100%">

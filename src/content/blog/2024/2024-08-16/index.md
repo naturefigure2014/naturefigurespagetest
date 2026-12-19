@@ -3,7 +3,7 @@ title: "むろと廃校水族館"
 date: 2024-08-16
 category: note
 legacyPath: "/blog/blog20240816.html"
-coverImage: "/images/blog/e66fce2a93b317f7ed30c221dc7514b952a06d974777e057a38d7e3d85f8007d.webp"
+coverImage: "/images/blog/dfe0004efd4c734301d04d12c6890832172ffbd8ddc874ff41225bf743513065.webp"
 ---
 
 <table style="width: 100%">

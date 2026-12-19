@@ -3,7 +3,7 @@ title: "ティラノサウルス展"
 date: 2022-02-26
 category: note
 legacyPath: "/blog/blog20220226.html"
-coverImage: "/images/blog/133087d648fd75273531a791ae8224d499ce530ddc2293bc732b2142b3b055d4.webp"
+coverImage: "/images/blog/273504b36bfc32661d30b941e75cc580cef941b1fafff8627b6934875ba58540.webp"
 ---
 
 <table style="width: 100%">

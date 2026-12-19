@@ -3,7 +3,7 @@ title: "【レポ】GO!GO!海洋堂展 名古屋会場 その１"
 date: 2019-08-27
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20190827.html"
-coverImage: "/images/blog/6897b1db8ed1cce6751a6b85a82dacfec4a168fd70ee457f0d8eb95f48ea1874.webp"
+coverImage: "/images/blog/5136207843d91652b6b70131f95335c0d666da673491c9296011d0db35c780c1.webp"
 ---
 
 <table style="width: 100%">

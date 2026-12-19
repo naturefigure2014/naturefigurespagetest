@@ -3,7 +3,7 @@ title: "「春休みその4：シンガポールへ」"
 date: 2017-03-12
 category: note
 legacyPath: "/blog/blog20170312.html"
-coverImage: "/images/blog/937cf55c02ec9e932f1b9eef61d4ddceba856a620b34b2a0839bf9eb4856b204.webp"
+coverImage: "/images/blog/0ed77ce322048442a3c91ef986548ea7ce9c3c19e30b8dbc49ea078e00f8ce0a.webp"
 ---
 
 <table style="width: 100%">

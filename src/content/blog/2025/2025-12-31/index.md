@@ -3,7 +3,7 @@ title: "2025年のコレクション総括"
 date: 2025-12-31
 category: note
 legacyPath: "/blog/blog20251231.html"
-coverImage: "/images/blog/0d44d2d549adfd672e220000730d0703851cbfc201bb79a5a7b58960c13b9149.webp"
+coverImage: "/images/blog/65a522be6add85f9b51c1e6b0453933fc8f397e6611338b854b1e7a146f0088f.webp"
 ---
 
 <table style="width: 100%">

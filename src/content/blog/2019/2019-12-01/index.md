@@ -3,7 +3,7 @@ title: "いきもにあ2019 その１"
 date: 2019-12-01
 category: event
 legacyPath: "/blog/blog20191201.html"
-coverImage: "/images/blog/4812222a0b80b47c99ccfa6a28ee3b530da85cff2a6406ff9863996f93884f2f.webp"
+coverImage: "/images/blog/f880aecd5367d883e8f9ac590e753a4ac490eee00ffa46e9e1f1334b7344bb45.webp"
 ---
 
 <table style="width: 100%">

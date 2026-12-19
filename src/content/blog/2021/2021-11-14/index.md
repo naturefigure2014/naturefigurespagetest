@@ -3,7 +3,7 @@ title: "2021夏 昆虫まとめ"
 date: 2021-11-14
 category: note
 legacyPath: "/blog/blog20211114.html"
-coverImage: "/images/blog/af0a9fc529b7f89f6bb19186b8209318456a763fba7452da7e0ad1b3155851de.webp"
+coverImage: "/images/blog/d418a849933f2a5c11a949e5d609838358c7aadf683b20ee73b7c447282bd293.webp"
 ---
 
 <table style="width: 100%">

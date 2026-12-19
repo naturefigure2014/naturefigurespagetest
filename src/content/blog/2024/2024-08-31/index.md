@@ -3,7 +3,7 @@ title: "倉敷市立自然史博物館"
 date: 2024-08-31
 category: note
 legacyPath: "/blog/blog20240831.html"
-coverImage: "/images/blog/89a4c1da8b6a879bc0274ae9b841a86cecda5cf4d20a475a21410e34f3ac359b.webp"
+coverImage: "/images/blog/5e9d68a0ac8abe9d0a70dc69e83f6842b2bca5dfe482d34cd1f08d32231f8c62.webp"
 ---
 
 <table style="width: 100%">

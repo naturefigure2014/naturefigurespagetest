@@ -3,7 +3,7 @@ title: "静岡旅行① 磐田市香りの博物館 「海洋堂の小さなフ�
 date: 2022-08-14
 category: "kaiyodo-ex"
 legacyPath: "/blog/blog20220814.html"
-coverImage: "/images/blog/ab7b3f63bdb5446df16b1c02f3c5a76e7284d99c1b1d825e986f9ec7a06d030c.webp"
+coverImage: "/images/blog/83bd158a3530d73110d6830ab75804c7b93110d43f1c58b252f11352928d1acd.webp"
 ---
 
 <table style="width: 100%">

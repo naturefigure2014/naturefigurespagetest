@@ -3,7 +3,7 @@ title: "わけあって絶滅しました。展 【メイン展示編】"
 date: 2022-08-31
 category: note
 legacyPath: "/blog/blog20220831.html"
-coverImage: "/images/blog/018737028a434908d0d94b26d3421668ccdba094cf1951d873c2fc6634cc6bbc.webp"
+coverImage: "/images/blog/4fa55905519974e4494cf693c0bb173075934102cee0313f687cae0d0e5f4f4b.webp"
 ---
 
 <table style="width: 100%">
