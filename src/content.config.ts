@@ -136,7 +136,7 @@ const blog = defineCollection({
   loader: contentLoader("blog"),
   schema: z.object({
     ...common,
-    category: z.enum(["diary", "event", "kaiyodo-ex", "zoo-aquarium", "museum", "outing", "figure-info", "note"]).default("note"),
+    categories: z.array(z.enum(["diary", "event", "kaiyodo-ex", "zoo-aquarium", "museum", "outing", "figure-info", "note"])).default(["note"]),
     relatedTitles: z.array(z.string()).default([]),
     relatedFigures: z.array(z.string()).default([]),
     relatedWorks: z.array(z.string()).default([]),

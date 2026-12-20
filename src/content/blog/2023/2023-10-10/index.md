@@ -1,7 +1,7 @@
 ---
 title: "【不参加】ワンフェス2023夏まとめ"
 date: 2023-10-10
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231010.html"
 ---
 

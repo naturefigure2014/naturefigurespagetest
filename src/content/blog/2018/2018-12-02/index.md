@@ -1,7 +1,7 @@
 ---
 title: "いきもにあ2018"
 date: 2018-12-02
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20181202.html"
 coverImage: "/images/blog/c4d723e4b4ca911c52ec699ffc13cd0f6e449b8c850b8395f6327b0ab9a1901a.webp"
 ---

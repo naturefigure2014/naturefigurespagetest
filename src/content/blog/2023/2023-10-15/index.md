@@ -1,7 +1,7 @@
 ---
 title: "海洋堂の恐竜博限定フィギュア"
 date: 2023-10-15
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231015.html"
 coverImage: "/images/blog/222f23c496e2553c98d0de71fb67b79b7bd3b0bc51dd5c13a58550b87041ff9e.webp"
 ---

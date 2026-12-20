@@ -1,7 +1,7 @@
 ---
 title: "海洋堂ミニチュアフィギュアの世界展"
 date: 2016-08-02
-category: event
+categories: ["event"]
 coverImage: "/images/blog/go_out/kaiyodo_atsuta/atsuta_kaiyodo017_small.jpg"
 ---
 

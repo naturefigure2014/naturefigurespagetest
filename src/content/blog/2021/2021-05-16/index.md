@@ -1,7 +1,7 @@
 ---
 title: "GW2021のフィギュ活"
 date: 2021-05-16
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20210516.html"
 coverImage: "/images/blog/47fe6442b0c56e04b928553e4f8a8e7d604a56f6318d7f7c1ed64e41910fc2ff.webp"
 ---

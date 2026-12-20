@@ -1,7 +1,7 @@
 ---
 title: "展覧会 タローマン in 名古屋"
 date: 2023-05-12
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20230512.html"
 coverImage: "/images/blog/65bd06075f6cb050ee1c3c37e98ab2fc80c6284557602f7fba275666d4b50ad2.webp"
 ---

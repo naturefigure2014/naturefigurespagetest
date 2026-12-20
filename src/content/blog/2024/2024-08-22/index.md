@@ -1,7 +1,7 @@
 ---
 title: "海洋堂ホビー館四万十：水棲生物編"
 date: 2024-08-22
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240822.html"
 coverImage: "/images/blog/649eca7b767d17ead7635a2c524b1df0592070d5e12338b4dc80ff476acc52ee.webp"
 ---

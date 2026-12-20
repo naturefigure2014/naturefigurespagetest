@@ -1,7 +1,7 @@
 ---
 title: "【レポ】ワンフェス2019冬 その２"
 date: 2019-02-10
-category: "event"
+categories: ["event"]
 legacyPath: "/blog/blog20190210_2.html"
 coverImage: "/images/blog/cc69005779feb847d45c1cbae6fd5c2e0a713d61084e371b9939c5f76d0e2d75.webp"
 ---

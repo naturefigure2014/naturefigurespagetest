@@ -1,7 +1,7 @@
 ---
 title: "「クオリティ」"
 date: 2019-01-08
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20190108.html"
 ---
 

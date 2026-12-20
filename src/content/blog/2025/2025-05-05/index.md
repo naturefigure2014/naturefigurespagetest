@@ -1,7 +1,7 @@
 ---
 title: "アクアトトぎふ 企画展「ワイルドアマゾン -アマゾン最高!-」"
 date: 2025-05-05
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20250505.html"
 coverImage: "/images/blog/0b17a7ed9d39c7ed2dc1a02412a21f3e9b9c7c35bf251d4a29e2e72efef5a7f7.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "琵琶湖博物館①"
 date: 2019-04-11
-category: "museum"
+categories: ["museum"]
 legacyPath: "/blog/blog20190411.html"
 coverImage: "/images/blog/0ec73023f924227246a9a5ecde8da5be807577e0cab19df58cd772ab290311f1.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "夏休み2020②友ヶ島ほか"
 date: 2020-07-12
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20200712.html"
 coverImage: "/images/blog/5dfa0642585510b022b931d60aa6d6a2e20fcf8d4646cee99ded12fa30e2557a.webp"
 ---

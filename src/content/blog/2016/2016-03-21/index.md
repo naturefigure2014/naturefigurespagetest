@@ -1,7 +1,7 @@
 ---
 title: "奇譚クラブ10周年展名古屋会場"
 date: 2016-03-21
-category: event
+categories: ["event"]
 coverImage: "/images/blog/go_out/kitan10_nagoya/kitan10_nagoya023_small.jpg"
 ---
 

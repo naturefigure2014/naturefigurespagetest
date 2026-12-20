@@ -1,7 +1,7 @@
 ---
 title: "恐竜＆地球の生きもの進化展 【前編】メイン展示編"
 date: 2023-11-03
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231103.html"
 coverImage: "/images/blog/18bdf4d970b8e1a5703c0b5fc5674b112feb7ecb802d82d961313158ebc76863.webp"
 ---

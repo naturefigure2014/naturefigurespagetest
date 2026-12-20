@@ -1,7 +1,7 @@
 ---
 title: "2022年のコレクション総括"
 date: 2022-12-31
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20221231.html"
 coverImage: "/images/blog/77b18c321b421bacc3f5b7c3f716f71d4da936f4ec10ae81daa260086701b599.webp"
 ---

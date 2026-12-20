@@ -1,7 +1,7 @@
 ---
 title: "門真お宝発見伝！（４周年）"
 date: 2019-11-02
-category: "kaiyodo-ex"
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20191102.html"
 coverImage: "/images/blog/580891377d5248baf19f36c3752833dc8ae0820c33212cd6dfcc287d14f4af67.webp"
 ---

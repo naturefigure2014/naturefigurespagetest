@@ -1,7 +1,7 @@
 ---
 title: "静岡⑤ 竜ヶ岩洞"
 date: 2021-12-11
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20211211_2.html"
 coverImage: "/images/blog/3ed7d943eecf5380da1be32b6e4a416ca597ff3c991bf82010c30e17764b6c2a.webp"
 ---

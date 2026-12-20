@@ -1,7 +1,7 @@
 ---
 title: "ワンフェス2022冬(不参加)と いきもん配信"
 date: 2022-03-04
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20220304.html"
 coverImage: "/images/blog/f7876d573ee1c5bd3bf4e8c32a1f6cb0c2b0c9643fc05d2c8ef5d8b346b74ff5.webp"
 ---

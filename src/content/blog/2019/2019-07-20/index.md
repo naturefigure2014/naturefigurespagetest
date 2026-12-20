@@ -1,7 +1,7 @@
 ---
 title: "夏休み2019① 高知へ"
 date: 2019-07-20
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20190720.html"
 coverImage: "/images/blog/20b50e8813c07e75ba6d130b8dce02661bd9114bbad7d43601d338615ecc0337.webp"
 ---

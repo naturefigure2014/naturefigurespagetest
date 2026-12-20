@@ -1,7 +1,7 @@
 ---
 title: "いきもにあ2019 その２"
 date: 2019-12-01
-category: "event"
+categories: ["event"]
 legacyPath: "/blog/blog20191201_2.html"
 coverImage: "/images/blog/5e09f3694116434c34fe25eb0f23b125601f292614f270920c0772ed21eb4aa5.webp"
 ---

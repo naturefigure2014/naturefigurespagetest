@@ -1,7 +1,7 @@
 ---
 title: "京都水族館ほか"
 date: 2022-08-07
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20220807.html"
 coverImage: "/images/blog/36793c37bb546561e7363deabcfc40aacdfefee59f09c1a29737c1cfe331df46.webp"
 ---

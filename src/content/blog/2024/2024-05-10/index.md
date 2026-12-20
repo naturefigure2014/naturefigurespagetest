@@ -1,7 +1,7 @@
 ---
 title: "アクアトトぎふ 企画展「Discovery!! -新種はどうやって見つかるの？-」"
 date: 2024-05-10
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240510.html"
 coverImage: "/images/blog/23c62e2d9e196b5d9efbc6a0aecc1f5cc625f048fe7a1029d6e31f400f33aa07.webp"
 ---

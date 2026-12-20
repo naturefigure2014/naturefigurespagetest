@@ -1,7 +1,7 @@
 ---
 title: "ライチョウに会いに行く"
 date: 2023-10-01
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231001.html"
 coverImage: "/images/blog/3d6f52dbe50e40e7df6a95c77294838c35f459b0596a7395861aac9e2d627d07.webp"
 ---

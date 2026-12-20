@@ -1,7 +1,7 @@
 ---
 title: "「再開」"
 date: 2017-05-08
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20170508.html"
 ---
 

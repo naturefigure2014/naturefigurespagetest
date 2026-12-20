@@ -1,7 +1,7 @@
 ---
 title: "「春休みその3：台湾へ」"
 date: 2017-03-02
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20170302.html"
 coverImage: "/images/blog/d26fcd265e6f1be7789a1ed74b0b035f3829bb1ad13f0818bf5d21e81f7cd322.webp"
 ---

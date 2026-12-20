@@ -1,7 +1,7 @@
 ---
 title: "松村しのぶ特別展：特別イベント編"
 date: 2025-09-29
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20250929.html"
 coverImage: "/images/blog/7758e8181e9816391f0b28e81bb49d3827108406e004eff94b66d9876a135b81.webp"
 ---

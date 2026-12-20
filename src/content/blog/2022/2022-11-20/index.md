@@ -1,7 +1,7 @@
 ---
 title: "夏休み2022②あぶくま洞 ほか"
 date: 2022-11-20
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20221120.html"
 coverImage: "/images/blog/b0c36f204b57ebc4302e453d066b38a2224a59bf55e9e676e05cc1a9dfb4779a.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "恐竜博2023（大阪会場）"
 date: 2023-10-14
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231014.html"
 coverImage: "/images/blog/3f1de6e66e1674454715ff591c49ef43faa940af05921d774bfdb6c92cff5f51.webp"
 ---

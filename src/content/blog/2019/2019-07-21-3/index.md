@@ -1,7 +1,7 @@
 ---
 title: "夏休み2019② 憧れの地、海洋堂ホビー館四万十 その３"
 date: 2019-07-21
-category: "kaiyodo-ex"
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20190721_3.html"
 coverImage: "/images/blog/e5d17443f93da7c51029cefd010ec35073d167b4ae6a2b51e5b0d886e74b8019.webp"
 ---

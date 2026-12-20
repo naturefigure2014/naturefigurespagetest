@@ -1,7 +1,7 @@
 ---
 title: "アクアトト・ぎふ企画展 古代生物がやってきた！"
 date: 2023-10-09
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231009.html"
 coverImage: "/images/blog/a5a3f2288bdc7ba6ea6df433cd386dbeb743365bcd2fd93ace31211ad5f73caf.webp"
 ---

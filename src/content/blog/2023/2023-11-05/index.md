@@ -1,7 +1,7 @@
 ---
 title: "DinoScience 恐竜科学博 2023@TOKYO MIDTOWN"
 date: 2023-11-05
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231105.html"
 coverImage: "/images/blog/39ab4e4bc3578b6c8b46c270e8d13daf1990b52189c761748c2fe504f8e8f88a.webp"
 ---

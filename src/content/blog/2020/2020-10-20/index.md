@@ -1,7 +1,7 @@
 ---
 title: "2020昆虫の夏"
 date: 2020-10-20
-category: "zoo-aquarium"
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20201020.html"
 coverImage: "/images/blog/fec3267718f1309a551a93d5013c960fcc97d708e8f353e44077ba08771a0a2c.webp"
 ---

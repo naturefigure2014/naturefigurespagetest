@@ -1,7 +1,7 @@
 ---
 title: "ワンフェス2017[冬]海洋堂まとめ"
 date: 2017-02-21
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20170221.html"
 coverImage: "/images/blog/a2f2fc67945ff26168791e738b3b46cd9a492701510436dd02843d61b9d6f63f.webp"
 ---

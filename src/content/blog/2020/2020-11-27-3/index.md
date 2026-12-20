@@ -1,7 +1,7 @@
 ---
 title: "福井県立恐竜博物館 その３"
 date: 2020-11-27
-category: "museum"
+categories: ["museum"]
 legacyPath: "/blog/blog20201127_3.html"
 coverImage: "/images/blog/d45b502bb8b5e16472a1aeb025b03c49cdb5bd914d2456fb487022b74dfa25bd.webp"
 ---

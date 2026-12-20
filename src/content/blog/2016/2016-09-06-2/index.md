@@ -1,7 +1,7 @@
 ---
 title: "関東へ② サンシャイン水族館"
 date: 2016-09-06
-category: "zoo-aquarium"
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20160906_2.html"
 coverImage: "/images/blog/cf72219aa3e7d0171629e0471e2eeec0ee293e5765e2cc55c8d7ad00612bf71e.webp"
 ---

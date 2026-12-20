@@ -1,7 +1,7 @@
 ---
 title: "「ワンフェス2017夏 海洋堂まとめ」"
 date: 2017-08-07
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20170807.html"
 ---
 

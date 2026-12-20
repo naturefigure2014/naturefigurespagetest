@@ -1,7 +1,7 @@
 ---
 title: "由布島"
 date: 2023-08-09
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20230809.html"
 coverImage: "/images/blog/7c3a54fa73f53f866c8e5c11d11f32dfe888717d6c5034f95dbd24ac27a1f22e.webp"
 ---

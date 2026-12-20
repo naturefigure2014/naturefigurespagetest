@@ -1,7 +1,7 @@
 ---
 title: "夏休み2019⑤丹波地域恐竜化石フィールドミュージアム"
 date: 2019-07-23
-category: "museum"
+categories: ["museum"]
 legacyPath: "/blog/blog20190723.html"
 coverImage: "/images/blog/af4e68e4729c048e4fe80ddd1106c45f44f45c20cc8bab78b90a6840cfb6f488.webp"
 ---

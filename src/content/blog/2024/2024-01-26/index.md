@@ -1,7 +1,7 @@
 ---
 title: "海洋堂ホビーロビー東京：ネイチャーテイルズ"
 date: 2024-01-26
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240126.html"
 coverImage: "/images/blog/361402151dcc6db231fa03b40a4ba647982c8d39a5cd8ca005896271c0c48a6d.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "竹島水族館 新館とレア深海生物"
 date: 2025-04-12
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20250412.html"
 coverImage: "/images/blog/7202d9e79640f99daad5961166677876a92a6c44ca05cc4a57d46baa4bb133e5.webp"
 ---

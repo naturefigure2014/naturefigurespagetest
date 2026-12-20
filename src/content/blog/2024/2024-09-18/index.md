@@ -1,7 +1,7 @@
 ---
 title: "海洋堂と恐竜フィギュア展：松村さんの作品"
 date: 2024-09-18
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240918.html"
 coverImage: "/images/blog/5264a1f0f862ea0f7708063ccf4a77bb6fdf83cae3c878b74b9eec77134ffda1.webp"
 ---
