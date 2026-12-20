@@ -1,7 +1,7 @@
 ---
 title: "豊橋自然史博物館 ポケモン化石博物館"
 date: 2022-12-25
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20221225.html"
 coverImage: "/images/blog/0a7b23aecc346d7ca57cf5f07511213e18f560b66d82bc31e58a84e952cda9b4.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "古田悟郎のいきもの展：海洋堂アートギャラリー"
 date: 2025-11-29
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20251129.html"
 coverImage: "/images/blog/2768c69bfd3e67bd4f3a9e8bf10067dbc717fc5d771cc67f837b7ca20ffdbf3f.webp"
 ---

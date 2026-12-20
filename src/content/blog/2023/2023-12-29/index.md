@@ -1,7 +1,7 @@
 ---
 title: "いきもにあ2023 【前編】古生物多め編"
 date: 2023-12-29
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231229.html"
 coverImage: "/images/blog/911227677de22d2162f32d19b529f01c295140853e7d45990868e667653fee98.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "「北海道への旅」 その２ 旭山動物園"
 date: 2016-12-19
-category: "zoo-aquarium"
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20161219_2.html"
 coverImage: "/images/blog/5937465bf62d18d4b1748eacee2a3e75353bba2174015edc0cda01e3ec0bce76.webp"
 ---

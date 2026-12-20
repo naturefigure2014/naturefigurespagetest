@@ -1,7 +1,7 @@
 ---
 title: "京都・大阪旅行① 京都"
 date: 2016-10-17
-category: "zoo-aquarium"
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20161017.html"
 coverImage: "/images/blog/8ca5f25616ea81ce235e85a917e74b71fb8adcb0088d42a70173ebc3787a1bc8.webp"
 ---

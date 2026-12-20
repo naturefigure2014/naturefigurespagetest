@@ -1,7 +1,7 @@
 ---
 title: "「2017年期待のフィギュアたち、その2」"
 date: 2017-01-19
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20170119.html"
 ---
 

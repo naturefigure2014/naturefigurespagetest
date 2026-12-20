@@ -1,7 +1,7 @@
 ---
 title: "絶滅動物研究所"
 date: 2019-09-29
-category: "museum"
+categories: ["museum"]
 legacyPath: "/blog/blog20190929.html"
 coverImage: "/images/blog/c1c3cc3cbb2d75427126bef4be62fccb5774307df6ea9b5dc58eff4e73ff05d0.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "「天王寺ガチャ発売記念、てんず～いきものフェス、松村さん講演会」"
 date: 2018-09-23
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20180923.html"
 coverImage: "/images/blog/e951a4b01ea166b3b93ee49ab619d86686e1fc50b2f55a3eb928d6d674ee482a.webp"
 ---

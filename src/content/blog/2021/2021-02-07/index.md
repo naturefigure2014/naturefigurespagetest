@@ -1,7 +1,7 @@
 ---
 title: "ウェブワンフェス2021冬"
 date: 2021-02-07
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20210207.html"
 coverImage: "/images/blog/454a5ad7228e379805a2de3c640e50f4ebcfe8c4cb3e4137efecab52182d8641.webp"
 ---

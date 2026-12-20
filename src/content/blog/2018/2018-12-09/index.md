@@ -1,7 +1,7 @@
 ---
 title: "「塗りまくれ！日本の動物」"
 date: 2018-12-09
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20181209.html"
 coverImage: "/images/blog/667e9d354a3c7aa756c2b75720fe385434975bb499a801c016849db31155e899.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "いきもにあ2024 【前編】古生物多め編"
 date: 2024-12-28
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20241228.html"
 coverImage: "/images/blog/5cffc21915ffe187573e1f0c9dd0a08bb6b9cf58f78714214fca32b705b51c70.webp"
 ---

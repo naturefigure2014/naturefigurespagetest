@@ -1,7 +1,7 @@
 ---
 title: "2021年のコレクション総括"
 date: 2021-12-29
-category: "figure-info"
+categories: ["figure-info"]
 legacyPath: "/blog/blog20211229.html"
 coverImage: "/images/blog/079473694d2ef1a47b2fd86e79f84f5d18d7b010afbaaebef2160d72aa907e58.webp"
 ---

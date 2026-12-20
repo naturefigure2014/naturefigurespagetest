@@ -1,7 +1,7 @@
 ---
 title: "ムラサキオカヤドカリ"
 date: 2023-08-15
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20230815.html"
 coverImage: "/images/blog/fff6fc771384fe210740624061a0fbcd0edc9376fb273461ef7f4cb868d7823b.webp"
 ---

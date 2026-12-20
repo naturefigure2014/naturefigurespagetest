@@ -1,7 +1,7 @@
 ---
 title: "琵琶湖博物館②"
 date: 2019-04-14
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20190414.html"
 coverImage: "/images/blog/063387c54dbf5d8c895f337ffc57b97393f5a9c9d936d2e1bc41aa2804665633.webp"
 ---

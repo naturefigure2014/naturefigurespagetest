@@ -1,7 +1,7 @@
 ---
 title: "松村しのぶ特別展：ネイチャーテイルズペイントマスター編"
 date: 2025-09-13
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20250913.html"
 coverImage: "/images/blog/0960b164cea7ced31d96d2441dd1efb062ba6a2aff8b6681e12aefe49feed453.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "兵庫県立歴史博物館 海洋堂と博物館：日本文化編"
 date: 2023-12-12
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231212.html"
 coverImage: "/images/blog/e9b30444b3880eed141ac5a6c7a6ea36914c8f2877a774c071bfd0d9992a37e7.webp"
 ---

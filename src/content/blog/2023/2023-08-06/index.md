@@ -1,7 +1,7 @@
 ---
 title: "イリオモテヤマネコ"
 date: 2023-08-06
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20230806.html"
 coverImage: "/images/blog/8e20a1c5f088f13c89f508c7761891308dbae085b5c6aa1b8396a56e09c067a2.webp"
 ---

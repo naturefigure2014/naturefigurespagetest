@@ -1,7 +1,7 @@
 ---
 title: "「ワンフェス2018夏 まとめ」"
 date: 2018-07-30
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20180730.html"
 ---
 

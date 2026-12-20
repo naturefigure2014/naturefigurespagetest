@@ -1,7 +1,7 @@
 ---
 title: "兵庫県立歴史博物館 海洋堂と博物館：はじまり編"
 date: 2023-12-10
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20231210.html"
 coverImage: "/images/blog/e02bc6e1d5d7e2a60aaebbf578209200e684559c5f577c5d4dab3456607a4dab.webp"
 ---

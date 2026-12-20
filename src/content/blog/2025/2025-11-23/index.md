@@ -1,7 +1,7 @@
 ---
 title: "古田悟郎のいきもの展：両生類たち"
 date: 2025-11-23
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20251123.html"
 coverImage: "/images/blog/f5ebf930cfa599a730e0939170997fac4e820f213fc7bc7b7e69d82b22eab0b3.webp"
 ---

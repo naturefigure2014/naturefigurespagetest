@@ -1,7 +1,7 @@
 ---
 title: "特別展「昆虫展」がやってきた"
 date: 2021-09-25
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20210925.html"
 coverImage: "/images/blog/3f7a78100d5690af917b05c3837d5ed398c9fa3a082ebd7d8aafe5d4add42f81.webp"
 ---

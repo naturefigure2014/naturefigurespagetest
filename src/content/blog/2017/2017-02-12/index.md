@@ -1,7 +1,7 @@
 ---
 title: "ホネホネサミット2017"
 date: 2017-02-12
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20170212.html"
 coverImage: "/images/blog/0693cae4d5c57386ea7a5a1727d9065c486f73e2332688ed8bbdea2539b37a8d.webp"
 ---

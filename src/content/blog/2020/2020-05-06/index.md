@@ -1,7 +1,7 @@
 ---
 title: "GW2020振り返り"
 date: 2020-05-06
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20200506.html"
 coverImage: "/images/blog/c3b13f3860e1d88f2d0ff18943615b90ee114603234765803c1796dc2b906247.webp"
 ---

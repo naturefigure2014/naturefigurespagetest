@@ -1,7 +1,7 @@
 ---
 title: "道の駅 キラメッセ室戸"
 date: 2024-08-18
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240818.html"
 coverImage: "/images/blog/642ad08b70050fcfa86bcb2e23cae4d3f8f1433b66cac34fb8f5ed930585f8e1.webp"
 ---

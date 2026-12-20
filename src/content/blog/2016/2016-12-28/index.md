@@ -1,7 +1,7 @@
 ---
 title: "「総括・週刊日本の天然記念物 立体動物模型」"
 date: 2016-12-28
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20161228.html"
 coverImage: "/images/blog/196210852c70ad5495f917eec9c7673560e5aad338921b50124fca50529b2beb.webp"
 ---

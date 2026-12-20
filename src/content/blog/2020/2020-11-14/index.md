@@ -1,7 +1,7 @@
 ---
 title: "海洋堂塗装造型師 いきもの展"
 date: 2020-11-14
-category: "kaiyodo-ex"
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20201114.html"
 coverImage: "/images/blog/f4b06ff7d9ba1f463b769c8f9678e3460e5fb5c8db9754dd4380884d25dafde0.webp"
 ---

@@ -2,7 +2,7 @@
 title: サイトリニューアル計画
 description: NATURE FIGUREを4コンテンツ構成へ整理する。
 date: 2026-09-09
-category: note
+categories: ["note"]
 relatedTitles:
   - kaiyodo/capsuleq/nihon-no-doubutsu-1
 relatedFigures:

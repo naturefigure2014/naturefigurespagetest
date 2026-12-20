@@ -14,7 +14,7 @@ const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 const categoryLabels = blogCategoryLabels;
 
 const years = [...new Set(items.map((item) => item.data.date?.getFullYear()).filter(Boolean))] as number[];
-const categories = [...new Set(items.map((item) => item.data.category))]
+const categories = [...new Set(items.flatMap((item) => item.data.categories))]
   .sort((a, b) => blogCategoryOrder.indexOf(a) - blogCategoryOrder.indexOf(b));
 ---
 
@@ -74,7 +74,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
           <button class="filter-button is-active" type="button" data-category="all">すべて <span>{items.length}</span></button>
           {categories.map((category) => (
             <button class="filter-button" type="button" data-category={category}>
-              {categoryLabels[category] ?? category} <span>{items.filter((item) => item.data.category === category).length}</span>
+              {categoryLabels[category] ?? category} <span>{items.filter((item) => item.data.categories.includes(category)).length}</span>
             </button>
           ))}
         </div>
@@ -102,7 +102,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
             <article
               class="blog-card"
               data-id={normalizeId(item.id)}
-              data-category={item.data.category}
+              data-category={item.data.categories.join(" ")}
               data-year={year ?? ""}
               data-title={item.data.title.normalize("NFKC").toLowerCase()}
               data-description={(item.data.description ?? "").normalize("NFKC").toLowerCase()}
@@ -113,7 +113,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
                   <time datetime={item.data.date?.toISOString()}>{date}</time>
                   <h2>{item.data.title}</h2>
                   <div class="blog-tags">
-                    <span>{categoryLabels[item.data.category] ?? item.data.category}</span>
+                    <span>{item.data.categories.map((c) => categoryLabels[c] ?? c).join(" / ")}</span>
                     {item.data.tags.slice(0, 2).map((tag) => <span>{tag}</span>)}
                   </div>
                   {item.data.description && <p>{item.data.description}</p>}
@@ -200,7 +200,7 @@ const categories = [...new Set(items.map((item) => item.data.category))]
       .split(/\s+/)
       .filter(Boolean);
     const visible = cards.filter((card) => {
-      const categoryOk = activeCategory === "all" || card.dataset.category === activeCategory;
+      const categoryOk = activeCategory === "all" || (card.dataset.category ?? "").split(" ").includes(activeCategory);
       const yearOk = activeYear === "all" || card.dataset.year === activeYear;
       const haystack = searchIndex?.get(card.dataset.id ?? "")
         ?? `${card.dataset.title} ${card.dataset.description}`;

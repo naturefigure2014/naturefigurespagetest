@@ -1,7 +1,7 @@
 ---
 title: "夏休み2020④くじらの博物館と熊野古道 その１"
 date: 2020-07-14
-category: "museum"
+categories: ["museum"]
 legacyPath: "/blog/blog20200714.html"
 coverImage: "/images/blog/d3b50ab034601e7665a83782a15593075b229a4ea8654948d6ba82bae637267a.webp"
 ---

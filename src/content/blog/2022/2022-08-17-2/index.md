@@ -1,7 +1,7 @@
 ---
 title: "岐阜県博物館の恐竜たち"
 date: 2022-08-17
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20220817_2.html"
 coverImage: "/images/blog/383dfc0bbf77d2cd157494959a8354f2933aca458271d35f00b994d59d3f92ab.webp"
 ---

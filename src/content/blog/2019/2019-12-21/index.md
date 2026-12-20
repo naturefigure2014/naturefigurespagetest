@@ -1,7 +1,7 @@
 ---
 title: "特別展 ミイラ"
 date: 2019-12-21
-category: "museum"
+categories: ["museum"]
 legacyPath: "/blog/blog20191221.html"
 coverImage: "/images/blog/5b913a0993e59c1e1e786104b67af141f192608bf2b25dec1e685e15d51b8891.webp"
 ---

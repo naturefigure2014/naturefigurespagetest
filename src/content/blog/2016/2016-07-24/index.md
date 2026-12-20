@@ -1,7 +1,7 @@
 ---
 title: "ワンフェス2016[夏] 海洋堂まとめ"
 date: 2016-07-24
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20160724.html"
 ---
 

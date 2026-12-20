@@ -1,7 +1,7 @@
 ---
 title: "ワンフェス2021秋 オンライン開催"
 date: 2021-11-06
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20211106.html"
 coverImage: "/images/blog/681baf3906f83cc88990ba49af00111fb3da9636da661b699f4d354db1402053.webp"
 ---

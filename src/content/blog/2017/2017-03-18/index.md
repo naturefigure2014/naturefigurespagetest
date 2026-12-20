@@ -1,7 +1,7 @@
 ---
 title: "【学生終了】ここまでの締めくくり"
 date: 2017-03-18
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20170318.html"
 ---
 

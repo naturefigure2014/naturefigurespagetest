@@ -1,7 +1,7 @@
 ---
 title: "下関市立しものせき水族館「海響館」：シロナガスクジラ"
 date: 2024-06-11
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240611.html"
 coverImage: "/images/blog/cb96a76e885b8b758635dd7c685ee9c3429e0905fc057ae8e33c2307a722e467.webp"
 ---

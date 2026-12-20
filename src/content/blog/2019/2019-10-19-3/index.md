@@ -1,7 +1,7 @@
 ---
 title: "【ﾈｲﾁｬｰﾌｨｷﾞｭｱ的ﾚﾎﾟ】恐竜博２０１９ その３"
 date: 2019-10-19
-category: "museum"
+categories: ["museum"]
 legacyPath: "/blog/blog20191019_3.html"
 coverImage: "/images/blog/2b35a3eb93acbca12fcc80d6043a7d1a10c0cb437561ec800610abd2e031b8e0.webp"
 ---

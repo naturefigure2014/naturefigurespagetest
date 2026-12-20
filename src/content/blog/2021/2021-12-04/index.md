@@ -1,7 +1,7 @@
 ---
 title: "静岡③ 熱川バナナワニ園"
 date: 2021-12-04
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20211204.html"
 coverImage: "/images/blog/1fccd1e5332952b39713b6e48b42e249dc693fa37d5ed384a08dadcdb0735f3d.webp"
 ---

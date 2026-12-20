@@ -1,7 +1,7 @@
 ---
 title: "コレクション大量入手！"
 date: 2016-04-17
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20160417.html"
 coverImage: "/images/blog/7a7ad9627551d1a9b811f83502b8bac439af9eced9a681090f13e3910ece4d28.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "【不参加】ワンフェス2022夏まとめ"
 date: 2022-08-03
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20220803.html"
 coverImage: "/images/blog/ce63dde267379d4aba3cba038fc4196aaf8c5788e0cb7c538bf4b22fa09a9b51.webp"
 ---

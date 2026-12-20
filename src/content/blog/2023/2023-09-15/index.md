@@ -1,7 +1,7 @@
 ---
 title: "名古屋市科学館・スケスケ展"
 date: 2023-09-15
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20230915.html"
 coverImage: "/images/blog/c2b01ca5bcfa33c89ff626be5b1983b1986d73a334e0aa5d0f701449a6ac6ebb.webp"
 ---

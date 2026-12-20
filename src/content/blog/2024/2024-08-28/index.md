@@ -1,7 +1,7 @@
 ---
 title: "梼原・隈研吾の建築と海洋堂ジオラマ"
 date: 2024-08-28
-category: note
+categories: ["note"]
 legacyPath: "/blog/blog20240828.html"
 coverImage: "/images/blog/cd7195940c3f933e1b08a30a6e768bbd66e14f660b18bea5138e7b4c8637a167.webp"
 ---

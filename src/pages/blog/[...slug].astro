@@ -26,7 +26,7 @@ const hasTweets = /twitter-tweet|(?:twitter|x)\.com\/\w+\/status\//.test(entry.b
 ---
 <BaseLayout title={`${entry.data.title} | NATURE FIGURE`} description={entry.data.description}>
   <div class="breadcrumb"><a href={siteUrl("/blog/")}>BLOG</a> / {entry.data.title}</div>
-  <p class="eyebrow">{blogCategoryLabels[entry.data.category] ?? entry.data.category}</p>
+  <p class="eyebrow">{entry.data.categories.map((c) => blogCategoryLabels[c] ?? c).join(" / ")}</p>
   <h1>{entry.data.title}</h1>
   {entry.data.date && <p class="meta">{entry.data.date.toLocaleDateString("ja-JP")}</p>}
   <article class="detail legacy-blog-content">

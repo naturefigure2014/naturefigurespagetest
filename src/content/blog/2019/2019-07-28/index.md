@@ -1,7 +1,7 @@
 ---
 title: "【レポ】ワンフェス2019夏 その１"
 date: 2019-07-28
-category: event
+categories: ["event"]
 legacyPath: "/blog/blog20190728.html"
 coverImage: "/images/blog/5b52c53ed6228b991edc475eb3e2f6695eb2962bd56b441663aef0801d97fbb6.webp"
 ---
