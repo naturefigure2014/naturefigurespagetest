@@ -1,7 +1,7 @@
 ---
 title: "松村しのぶ特別展：過去の製品編"
 date: 2025-09-27
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20250927.html"
 coverImage: "/images/blog/53a9cf987bdb32aebb6ed7cee4efa2eff887f6c9aa2635fda10fe6d204eac802.webp"
 ---

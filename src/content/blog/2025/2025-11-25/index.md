@@ -1,7 +1,7 @@
 ---
 title: "古田悟郎のいきもの展：爬虫類など"
 date: 2025-11-25
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20251125.html"
 coverImage: "/images/blog/cac551da71caca3e0b6220a59b8f956bcec4b3a760d97ca48fcf5e176f773542.webp"
 ---

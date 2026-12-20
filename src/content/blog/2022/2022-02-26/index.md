@@ -1,7 +1,7 @@
 ---
 title: "ティラノサウルス展"
 date: 2022-02-26
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20220226.html"
 coverImage: "/images/blog/273504b36bfc32661d30b941e75cc580cef941b1fafff8627b6934875ba58540.webp"
 ---

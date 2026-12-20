@@ -1,7 +1,7 @@
 ---
 title: "太陽の塔・生命の樹"
 date: 2024-07-15
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20240715.html"
 coverImage: "/images/blog/f0e63d1dc670230ec84f28e89efd0f782157de5da883f30560f53719ca66ad7f.webp"
 ---

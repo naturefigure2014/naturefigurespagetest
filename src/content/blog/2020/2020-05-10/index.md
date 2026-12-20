@@ -1,7 +1,7 @@
 ---
 title: "【ガレキ改修】ギラファ改修プロジェクト"
 date: 2020-05-10
-categories: ["note"]
+categories: ["making"]
 legacyPath: "/blog/blog20200510.html"
 coverImage: "/images/blog/206dee82dbc946d34044738e7f21bb64d45d70c98e579282c8098d729a7e42c5.webp"
 ---

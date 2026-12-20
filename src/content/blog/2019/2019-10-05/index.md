@@ -1,7 +1,7 @@
 ---
 title: "最近塗ったフィギュアたち"
 date: 2019-10-05
-categories: ["note"]
+categories: ["making"]
 legacyPath: "/blog/blog20191005.html"
 coverImage: "/images/blog/9966c4d1e3eb6d0adbdb7718b02556f2438b6322fd028d36486075fd95c65eca.webp"
 ---

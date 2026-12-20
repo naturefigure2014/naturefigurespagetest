@@ -1,7 +1,7 @@
 ---
 title: "古田悟郎のいきもの展：古今東西のカメたち"
 date: 2025-11-24
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20251124.html"
 coverImage: "/images/blog/c6036708040e842128fe55bcefd41aa54696b659b325983c1bda2660f6f81d80.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "松村しのぶ特別展：デザイン画編"
 date: 2025-09-18
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20250918.html"
 coverImage: "/images/blog/26279584d3f345f1a15aade9bc7f4161449de06a3a834810a616e9e2938f59fd.webp"
 ---

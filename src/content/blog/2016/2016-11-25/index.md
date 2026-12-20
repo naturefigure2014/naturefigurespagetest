@@ -1,7 +1,7 @@
 ---
 title: "「復刻版に求めること」"
 date: 2016-11-25
-categories: ["note"]
+categories: ["figure-info"]
 legacyPath: "/blog/blog20161125.html"
 coverImage: "/images/blog/56323e8a1d1bc9641f86d865e6b4e90f9d5106b1d596f421c20bea0e827d8b95.webp"
 ---

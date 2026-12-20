@@ -1,7 +1,7 @@
 ---
 title: "特別展 海（名古屋会場）"
 date: 2024-07-13
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20240713.html"
 coverImage: "/images/blog/1f981627caa4955ba7cf570d8c00ccf9cc1be4aaa3d2edb356ef77a1c10c00be.webp"
 ---

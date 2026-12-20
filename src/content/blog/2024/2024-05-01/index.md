@@ -1,7 +1,7 @@
 ---
 title: "特別展 化石ハンター展（名古屋会場）"
 date: 2024-05-01
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20240501.html"
 coverImage: "/images/blog/1f29316e4c224f6c98e10a5222349f2b6de836ea696fee78d5f00066b64f8493.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "巨大恐竜展：フィギュア編"
 date: 2024-12-15
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20241215.html"
 coverImage: "/images/blog/92e65f00a153893a292bd659b5b2c6c137b3aa9098bedacbbe8e3ef794606030.webp"
 ---

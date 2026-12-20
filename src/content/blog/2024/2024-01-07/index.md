@@ -1,7 +1,7 @@
 ---
 title: "岡本太郎アートの夢 21世紀のフィギュア造形"
 date: 2024-01-07
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20240107.html"
 coverImage: "/images/blog/ca3384f19ca0a388918a16b6d2d890595fcc24e694cce7eeb980bf43ef0dc5fa.webp"
 ---

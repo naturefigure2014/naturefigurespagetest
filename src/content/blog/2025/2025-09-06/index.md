@@ -1,7 +1,7 @@
 ---
 title: "松村しのぶ特別展：日本の動物ペイントマスター編"
 date: 2025-09-06
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20250906.html"
 coverImage: "/images/blog/f96a3eb88742fc1ec5790ebb1cd9721862f41e1c4cb3e7ae37baf696351f2bd9.webp"
 ---

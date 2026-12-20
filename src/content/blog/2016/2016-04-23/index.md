@@ -1,7 +1,7 @@
 ---
 title: "「マンモスフリーマーケット」"
 date: 2016-04-23
-categories: ["note"]
+categories: ["event"]
 legacyPath: "/blog/blog20160423.html"
 coverImage: "/images/blog/a354baa9aa53d9eae349285ed7b934fd30ad440a7696d0fb00d86c80c78370e8.webp"
 ---
