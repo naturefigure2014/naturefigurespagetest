@@ -14,7 +14,7 @@ const defaults: Record<Badge["label"], { text: string; backgroundColor: string; 
   serieseNo: { text: "", backgroundColor: "#2c7a55", textColor: "#fff" },
   limited: { text: "限定", backgroundColor: "#c9a227", textColor: "#fff" },
   notOwned: { text: "未入手", backgroundColor: "#4b5563", textColor: "#fff" },
-  exibition: { text: "展示作品", backgroundColor: "#8b5e3c", textColor: "#fff" }
+  exibition: { text: "展示品", backgroundColor: "#8b5e3c", textColor: "#fff" }
 };
 const statusBadge = collectionStatus === "notOwned" || collectionStatus === "exibition" ? collectionStatus : undefined;
 const resolvedBadges = statusBadge && !badges.some((badge) => badge.label === statusBadge)
