@@ -1,7 +1,7 @@
 ---
 title: "海洋堂フィギュアワールド"
 date: 2024-06-07
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20240607.html"
 coverImage: "/images/blog/358379e848de138912e9aaba5b9cf1325ab125074a44b662508452bca2a3fdbf.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "琵琶湖博物館 古代ゾウと琵琶湖の自然"
 date: 2024-05-25
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20240525.html"
 coverImage: "/images/blog/9ae4c4874810735554cab30ae3aba87f07440f6b48379c705c9684b77d4cebc3.webp"
 ---

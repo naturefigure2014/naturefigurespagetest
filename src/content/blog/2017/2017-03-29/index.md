@@ -1,7 +1,7 @@
 ---
 title: "「春休みその4：名古屋港水族館特別展・名古屋市科学館恐竜展・南知多ビーチランド」"
 date: 2017-03-29
-categories: ["zoo-aquarium"]
+categories: ["zoo-aquarium", "museum"]
 legacyPath: "/blog/blog20170329.html"
 coverImage: "/images/blog/16c9d1de34b94a1f0251a291dfb107e42accd7fad544759723d0f8124adc9dba.webp"
 ---

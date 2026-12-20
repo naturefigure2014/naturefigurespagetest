@@ -1,7 +1,7 @@
 ---
 title: "フィギュアミュージアム黒壁 ジオラマワンダーランド"
 date: 2021-01-21
-categories: ["kaiyodo-ex"]
+categories: ["kaiyodo-ex", "museum"]
 legacyPath: "/blog/blog20210121.html"
 coverImage: "/images/blog/8a95919b14493fa02a9fb435639e9f365384c122f3d1fc03b132d552fdd11827.webp"
 ---

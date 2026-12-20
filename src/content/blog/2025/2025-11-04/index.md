@@ -1,7 +1,7 @@
 ---
 title: "いのち球"
 date: 2025-11-04
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20251104.html"
 coverImage: "/images/blog/f22103da5c1bf64bcac39a7b1b0b1404e17a00cabd7f90702c7eb65e708ab303.webp"
 ---

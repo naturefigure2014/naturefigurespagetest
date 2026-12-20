@@ -1,7 +1,7 @@
 ---
 title: "いのちめぐる冒険"
 date: 2025-11-16
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20251116.html"
 coverImage: "/images/blog/c2793583a8ad7dbb4f7c0508a0c936c5db9587cbc5d4bca7a5a08499dd1362ef.webp"
 ---

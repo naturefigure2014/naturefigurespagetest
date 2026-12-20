@@ -1,7 +1,7 @@
 ---
 title: "海洋堂と恐竜フィギュア展：荒木先生のトークショー"
 date: 2024-09-15
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20240915.html"
 coverImage: "/images/blog/2f12a8a7e233c62d6e6e9ac31633cff9cba5ff630c84c1039eecc8bccfe93189.webp"
 ---

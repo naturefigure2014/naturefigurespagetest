@@ -1,7 +1,7 @@
 ---
 title: "EXPO2025 大阪・関西万博"
 date: 2025-10-24
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20251024.html"
 coverImage: "/images/blog/4150bc4aeb112d100062070a0acb3a207153bfe2a251445d3039632d1e100122.webp"
 ---

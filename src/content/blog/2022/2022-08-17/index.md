@@ -1,7 +1,7 @@
 ---
 title: "岐阜県博物館企画展「蔵出し！骨のあるやつ」"
 date: 2022-08-17
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20220817.html"
 coverImage: "/images/blog/75b68ccc494cbebb6d1f4194641bc1500c4801148ba69de5eced57866f84c58b.webp"
 ---

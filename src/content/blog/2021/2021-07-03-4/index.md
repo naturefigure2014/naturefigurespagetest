@@ -1,7 +1,7 @@
 ---
 title: "海洋堂ホビーランド その４"
 date: 2021-07-03
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20210703_4.html"
 coverImage: "/images/blog/df0b04ac2daaa0836754a4551e1df289fa0ddcfd7b9783330a57510bef0daa5b.webp"
 ---

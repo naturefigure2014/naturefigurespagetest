@@ -1,7 +1,7 @@
 ---
 title: "愛媛県美術館 海洋堂展：松村さんのスケッチ編"
 date: 2023-11-15
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20231115.html"
 coverImage: "/images/blog/24f3b731586f00fd4b700a9919d6d5ccff66aaff407b595ccf41d56714080af3.webp"
 ---

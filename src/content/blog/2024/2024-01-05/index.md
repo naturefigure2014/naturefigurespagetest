@@ -1,7 +1,7 @@
 ---
 title: "恐竜ミュージアム ソニーストア名古屋"
 date: 2024-01-05
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20240105.html"
 coverImage: "/images/blog/9dad2597f3bed37f30f5e21f9f3c9735826a9b99cc2a31de5e4b112aa4501e41.webp"
 ---

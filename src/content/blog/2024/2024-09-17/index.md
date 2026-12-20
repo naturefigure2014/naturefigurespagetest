@@ -1,7 +1,7 @@
 ---
 title: "海洋堂と恐竜フィギュア展：恐竜大行進"
 date: 2024-09-17
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20240917.html"
 coverImage: "/images/blog/718edf271d7109c5b55f0126a75df207d7e0a6254bd230bf5ef39b8985b400ec.webp"
 ---

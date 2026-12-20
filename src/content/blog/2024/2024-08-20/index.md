@@ -1,7 +1,7 @@
 ---
 title: "海洋堂ホビー館四万十：「海洋堂の軌跡」編"
 date: 2024-08-20
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20240820.html"
 coverImage: "/images/blog/c958519db7aceebaaf39c39caa9e7fe78d42fa8a783d979f9de2f5cad441c17c.webp"
 ---

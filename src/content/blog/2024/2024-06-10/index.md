@@ -1,7 +1,7 @@
 ---
 title: "下関市立しものせき水族館「海響館」：ペンギンたち"
 date: 2024-06-10
-categories: ["note"]
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20240610.html"
 coverImage: "/images/blog/4338913b4a78e07983e891afaa1d4a87cfbeb33699756660b551e94e2ac404df.webp"
 ---

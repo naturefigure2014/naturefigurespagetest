@@ -1,7 +1,7 @@
 ---
 title: "2024年のコレクション総括"
 date: 2024-12-31
-categories: ["note"]
+categories: ["figure-info"]
 legacyPath: "/blog/blog20241231.html"
 coverImage: "/images/blog/140407888992f79e299045088b8d50f27b2b91d99af5ddb84af76407a3dfc9d0.webp"
 ---

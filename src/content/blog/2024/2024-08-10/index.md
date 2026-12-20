@@ -1,7 +1,7 @@
 ---
 title: "赤目滝水族館"
 date: 2024-08-10
-categories: ["note"]
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20240810.html"
 coverImage: "/images/blog/6ed6ee60a05771aa67625df8c9ae924e686e4dabd610853db36866ddca8785db.webp"
 ---

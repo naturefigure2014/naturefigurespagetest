@@ -1,7 +1,7 @@
 ---
 title: "岐阜県博物館特別展 パレオアート作品展（前編）"
 date: 2023-03-25
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20230325.html"
 coverImage: "/images/blog/776d64c43cedeb04968521d9e2312df72e8367d746d5faf8774aa77ae863cf06.webp"
 ---
