@@ -813,7 +813,7 @@ body.lightbox-open { overflow: hidden; }
   .info-list { grid-template-columns: max-content 1fr; gap: 3px 8px; }
   .basic-top { grid-template-columns: 90px minmax(0,1fr); gap: 11px; }
   .figure-cover { width: 90px; height: auto; aspect-ratio: 4 / 3; }
-  .maker-detail-card-badges > span { padding: 3.6px 9px; font-size: .9rem; }
+  .maker-detail-card-badges > span { padding: 2.16px 5.4px; font-size: .54rem; }
 }
 
 /* BLOG */
