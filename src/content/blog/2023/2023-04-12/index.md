@@ -1,7 +1,7 @@
 ---
 title: "展覧会 岡本太郎"
 date: 2023-04-12
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20230412.html"
 coverImage: "/images/blog/65f03a2be2c3423b6853c530ab91c77dc9ec8fd7dcc5eb8dd4dd19f0822c5b8f.webp"
 ---

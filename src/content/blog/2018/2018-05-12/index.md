@@ -1,7 +1,7 @@
 ---
 title: "【特集】ワニ"
 date: 2018-05-12
-categories: ["note"]
+categories: ["figure-info"]
 legacyPath: "/blog/blog20180512.html"
 coverImage: "/images/blog/3ca67d4f0c891651ea3cf32038993b87df689e907dd2a10a668c09bd6d00ad5e.webp"
 ---

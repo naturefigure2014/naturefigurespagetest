@@ -1,7 +1,7 @@
 ---
 title: "特別展 ネコ -にゃんと！クールなハンターたち-"
 date: 2023-12-28
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20231228.html"
 coverImage: "/images/blog/e94474b3cf27f8b8ce907ebec6fcc238a2e1d226c5ca1c7ad9c2f664decf5da2.webp"
 ---

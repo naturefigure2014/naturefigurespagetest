@@ -1,7 +1,7 @@
 ---
 title: "わけあって絶滅しました。展 【メイン展示編】"
 date: 2022-08-31
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20220831.html"
 coverImage: "/images/blog/4fa55905519974e4494cf693c0bb173075934102cee0313f687cae0d0e5f4f4b.webp"
 ---

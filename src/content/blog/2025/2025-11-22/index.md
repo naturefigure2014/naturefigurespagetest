@@ -1,7 +1,7 @@
 ---
 title: "古田悟郎のいきもの展：伊藤若冲とダイノバードたち"
 date: 2025-11-22
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20251122.html"
 coverImage: "/images/blog/28644bd75919d1fc95b797ba2d563fb07514e609b9ae0764e2348f3f0faabe74.webp"
 ---

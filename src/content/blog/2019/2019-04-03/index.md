@@ -1,7 +1,7 @@
 ---
 title: "2019年の新製品"
 date: 2019-04-03
-categories: ["note"]
+categories: ["figure-info"]
 legacyPath: "/blog/blog20190403.html"
 ---
 

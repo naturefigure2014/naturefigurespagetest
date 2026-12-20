@@ -1,7 +1,7 @@
 ---
 title: "大哺乳類展２ その３"
 date: 2019-06-17
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20190617.html"
 coverImage: "/images/blog/8592ef527ac7b461f36cb75f32cbf1fb430840b1b532dbf52e8b8b4f78e1258e.webp"
 ---

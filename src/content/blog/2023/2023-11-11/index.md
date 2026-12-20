@@ -1,7 +1,7 @@
 ---
 title: "インターメディアテク「Made in UMUT – 東京大学コレクション」"
 date: 2023-11-11
-categories: ["note"]
+categories: ["museum"]
 legacyPath: "/blog/blog20231111.html"
 coverImage: "/images/blog/04ef81697ccc178d346c5ef1551f2252f54ce8af1be77a94c6c51214e75074f9.webp"
 ---

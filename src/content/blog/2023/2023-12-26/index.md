@@ -1,7 +1,7 @@
 ---
 title: "ハンズメッセ2023 荒木一成フィギュア放出セール"
 date: 2023-12-26
-categories: ["note"]
+categories: ["event"]
 legacyPath: "/blog/blog20231226.html"
 coverImage: "/images/blog/4ece2828dbb06e92947afc4f23d497e8eadc80330e51c07dc12f86750fdd8d37.webp"
 ---
