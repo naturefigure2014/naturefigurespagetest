@@ -1,5 +1,6 @@
 ---
 title: "ティラノサウルス"
+sculptor: "山崎繁"
 description: ""
 contentType: figure
 species: "ティラノサウルス"
@@ -24,5 +25,4 @@ topics:
       - "skull_tyranno003.jpg"
     comment: |
       カプセルQのものと比べるとかなり大きめです。レジンキャスト一発抜きのため、空洞部分は埋められています。
-sculptor: "山崎繁"
 ---

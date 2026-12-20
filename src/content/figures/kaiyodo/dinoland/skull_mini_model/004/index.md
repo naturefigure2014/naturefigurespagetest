@@ -1,5 +1,6 @@
 ---
 title: "パキケファロサウルス"
+sculptor: "山崎繁"
 description: ""
 contentType: figure
 speciesImagePriority: 10
@@ -32,5 +33,4 @@ topics:
       - "dinoland_pack006.jpg"
     comment: |
       ホビー館四万十にて入手しました。
-sculptor: "山崎繁"
 ---

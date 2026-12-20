@@ -1,5 +1,6 @@
 ---
 title: "ランベオサウルス"
+sculptor: "山崎繁"
 description: ""
 contentType: figure
 species: "ランベオサウルス"
@@ -30,5 +31,4 @@ topics:
       - "dinoland_pack008.jpg"
     comment: |
       こちらは2種類のパッケージ。どちらもスミイレがしてありました。
-sculptor: "山崎繁"
 ---

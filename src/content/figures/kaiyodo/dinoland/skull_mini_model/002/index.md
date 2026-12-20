@@ -1,5 +1,6 @@
 ---
 title: "アロサウルス"
+sculptor: "山崎繁"
 description: ""
 contentType: figure
 species: "アロサウルス"
@@ -36,5 +37,4 @@ topics:
       - "dinoland_pack005.jpg"
     comment: |
       復刻版を未開封で入手。「復刻版」と書かれているのですね。山崎さんの名前が書いてあるのもポイント。
-sculptor: "山崎繁"
 ---

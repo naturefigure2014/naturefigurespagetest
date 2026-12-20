@@ -1,5 +1,6 @@
 ---
 title: "1/20 アロサウルス"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 species: "アロサウルス"
@@ -32,5 +33,4 @@ topics:
       - "blog20240915_183.jpg"
     comment: |
       出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
-sculptor: "松村しのぶ"
 ---

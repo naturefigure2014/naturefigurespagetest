@@ -1,5 +1,6 @@
 ---
 title: "1/20 ケントロサウルス"
+sculptor: "荒木一成"
 description: ""
 contentType: figure
 species: "ケントロサウルス"
@@ -21,5 +22,4 @@ topics:
       - "blog20240915_182.jpg"
     comment: |
       出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
-sculptor: "荒木一成"
 ---
