@@ -20,88 +20,102 @@ freetag:
 figureTopImage: "img/tyranno_type1_014.jpg"
 coverImage: "img/tyranno_type1_014.jpg"
 topics:
-  - title: ""
-    images:
-      - "img/tyranno_type1_014.jpg"
-      - "img/tyranno_type1_015.jpg"
-      - "img/tyranno_type1_018.jpg"
-      - "img/tyranno_type1_017.jpg"
-    comment: |
-      完成：2020年10月 ワンフェス2020冬に入手したものを完成させたもの。 当時の復元、とはいえかっこいい。
-  - title: ""
-    images:
-      - "img/tyranno_type1_016.jpg"
-      - "img/tyranno_type1_013.jpg"
-    comment: |
-      このキット、歯がイマイチなんですよね。塗装でごまかしています。 確かに頭の雰囲気が我々がよく知るティラノとちょっと違う。
-  - title: ""
-    images:
-      - "img/blog20190721_047.jpg"
-    comment: |
-      以下、パーツチェックと製作記。
-  - title: ""
-    images:
-      - "img/tyranno_type1_012.jpg"
-    comment: |
-      購入したのはワンフェス2020冬。
-  - title: ""
-    images:
-      - "img/tyranno_type1_001.jpg"
-      - "img/tyranno_type1_002.jpg"
-    comment: |
-      再販版のパッケージは、当時のパッケージの表紙のカラーコピーが貼り付けられています。
-  - title: ""
-    images:
-      - "img/tyranno_type1_003.jpg"
-    comment: |
-      全8パーツ。金型は当時と同じものらしいので、パーツの構成も同じのはず。
-  - title: ""
-    images:
-      - "img/tyranno_type1_004.jpg"
-      - "img/tyranno_type1_005.jpg"
-    comment: |
-      上あごは入れ歯方式。これ以降のキットでは上あごと下あごで分割されます。
-  - title: ""
-    images:
-      - "img/tyranno_type1_008.jpg"
-      - "img/tyranno_type1_007.jpg"
-    comment: |
-      松村さんのティラノキットの背中にはトゲがよくありますが、これにはありません。
-  - title: ""
-    images:
-      - "img/tyranno_type1_009.jpg"
-      - "img/tyranno_type1_011.jpg"
-      - "img/tyranno_type1_010.jpg"
-    comment: |
-      このソフビ、えらいふにゃふにゃなんですよね。
-  - title: ""
-    images:
-      - "img/tyranno_type1_022.jpg"
-      - "img/tyranno_type1_023.jpg"
-    comment: |
-      いつもどおり煮ます。 今回は補強のため、レジンを買ってきました。
-  - title: ""
-    images:
-      - "img/tyranno_type1_024.jpg"
-      - "img/tyranno_type1_027.jpg"
-    comment: |
-      頭部と両脚、尻尾にはレジンを完全に充填。 胴体は完全に充填すると重くなってしまうので、コーティングするイメージでうっすら固めてあります。 これで強度に問題はなし。
-  - title: ""
-    images:
-      - "img/tyranno_type1_019.jpg"
-    comment: |
-      全体のレジンのバランスで、惜しくも自立しませんでしたが、まぁいいでしょう。
-  - title: ""
-    images:
-      - "img/tyranno_type1_028.jpg"
-      - "img/tyranno_type1_020.jpg"
-    comment: |
-      あとはいつもどおりの塗装。
-  - title: ""
-    images:
-      - "/images/blog/18cbd4cfa422e0bc8d14161d3ed07e3389f69278462176b8d05326eca6364b1d.webp"
-    comment: |
-      出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04-2/)
+- title: ''
+  images:
+  - img/tyranno_type1_014.jpg
+  - img/tyranno_type1_015.jpg
+  - img/tyranno_type1_018.jpg
+  - img/tyranno_type1_017.jpg
+  comment: '完成：2020年10月 ワンフェス2020冬に入手したものを完成させたもの。 当時の復元、とはいえかっこいい。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_016.jpg
+  - img/tyranno_type1_013.jpg
+  comment: 'このキット、歯がイマイチなんですよね。塗装でごまかしています。 確かに頭の雰囲気が我々がよく知るティラノとちょっと違う。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_012.jpg
+  comment: '購入したのはワンフェス2020冬。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_001.jpg
+  - img/tyranno_type1_002.jpg
+  comment: '再販版のパッケージは、当時のパッケージの表紙のカラーコピーが貼り付けられています。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_003.jpg
+  comment: '全8パーツ。金型は当時と同じものらしいので、パーツの構成も同じのはず。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_004.jpg
+  - img/tyranno_type1_005.jpg
+  comment: '上あごは入れ歯方式。これ以降のキットでは上あごと下あごで分割されます。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_008.jpg
+  - img/tyranno_type1_007.jpg
+  comment: '松村さんのティラノキットの背中にはトゲがよくありますが、これにはありません。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_009.jpg
+  - img/tyranno_type1_011.jpg
+  - img/tyranno_type1_010.jpg
+  comment: 'このソフビ、えらいふにゃふにゃなんですよね。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_022.jpg
+  - img/tyranno_type1_023.jpg
+  comment: 'いつもどおり煮ます。 今回は補強のため、レジンを買ってきました。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_024.jpg
+  - img/tyranno_type1_027.jpg
+  comment: '頭部と両脚、尻尾にはレジンを完全に充填。 胴体は完全に充填すると重くなってしまうので、コーティングするイメージでうっすら固めてあります。 これで強度に問題はなし。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_019.jpg
+  comment: '全体のレジンのバランスで、惜しくも自立しませんでしたが、まぁいいでしょう。
+
+    '
+- title: ''
+  images:
+  - img/tyranno_type1_028.jpg
+  - img/tyranno_type1_020.jpg
+  comment: 'あとはいつもどおりの塗装。
+
+    '
+- title: ''
+  images:
+  - img/blog20190721_047.jpg
+  comment: '以下、パーツチェックと製作記。
+
+    '
+- title: ''
+  images:
+  - /images/blog/18cbd4cfa422e0bc8d14161d3ed07e3389f69278462176b8d05326eca6364b1d.webp
+  comment: '出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04-2/)
+
+    '
 ---
 
 ### 概要
