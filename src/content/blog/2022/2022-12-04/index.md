@@ -1,7 +1,7 @@
 ---
 title: "夏休み2022④山形・加茂水族館"
 date: 2022-12-04
-categories: ["note"]
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20221204.html"
 coverImage: "/images/blog/49cef682a19693250f4bcc13a5fc998fbb0f96272cc0bb75edc6ff00436b1dfa.webp"
 ---

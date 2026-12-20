@@ -1,7 +1,7 @@
 ---
 title: "海洋堂ホビー館四万十：「おまけフィギュア」編"
 date: 2024-08-21
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20240821.html"
 coverImage: "/images/blog/f06b9d8f8388fc63dfeb432f43a0e9b75fa5e559f0f2a94a563f277bdbdbe58f.webp"
 ---

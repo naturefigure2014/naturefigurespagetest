@@ -1,7 +1,7 @@
 ---
 title: "愛媛県美術館 海洋堂展：古田さんの作品編"
 date: 2023-11-18
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20231118.html"
 coverImage: "/images/blog/ca6d7de023a5ce8a4731023e8e95c4f41a93e96b84673bc84864c5cd13dda535.webp"
 ---

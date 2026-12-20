@@ -1,7 +1,7 @@
 ---
 title: "愛媛県美術館 海洋堂展：清水さんの作品編"
 date: 2023-11-19
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20231119.html"
 coverImage: "/images/blog/13ff27f774e7cd7a27fd31baec05c1744cb394e6c3d4c5e65ea8c1d6d6811c09.webp"
 ---

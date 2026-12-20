@@ -1,7 +1,7 @@
 ---
 title: "静岡④ 沼津深海魚水族館"
 date: 2021-12-11
-categories: ["note"]
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20211211.html"
 coverImage: "/images/blog/c5cfd5c279729c0c805782933fdff34350475804251f71e499cf779a2d43d864.webp"
 ---

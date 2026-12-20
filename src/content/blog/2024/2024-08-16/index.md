@@ -1,7 +1,7 @@
 ---
 title: "むろと廃校水族館"
 date: 2024-08-16
-categories: ["note"]
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20240816.html"
 coverImage: "/images/blog/dfe0004efd4c734301d04d12c6890832172ffbd8ddc874ff41225bf743513065.webp"
 ---

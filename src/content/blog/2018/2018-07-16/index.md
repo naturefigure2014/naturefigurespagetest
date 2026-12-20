@@ -1,7 +1,7 @@
 ---
 title: "【特集】「総括・日本の動物」"
 date: 2018-07-16
-categories: ["note"]
+categories: ["figure-info"]
 legacyPath: "/blog/blog20180716.html"
 coverImage: "/images/blog/e49038b94b318afb9fcf79abd305fde2b2160dc7015a776e52d4e458639f9c75.webp"
 ---

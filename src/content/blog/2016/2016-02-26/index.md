@@ -1,7 +1,7 @@
 ---
 title: "海洋堂フィギュアミュージアム黒壁"
 date: 2016-02-26
-categories: ["outing"]
+categories: ["kaiyodo-ex", "museum"]
 coverImage: "/images/blog/go_out/kaiyodo_kurokabe/go_out189_small.jpg"
 ---
 

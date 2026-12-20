@@ -1,7 +1,7 @@
 ---
 title: "ワンフェス2024夏：一般ディーラーブース"
 date: 2024-09-11
-categories: ["note"]
+categories: ["event"]
 legacyPath: "/blog/blog20240911.html"
 coverImage: "/images/blog/1e5c1c2cb6083b7fc11eae99caf491bdf08851b8cf8db68935eaec250cfb0c19.webp"
 ---

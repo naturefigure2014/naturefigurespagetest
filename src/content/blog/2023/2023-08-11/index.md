@@ -1,7 +1,7 @@
 ---
 title: "沖縄美ら海水族館"
 date: 2023-08-11
-categories: ["note"]
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20230811.html"
 coverImage: "/images/blog/a0fbb480149d64b84b7f4a67dc3d7ea2c0031cb807ff54d138bb624c7d9dac9d.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "古田悟郎のいきもの展 ナゴヤレプタイルズワールド2026"
 date: 2026-08-11
-categories: ["note"]
+categories: ["event"]
 legacyPath: "/blog/blog20260811.html"
 coverImage: "/images/blog/7712df54355e7a95771a1c11fb890a45947a9f06d8f608fefb62c6e687e09bd3.webp"
 ---

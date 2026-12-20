@@ -1,7 +1,7 @@
 ---
 title: "兵庫県立歴史博物館 海洋堂と博物館 ：博物館フィギュア編"
 date: 2023-12-23
-categories: ["note"]
+categories: ["kaiyodo-ex", "museum"]
 legacyPath: "/blog/blog20231223.html"
 coverImage: "/images/blog/6d04a9adb08e4e5e3d2a43d8a8609a54a4de417a18976464a8fb7d9fbd10509e.webp"
 ---

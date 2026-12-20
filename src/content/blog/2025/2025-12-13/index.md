@@ -1,7 +1,7 @@
 ---
 title: "いきもにあ2025：古生物多め編"
 date: 2025-12-13
-categories: ["note"]
+categories: ["event"]
 legacyPath: "/blog/blog20251213.html"
 coverImage: "/images/blog/8306d3059fbb9638d334a86c77840970c9dd616f510570e44226b9a8f5a0d23e.webp"
 ---

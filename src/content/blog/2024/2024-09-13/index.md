@@ -1,7 +1,7 @@
 ---
 title: "ワンフェス2024夏：海洋堂ブース"
 date: 2024-09-13
-categories: ["note"]
+categories: ["kaiyodo-ex", "event"]
 legacyPath: "/blog/blog20240913.html"
 coverImage: "/images/blog/699ec004d6a2adb817834b4cda93cc83636be8d606a1e6e6089a588fee38b679.webp"
 ---

@@ -1,7 +1,7 @@
 ---
 title: "さらば海洋堂ホビーランド"
 date: 2026-07-11
-categories: ["note"]
+categories: ["kaiyodo-ex"]
 legacyPath: "/blog/blog20260711.html"
 coverImage: "/images/blog/1411d5cd96a1a6144b5704209b5238795497a7cae6d4456349fd15ffa311b86f.webp"
 ---

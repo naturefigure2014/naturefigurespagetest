@@ -1,7 +1,7 @@
 ---
 title: "ワンフェス2016[夏] 海洋堂まとめ"
 date: 2016-07-24
-categories: ["event"]
+categories: ["event", "kaiyodo-ex"]
 legacyPath: "/blog/blog20160724.html"
 ---
 

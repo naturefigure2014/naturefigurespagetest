@@ -1,7 +1,7 @@
 ---
 title: "夏休み2022① 福島・アクアマリンふくしま その２"
 date: 2022-11-05
-categories: ["note"]
+categories: ["zoo-aquarium"]
 legacyPath: "/blog/blog20221105_2.html"
 coverImage: "/images/blog/df3229dc2502271c373756529b3305ad49d1939e780e45dbdd56c0a9ac018a24.webp"
 ---
