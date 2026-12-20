@@ -32,4 +32,5 @@ topics:
       - "dinoland_pack006.jpg"
     comment: |
       ホビー館四万十にて入手しました。
+sculptor: "山崎繁"
 ---

@@ -30,4 +30,5 @@ topics:
       - "dinoland_pack008.jpg"
     comment: |
       こちらは2種類のパッケージ。どちらもスミイレがしてありました。
+sculptor: "山崎繁"
 ---

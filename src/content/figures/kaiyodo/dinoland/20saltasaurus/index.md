@@ -17,4 +17,5 @@ topics:
       - "/images/blog/8d35e504854e09ea24af11b35917cd641639c3955fb0eb19fd1ff1e11d711c4d.webp"
     comment: |
       出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04-2/)
+sculptor: "荒木一成"
 ---
