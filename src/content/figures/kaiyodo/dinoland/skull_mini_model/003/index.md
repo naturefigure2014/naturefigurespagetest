@@ -1,5 +1,6 @@
 ---
 title: "ランベオサウルス"
+sculptor: "山崎繁"
 description: ""
 contentType: figure
 species: "ランベオサウルス"

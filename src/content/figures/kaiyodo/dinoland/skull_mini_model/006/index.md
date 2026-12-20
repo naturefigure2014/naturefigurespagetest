@@ -1,5 +1,6 @@
 ---
 title: "モノクロニウス"
+sculptor: "山崎繁"
 description: ""
 contentType: figure
 species: "モノクロニウス"

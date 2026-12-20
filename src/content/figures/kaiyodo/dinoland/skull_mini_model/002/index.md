@@ -1,5 +1,6 @@
 ---
 title: "アロサウルス"
+sculptor: "山崎繁"
 description: ""
 contentType: figure
 species: "アロサウルス"

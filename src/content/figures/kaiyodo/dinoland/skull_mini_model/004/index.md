@@ -1,5 +1,6 @@
 ---
 title: "パキケファロサウルス"
+sculptor: "山崎繁"
 description: ""
 contentType: figure
 speciesImagePriority: 10

@@ -1,5 +1,6 @@
 ---
 title: "1/20 サルタサウルス"
+sculptor: "荒木一成"
 description: ""
 contentType: figure
 species: "サルタサウルス"

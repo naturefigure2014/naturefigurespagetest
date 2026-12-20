@@ -1,5 +1,6 @@
 ---
 title: "1/20 アロサウルス"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 species: "アロサウルス"
