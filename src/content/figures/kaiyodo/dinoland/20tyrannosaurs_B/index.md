@@ -15,11 +15,6 @@ tags:
 figureTopImage: "img/tyrannoB006.jpg"
 coverImage: "img/tyrannoB006.jpg"
 topics:
-  - title: "海洋堂と恐竜フィギュア展"
-    images:
-      - "blog20240915_106.jpg"
-    comment: |
-      出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
   - title: ""
     images:
       - "img/tyrannoB006.jpg"
@@ -51,6 +46,11 @@ topics:
       - "img/matsumura006.jpg"
     comment: |
       シリーズ(1) ： DINOLAND シリーズ(2) ： DINOTALES スケール ： 1/20 販売形態 ： (1)ソフトビニールキット・(1)(2)ソフビ完成品 発見 ： (右)フィギュアミュージアム黒壁(2016, 2) 発見 ： (左)ホビーロビー門真(2016, 10) チョコラザウルス販売時に完成品ソフビキット「DINOTALES」として復刻し、現在も別カラーが販売されていますが、歯の造形などが簡略化されているようです。 棒立ち姿のせいであまり評判がよろしくありません。チョコラザウルス限定カラーはこちら。
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_106.jpg"
+    comment: |
+      出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
 ---
 
 ### 概要
