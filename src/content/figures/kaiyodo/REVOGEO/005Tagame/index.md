@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 
 maker: "海洋堂"
-sculptor: "吉良かずや 可動加工：大津敦哉 塗装設計：古田悟郎"
+sculptor: "吉良かずや"
 executiveProducer: "松村しのぶ"
 seriesName: "REVOGEO 全地球立体生物目録[リボジオ]"
 species: "タガメ"
@@ -14,6 +14,8 @@ releaseStart: "2021.04"
 freetag:
   - label: "可動加工"
     value: "大津敦哉"
+  - label: "塗装設計"
+    value: "古田悟郎"
 genre:
   - "-"
 tags:
