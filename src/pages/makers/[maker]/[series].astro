@@ -177,10 +177,10 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
       {((showSize && sizeOptions.length > 0) || (showSculptor && sculptorOptions.length > 0)) && (
         <div class="series-filter">
           {showSize && sizeOptions.length > 0 && (
-            <label>サイズ <select data-filter-size-select>{["すべて", ...sizeOptions].map((v) => <option value={v}>{v}</option>)}</select></label>
+            <label class="filter-select"><span>サイズ</span><select data-filter-size-select>{["すべて", ...sizeOptions].map((v) => <option value={v}>{v}</option>)}</select></label>
           )}
           {showSculptor && sculptorOptions.length > 0 && (
-            <label>原型師 <select data-filter-sculptor-select>{["すべて", ...sculptorOptions].map((v) => <option value={v}>{v}</option>)}</select></label>
+            <label class="filter-select"><span>原型師</span><select data-filter-sculptor-select>{["すべて", ...sculptorOptions].map((v) => <option value={v}>{v}</option>)}</select></label>
           )}
         </div>
       )}
