@@ -208,7 +208,7 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
                     : undefined;
                   return (
                     <a class="maker-detail-card" data-size={source ? (source.data.filterTags ?? []).join(" ") : undefined} data-sculptor={source ? source.data.sculptor ?? "" : undefined} href={card.href.startsWith("/") ? siteUrl(card.href) : card.href}>
-                      {image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">FIGURE</span>}
+                      {image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">NO DATA</span>}
                       {image && <MakerCardBadges badges={card.badges} collectionStatus={card.sourceId ? entryById.get(normalizeId(card.sourceId))?.data.collectionStatus : undefined} />}
                       <strong>{card.name}</strong>
                     </a>
@@ -218,7 +218,7 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
                   const image = resolveFigureImage(title.id, title.data.coverImage);
                   return (
                     <a class="maker-detail-card" data-size={(title.data.filterTags ?? []).join(" ")} data-sculptor={title.data.sculptor ?? ""} href={siteUrl(`/figures/${normalizeId(title.id)}/`)}>
-                      {image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">FIGURE</span>}
+                      {image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">NO DATA</span>}
                       {image && <MakerCardBadges badges={badgesForTitle(section, title.id)} collectionStatus={title.data.collectionStatus} />}
                       <strong>
                         {title.data.contentType === "figure" && title.data.figureId && (

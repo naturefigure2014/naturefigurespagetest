@@ -38,7 +38,7 @@ const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
                 const image = resolveFigureImage(figure.id, figure.data.coverImage);
                 return (
                   <a class="maker-pickup-card" href={siteUrl(`/figures/${normalizeId(figure.id)}/`)}>
-                    {image ? <img src={image} alt="" loading="lazy" /> : <span class="maker-pickup-placeholder">FIGURE</span>}
+                    {image ? <img src={image} alt="" loading="lazy" /> : <span class="maker-pickup-placeholder">NO DATA</span>}
                     {image && <MakerCardBadges collectionStatus={figure.data.collectionStatus} />}
                     <span class="maker-pickup-caption"><strong>{figure.data.shortTitle || figure.data.title}</strong></span>
                     <span class="maker-pickup-arrow" aria-hidden="true">›</span>

@@ -521,7 +521,7 @@ const resourceSections = [
             );
             return (
               <a class="related-item" href={siteUrl(`/figures/${figure.id.replace(/\/index(?:\.md)?$/, "")}/`)}>
-                {image ? <img src={image} alt="" /> : <span class="related-placeholder">FIGURE</span>}
+                {image ? <img src={image} alt="" /> : <span class="related-placeholder">NO DATA</span>}
                 <span>
                   <strong>{figure.data.title}</strong>
                   <small>{title?.data.title ?? ""}</small>

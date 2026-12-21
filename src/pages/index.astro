@@ -67,7 +67,7 @@ const recentPosts = (await getCollection("blog"))
           return (
             <a class="home-figure-card" href={siteUrl(`/figures/${normalizeId(item.id)}/`)}>
               <span class="home-figure-media">
-                {image ? <img src={image} alt="" loading="lazy" /> : <span class="home-figure-placeholder">FIGURE</span>}
+                {image ? <img src={image} alt="" loading="lazy" /> : <span class="home-figure-placeholder">NO DATA</span>}
               </span>
               <span class="home-figure-badge">NEW</span>
               <span class="home-figure-caption">

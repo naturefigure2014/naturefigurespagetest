@@ -194,14 +194,14 @@ const badgesForTitle = (section: (typeof entry.data.seriesSections)[number], tit
                 ]}>
                   {section.cards.map((card) => (
                     <a class="maker-detail-card" href={linkFor(card.href)}>
-                      {imageFor(card.sourceId, card.image) ? <img src={imageFor(card.sourceId, card.image)} alt="" /> : <span class="maker-detail-card-placeholder">FIGURE</span>}
+                      {imageFor(card.sourceId, card.image) ? <img src={imageFor(card.sourceId, card.image)} alt="" /> : <span class="maker-detail-card-placeholder">NO DATA</span>}
                       {imageFor(card.sourceId, card.image) && <MakerCardBadges badges={card.badges} collectionStatus={collectionStatusFor(card.sourceId)} />}
                       <strong>{card.name}</strong>
                     </a>
                   ))}
                   {titles.map((title) => {
                     const image = resolveFigureImage(title.id, title.data.coverImage);
-                    return <a class="maker-detail-card" href={siteUrl(`/figures/${normalizeId(title.id)}/`)}><>{image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">FIGURE</span>}{image && <MakerCardBadges badges={badgesForTitle(section, title.id)} collectionStatus={title.data.collectionStatus} />}<strong>{title.data.contentType === "figure" && title.data.figureId && <span class="maker-detail-card-figure-id">{title.data.figureId}</span>}{title.data.shortTitle || title.data.title}</strong></></a>;
+                    return <a class="maker-detail-card" href={siteUrl(`/figures/${normalizeId(title.id)}/`)}><>{image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">NO DATA</span>}{image && <MakerCardBadges badges={badgesForTitle(section, title.id)} collectionStatus={title.data.collectionStatus} />}<strong>{title.data.contentType === "figure" && title.data.figureId && <span class="maker-detail-card-figure-id">{title.data.figureId}</span>}{title.data.shortTitle || title.data.title}</strong></></a>;
                   })}
                 </div>
               </section>
@@ -221,7 +221,7 @@ const badgesForTitle = (section: (typeof entry.data.seriesSections)[number], tit
               <div class="maker-detail-title-grid">
                 {section.cards.map((card) => (
                   <a class="maker-detail-card" href={linkFor(card.href)}>
-                    {imageFor(card.sourceId, card.image) ? <img src={imageFor(card.sourceId, card.image)} alt="" /> : <span class="maker-detail-card-placeholder">FIGURE</span>}
+                    {imageFor(card.sourceId, card.image) ? <img src={imageFor(card.sourceId, card.image)} alt="" /> : <span class="maker-detail-card-placeholder">NO DATA</span>}
                     {imageFor(card.sourceId, card.image) && <MakerCardBadges collectionStatus={collectionStatusFor(card.sourceId)} />}
                     <strong>{card.name}</strong>
                   </a>
