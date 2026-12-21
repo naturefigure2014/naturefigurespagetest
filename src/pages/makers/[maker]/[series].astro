@@ -131,8 +131,10 @@ const heroImage = page.data.heroSourceId
   ? resolveFigureImage(page.data.heroSourceId, page.data.heroImage === "coverImage" ? heroSource?.data.coverImage : page.data.heroImage)
   : undefined;
 const allTitles = page.data.seriesSections.flatMap((section) => titlesForSection(section));
-const sizeOptions = [...new Set(allTitles.flatMap((t) => t.data.filterTags ?? []))];
-const sculptorOptions = [...new Set(allTitles.map((t) => t.data.sculptor).filter(Boolean))];
+const sizeOrder = ["Lサイズ", "Mサイズ", "Sサイズ", "その他"];
+const sizeOptions = [...new Set(allTitles.flatMap((t) => t.data.filterTags ?? []))]
+  .sort((a, b) => (sizeOrder.indexOf(a) === -1 ? sizeOrder.length : sizeOrder.indexOf(a)) - (sizeOrder.indexOf(b) === -1 ? sizeOrder.length : sizeOrder.indexOf(b)));
+const sculptorOptions = [...new Set(allTitles.map((t) => t.data.sculptor).filter((v) => v && v !== "？" && v !== "？？？" && v !== "-"))];
 ---
 
 <BaseLayout title={page.data.maker === page.data.pageTitle ? `${page.data.pageTitle} | NATURE FIGURE` : `${page.data.pageTitle ?? "シリーズ"} | ${page.data.maker} | NATURE FIGURE`}>

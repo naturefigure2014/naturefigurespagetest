@@ -1,6 +1,6 @@
 ---
 title: "ザトウクジラ"
-filterTags: ["Mサイズ"]
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-040W"
