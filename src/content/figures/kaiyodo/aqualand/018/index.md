@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "スダレチョウチョウウオ"
+species: "スダレチョウチョウウオ"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure

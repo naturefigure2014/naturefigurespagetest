@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ホホジロザメ"
+species: "ホホジロザメ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure

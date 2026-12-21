@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "キハダマグロ"
+species: "キハダマグロ"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure

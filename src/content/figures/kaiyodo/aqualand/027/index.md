@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "モリアオガエル"
+species: "モリアオガエル"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure

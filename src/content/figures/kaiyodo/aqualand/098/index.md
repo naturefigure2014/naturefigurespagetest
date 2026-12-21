@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "スッポンモドキ"
+species: "スッポンモドキ"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure

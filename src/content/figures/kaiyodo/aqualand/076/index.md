@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "陶器ピラルク"
+species: "ピラルク"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure

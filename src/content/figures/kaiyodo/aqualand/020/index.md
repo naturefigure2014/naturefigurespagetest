@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "シーラカンス"
+species: "シーラカンス"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure

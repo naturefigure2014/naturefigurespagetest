@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "アデリーペンギン（水中）"
+species: "アデリーペンギン"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure

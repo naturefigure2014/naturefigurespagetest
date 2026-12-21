@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ジンベエザメ"
+species: "ジンベエザメ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure

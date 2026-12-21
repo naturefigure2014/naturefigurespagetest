@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "イロワケイルカ"
+species: "イロワケイルカ"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure

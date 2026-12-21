@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "マスコットジンベエザメ"
+species: "ジンベエザメ"
 filterTags: ["その他"]
 description: ""
 contentType: figure

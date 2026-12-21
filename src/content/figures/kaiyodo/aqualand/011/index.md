@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "オニイトマキエイ"
+species: "オニイトマキエイ"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure

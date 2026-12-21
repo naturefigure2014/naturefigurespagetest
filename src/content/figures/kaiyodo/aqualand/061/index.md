@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "セイウチ"
+species: "セイウチ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure

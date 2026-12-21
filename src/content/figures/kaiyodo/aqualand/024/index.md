@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "インドガビアル"
+species: "インドガビアル"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure

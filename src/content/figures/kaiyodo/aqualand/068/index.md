@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ガラパゴスゾウガメ"
+species: "ガラパゴスゾウガメ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure

@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "アリゲーターガー"
+species: "アリゲーターガー"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure

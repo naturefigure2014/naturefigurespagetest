@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "シロナガスクジラ"
+species: "シロナガスクジラ"
 filterTags: ["Lサイズ"]
 description: ""
 contentType: figure

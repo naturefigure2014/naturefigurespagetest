@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "マッコウクジラ"
+species: "マッコウクジラ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure

@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ワニガメ"
+species: "ワニガメ"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure

@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "マスコットタツノオトシゴ"
+species: "タツノオトシゴ"
 filterTags: ["その他"]
 description: ""
 contentType: figure

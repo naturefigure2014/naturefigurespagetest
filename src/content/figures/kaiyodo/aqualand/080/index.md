@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ニホンアマガエル"
+species: "ニホンアマガエル"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure

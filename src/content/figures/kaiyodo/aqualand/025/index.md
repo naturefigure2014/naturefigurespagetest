@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ニホンカワウソ"
+species: "ニホンカワウソ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure

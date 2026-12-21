@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ナミガエル"
+species: "ナミガエル"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure

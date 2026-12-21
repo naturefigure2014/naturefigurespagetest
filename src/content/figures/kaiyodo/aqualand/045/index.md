@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "シャチ親子"
+species: "シャチ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
