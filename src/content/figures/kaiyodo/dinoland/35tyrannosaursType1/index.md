@@ -110,7 +110,7 @@ topics:
   comment: '以下、パーツチェックと製作記。
 
     '
-- title: ''
+- title: 展示作品
   images:
   - /images/blog/18cbd4cfa422e0bc8d14161d3ed07e3389f69278462176b8d05326eca6364b1d.webp
   comment: '出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04-2/)

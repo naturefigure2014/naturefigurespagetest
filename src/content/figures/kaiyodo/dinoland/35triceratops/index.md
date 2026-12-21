@@ -20,67 +20,76 @@ freetag:
 figureTopImage: "img/tricera003.jpg"
 coverImage: "img/tricera003.jpg"
 topics:
-  - title: ""
-    images:
-      - "img/tricera003.jpg"
-      - "img/tricera002.jpg"
-      - "img/tricera008.jpg"
-      - "img/tricera009.jpg"
-      - "img/tricera004.jpg"
-      - "img/tricera005.jpg"
-    comment: |
-      完成：2020年12月 メガソフビは松村節全開でしたが、こちらはオーソドックスなイメージ。 前脚の付き方や後ろ足の指の数が最新学説との大きな違い。 このキットは塗装で印象がかなり変わると思っているので、気合を入れて塗装しました。 まずまずの出来栄え。
-  - title: ""
-    images:
-      - "img/tricera006.jpg"
-    comment: |
-      白亜紀の対決！
-  - title: ""
-    images:
-      - "img/tricera011.jpg"
-      - "img/tricera012.jpg"
-      - "img/tricera010.jpg"
-    comment: |
-      2020年再販品を組み立てました。 ふにゃふにゃだったため、全体にレジンを流し込んで補強してあります。
-  - title: ""
-    images:
-      - "img/tri009.jpg"
-      - "img/tri003.jpg"
-    comment: |
-      全6パーツ。
-  - title: ""
-    images:
-      - "img/tri004.jpg"
-      - "img/tri005.jpg"
-      - "img/tri006.jpg"
-      - "img/tri007.jpg"
-      - "img/tri008.jpg"
-      - "img/tri001.jpg"
-      - "img/tri002.jpg"
-    comment: |
-      2020年再販版はイラスト付きの箱で復刻。
-  - title: ""
-    images:
-      - "img/tricera001.jpg"
-    comment: |
-      ホビージャパン90年5月号に「NEW」の文字とともに掲載されているため、ソフビキットとしては販売はこのあたりだと考えられる。 記事にも「以前発売されていたキット」とあるように、これが松村さんの最初のトリケラトプスというわけではないようです。
-  - title: ""
-    images:
-      - "img/matsumura073.jpg"
-      - "img/matsumura003.jpg"
-    comment: |
-      作例。1枚目の塗装を参考にしました。
-  - title: ""
-    images:
-      - "img/matsumura003.jpg"
-      - "img/matsumura073.jpg"
-    comment: |
-      シリーズ ： DINOLAND スケール ： 1/35 販売形態 ： ソフビキット・完成品。 発見 ： フィギュアミュージアム黒壁(2016, 2) 発見 ： ホビー館四万十(2019, 7)
-  - title: ""
-    images:
-      - "/images/blog/18cbd4cfa422e0bc8d14161d3ed07e3389f69278462176b8d05326eca6364b1d.webp"
-    comment: |
-      出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04-2/)
+- title: ''
+  images:
+  - img/tricera003.jpg
+  - img/tricera002.jpg
+  - img/tricera008.jpg
+  - img/tricera009.jpg
+  - img/tricera004.jpg
+  - img/tricera005.jpg
+  comment: '完成：2020年12月 メガソフビは松村節全開でしたが、こちらはオーソドックスなイメージ。 前脚の付き方や後ろ足の指の数が最新学説との大きな違い。 このキットは塗装で印象がかなり変わると思っているので、気合を入れて塗装しました。 まずまずの出来栄え。
+
+    '
+- title: ''
+  images:
+  - img/tricera006.jpg
+  comment: '白亜紀の対決！
+
+    '
+- title: ''
+  images:
+  - img/tricera011.jpg
+  - img/tricera012.jpg
+  - img/tricera010.jpg
+  comment: '2020年再販品を組み立てました。 ふにゃふにゃだったため、全体にレジンを流し込んで補強してあります。
+
+    '
+- title: ''
+  images:
+  - img/tri009.jpg
+  - img/tri003.jpg
+  comment: '全6パーツ。
+
+    '
+- title: ''
+  images:
+  - img/tri004.jpg
+  - img/tri005.jpg
+  - img/tri006.jpg
+  - img/tri007.jpg
+  - img/tri008.jpg
+  - img/tri001.jpg
+  - img/tri002.jpg
+  comment: '2020年再販版はイラスト付きの箱で復刻。
+
+    '
+- title: ''
+  images:
+  - img/tricera001.jpg
+  comment: 'ホビージャパン90年5月号に「NEW」の文字とともに掲載されているため、ソフビキットとしては販売はこのあたりだと考えられる。 記事にも「以前発売されていたキット」とあるように、これが松村さんの最初のトリケラトプスというわけではないようです。
+
+    '
+- title: ''
+  images:
+  - img/matsumura073.jpg
+  - img/matsumura003.jpg
+  comment: '作例。1枚目の塗装を参考にしました。
+
+    '
+- title: ''
+  images:
+  - img/matsumura003.jpg
+  - img/matsumura073.jpg
+  comment: 'シリーズ ： DINOLAND スケール ： 1/35 販売形態 ： ソフビキット・完成品。 発見 ： フィギュアミュージアム黒壁(2016, 2) 発見 ： ホビー館四万十(2019, 7)
+
+    '
+- title: 展示作品
+  images:
+  - /images/blog/18cbd4cfa422e0bc8d14161d3ed07e3389f69278462176b8d05326eca6364b1d.webp
+  comment: '出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04-2/)
+
+    '
 ---
 
 ### 概要
