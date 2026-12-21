@@ -24,7 +24,7 @@ topics:
     images:
       - "blog20200715_029.jpg"
       - "AQ-063_2.jpg"
-      - "AQM_063.jpg"
+      - "AQM-063.jpg"
     comment: |
       原型制作：松村しのぶ
 ---
