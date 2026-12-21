@@ -1,7 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "カリフォルニアアシカ"
-filterTags: ["その他"]
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

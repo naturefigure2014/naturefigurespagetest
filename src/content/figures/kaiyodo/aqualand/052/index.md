@@ -1,7 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "メカジキ"
-filterTags: ["その他"]
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 speciesImagePriority: 10

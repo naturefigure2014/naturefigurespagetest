@@ -1,7 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "セミクジラ親子"
-filterTags: ["その他"]
+filterTags: ["Lサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

@@ -1,7 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "マガレイ"
-filterTags: ["その他"]
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 speciesImagePriority: 10

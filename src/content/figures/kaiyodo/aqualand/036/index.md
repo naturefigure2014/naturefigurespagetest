@@ -1,7 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "バンドウイルカ"
-filterTags: ["その他"]
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"
