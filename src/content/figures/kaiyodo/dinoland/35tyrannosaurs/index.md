@@ -21,7 +21,7 @@ freetag:
 figureTopImage: "img/35tyranno017.jpg"
 coverImage: "img/35tyranno017.jpg"
 topics:
-- title: 組み立てたもの
+- title: 展示作品
   images:
   - img/35tyranno017.jpg
   - img/35tyranno016.jpg
@@ -114,7 +114,7 @@ topics:
   comment: '発見 ： ホビー館四万十(2019, 7)発見 ： フィギュアミュージアム黒壁(2016, 2)
 
     '
-- title: 海洋堂と恐竜フィギュア展
+- title: 展示作品
   images:
   - blog20240915_102.jpg
   comment: '出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
