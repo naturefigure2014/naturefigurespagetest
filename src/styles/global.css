@@ -550,7 +550,7 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
 .maker-detail-card-grid { display: grid; gap: 12px; }
 .maker-detail-card-grid--five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .maker-detail-card { position: relative; overflow: hidden; border: 1px solid #dbe7e2; border-radius: 7px; color: #294d40; background: #fff; text-decoration: none; }
-.maker-detail-card img, .maker-detail-card-placeholder { display: grid; width: 100%; aspect-ratio: 4 / 3; place-items: center; object-fit: cover; color: #5b836e; background: linear-gradient(135deg, #e4f1eb, #cddfd6); font-size: 2rem; }
+.maker-detail-card img, .maker-detail-card-placeholder { display: grid; width: 100%; height: auto; aspect-ratio: 4 / 3; place-items: center; object-fit: cover; color: #5b836e; background: linear-gradient(135deg, #e4f1eb, #cddfd6); font-size: 2rem; }
 .maker-detail-card-badges { position: absolute; top: 5px; left: 5px; z-index: 1; display: flex; max-width: calc(100% - 10px); gap: 4px; overflow: hidden; pointer-events: none; }
 .maker-detail-card-badges > span { display: flex; align-items: center; justify-content: center; max-width: 100%; min-width: 0; overflow: hidden; padding: 3px 7.5px; border-radius: 3px; font-size: clamp(.75rem, 1.05vw, .975rem); font-weight: 800; line-height: 1; }
 .maker-detail-card-badges > span > span { display: block; max-width: 100%; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
