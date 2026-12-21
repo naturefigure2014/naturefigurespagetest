@@ -161,7 +161,7 @@ for (const top of Object.values(getSpeciesTaxonomy())) {
   }
 }
 const categoryOf = (t: (typeof allTitles)[number]) => {
-  const group = getSpeciesEntries(t.data)[0]?.speciesGroup ?? t.data.speciesGroup ?? "";
+  const group = getSpeciesEntries(t.data)[0]?.speciesGroup ?? "";
   return broadCategoryByGroup.get(group) ?? group;
 };
 const regionOrder = ["北海道", "東北", "関東", "中部", "近畿", "中国", "四国", "九州・沖縄", "その他"];
