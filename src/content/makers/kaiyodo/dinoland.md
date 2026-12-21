@@ -8,6 +8,7 @@ pageDescription: 海洋堂の恐竜シリーズ、DINOLANDのタイトルを紹�
 titleHeading: DINOLAND タイトル一覧
 heroSourceId: kaiyodo/dinoland/35tyrannosaurs
 heroImage: ../dinoland.jpg
+filters: [sculptor]
 seriesSections:
   - name: 1/20 スケールモデル
     format: ソフビキット

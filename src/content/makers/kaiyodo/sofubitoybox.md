@@ -6,6 +6,7 @@ seriesPageSlug: sofubitoybox
 titleSeries: ソフビトイボックス
 pageDescription: 海洋堂のソフビトイボックスシリーズを紹介します。
 titleHeading: ソフビトイボックス フィギュア一覧
+filters: [sculptor]
 seriesSections:
   - name: すべて
     format: ソフビ
