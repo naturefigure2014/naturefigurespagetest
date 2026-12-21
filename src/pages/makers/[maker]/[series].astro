@@ -138,6 +138,8 @@ const cardEntries = page.data.seriesSections.flatMap((section) =>
 );
 const filterEntries = [...allTitles, ...cardEntries];
 const sizeOrder = ["Lサイズ", "Mサイズ", "Sサイズ", "その他"];
+const showSize = (page.data.filters ?? []).includes("size");
+const showSculptor = (page.data.filters ?? []).includes("sculptor");
 const sizeOptions = [...new Set(filterEntries.flatMap((t) => t.data.filterTags ?? []))]
   .sort((a, b) => (sizeOrder.indexOf(a) === -1 ? sizeOrder.length : sizeOrder.indexOf(a)) - (sizeOrder.indexOf(b) === -1 ? sizeOrder.length : sizeOrder.indexOf(b)));
 const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).filter((v) => v && v !== "？" && v !== "？？？" && v !== "-"))];
@@ -172,12 +174,12 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
         <Content />
       </section>
 
-      {(sizeOptions.length > 0 || sculptorOptions.length > 0) && (
+      {((showSize && sizeOptions.length > 0) || (showSculptor && sculptorOptions.length > 0)) && (
         <div class="series-filter">
-          {sizeOptions.length > 0 && (
+          {showSize && sizeOptions.length > 0 && (
             <label>サイズ <select data-filter-size-select>{["すべて", ...sizeOptions].map((v) => <option value={v}>{v}</option>)}</select></label>
           )}
-          {sculptorOptions.length > 0 && (
+          {showSculptor && sculptorOptions.length > 0 && (
             <label>原型師 <select data-filter-sculptor-select>{["すべて", ...sculptorOptions].map((v) => <option value={v}>{v}</option>)}</select></label>
           )}
         </div>

@@ -8,6 +8,7 @@ pageDescription: 海洋堂の水生動物モデルコレクション、アクア
 titleHeading: AQUALAND タイトル一覧
 heroSourceId: kaiyodo/aqualand
 heroImage: img/aqualand_header.png
+filters: [size, sculptor]
 seriesSections:
   - name: すべて
     format: コレクション
