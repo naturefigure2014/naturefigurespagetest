@@ -175,10 +175,10 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
       {(sizeOptions.length > 0 || sculptorOptions.length > 0) && (
         <div class="series-filter">
           {sizeOptions.length > 0 && (
-            <div><span>サイズ</span>{["すべて", ...sizeOptions].map((v) => <button type="button" class="filter-button" data-filter-size={v}>{v}</button>)}</div>
+            <label>サイズ <select data-filter-size-select>{["すべて", ...sizeOptions].map((v) => <option value={v}>{v}</option>)}</select></label>
           )}
           {sculptorOptions.length > 0 && (
-            <div><span>原型師</span>{["すべて", ...sculptorOptions].map((v) => <button type="button" class="filter-button" data-filter-sculptor={v}>{v}</button>)}</div>
+            <label>原型師 <select data-filter-sculptor-select>{["すべて", ...sculptorOptions].map((v) => <option value={v}>{v}</option>)}</select></label>
           )}
         </div>
       )}
@@ -252,8 +252,8 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
         );
         el.style.display = !filtering || hasVisible ? "" : "none";
       });
-      document.querySelectorAll("[data-filter-size]").forEach((b) => b.classList.toggle("is-active", (b as HTMLElement).dataset.filterSize === size));
-      document.querySelectorAll("[data-filter-sculptor]").forEach((b) => b.classList.toggle("is-active", (b as HTMLElement).dataset.filterSculptor === sculptor));
+      document.querySelector("[data-filter-size-select]")?.addEventListener("change", (e) => { size = (e.target as HTMLSelectElement).value; apply(); });
+      document.querySelector("[data-filter-sculptor-select]")?.addEventListener("change", (e) => { sculptor = (e.target as HTMLSelectElement).value; apply(); });
     };
     document.querySelectorAll("[data-filter-size]").forEach((b) => b.addEventListener("click", () => { size = (b as HTMLElement).dataset.filterSize ?? "すべて"; apply(); }));
     document.querySelectorAll("[data-filter-sculptor]").forEach((b) => b.addEventListener("click", () => { sculptor = (b as HTMLElement).dataset.filterSculptor ?? "すべて"; apply(); }));
