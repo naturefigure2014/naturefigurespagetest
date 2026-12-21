@@ -140,6 +140,7 @@ jobs:
 
       - name: Install lftp
         run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list
           sudo apt-get update -qq
           sudo apt-get install -y -qq lftp
 
