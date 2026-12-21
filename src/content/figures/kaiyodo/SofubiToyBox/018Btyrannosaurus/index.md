@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 maker: "海洋堂"
 figureId: "018B"
-sculptor: "SHINZEN"
+sculptor: "竹内しんぜん"
 executiveProducer: "-"
 seriesName: "ソフビトイボックス"
 species: "ティラノサウルス"

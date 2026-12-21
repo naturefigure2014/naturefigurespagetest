@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/9_carnivore
 figureId: "003"
 maker: "海洋堂"
-sculptor: "SHINZEN"
+sculptor: "竹内しんぜん"
 executiveProducer: "-"
 species: "スピノサウルス"
 speciesGroup: "獣脚類"
