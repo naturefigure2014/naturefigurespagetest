@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "マンボウ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

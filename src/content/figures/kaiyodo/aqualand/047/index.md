@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ピラルク"
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

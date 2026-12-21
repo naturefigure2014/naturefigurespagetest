@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "シャチ親子"
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

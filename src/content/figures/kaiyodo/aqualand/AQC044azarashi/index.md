@@ -1,5 +1,6 @@
 ---
 title: "アザラシ"
+filterTags: ["その他"]
 description: ""
 contentType: figure
 figureId: "AQC-044"

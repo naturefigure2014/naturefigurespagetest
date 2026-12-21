@@ -1,5 +1,6 @@
 ---
 title: "ピラルク"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-016"

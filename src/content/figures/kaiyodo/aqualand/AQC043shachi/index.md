@@ -1,5 +1,6 @@
 ---
 title: "シャチ"
+filterTags: ["その他"]
 description: ""
 contentType: figure
 figureId: "AQC-043"

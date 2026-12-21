@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "セイウチ"
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

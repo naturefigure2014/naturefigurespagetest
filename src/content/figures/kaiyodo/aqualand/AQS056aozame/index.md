@@ -1,5 +1,6 @@
 ---
 title: "アオザメ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-056"

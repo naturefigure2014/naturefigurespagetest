@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "マッコウクジラ"
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ナイルワニ"
+filterTags: ["Lサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "シャチ&アシカ"
+filterTags: ["Lサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

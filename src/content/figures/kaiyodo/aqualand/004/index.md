@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "コマッコウ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ラッコ（水中）"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

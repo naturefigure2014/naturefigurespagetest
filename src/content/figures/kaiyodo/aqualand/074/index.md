@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "スナメリ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

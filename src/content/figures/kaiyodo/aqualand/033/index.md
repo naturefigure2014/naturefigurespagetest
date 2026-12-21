@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "クロマグロ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 speciesImagePriority: 10

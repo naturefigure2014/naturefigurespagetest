@@ -1,5 +1,6 @@
 ---
 title: "メガネモチノウオ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-083"

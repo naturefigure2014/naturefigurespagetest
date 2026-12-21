@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ミンククジラ"
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

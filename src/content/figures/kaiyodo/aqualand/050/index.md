@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ワシバナトビエイ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

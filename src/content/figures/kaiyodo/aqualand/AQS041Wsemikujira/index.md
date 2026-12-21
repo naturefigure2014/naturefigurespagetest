@@ -1,5 +1,6 @@
 ---
 title: "セミクジラ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-041W"

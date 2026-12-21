@@ -1,5 +1,6 @@
 ---
 title: "コウテイペンギン"
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 figureId: "AQM-028"

@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ラッコ（水面）"
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

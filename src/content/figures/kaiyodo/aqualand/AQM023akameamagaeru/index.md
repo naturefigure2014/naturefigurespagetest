@@ -1,5 +1,6 @@
 ---
 title: "アカメアマガエル"
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 

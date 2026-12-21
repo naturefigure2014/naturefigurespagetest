@@ -1,5 +1,6 @@
 ---
 title: "バンドウイルカ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-096"

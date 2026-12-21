@@ -42,6 +42,7 @@ const figures = defineCollection({
     figureId: z.string().optional(),
     maker: z.union([z.string(), z.array(z.string())]).optional(),
     sculptor: z.string().optional(),
+    filterTags: z.array(z.string()).default([]),
     executiveProducer: z.string().optional(),
     freetag: z.array(z.object({
       label: z.string(),

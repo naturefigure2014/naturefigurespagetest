@@ -1,5 +1,6 @@
 ---
 title: "ジンベエザメ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-009"
