@@ -1,6 +1,6 @@
 ---
 title: "横浜開港150周年記念公式カプセルフィギュア 「たねまる」の横浜歴史紀行"
-filterTags: ["その他"]
+filterTags: ["関東"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/tanemaru

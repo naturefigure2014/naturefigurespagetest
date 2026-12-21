@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "セイウチ"
+species: "セイウチ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQM-061"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
-species: ""
 speciesGroup: "食肉類"
 price: "-"
 releaseStart: "-"

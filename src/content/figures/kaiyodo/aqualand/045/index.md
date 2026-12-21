@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "シャチ親子"
+species: "シャチ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQM-045W"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
-species: ""
 speciesGroup: "クジラ・イルカ類"
 price: "-"
 releaseStart: "-"

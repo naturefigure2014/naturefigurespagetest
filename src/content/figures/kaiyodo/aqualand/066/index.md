@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ジンベエザメ"
+species: "ジンベエザメ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQM-066"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
-species: ""
 speciesGroup: "サメ・エイ類"
 price: "-"
 releaseStart: "-"

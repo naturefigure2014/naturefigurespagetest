@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "シャチ&アシカ"
+species: "シャチ"
 filterTags: ["Lサイズ"]
 description: ""
 contentType: figure

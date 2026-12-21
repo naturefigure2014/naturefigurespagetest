@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "スッポンモドキ"
+species: "スッポンモドキ"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQS-098"
 maker: "海洋堂"
 sculptor: "古田悟郎"
 executiveProducer: "-"
-species: ""
 speciesGroup: "カメ類"
 price: "-"
 releaseStart: "-"

@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "オニイトマキエイ"
+species: "オニイトマキエイ"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQS-011"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
-species: ""
 speciesGroup: "サメ・エイ類"
 price: "-"
 releaseStart: "-"

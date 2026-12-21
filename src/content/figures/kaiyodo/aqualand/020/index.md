@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "シーラカンス"
+species: "シーラカンス"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQM-020"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
-species: ""
 speciesGroup: "古代魚類"
 price: "-"
 releaseStart: "-"

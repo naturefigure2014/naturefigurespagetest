@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ホホジロザメ"
+species: "ホホジロザメ"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQM-014"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
-species: ""
 speciesGroup: "サメ・エイ類"
 price: "-"
 releaseStart: "-"

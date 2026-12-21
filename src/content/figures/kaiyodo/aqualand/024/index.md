@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "インドガビアル"
+species: "インドガビアル"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQM-024"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
-species: ""
 speciesGroup: "ワニ類"
 price: "-"
 releaseStart: "-"

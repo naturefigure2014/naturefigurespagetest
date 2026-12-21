@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ナミガエル"
+species: "ナミガエル"
 filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQM-049"
 maker: "海洋堂"
 sculptor: "？？？"
 executiveProducer: "-"
-species: ""
 speciesGroup: "カエル類"
 price: "-"
 releaseStart: "-"

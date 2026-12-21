@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "キハダマグロ"
+species: "キハダマグロ"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQS-079"
 maker: "海洋堂"
 sculptor: "？？？"
 executiveProducer: "-"
-species: ""
 speciesGroup: "マグロ・カツオ類"
 price: "-"
 releaseStart: "-"

@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "シロナガスクジラ"
+species: "シロナガスクジラ"
 filterTags: ["Lサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQL-100W"
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
-species: ""
 speciesGroup: "クジラ・イルカ類"
 price: "-"
 releaseStart: "-"

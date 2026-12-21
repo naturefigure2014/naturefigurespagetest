@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "マスコットタツノオトシゴ"
+species: "タツノオトシゴ"
 filterTags: ["その他"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQ？-035"
 maker: "海洋堂"
 sculptor: "？？？"
 executiveProducer: "-"
-species: ""
 speciesGroup: "その他魚類"
 price: "-"
 releaseStart: "-"

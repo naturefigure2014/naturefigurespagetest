@@ -7,7 +7,7 @@ import { getSortedCollection as getCollection } from "../../../lib/content";
 import { resolveFigureImage } from "../../../lib/figure-images";
 import { siteUrl } from "../../../lib/site-url";
 import { cacheKeyFor } from "../../../lib/cache-key.mjs";
-import { getSpeciesEntries } from "../../../lib/species";
+import { getSpeciesEntries, getSpeciesTaxonomy, getSpeciesTaxonomyGroups } from "../../../lib/species";
 
 export async function getStaticPaths() {
   const makerPages = await getCollection("makers");
@@ -145,9 +145,31 @@ const showCategory = (page.data.filters ?? []).includes("category");
 const showSculptor = (page.data.filters ?? []).includes("sculptor");
 const sizeOptions = [...new Set(filterEntries.flatMap((t) => t.data.filterTags ?? []))]
   .sort((a, b) => (sizeOrder.indexOf(a) === -1 ? sizeOrder.length : sizeOrder.indexOf(a)) - (sizeOrder.indexOf(b) === -1 ? sizeOrder.length : sizeOrder.indexOf(b)));
-const categoryOf = (t: (typeof allTitles)[number]) => getSpeciesEntries(t.data)[0]?.speciesGroup ?? "";
-const regionOptions = [...new Set(allTitles.flatMap((t) => t.data.filterTags ?? []))];
-const categoryOptions = [...new Set(allTitles.map(categoryOf).filter(Boolean))];
+const broadCategoryByGroup = new Map<string, string>();
+for (const top of Object.values(getSpeciesTaxonomy())) {
+  const categories = top.categories ?? {};
+  if (Object.keys(categories).length === 0) {
+    for (const group of getSpeciesTaxonomyGroups(top)) {
+      if (!broadCategoryByGroup.has(group)) broadCategoryByGroup.set(group, group);
+    }
+  } else {
+    for (const [name, node] of Object.entries(categories)) {
+      for (const group of getSpeciesTaxonomyGroups(node)) {
+        if (!broadCategoryByGroup.has(group)) broadCategoryByGroup.set(group, name);
+      }
+    }
+  }
+}
+const categoryOf = (t: (typeof allTitles)[number]) => {
+  const group = getSpeciesEntries(t.data)[0]?.speciesGroup ?? "";
+  return broadCategoryByGroup.get(group) ?? group;
+};
+const regionOrder = ["北海道", "東北", "関東", "中部", "近畿", "中国", "四国", "九州・沖縄", "その他"];
+const regionOptions = [...new Set(allTitles.flatMap((t) => t.data.filterTags ?? []))]
+  .sort((a, b) => (regionOrder.indexOf(a) === -1 ? regionOrder.length : regionOrder.indexOf(a)) - (regionOrder.indexOf(b) === -1 ? regionOrder.length : regionOrder.indexOf(b)));
+const categoryOrder = ["哺乳類", "鳥類", "爬虫類", "両生類", "魚類", "昆虫", "甲殻類", "その他節足動物", "軟体動物", "その他"];
+const categoryOptions = [...new Set(allTitles.map(categoryOf).filter(Boolean))]
+  .sort((a, b) => (categoryOrder.indexOf(a) === -1 ? categoryOrder.length : categoryOrder.indexOf(a)) - (categoryOrder.indexOf(b) === -1 ? categoryOrder.length : categoryOrder.indexOf(b)));
 const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).filter((v) => v && v !== "？" && v !== "？？？" && v !== "-"))];
 ---
 
@@ -254,7 +276,7 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
         el.style.display = (size === "すべて" || (el.dataset.size ?? "").split(" ").includes(size)) &&
           (sculptor === "すべて" || el.dataset.sculptor === sculptor) && (category === "すべて" || el.dataset.category === category) && (region === "すべて" || (el.dataset.size ?? "").split(" ").includes(region)) ? "" : "none";
       });
-      const filtering = size !== "すべて" || sculptor !== "すべて";
+      const filtering = size !== "すべて" || sculptor !== "すべて" || category !== "すべて" || region !== "すべて";
       document.querySelectorAll(".maker-detail-series").forEach((section) => {
         const el = section as HTMLElement;
         const hasVisible = [...el.querySelectorAll(".maker-detail-card")].some(

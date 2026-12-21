@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "ワニガメ"
+species: "ワニガメ"
 filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
@@ -9,7 +10,6 @@ figureId: "AQS-092"
 maker: "海洋堂"
 sculptor: "？？？"
 executiveProducer: "-"
-species: ""
 speciesGroup: "カメ類"
 price: "-"
 releaseStart: "-"
