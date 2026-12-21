@@ -1,5 +1,6 @@
 ---
 title: "ブラックバス"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-064"

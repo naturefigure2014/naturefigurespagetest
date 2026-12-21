@@ -1,6 +1,7 @@
 ---
 collectionStatus: "notOwned"
 title: "アジアアロワナ"
+filterTags: ["その他"]
 description: ""
 contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"

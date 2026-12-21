@@ -1,5 +1,6 @@
 ---
 title: "アオウミガメ"
+filterTags: ["Mサイズ"]
 description: ""
 contentType: figure
 figureId: "AQM-046"

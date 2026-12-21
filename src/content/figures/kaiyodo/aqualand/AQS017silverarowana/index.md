@@ -1,5 +1,6 @@
 ---
 title: "シルバーアロワナ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-017"

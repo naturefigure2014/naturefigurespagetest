@@ -1,5 +1,6 @@
 ---
 title: "シャチ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-084W"

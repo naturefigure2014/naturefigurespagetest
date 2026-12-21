@@ -943,3 +943,7 @@ body.lightbox-open { overflow: hidden; }
 .blog-prevnext strong { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .blog-prevnext small { opacity: .7; margin-top: auto; }
 .blog-back { text-align: center; margin: 0 0 8px; }
+
+.series-filter { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 16px 0; }
+.series-filter > div { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.series-filter span { font-weight: 700; margin-right: 4px; }

@@ -130,6 +130,9 @@ const heroSource = page.data.heroSourceId ? entryById.get(normalizeId(page.data.
 const heroImage = page.data.heroSourceId
   ? resolveFigureImage(page.data.heroSourceId, page.data.heroImage === "coverImage" ? heroSource?.data.coverImage : page.data.heroImage)
   : undefined;
+const allTitles = page.data.seriesSections.flatMap((section) => titlesForSection(section));
+const sizeOptions = [...new Set(allTitles.flatMap((t) => t.data.filterTags ?? []))];
+const sculptorOptions = [...new Set(allTitles.map((t) => t.data.sculptor).filter(Boolean))];
 ---
 
 <BaseLayout title={page.data.maker === page.data.pageTitle ? `${page.data.pageTitle} | NATURE FIGURE` : `${page.data.pageTitle ?? "シリーズ"} | ${page.data.maker} | NATURE FIGURE`}>
@@ -161,6 +164,16 @@ const heroImage = page.data.heroSourceId
         <Content />
       </section>
 
+      {(sizeOptions.length > 0 || sculptorOptions.length > 0) && (
+        <div class="series-filter">
+          {sizeOptions.length > 0 && (
+            <div><span>サイズ</span>{["すべて", ...sizeOptions].map((v) => <button type="button" class="filter-button" data-filter-size={v}>{v}</button>)}</div>
+          )}
+          {sculptorOptions.length > 0 && (
+            <div><span>原型師</span>{["すべて", ...sculptorOptions].map((v) => <button type="button" class="filter-button" data-filter-sculptor={v}>{v}</button>)}</div>
+          )}
+        </div>
+      )}
       <section class="maker-detail-section maker-detail-section--flat">
         {page.data.seriesSections.map((section) => {
           const titles = titlesForSection(section);
@@ -195,7 +208,7 @@ const heroImage = page.data.heroSourceId
                 {titles.map((title) => {
                   const image = resolveFigureImage(title.id, title.data.coverImage);
                   return (
-                    <a class="maker-detail-card" href={siteUrl(`/figures/${normalizeId(title.id)}/`)}>
+                    <a class="maker-detail-card" data-size={(title.data.filterTags ?? []).join(" ")} data-sculptor={title.data.sculptor ?? ""} href={siteUrl(`/figures/${normalizeId(title.id)}/`)}>
                       {image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">FIGURE</span>}
                       {image && <MakerCardBadges badges={badgesForTitle(section, title.id)} collectionStatus={title.data.collectionStatus} />}
                       <strong>
@@ -214,4 +227,19 @@ const heroImage = page.data.heroSourceId
       </section>
     </div>
   </div>
+  <script>
+    let size = "すべて", sculptor = "すべて";
+    const apply = () => {
+      document.querySelectorAll(".maker-detail-card[data-size]").forEach((card) => {
+        const el = card as HTMLElement;
+        el.style.display = (size === "すべて" || (el.dataset.size ?? "").split(" ").includes(size)) &&
+          (sculptor === "すべて" || el.dataset.sculptor === sculptor) ? "" : "none";
+      });
+      document.querySelectorAll("[data-filter-size]").forEach((b) => b.classList.toggle("is-active", (b as HTMLElement).dataset.filterSize === size));
+      document.querySelectorAll("[data-filter-sculptor]").forEach((b) => b.classList.toggle("is-active", (b as HTMLElement).dataset.filterSculptor === sculptor));
+    };
+    document.querySelectorAll("[data-filter-size]").forEach((b) => b.addEventListener("click", () => { size = (b as HTMLElement).dataset.filterSize ?? "すべて"; apply(); }));
+    document.querySelectorAll("[data-filter-sculptor]").forEach((b) => b.addEventListener("click", () => { sculptor = (b as HTMLElement).dataset.filterSculptor ?? "すべて"; apply(); }));
+    apply();
+  </script>
 </BaseLayout>

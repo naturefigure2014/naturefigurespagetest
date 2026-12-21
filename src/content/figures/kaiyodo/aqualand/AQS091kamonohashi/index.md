@@ -1,5 +1,6 @@
 ---
 title: "カモノハシ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-091"

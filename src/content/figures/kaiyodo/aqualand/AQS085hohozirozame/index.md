@@ -1,5 +1,6 @@
 ---
 title: "ホホジロザメ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-085"

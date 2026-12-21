@@ -1,5 +1,6 @@
 ---
 title: "オサガメ"
+filterTags: ["Sサイズ"]
 description: ""
 contentType: figure
 figureId: "AQS-022"
