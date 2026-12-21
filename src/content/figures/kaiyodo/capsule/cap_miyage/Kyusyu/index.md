@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "九州フィギュアみやげ"
+filterTags: ["九州・沖縄"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Kyusyu

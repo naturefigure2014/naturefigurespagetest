@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "大阪フィギュアみやげ"
+filterTags: ["近畿"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Osaka

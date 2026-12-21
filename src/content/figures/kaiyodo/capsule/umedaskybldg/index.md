@@ -1,5 +1,6 @@
 ---
 title: "海洋堂 梅田スカイビル"
+filterTags: ["近畿"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/umedaskybldg

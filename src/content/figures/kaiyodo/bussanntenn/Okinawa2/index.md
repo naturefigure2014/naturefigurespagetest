@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "SAPPORO×ケンエレファント×海洋堂"
 title: "[フィギュア版]沖縄物産展（色替えバージョン）"
+filterTags: ["九州・沖縄"]
 description: ""
 contentType: title
 relatedTitles:

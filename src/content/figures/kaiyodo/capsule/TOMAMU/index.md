@@ -1,5 +1,6 @@
 ---
 title: "海洋堂 星野リゾートトマムメモリーズ カプセルフィギュア"
+filterTags: ["北海道"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/TOMAMU

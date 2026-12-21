@@ -6,6 +6,7 @@ seriesPageSlug: gotochi
 titleSeries: ご当地カプセルフィギュア
 pageDescription: 海洋堂の物産展フィギュアや、ご当地フィギュアみやげシリーズを紹介します。
 titleHeading: ご当地カプセルフィギュア タイトル一覧
+filters: [region]
 seriesSections:
   - name: 物産展フィギュア
     format: ガチャ

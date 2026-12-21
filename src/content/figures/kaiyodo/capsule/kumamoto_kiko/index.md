@@ -1,5 +1,6 @@
 ---
 title: "くまもとカプセル紀行 阿蘇ファームランドの土産"
+filterTags: ["九州・沖縄"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/kumamoto_kiko

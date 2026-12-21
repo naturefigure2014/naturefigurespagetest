@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "山口フィギュアみやげ"
+filterTags: ["中国"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Yamaguchi

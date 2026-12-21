@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "千葉フィギュアみやげ"
+filterTags: ["関東"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Chiba

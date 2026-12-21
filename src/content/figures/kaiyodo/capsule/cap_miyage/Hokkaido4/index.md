@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "北海道フィギュアみやげ Vol.4"
+filterTags: ["北海道"]
 description: ""
 contentType: title
 relatedTitles:

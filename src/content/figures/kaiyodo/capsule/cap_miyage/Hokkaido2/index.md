@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "新千歳空港限定 北海道フィギュアみやげ Vol.2"
+filterTags: ["北海道"]
 description: ""
 contentType: title
 relatedTitles:
