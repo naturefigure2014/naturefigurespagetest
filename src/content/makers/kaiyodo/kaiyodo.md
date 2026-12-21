@@ -148,16 +148,24 @@ seriesSections:
     titleIds:
       - kaiyodo/WFnetsuke/WF2017s
       - kaiyodo/WFnetsuke/WF2017w
-  - listingName: 松村しのぶオリジナルフィギュア
-    name: 松村しのぶオリジナルフィギュア
+  - listingName: 関連原型師オリジナルフィギュア
+    name: 関連原型師オリジナルフィギュア
     format: オリジナル
-  - listingName: 古田悟郎オリジナルフィギュア
-    name: 古田悟郎オリジナルフィギュア
-    format: オリジナル
-  - listingName: 清水ゆう子ｵﾘｼﾞﾅﾙﾌｨｷﾞｭｱ
-    name: 清水ゆう子ｵﾘｼﾞﾅﾙﾌｨｷﾞｭｱ
-    format: オリジナル
-  - listingName: 吉良かずやｵﾘｼﾞﾅﾙﾌｨｷﾞｭｱ
-    name: 吉良かずやｵﾘｼﾞﾅﾙﾌｨｷﾞｭｱ
-    format: オリジナル
+    cards:
+      - name: 松村しのぶ
+        href: /figures/sculptors/MatsumuraShinobu/
+        sourceId: sculptors/MatsumuraShinobu
+        image: coverImage
+      - name: 清水ゆう子
+        href: /figures/sculptors/ShimizuYuko/
+        sourceId: sculptors/ShimizuYuko
+        image: coverImage
+      - name: 古田悟郎
+        href: /figures/sculptors/FurutaGoro/
+        sourceId: sculptors/FurutaGoro
+        image: coverImage
+      - name: 吉良かずや
+        href: /figures/sculptors/KiraKazuya/
+        sourceId: sculptors/KiraKazuya
+        image: coverImage
 ---
