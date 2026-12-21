@@ -3,7 +3,7 @@ title: "1/1 スケールキャストキット ヴェロキラプトル 頭骨"
 description: ""
 contentType: figure
 maker: "海洋堂"
-sculptor: "山崎 繁"
+sculptor: "山崎繁"
 executiveProducer: "-"
 seriesName: "DINOLAND DINOSAURUS MODEL COLLECTION"
 species: "ヴェロキラプトル"

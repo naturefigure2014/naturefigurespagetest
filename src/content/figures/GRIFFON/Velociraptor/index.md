@@ -3,7 +3,7 @@ title: "MASTER FOSSIL ヴェロキラプトル"
 description: ""
 contentType: figure
 maker: "グリフォン"
-sculptor: "山崎 繁"
+sculptor: "山崎繁"
 seriesName: "-"
 species: "ヴェロキラプトル"
 speciesGroup: "獣脚類"

@@ -131,10 +131,16 @@ const heroImage = page.data.heroSourceId
   ? resolveFigureImage(page.data.heroSourceId, page.data.heroImage === "coverImage" ? heroSource?.data.coverImage : page.data.heroImage)
   : undefined;
 const allTitles = page.data.seriesSections.flatMap((section) => titlesForSection(section));
+const cardEntries = page.data.seriesSections.flatMap((section) =>
+  section.cards
+    .map((card) => card.sourceId ? entryById.get(normalizeId(card.sourceId)) : undefined)
+    .filter((item): item is (typeof figures)[number] => Boolean(item))
+);
+const filterEntries = [...allTitles, ...cardEntries];
 const sizeOrder = ["Lサイズ", "Mサイズ", "Sサイズ", "その他"];
-const sizeOptions = [...new Set(allTitles.flatMap((t) => t.data.filterTags ?? []))]
+const sizeOptions = [...new Set(filterEntries.flatMap((t) => t.data.filterTags ?? []))]
   .sort((a, b) => (sizeOrder.indexOf(a) === -1 ? sizeOrder.length : sizeOrder.indexOf(a)) - (sizeOrder.indexOf(b) === -1 ? sizeOrder.length : sizeOrder.indexOf(b)));
-const sculptorOptions = [...new Set(allTitles.map((t) => t.data.sculptor).filter((v) => v && v !== "？" && v !== "？？？" && v !== "-"))];
+const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).filter((v) => v && v !== "？" && v !== "？？？" && v !== "-"))];
 ---
 
 <BaseLayout title={page.data.maker === page.data.pageTitle ? `${page.data.pageTitle} | NATURE FIGURE` : `${page.data.pageTitle ?? "シリーズ"} | ${page.data.maker} | NATURE FIGURE`}>
@@ -196,11 +202,12 @@ const sculptorOptions = [...new Set(allTitles.map((t) => t.data.sculptor).filter
                 { "maker-detail-title-grid--default": section.itemIds.length > 0 || (section.maxTitles === undefined && section.titleIds.length === 0 && !section.showAllFigures) }
               ]}>
                 {section.cards.map((card) => {
+                  const source = card.sourceId ? entryById.get(normalizeId(card.sourceId)) : undefined;
                   const image = card.sourceId
                     ? resolveFigureImage(card.sourceId, card.image === "coverImage" ? entryById.get(normalizeId(card.sourceId))?.data.coverImage : card.image)
                     : undefined;
                   return (
-                    <a class="maker-detail-card" href={card.href.startsWith("/") ? siteUrl(card.href) : card.href}>
+                    <a class="maker-detail-card" data-size={source ? (source.data.filterTags ?? []).join(" ") : undefined} data-sculptor={source ? source.data.sculptor ?? "" : undefined} href={card.href.startsWith("/") ? siteUrl(card.href) : card.href}>
                       {image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">FIGURE</span>}
                       {image && <MakerCardBadges badges={card.badges} collectionStatus={card.sourceId ? entryById.get(normalizeId(card.sourceId))?.data.collectionStatus : undefined} />}
                       <strong>{card.name}</strong>
@@ -236,6 +243,14 @@ const sculptorOptions = [...new Set(allTitles.map((t) => t.data.sculptor).filter
         const el = card as HTMLElement;
         el.style.display = (size === "すべて" || (el.dataset.size ?? "").split(" ").includes(size)) &&
           (sculptor === "すべて" || el.dataset.sculptor === sculptor) ? "" : "none";
+      });
+      const filtering = size !== "すべて" || sculptor !== "すべて";
+      document.querySelectorAll(".maker-detail-series").forEach((section) => {
+        const el = section as HTMLElement;
+        const hasVisible = [...el.querySelectorAll(".maker-detail-card")].some(
+          (card) => (card as HTMLElement).style.display !== "none"
+        );
+        el.style.display = !filtering || hasVisible ? "" : "none";
       });
       document.querySelectorAll("[data-filter-size]").forEach((b) => b.classList.toggle("is-active", (b as HTMLElement).dataset.filterSize === size));
       document.querySelectorAll("[data-filter-sculptor]").forEach((b) => b.classList.toggle("is-active", (b as HTMLElement).dataset.filterSculptor === sculptor));
