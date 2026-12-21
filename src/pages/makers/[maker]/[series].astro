@@ -254,9 +254,9 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
         );
         el.style.display = !filtering || hasVisible ? "" : "none";
       });
-      document.querySelector("[data-filter-size-select]")?.addEventListener("change", (e) => { size = (e.target as HTMLSelectElement).value; apply(); });
-      document.querySelector("[data-filter-sculptor-select]")?.addEventListener("change", (e) => { sculptor = (e.target as HTMLSelectElement).value; apply(); });
     };
+    document.querySelector("[data-filter-size-select]")?.addEventListener("change", (e) => { size = (e.target as HTMLSelectElement).value; apply(); });
+    document.querySelector("[data-filter-sculptor-select]")?.addEventListener("change", (e) => { sculptor = (e.target as HTMLSelectElement).value; apply(); });
     document.querySelectorAll("[data-filter-size]").forEach((b) => b.addEventListener("click", () => { size = (b as HTMLElement).dataset.filterSize ?? "すべて"; apply(); }));
     document.querySelectorAll("[data-filter-sculptor]").forEach((b) => b.addEventListener("click", () => { sculptor = (b as HTMLElement).dataset.filterSculptor ?? "すべて"; apply(); }));
     apply();
