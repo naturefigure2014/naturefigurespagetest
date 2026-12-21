@@ -1,5 +1,6 @@
 ---
 title: "上野珍獣動物園"
+filterTags: ["関東"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/UenoChinju

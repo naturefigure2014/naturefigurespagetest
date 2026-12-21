@@ -1,5 +1,6 @@
 ---
 title: "東京スカイツリー オフィシャルショップ限定 東京ランドマーク 海洋堂カプセルフィギュアコレクション"
+filterTags: ["関東"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/TokyoLandmark

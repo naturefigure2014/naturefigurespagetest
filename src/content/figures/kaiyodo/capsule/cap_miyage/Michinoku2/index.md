@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "みちのくフィギュアみやげ Vol.2"
+filterTags: ["東北"]
 description: ""
 contentType: title
 relatedTitles:

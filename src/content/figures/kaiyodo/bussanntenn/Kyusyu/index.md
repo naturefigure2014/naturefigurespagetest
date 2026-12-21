@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "SAPPORO×ケンエレファント×海洋堂"
 title: "[フィギュア版]九州物産展"
+filterTags: ["九州・沖縄"]
 description: ""
 contentType: title
 titleId: kaiyodo/bussanntenn/Kyusyu

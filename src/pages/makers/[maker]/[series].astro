@@ -7,6 +7,7 @@ import { getSortedCollection as getCollection } from "../../../lib/content";
 import { resolveFigureImage } from "../../../lib/figure-images";
 import { siteUrl } from "../../../lib/site-url";
 import { cacheKeyFor } from "../../../lib/cache-key.mjs";
+import { getSpeciesEntries } from "../../../lib/species";
 
 export async function getStaticPaths() {
   const makerPages = await getCollection("makers");
@@ -139,9 +140,14 @@ const cardEntries = page.data.seriesSections.flatMap((section) =>
 const filterEntries = [...allTitles, ...cardEntries];
 const sizeOrder = ["Lサイズ", "Mサイズ", "Sサイズ", "その他"];
 const showSize = (page.data.filters ?? []).includes("size");
+const showRegion = (page.data.filters ?? []).includes("region");
+const showCategory = (page.data.filters ?? []).includes("category");
 const showSculptor = (page.data.filters ?? []).includes("sculptor");
 const sizeOptions = [...new Set(filterEntries.flatMap((t) => t.data.filterTags ?? []))]
   .sort((a, b) => (sizeOrder.indexOf(a) === -1 ? sizeOrder.length : sizeOrder.indexOf(a)) - (sizeOrder.indexOf(b) === -1 ? sizeOrder.length : sizeOrder.indexOf(b)));
+const categoryOf = (t: (typeof allTitles)[number]) => getSpeciesEntries(t.data)[0]?.speciesGroup ?? "";
+const regionOptions = [...new Set(allTitles.flatMap((t) => t.data.filterTags ?? []))];
+const categoryOptions = [...new Set(allTitles.map(categoryOf).filter(Boolean))];
 const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).filter((v) => v && v !== "？" && v !== "？？？" && v !== "-"))];
 ---
 
@@ -174,8 +180,10 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
         <Content />
       </section>
 
-      {((showSize && sizeOptions.length > 0) || (showSculptor && sculptorOptions.length > 0)) && (
+      {((showRegion && regionOptions.length > 0) || (showCategory && categoryOptions.length > 0) || (showSize && sizeOptions.length > 0) || (showSculptor && sculptorOptions.length > 0)) && (
         <div class="series-filter">
+          {showRegion && regionOptions.length > 0 && (<label class="filter-select"><span>地域</span><select data-filter-region-select>{["すべて", ...regionOptions].map((v) => <option value={v}>{v}</option>)}</select></label>)}
+          {showCategory && categoryOptions.length > 0 && (<label class="filter-select"><span>分類</span><select data-filter-category-select>{["すべて", ...categoryOptions].map((v) => <option value={v}>{v}</option>)}</select></label>)}
           {showSize && sizeOptions.length > 0 && (
             <label class="filter-select"><span>サイズ</span><select data-filter-size-select>{["すべて", ...sizeOptions].map((v) => <option value={v}>{v}</option>)}</select></label>
           )}
@@ -219,7 +227,7 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
                 {titles.map((title) => {
                   const image = resolveFigureImage(title.id, title.data.coverImage);
                   return (
-                    <a class="maker-detail-card" data-size={(title.data.filterTags ?? []).join(" ")} data-sculptor={title.data.sculptor ?? ""} href={siteUrl(`/figures/${normalizeId(title.id)}/`)}>
+                    <a class="maker-detail-card" data-size={(title.data.filterTags ?? []).join(" ")} data-sculptor={title.data.sculptor ?? ""} data-category={categoryOf(title)} href={siteUrl(`/figures/${normalizeId(title.id)}/`)}>
                       {image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">NO DATA</span>}
                       {image && <MakerCardBadges badges={badgesForTitle(section, title.id)} collectionStatus={title.data.collectionStatus} />}
                       <strong>
@@ -239,12 +247,12 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
     </div>
   </div>
   <script>
-    let size = "すべて", sculptor = "すべて";
+    let size = "すべて", sculptor = "すべて", category = "すべて", region = "すべて";
     const apply = () => {
       document.querySelectorAll(".maker-detail-card[data-size]").forEach((card) => {
         const el = card as HTMLElement;
         el.style.display = (size === "すべて" || (el.dataset.size ?? "").split(" ").includes(size)) &&
-          (sculptor === "すべて" || el.dataset.sculptor === sculptor) ? "" : "none";
+          (sculptor === "すべて" || el.dataset.sculptor === sculptor) && (category === "すべて" || el.dataset.category === category) && (region === "すべて" || (el.dataset.size ?? "").split(" ").includes(region)) ? "" : "none";
       });
       const filtering = size !== "すべて" || sculptor !== "すべて";
       document.querySelectorAll(".maker-detail-series").forEach((section) => {
@@ -255,6 +263,8 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
         el.style.display = !filtering || hasVisible ? "" : "none";
       });
     };
+    document.querySelector("[data-filter-region-select]")?.addEventListener("change", (e) => { region = (e.target as HTMLSelectElement).value; apply(); });
+    document.querySelector("[data-filter-category-select]")?.addEventListener("change", (e) => { category = (e.target as HTMLSelectElement).value; apply(); });
     document.querySelector("[data-filter-size-select]")?.addEventListener("change", (e) => { size = (e.target as HTMLSelectElement).value; apply(); });
     document.querySelector("[data-filter-sculptor-select]")?.addEventListener("change", (e) => { sculptor = (e.target as HTMLSelectElement).value; apply(); });
     document.querySelectorAll("[data-filter-size]").forEach((b) => b.addEventListener("click", () => { size = (b as HTMLElement).dataset.filterSize ?? "すべて"; apply(); }));

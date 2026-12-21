@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "浅草フィギュアみやげ"
+filterTags: ["関東"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Asakusa

@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "東海道フィギュアみやげ 第二弾"
+filterTags: ["関東", "中部", "近畿"]
 description: ""
 contentType: title
 relatedTitles:
