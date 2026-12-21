@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "信州フィギュアみやげ"
+filterTags: ["中部"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Shinsyu

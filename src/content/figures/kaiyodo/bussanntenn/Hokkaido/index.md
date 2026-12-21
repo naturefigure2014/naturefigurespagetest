@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "SAPPORO×ケンエレファント×海洋堂"
 title: "[フィギュア版]北海道大物産展"
+filterTags: ["北海道"]
 description: ""
 contentType: title
 titleId: kaiyodo/bussanntenn/Hokkaido

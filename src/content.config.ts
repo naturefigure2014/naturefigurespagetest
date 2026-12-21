@@ -180,7 +180,7 @@ const makers = defineCollection({
         image: z.union([z.string(), z.number()]).optional()
       })).default([])
     })).default([]),
-    filters: z.array(z.enum(["size", "sculptor", "category"])).default([]),
+    filters: z.array(z.enum(["size", "sculptor", "category", "region"])).default([]),
     seriesSections: z.array(z.object({
       name: z.string().optional(),
       listingName: z.string().optional(),

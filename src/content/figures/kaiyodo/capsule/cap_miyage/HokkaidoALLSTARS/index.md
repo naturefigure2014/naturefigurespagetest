@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "北海道フィギュアみやげ ALL STARS"
+filterTags: ["北海道"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/HokkaidoALLSTARS

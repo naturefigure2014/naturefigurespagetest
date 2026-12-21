@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "MINIATURE NIPPON"
+filterTags: ["その他"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/MINIATURE_NIPPON

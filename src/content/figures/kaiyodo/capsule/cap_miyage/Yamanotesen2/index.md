@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "山手線さんぽフィギュアみやげ 第２弾"
+filterTags: ["関東"]
 description: ""
 contentType: title
 relatedTitles:

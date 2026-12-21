@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "京都フィギュアみやげ"
+filterTags: ["近畿"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Kyoto

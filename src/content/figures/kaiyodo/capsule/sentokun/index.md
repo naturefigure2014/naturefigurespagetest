@@ -1,5 +1,6 @@
 ---
 title: "平城遷都1300年祭 公式記念品カプセルフィギュア せんとくん 平城立体図録"
+filterTags: ["近畿"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/sentokun

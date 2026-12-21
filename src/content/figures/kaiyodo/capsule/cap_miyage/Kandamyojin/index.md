@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "神田明神縁起物フィギュア"
+filterTags: ["関東"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Kandamyojin

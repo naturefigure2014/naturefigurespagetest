@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "SAPPORO×ケンエレファント×海洋堂"
 title: "[フィギュア版]みちのく物産展"
+filterTags: ["東北"]
 description: ""
 contentType: title
 titleId: kaiyodo/bussanntenn/Michinoku

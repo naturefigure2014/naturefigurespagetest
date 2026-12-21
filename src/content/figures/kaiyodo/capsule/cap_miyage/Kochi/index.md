@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "高知フィギュアみやげ"
+filterTags: ["四国"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Kochi

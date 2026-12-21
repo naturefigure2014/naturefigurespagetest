@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "SAPPORO×ケンエレファント×海洋堂"
 title: "[フィギュア版]中国四国物産展"
+filterTags: ["中国", "四国"]
 description: ""
 contentType: title
 titleId: kaiyodo/bussanntenn/Chugokushikoku

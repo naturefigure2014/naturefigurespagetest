@@ -1,6 +1,7 @@
 ---
 titleEyebrow: "ケンエレファント×海洋堂"
 title: "福岡フィギュアみやげ"
+filterTags: ["九州・沖縄"]
 description: ""
 contentType: title
 titleId: kaiyodo/capsule/cap_miyage/Fukuoka
