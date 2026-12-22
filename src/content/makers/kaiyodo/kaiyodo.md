@@ -101,6 +101,7 @@ seriesSections:
   - listingName: デジタルガレージキット
     name: デジタルガレージキット
     format: ガレージキット
+    href: "/makers/kaiyodo/dgk/"
     titleIds:
       - kaiyodo/DGK/Tyrannosaurs
       - kaiyodo/DGK/microANIMAL
