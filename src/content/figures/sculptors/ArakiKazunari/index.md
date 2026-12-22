@@ -5,7 +5,6 @@ description: ""
 contentType: title
 titleId: sculptors/ArakiKazunari
 kind: series
-maker: "海洋堂"
 figureIds:
   - sculptors/ArakiKazunari/001
   - sculptors/ArakiKazunari/002
@@ -36,7 +35,6 @@ figureIds:
   - kaiyodo/dinoland/mosasaurus
   - kaiyodo/dinoland/archelon
 executiveProducer: "-"
-seriesName: "-"
 releaseStart: "-"
 price: "-"
 species: "-"
