@@ -1,11 +1,11 @@
 ---
-title: "ネイチャーテイルズ 恐竜王 THE KING OF DINOSAURS"
+title: "恐竜王 THE KING OF DINOSAURS"
 description: ""
 contentType: figure
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 executiveProducer: "-"
-seriesName: "-"
+seriesName: "ネイチャーテイルズ"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 price: "55,000円"
@@ -19,7 +19,7 @@ freetag:
     value: "コチラ"
     url: "https://kaiyodo.co.jp/items/nature-tales/nt006/"
 figureTopImage: "img/Tyrannosaurus041.jpg"
-coverImage: "img/Tyrannosaurus041.jpg"
+coverImage: "img/Tyrannosaurus003.jpg"
 resources:
   package:
     image: "img/Tyrannosaurus046.jpg"
