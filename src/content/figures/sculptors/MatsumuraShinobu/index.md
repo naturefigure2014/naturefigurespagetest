@@ -109,7 +109,6 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/tyrannosaurus6
       - sculptors/MatsumuraShinobu/sue
       - sculptors/MatsumuraShinobu/tyrannosaurus-hatching
-      - sculptors/MatsumuraShinobu/allosaurus
       - sculptors/MatsumuraShinobu/giganotosaurus
       - kaiyodo/dinotales/dinotales_polystone/carnotaurus
       - sculptors/MatsumuraShinobu/coelophysis
