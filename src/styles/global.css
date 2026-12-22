@@ -949,3 +949,5 @@ body.lightbox-open { overflow: hidden; }
 .series-filter > div { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .series-filter span { font-weight: 700; margin-right: 4px; }
 .series-filter .filter-button { width: auto; white-space: nowrap; padding: 7px 13px; border: 1px solid #e0e7e3; background: #fff; border-radius: 999px; }
+
+.title-main{display:flex;flex-direction:column}.title-main .series-filters{order:5}.title-main .title-lineup{order:6}
