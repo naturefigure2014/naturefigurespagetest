@@ -677,13 +677,14 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
   .title-main > .title-collection-photo { order: 2; }
   .title-sidebar > .title-basic-card { order: 3; }
   .title-main > .title-description { order: 4; }
-  .title-main > .title-lineup { order: 5; }
-  .title-main > .title-resource-guide { order: 6; }
-  .title-main > .title-resource-display-pop { order: 7; }
-  .title-main > .title-resource-capsule { order: 8; }
-  .title-main > .title-resource-package { order: 9; }
-  .title-main > .title-resource-sales-location { order: 10; }
-  .title-main > .title-related-post-section { order: 11; }
+  .title-main > .series-filters { order: 5; }
+  .title-main > .title-lineup { order: 6; }
+  .title-main > .title-resource-guide { order: 7; }
+  .title-main > .title-resource-display-pop { order: 8; }
+  .title-main > .title-resource-capsule { order: 9; }
+  .title-main > .title-resource-package { order: 10; }
+  .title-main > .title-resource-sales-location { order: 11; }
+  .title-main > .title-related-post-section { order: 12; }
   .title-sidebar > .related-card { order: 90; }
   .title-sidebar > .related-titles-card { order: 91; }
   .title-sidebar > .share-box { order: 92; margin: 12px 2px 10px; }
@@ -949,5 +950,3 @@ body.lightbox-open { overflow: hidden; }
 .series-filter > div { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .series-filter span { font-weight: 700; margin-right: 4px; }
 .series-filter .filter-button { width: auto; white-space: nowrap; padding: 7px 13px; border: 1px solid #e0e7e3; background: #fff; border-radius: 999px; }
-
-.title-main{display:flex;flex-direction:column}.title-main .series-filters{order:5}.title-main .title-lineup{order:6}
