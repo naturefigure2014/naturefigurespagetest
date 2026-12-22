@@ -1,4 +1,5 @@
 ---
+sculptor: "藤巻嶺"
 title: '[藤巻 嶺] オリジナルフィギュア'
 description: ''
 contentType: 'title'

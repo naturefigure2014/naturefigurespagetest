@@ -1,4 +1,5 @@
 ---
+sculptor: "パインヴィレッジ"
 title: 'パインヴィレッジ'
 description: ''
 contentType: 'title'

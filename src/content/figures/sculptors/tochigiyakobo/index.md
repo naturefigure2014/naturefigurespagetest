@@ -1,4 +1,5 @@
 ---
+sculptor: "栃木屋工房"
 title: '栃木屋工房'
 description: ''
 contentType: 'title'

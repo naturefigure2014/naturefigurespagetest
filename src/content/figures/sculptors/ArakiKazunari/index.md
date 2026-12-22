@@ -1,4 +1,5 @@
 ---
+sculptor: "荒木一成"
 title: "荒木一成さんの作品"
 description: ""
 contentType: title

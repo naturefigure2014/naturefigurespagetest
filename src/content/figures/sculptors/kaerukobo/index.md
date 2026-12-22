@@ -1,4 +1,5 @@
 ---
+sculptor: "カエル工房"
 title: 'カエル工房'
 description: ''
 contentType: 'title'

@@ -1,4 +1,5 @@
 ---
+sculptor: "アクアプラント"
 title: 'アクアプラント'
 description: ''
 contentType: 'title'
