@@ -16,6 +16,7 @@ creators:
   - name: K←PG
     href: /figures/sculptors/KPG/
   - name: 吉良かずや
+    href: /figures/sculptors/KiraKazuya/
     figureFolder: sculptors/KiraKazuya
   - name: 古田悟郎
     href: /figures/sculptors/FurutaGoro/
