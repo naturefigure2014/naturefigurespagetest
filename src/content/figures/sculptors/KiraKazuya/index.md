@@ -1,18 +1,17 @@
 ---
-title: "吉良かずや オリジナルフィギュア"
-description: "????????????????????"
-contentType: figure
-maker: "海洋堂"
+title: "吉良かずやさんの作品"
+description: ""
+contentType: title
+titleId: sculptors/KiraKazuya
+kind: collection
+sculptor: "吉良かずや"
+lineupLayout: large
+figureIds:
+  - sculptors/KiraKazuya/mahaze
+  - sculptors/KiraKazuya/spinosaurus
+  - sculptors/KiraKazuya/hakone
+  - sculptors/KiraKazuya/kawauso2024
+  - sculptors/KiraKazuya/oomizunagidori_toukotsu
 coverImage: "img/kira_header.jpg"
-topics:
-  - title: ??
-    images:
-      - "img/kira_header.jpg"
-      - "mahaze/img/mahaze001_small.jpg"
-      - "spinosaurus/img/spinosaurus001_small.jpg"
-      - "hakone/img/hakone013_small.jpg"
-      - "kawauso_tokotsu/img/kawauso_tokotsu001_small.jpg"
-      - "oomizunagidori_toukotsu/img/oomizunagidori_toukotsu001_small.jpg"
+collectionImage: "img/kira_header.jpg"
 ---
-
-????????????????????
