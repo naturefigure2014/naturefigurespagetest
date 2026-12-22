@@ -1,4 +1,5 @@
 ---
+sculptor: "MUSHIBUCHI"
 title: 'MUSHIBUCHI'
 description: ''
 contentType: 'title'

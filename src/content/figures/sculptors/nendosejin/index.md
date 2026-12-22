@@ -1,4 +1,5 @@
 ---
+sculptor: "ねんど星人"
 title: 'ねんど星人'
 description: ''
 contentType: 'title'

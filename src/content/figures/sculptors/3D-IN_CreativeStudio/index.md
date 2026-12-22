@@ -1,4 +1,5 @@
 ---
+sculptor: "3D-IN Creative Studio"
 title: '3D-IN Creative Studio'
 description: ''
 contentType: 'title'

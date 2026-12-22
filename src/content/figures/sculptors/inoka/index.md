@@ -1,4 +1,5 @@
 ---
+sculptor: "INOOKA MODELS"
 title: 'INOOKA MODELS'
 description: ''
 contentType: 'title'

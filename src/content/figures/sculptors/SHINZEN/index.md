@@ -1,4 +1,5 @@
 ---
+sculptor: "SHINZEN造形研究所"
 title: "SHINZEN造形研究所"
 description: ""
 contentType: title

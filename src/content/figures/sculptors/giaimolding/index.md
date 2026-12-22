@@ -1,4 +1,5 @@
 ---
+sculptor: "ぎあい造形 GIAI molding"
 title: 'ぎあい造形 GIAI molding'
 description: ''
 contentType: 'title'

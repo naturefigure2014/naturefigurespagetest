@@ -1,4 +1,5 @@
 ---
+sculptor: "オルドビス造形工房"
 title: 'オルドビス造形工房'
 description: ''
 contentType: 'title'

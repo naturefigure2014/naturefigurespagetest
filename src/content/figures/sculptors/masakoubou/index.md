@@ -1,4 +1,5 @@
 ---
+sculptor: "真工房 masakoubou"
 title: '真工房 masakoubou'
 description: ''
 contentType: 'title'

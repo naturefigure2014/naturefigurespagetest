@@ -1,4 +1,5 @@
 ---
+sculptor: "頭足人"
 title: '頭足人'
 description: ''
 contentType: 'title'

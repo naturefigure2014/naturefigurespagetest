@@ -1,4 +1,5 @@
 ---
+sculptor: "フィギュアカラ生物群"
 title: 'フィギュアカラ生物群'
 description: ''
 contentType: 'title'

@@ -1,4 +1,5 @@
 ---
+sculptor: "My Favorite Animals"
 title: 'My Favorite Animals'
 description: ''
 contentType: 'title'

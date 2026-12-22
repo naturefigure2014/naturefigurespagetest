@@ -1,4 +1,5 @@
 ---
+sculptor: "Skink Haunt"
 title: 'Skink Haunt'
 description: ''
 contentType: 'title'
