@@ -151,6 +151,7 @@ seriesSections:
   - listingName: 関連原型師オリジナルフィギュア
     name: 関連原型師オリジナルフィギュア
     format: オリジナル
+    href: "/makers/kaiyodo/sculptors-original/"
     cards:
       - name: 松村しのぶ
         href: /figures/sculptors/MatsumuraShinobu/
