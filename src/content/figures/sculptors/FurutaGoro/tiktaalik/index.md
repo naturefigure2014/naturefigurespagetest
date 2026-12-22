@@ -1,4 +1,5 @@
 ---
+filterTags: ["両生類"]
 collectionStatus: "exibition"
 title: "ティクターリク"
 description: ""

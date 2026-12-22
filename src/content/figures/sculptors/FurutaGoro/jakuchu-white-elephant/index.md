@@ -1,4 +1,5 @@
 ---
+filterTags: ["その他"]
 collectionStatus: "exibition"
 title: "伊藤若冲の白象"
 description: ""

@@ -1,4 +1,5 @@
 ---
+filterTags: ["その他"]
 collectionStatus: "exibition"
 title: "ハイール湖の怪物"
 description: ""
