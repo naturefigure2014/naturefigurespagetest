@@ -11,13 +11,13 @@ seriesSections:
     description: あ
     descriptionMore: >-
       あ
-    itemIds:
+    titleIds:
       - kaiyodo/naturetales/Tyrannosaurus
   - name: ネイチャーテイルズ
     description: あ
     descriptionMore: >-
       あ
-    itemIds:
+    titleIds:
       - kaiyodo/naturetales/aoumigame
       - kaiyodo/naturetales/coelacanth
       - kaiyodo/naturetales/orcaandsealion
@@ -27,7 +27,7 @@ seriesSections:
     description: あ
     descriptionMore: >-
       あ
-    itemIds:
+    titleIds:
       - kaiyodo/dinotales/dinotales_gorgosaurus
       - kaiyodo/dinotales/dinotales_polystone/carnotaurus
       - kaiyodo/dinotales/dinotales_polystone/chokkakugai
