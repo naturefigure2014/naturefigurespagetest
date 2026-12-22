@@ -162,8 +162,8 @@ const resourceSections = [
         </div>
       </section>
 
-      {entry.id.includes("FurutaGoro") && (
-        <div class="series-filters"><label class="filter-select"><span>分類</span><select id="furuta-category"><option value="">すべて</option>{["カメ","恐竜・翼竜","古代の爬虫類","両生類","魚類","その他"].map((c)=><option value={c}>{c}</option>)}</select></label></div>
+      {entry.data.lineupFilter.length > 0 && (
+        <div class="series-filters"><label class="filter-select"><span>分類</span><select id="lineup-category"><option value="">すべて</option>{entry.data.lineupFilter.map((c) => <option value={c}>{c}</option>)}</select></label></div>
       )}
       <div class="title-lineup">
         {lineupSections.map(({ title, figures: sectionFigures }) => (
@@ -187,7 +187,7 @@ const resourceSections = [
                   throw new Error(`Lineup image "${imageOverride}" for "${figure.id}" in "${entry.id}" could not be resolved`);
                 }
                 return (
-                  <a class="lineup-item" data-category={figure.data.filterTags?.[0] ?? ""} href={siteUrl(`/figures/${figure.id.replace(/\/index(?:\.md)?$/, "")}/`)}>
+                  <a class="lineup-item" data-category={entry.data.lineupFilter.length > 0 ? figure.data.filterTags?.[0] ?? "" : undefined} href={siteUrl(`/figures/${figure.id.replace(/\/index(?:\.md)?$/, "")}/`)}>
                     {image ? <img src={image} alt={figure.data.title} loading="lazy" /> : <span class="lineup-placeholder">{formatFigureId(figure.data.figureId)}</span>}
                     {image && figure.data.collectionStatus === "exibition" && <MakerCardBadges collectionStatus={figure.data.collectionStatus} />}
                     <span class="lineup-caption">
@@ -342,7 +342,17 @@ const resourceSections = [
     </aside>
   </div>
 <script>
-  const sel=document.getElementById("furuta-category");
-  sel?.addEventListener("change",()=>{document.querySelectorAll(".lineup-item").forEach((el)=>{el.style.display=!sel.value||el.dataset.category===sel.value?"":"none";});});
+  const sel = document.getElementById("lineup-category");
+  sel?.addEventListener("change", () => {
+    document.querySelectorAll(".title-lineup-section").forEach((section) => {
+      let visible = 0;
+      section.querySelectorAll(".lineup-item").forEach((el) => {
+        const show = !sel.value || el.dataset.category === sel.value;
+        el.style.display = show ? "" : "none";
+        if (show) visible++;
+      });
+      section.style.display = visible > 0 ? "" : "none";
+    });
+  });
 </script>
 </BaseLayout>
