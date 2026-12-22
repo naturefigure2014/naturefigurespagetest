@@ -1,4 +1,5 @@
 ---
+filterTags: ["その他"]
 collectionStatus: "exibition"
 title: "マッコウクジラ骨格"
 description: ""

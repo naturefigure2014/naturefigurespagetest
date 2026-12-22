@@ -1,4 +1,5 @@
 ---
+filterTags: ["カメ"]
 collectionStatus: "exibition"
 title: "オブロンガナガクビ"
 description: ""

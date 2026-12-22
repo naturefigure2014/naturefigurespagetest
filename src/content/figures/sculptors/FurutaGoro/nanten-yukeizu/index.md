@@ -1,4 +1,5 @@
 ---
+filterTags: ["その他"]
 collectionStatus: "exibition"
 title: "南天雄鶏図（通常カラー/鳳凰色）"
 description: ""

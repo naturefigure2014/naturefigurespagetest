@@ -1,4 +1,5 @@
 ---
+filterTags: ["恐竜・翼竜"]
 collectionStatus: "exibition"
 title: "シノルニトサウルス"
 description: ""

@@ -162,6 +162,9 @@ const resourceSections = [
         </div>
       </section>
 
+      {entry.id.includes("FurutaGoro") && (
+        <div class="series-filters"><label class="filter-select"><span>分類</span><select id="furuta-category"><option value="">すべて</option>{["カメ","恐竜・翼竜","古代の爬虫類","両生類","魚類","その他"].map((c)=><option value={c}>{c}</option>)}</select></label></div>
+      )}
       <div class="title-lineup">
         {lineupSections.map(({ title, figures: sectionFigures }) => (
           <section class="title-section title-lineup-section">
@@ -184,7 +187,7 @@ const resourceSections = [
                   throw new Error(`Lineup image "${imageOverride}" for "${figure.id}" in "${entry.id}" could not be resolved`);
                 }
                 return (
-                  <a class="lineup-item" href={siteUrl(`/figures/${figure.id.replace(/\/index(?:\.md)?$/, "")}/`)}>
+                  <a class="lineup-item" data-category={figure.data.filterTags?.[0] ?? ""} href={siteUrl(`/figures/${figure.id.replace(/\/index(?:\.md)?$/, "")}/`)}>
                     {image ? <img src={image} alt={figure.data.title} loading="lazy" /> : <span class="lineup-placeholder">{formatFigureId(figure.data.figureId)}</span>}
                     {image && figure.data.collectionStatus === "exibition" && <MakerCardBadges collectionStatus={figure.data.collectionStatus} />}
                     <span class="lineup-caption">
@@ -338,4 +341,8 @@ const resourceSections = [
       <a class="back-link" href={backSegment.href}>←　{backSegment.label}に戻る</a>
     </aside>
   </div>
+<script>
+  const sel=document.getElementById("furuta-category");
+  sel?.addEventListener("change",()=>{document.querySelectorAll(".lineup-item").forEach((el)=>{el.style.display=!sel.value||el.dataset.category===sel.value?"":"none";});});
+</script>
 </BaseLayout>

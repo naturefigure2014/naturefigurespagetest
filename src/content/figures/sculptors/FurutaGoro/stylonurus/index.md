@@ -1,4 +1,5 @@
 ---
+filterTags: ["魚類"]
 collectionStatus: "exibition"
 title: "スティロヌルス"
 description: ""

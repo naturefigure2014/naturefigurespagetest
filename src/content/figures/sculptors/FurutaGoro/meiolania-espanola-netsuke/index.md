@@ -1,4 +1,5 @@
 ---
+filterTags: ["カメ"]
 collectionStatus: "exibition"
 title: "メイオラニア根付/エスパニョラゾウガメ根付"
 description: ""

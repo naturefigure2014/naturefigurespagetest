@@ -1,4 +1,5 @@
 ---
+filterTags: ["古代の爬虫類"]
 collectionStatus: "exibition"
 title: "テレストリスクス"
 description: ""
