@@ -61,6 +61,8 @@ const figures = defineCollection({
     lineupHeading: z.string().optional(),
     lineupLayout: z.enum(["large"]).optional(),
     lineupShowEyebrow: z.boolean().optional(),
+    // ラインナップの分類フィルタ選択肢。書いたタイトルページだけに表示し、各フィギュアのfilterTags[0]と突き合わせる。
+    lineupFilter: z.array(z.string()).default([]),
     lineupImages: z.record(z.union([z.string(), z.number()])).default({}),
     lineupGroups: z.array(z.object({
       title: z.string().default(""),

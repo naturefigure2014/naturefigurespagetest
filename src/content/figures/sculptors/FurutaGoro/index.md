@@ -3,6 +3,7 @@ title: "古田悟郎さんの作品"
 description: ""
 contentType: title
 lineupShowEyebrow: true
+lineupFilter: ["カメ", "恐竜・翼竜", "古代の爬虫類", "両生類", "魚類", "その他"]
 titleId: sculptors/FurutaGoro
 kind: collection
 sculptor: "古田悟郎"
