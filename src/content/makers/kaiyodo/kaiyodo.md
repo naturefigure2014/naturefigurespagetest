@@ -132,6 +132,9 @@ seriesSections:
     href: "/makers/kaiyodo/naturetales/"
     titleIds:
       - kaiyodo/naturetales/Tyrannosaurus
+      - kaiyodo/naturetales/coelacanth
+      - kaiyodo/naturetales/orcaandsealion
+      - kaiyodo/naturetales/ryukyu-yamagame
   - listingName: 自然史モデルコレクション
     name: 自然史モデルコレクション
     format: コレクション

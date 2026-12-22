@@ -31,7 +31,7 @@ figureIds:
   - kaiyodo/naturetales/ryukyu-yamagame
   - kaiyodo/naturetales/semaruhakogame
   - kaiyodo/naturetales/aoumigame
-  - kaiyodo/naturetales/orcaandsealinon
+  - kaiyodo/naturetales/orcaandsealion
   - sculptors/MatsumuraShinobu/jackson-chameleon
   - sculptors/MatsumuraShinobu/oo-suzumebachi
   - sculptors/MatsumuraShinobu/tyrannosaurus5
@@ -100,7 +100,7 @@ lineupGroups:
       - kaiyodo/naturetales/ryukyu-yamagame
       - kaiyodo/naturetales/semaruhakogame
       - kaiyodo/naturetales/aoumigame
-      - kaiyodo/naturetales/orcaandsealinon
+      - kaiyodo/naturetales/orcaandsealion
       - sculptors/MatsumuraShinobu/jackson-chameleon
       - sculptors/MatsumuraShinobu/oo-suzumebachi
   - title: "恐竜・古代生物・その他編"
