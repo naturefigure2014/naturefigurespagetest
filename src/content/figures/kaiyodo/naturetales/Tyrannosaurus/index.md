@@ -144,6 +144,11 @@ topics:
       - "/images/blog/3a086c99ccc28f7e41676045d41194b361fe73af58398c0ef2716025846b82fc.webp"
     comment: |
       出典：<a href="/test/blog/2025/2025-09-13/">松村しのぶ特別展：ネイチャーテイルズペイントマスター編</a>
+  - title: "3Dプリント出力品"
+    images:
+      - "/images/blog/cbec4074b82ef2894c2bdf2e3f8dd2a55ff8ec4546d793e94532021ac2d28a3f.webp"
+    comment: |
+      出典：<a href="/test/blog/2025/2025-09-13/">松村しのぶ特別展：ネイチャーテイルズペイントマスター編</a>
 ---
 
 ### 概要
