@@ -1,4 +1,5 @@
 ---
+seriesName: "Dinotales"
 title: "チョッカクガイ"
 description: ""
 contentType: figure
