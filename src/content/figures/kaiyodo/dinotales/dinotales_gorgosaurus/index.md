@@ -1,6 +1,7 @@
 ---
 seriesName: "Dinotales"
-title: " ゴルゴサウルス胸像"
+title: "ゴルゴサウルス胸像"
+titleSubTitle: "コールドキャスト塗装済み彫像"
 description: ""
 contentType: figure
 maker: "海洋堂"
