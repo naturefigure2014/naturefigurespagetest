@@ -1,4 +1,5 @@
 ---
+seriesName: "Dinotales"
 title: "カルノタウルス"
 collectionStatus: "exibition"
 description: ""
