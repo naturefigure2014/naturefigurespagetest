@@ -18,13 +18,13 @@ tags:
 figureTopImage: "oosansyouo.jpg"
 coverImage: "oosansyouo.jpg"
 topics:
-  - title: ""
+  - title: "海洋堂塗装造型師 いきもの展"
     images:
       - "oosansyouo.jpg"
       - "ikimonoten022.jpg"
     comment: |
       発見 ： ホネホネサミット(2017, 2) 「幻想ビバリウム」の最終回を飾ったフィギュア。 後にソフビトイボックスシリーズとして縮小版が発売されました。
-  - title: ""
+  - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_031.jpg"
 ---

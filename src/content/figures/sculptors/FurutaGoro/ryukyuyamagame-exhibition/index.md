@@ -18,7 +18,7 @@ tags:
 figureTopImage: "ryukyuyamagame-exhibition001.jpg"
 coverImage: "ryukyuyamagame-exhibition001.jpg"
 topics:
-  - title: ""
+  - title: "ナゴヤレプタイルズワールド2026"
     images:
       - "ryukyuyamagame-exhibition001.jpg"
       - "ryukyuyamagame-exhibition002.jpg"

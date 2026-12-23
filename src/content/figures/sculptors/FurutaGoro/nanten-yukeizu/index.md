@@ -18,13 +18,13 @@ tags:
 figureTopImage: "nanntenn.jpg"
 coverImage: "nanntenn.jpg"
 topics:
-  - title: ""
+  - title: "海洋堂塗装造型師 いきもの展"
     images:
       - "nanntenn.jpg"
       - "ikimonoten067.jpg"
     comment: |
       伊藤若冲の日本画を立体化したもの。 上海ワンフェスでは縮小版およびヘッドモデルが販売されました。
-  - title: ""
+  - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_002.jpg"
       - "blog20251122_010.jpg"

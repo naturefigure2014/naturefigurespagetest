@@ -18,16 +18,16 @@ tags:
 figureTopImage: "blog20260811_019.jpg"
 coverImage: "blog20260811_019.jpg"
 topics:
-  - title: ""
+  - title: "ナゴヤレプタイルズワールド2026"
     images:
       - "blog20260811_019.jpg"
     comment: |
       ナゴヤレプタイルズワールド2026で展示された作品。
-  - title: ""
+  - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_044.jpg"
       - "blog20251122_032.jpg"
-  - title: ""
+  - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_043.jpg"
 ---

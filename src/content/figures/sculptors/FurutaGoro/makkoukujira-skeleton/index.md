@@ -18,12 +18,12 @@ tags:
 figureTopImage: "makkou.jpg"
 coverImage: "makkou.jpg"
 topics:
-  - title: ""
+  - title: "ホネホネサミット"
     images:
       - "makkou.jpg"
     comment: |
       掲載 ： HJ1996年12月号 販売形態 ： レジンキット 発見 ： ホネホネサミット(2016, 2)
-  - title: ""
+  - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_076.jpg"
 ---

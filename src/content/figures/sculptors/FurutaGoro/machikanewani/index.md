@@ -18,16 +18,16 @@ tags:
 figureTopImage: "ikimonoten031.jpg"
 coverImage: "ikimonoten031.jpg"
 topics:
-  - title: ""
+  - title: "海洋堂塗装造型師 いきもの展"
     images:
       - "ikimonoten031.jpg"
-  - title: ""
+  - title: "大阪大学総合学術博物館"
     images:
       - "machikane001.jpg"
       - "machikane002.jpg"
     comment: |
       大阪で見つかった古代ワニ。尻尾は現生ワニより長くなっています。 3Dスキャンされて何種類か作成されており、ホロタイプ標本が展示されている大阪大学総合学術博物館では常設展示されています。 カプセルQ恐竜発掘記ではミニチュアサイズとして一般販売されています。 2019年冬のワンフェスではデジタルガレージキットとして発売が告知されましたが、いつになることやら。
-  - title: ""
+  - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_071.jpg"
       - "blog20251122_073.jpg"

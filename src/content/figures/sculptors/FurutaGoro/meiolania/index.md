@@ -18,13 +18,13 @@ tags:
 figureTopImage: "ikimonoten042.jpg"
 coverImage: "ikimonoten042.jpg"
 topics:
-  - title: ""
+  - title: "海洋堂塗装造型師 いきもの展"
     images:
       - "ikimonoten042.jpg"
       - "ikimonoten043.jpg"
     comment: |
       威嚇するかのような表情に、びっしりと描き込まれた模様が素晴らしい。 そしてやはり目が行くのは、ホシガメのように美しい甲羅の塗装。
-  - title: ""
+  - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_047.jpg"
 ---
