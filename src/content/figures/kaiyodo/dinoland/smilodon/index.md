@@ -17,10 +17,10 @@ tags:
 figureTopImage: "blog20250906_007.jpg"
 coverImage: "blog20250906_007.jpg"
 topics:
-  - title: "松村しのぶ特別展"
+  - title: "展示作品"
     images:
       - "blog20250906_007.jpg"
       - "blog20250906_006.jpg"
     comment: |
-      出典：[松村しのぶ特別展：古生物・幻獣編](/test/blog/2025-09-21/)
+      出典：[松村しのぶ特別展：古生物・幻獣編](/test/blog/2025/2025-09-21/)
 ---

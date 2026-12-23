@@ -55,6 +55,7 @@ seriesSections:
     - kaiyodo/dinoland/albertosaurus-vs-pachycephalosaurus
     - kaiyodo/dinoland/silurian
     - kaiyodo/dinoland/hemicyclaspis
+    - kaiyodo/dinoland/smilodon
   - name: レジンキット(荒木一成)
     format: コレクション
     titleIds:
