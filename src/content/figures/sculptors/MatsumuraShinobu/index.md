@@ -71,7 +71,6 @@ figureIds:
   - sculptors/MatsumuraShinobu/kappa
   - sculptors/MatsumuraShinobu/ooguchi-no-magami
   - sculptors/MatsumuraShinobu/evangelion-unit-01
-  - sculptors/MatsumuraShinobu/amabie
   - sculptors/MatsumuraShinobu/inochidama-prototype
 coverImage: "img/matsumura042.jpg"
 collectionImage: "img/matsumura042.jpg"
@@ -145,8 +144,7 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/kappa
       - sculptors/MatsumuraShinobu/ooguchi-no-magami
       - sculptors/MatsumuraShinobu/evangelion-unit-01
-      - sculptors/MatsumuraShinobu/amabie
-  - sculptors/MatsumuraShinobu/inochidama-prototype
+      - sculptors/MatsumuraShinobu/inochidama-prototype
 ---
 日本の動物シリーズの生みの親、松村しのぶさん。卓越した技術力はもちろんのこと、生物への深い知識と理解、愛情が氏の作品を他のものとは一線を画したものとしています。<br>
 多くはHobby Japanに1989年から2002年まで連載されていた「真・世界動物誌」や「新・世界動物誌 Wild Rush」掲載用に製作したものや、それをキットにしたものです。
