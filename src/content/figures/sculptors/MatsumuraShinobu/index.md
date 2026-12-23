@@ -72,7 +72,7 @@ figureIds:
   - sculptors/MatsumuraShinobu/ooguchi-no-magami
   - sculptors/MatsumuraShinobu/evangelion-unit-01
   - sculptors/MatsumuraShinobu/amabie
-      - sculptors/MatsumuraShinobu/inochidama-prototype
+  - sculptors/MatsumuraShinobu/inochidama-prototype
 coverImage: "img/matsumura042.jpg"
 collectionImage: "img/matsumura042.jpg"
 lineupImages:
