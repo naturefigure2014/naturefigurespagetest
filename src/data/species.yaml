@@ -2637,6 +2637,7 @@ groups:
     imageFigureId: ikimon/mono/shinkaiseibutsu1/004
     icon: "✦"
     species:
+      - "タコ"
       - "イイダコ"
       - "コウモリダコ"
       - "タコブネ"
@@ -3012,6 +3013,7 @@ groups:
   翼竜類:
     imageFigureId: kaiyodo/capsuleq/kyoryuhakkutsuki/7_cuttingedge/005
     species:
+      - "サツマヨクリュウ"
       - "ランフォリンクス"
       - "アンハングェラ"
       - "ケツァルコアトルス"
@@ -3022,6 +3024,7 @@ groups:
   古代の海生爬虫類:
     imageFigureId: ikimon/daiza/koseibutsu/007
     species:
+      - "ヘノドゥス"
       - "アルケロン"
       - "ワカヤマソウリュウ"
       - "アーケロン"
@@ -3130,6 +3133,7 @@ groups:
   古代の魚類:
     imageFigureId: kaiyodo/capsule/seimeishinnka/002
     species:
+      - "グリフォグナトゥス"
       - "メガロドン"
       - "アクセルロディクティス"
       - "クセナカンサス"
@@ -3606,6 +3610,8 @@ groups:
   古生物/古代の爬虫類:
     imageFigureId: ikimon/daiza/koseibutsu/007
     species:
+      - "スチュペンデミス"
+      - "ドレパノサウルス"
       - "ディメトロドン"
       - "リストロサウルス"
       - "トロコサウルス"

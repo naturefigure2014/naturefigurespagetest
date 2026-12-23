@@ -11,45 +11,63 @@ lineupLayout: large
 figureIds:
   - sculptors/FurutaGoro/meiolania
   - sculptors/FurutaGoro/meiolania-espanola-netsuke
+  - sculptors/FurutaGoro/stupendemys
   - sculptors/FurutaGoro/odontochelys
   - sculptors/FurutaGoro/oblonga-nagakubi
+  - sculptors/FurutaGoro/expansa-nagakubigame
   - sculptors/FurutaGoro/kamitsukigame
+  - sculptors/FurutaGoro/ryukyuyamagame-exhibition
   - sculptors/FurutaGoro/sinemys-gamera
+  - sculptors/FurutaGoro/sinemys-gamera-exhibition
   - sculptors/FurutaGoro/santanachelys
   - sculptors/FurutaGoro/archelon
   - sculptors/FurutaGoro/anomalochelys
   - sculptors/FurutaGoro/proganochelys
   - sculptors/FurutaGoro/microraptor-gui
+  - sculptors/FurutaGoro/microraptor-gui-exhibition
+  - sculptors/FurutaGoro/microraptor-gui-branch
   - sculptors/FurutaGoro/sinornithosaurus
   - sculptors/FurutaGoro/archaeopteryx
   - sculptors/FurutaGoro/spinosaurus-adocus
+  - sculptors/FurutaGoro/protoceratops-vs-velociraptor
   - sculptors/FurutaGoro/styracosaurus
   - sculptors/FurutaGoro/mosasaurus
   - sculptors/FurutaGoro/satsumautsunomiyaryu
   - sculptors/FurutaGoro/platyhystrix
   - sculptors/FurutaGoro/pterodaustro
+  - sculptors/FurutaGoro/satsumayokuryu
   - sculptors/FurutaGoro/sharovipteryx
   - sculptors/FurutaGoro/armadillosuchus
   - sculptors/FurutaGoro/pontosaurus
   - sculptors/FurutaGoro/miminashiootokage
   - sculptors/FurutaGoro/machikanewani
+  - sculptors/FurutaGoro/machikanewani-2025
   - sculptors/FurutaGoro/terrestrisuchus
   - sculptors/FurutaGoro/desmatosuchus
   - sculptors/FurutaGoro/nanchangosaurus
+  - sculptors/FurutaGoro/drepanosaurus
   - sculptors/FurutaGoro/tiktaalik
+  - sculptors/FurutaGoro/griphognathus
+  - sculptors/FurutaGoro/acanthostega
   - sculptors/FurutaGoro/beelzebufo
   - sculptors/FurutaGoro/nasikabatrachus
+  - sculptors/FurutaGoro/ishikawagaeru
   - sculptors/FurutaGoro/diplocaulus-original
   - sculptors/FurutaGoro/koolasuchus
+  - sculptors/FurutaGoro/henodus
   - sculptors/FurutaGoro/oosanshouuo
   - sculptors/FurutaGoro/protopterus-amphibius
   - sculptors/FurutaGoro/makkoukujira-skeleton
   - sculptors/FurutaGoro/stylonurus
+  - sculptors/FurutaGoro/anomalocaris
+  - sculptors/FurutaGoro/shako-larva
   - sculptors/FurutaGoro/ryu
   - sculptors/FurutaGoro/lake-khair-monster
   - sculptors/FurutaGoro/emela-ntouka
   - sculptors/FurutaGoro/nanten-yukeizu
   - sculptors/FurutaGoro/jakuchu-white-elephant
+  - sculptors/FurutaGoro/jakuchu-octopus
+  - sculptors/FurutaGoro/kabutomushi
 coverImage: "img/furuta_header.jpg"
 collectionImage: "img/furuta_header.jpg"
 ---

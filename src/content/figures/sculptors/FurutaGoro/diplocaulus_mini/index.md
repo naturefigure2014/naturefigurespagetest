@@ -32,6 +32,9 @@ topics:
       - "img/diplocaulus_mini005.jpg"
       - "img/diplocaulus004.jpg"
       - "img/diplocaulus_mini006.jpg"
+  - title: ""
+    images:
+      - "img/diplocaulus_mini010.jpg"
 ---
 
 ### 概要

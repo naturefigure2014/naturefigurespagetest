@@ -68,6 +68,7 @@ figureIds:
   - sculptors/MatsumuraShinobu/red-dragon
   - sculptors/MatsumuraShinobu/ryuso
   - sculptors/MatsumuraShinobu/kappa
+  - sculptors/MatsumuraShinobu/ooguchi-no-magami
   - sculptors/MatsumuraShinobu/evangelion-unit-01
 coverImage: "img/matsumura042.jpg"
 collectionImage: "img/matsumura042.jpg"
@@ -138,6 +139,7 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/red-dragon
       - sculptors/MatsumuraShinobu/ryuso
       - sculptors/MatsumuraShinobu/kappa
+      - sculptors/MatsumuraShinobu/ooguchi-no-magami
       - sculptors/MatsumuraShinobu/evangelion-unit-01
 ---
 日本の動物シリーズの生みの親、松村しのぶさん。卓越した技術力はもちろんのこと、生物への深い知識と理解、愛情が氏の作品を他のものとは一線を画したものとしています。<br>

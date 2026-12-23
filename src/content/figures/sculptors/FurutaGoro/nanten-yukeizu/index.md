@@ -24,4 +24,8 @@ topics:
       - "ikimonoten067.jpg"
     comment: |
       伊藤若冲の日本画を立体化したもの。 上海ワンフェスでは縮小版およびヘッドモデルが販売されました。
+  - title: ""
+    images:
+      - "blog20251122_002.jpg"
+      - "blog20251122_010.jpg"
 ---

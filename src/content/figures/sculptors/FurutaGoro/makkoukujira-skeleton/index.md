@@ -23,4 +23,7 @@ topics:
       - "makkou.jpg"
     comment: |
       掲載 ： HJ1996年12月号 販売形態 ： レジンキット 発見 ： ホネホネサミット(2016, 2)
+  - title: ""
+    images:
+      - "blog20251122_076.jpg"
 ---

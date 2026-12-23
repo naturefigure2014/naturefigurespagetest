@@ -163,6 +163,9 @@ h2 { margin-top: 2.5rem; }
 .legacy-blog-content iframe { max-width: 100%; }
 .legacy-blog-content table:has(tr > td:first-child img) { width: fit-content !important; max-width: 100%; }
 .legacy-blog-content td:has(img) + td:has(img) { padding-left: 6px; }
+@media (min-width: 721px) {
+  .legacy-blog-content a:has(> img) + a:has(> img) { margin-left: 6px; }
+}
 .photo-group { display: grid; gap: 6px; max-width: 762px; margin: 1rem 0; }
 .photo-group[data-count="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .photo-group figure { margin: 0; min-width: 0; }

@@ -21,4 +21,7 @@ topics:
     images:
       - "ikimonoten009.jpg"
       - "ikimonoten069.jpg"
+  - title: ""
+    images:
+      - "blog20251122_069.jpg"
 ---

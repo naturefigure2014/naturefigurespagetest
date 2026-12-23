@@ -39,4 +39,8 @@ topics:
   comment: '出典：[海洋堂ホビー館四万十：松村さんの作品編](/test/blog/2024-08-24/)
 
     '
+- title: 展示作品
+  images:
+  - blog20260712_002.jpg
+  comment: '画像提供：[kemurさん](https://x.com/kemur6)'
 ---

@@ -23,4 +23,8 @@ topics:
       - "ikimonoten070.jpg"
     comment: |
       アノマロ「ケ」リスです。
+  - title: ""
+    images:
+      - "blog20251122_048.jpg"
+      - "blog20251122_049.jpg"
 ---

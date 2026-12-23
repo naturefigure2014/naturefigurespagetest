@@ -27,4 +27,7 @@ topics:
       - "blog20220904_175.jpg"
     comment: |
       「日本画と恐竜」展 in 海洋堂ホビーランド（2022）にて撮影。
+  - title: ""
+    images:
+      - "blog20251122_064.jpg"
 ---
