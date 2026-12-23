@@ -20,6 +20,7 @@ figureIds:
   - sculptors/MatsumuraShinobu/senzankou
   - sculptors/MatsumuraShinobu/ooarikui
   - sculptors/MatsumuraShinobu/kawauso
+  - sculptors/MatsumuraShinobu/nihonkawauso_tsunagari
   - sculptors/MatsumuraShinobu/orangutan
   - sculptors/MatsumuraShinobu/chimpanzei
   - sculptors/MatsumuraShinobu/kamonohashi
@@ -90,6 +91,7 @@ lineupGroups:
       - sculptors/MatsumuraShinobu/senzankou
       - sculptors/MatsumuraShinobu/ooarikui
       - sculptors/MatsumuraShinobu/kawauso
+      - sculptors/MatsumuraShinobu/nihonkawauso_tsunagari
       - sculptors/MatsumuraShinobu/orangutan
       - sculptors/MatsumuraShinobu/chimpanzei
       - sculptors/MatsumuraShinobu/kamonohashi
