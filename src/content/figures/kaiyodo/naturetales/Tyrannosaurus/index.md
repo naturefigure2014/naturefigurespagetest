@@ -127,6 +127,28 @@ topics:
       - "img/Tyrannosaurus031.jpg"
     comment: |
       「デンタルバッテリー」も細かく塗装されています。
+  - title: "ペイントマスター"
+    images:
+      - "/images/blog/d924e012f798289a4dd957bad65d99e651243588e349b3abec7677b5661562f0.webp"
+      - "/images/blog/c41f0160e024ea959239cc75c8da9e14d26cd5975dd882a4eb7518f8411d27bf.webp"
+      - "/images/blog/91e70a4ec0a9e501aa1c2dc72d06693b5b326bfef991c1db76d13fcb5bfaa453.webp"
+      - "/images/blog/b3857c921e57ad72eaf4b5506b6343795dd73f6fec4f9973dd4840fe2d6640a3.webp"
+      - "/images/blog/1617cf7e49f55b308119300d2275f79b9ebfe3d19fef186d57f230f3dd928450.webp"
+      - "/images/blog/0245f69bf97c056dd378cf3ad6123460398467a4c816a70ebc48b90fb052e0fb.webp"
+      - "/images/blog/8fc42b6ce2cf573b5fa4eae38051523d12e3b865ed29a34c12a0e8f295098339.webp"
+      - "/images/blog/a354fb49118311fab15c360f3904a397ce454129b9c59dfc6f865d52e0a3fab1.webp"
+      - "/images/blog/16444d11f56fec6a5887afda741cbfe61b088a72de4ae214b5319a5927d147ca.webp"
+      - "/images/blog/469abe9adb3be64b4ed786059d66e755d0cdd09496e1c4ac0a444f808415bdf6.webp"
+      - "/images/blog/8219e71c7645105e56b35fba47006fbe4e31484c9f92738439e2d229cc3f5768.webp"
+      - "/images/blog/0960b164cea7ced31d96d2441dd1efb062ba6a2aff8b6681e12aefe49feed453.webp"
+      - "/images/blog/3a086c99ccc28f7e41676045d41194b361fe73af58398c0ef2716025846b82fc.webp"
+    comment: |
+      出典：<a href="/test/blog/2025/2025-09-13/">松村しのぶ特別展：ネイチャーテイルズペイントマスター編</a>
+  - title: "3Dプリント出力品"
+    images:
+      - "/images/blog/cbec4074b82ef2894c2bdf2e3f8dd2a55ff8ec4546d793e94532021ac2d28a3f.webp"
+    comment: |
+      出典：<a href="/test/blog/2025/2025-09-13/">松村しのぶ特別展：ネイチャーテイルズペイントマスター編</a>
 ---
 
 ### 概要
