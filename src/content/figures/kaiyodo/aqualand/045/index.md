@@ -23,6 +23,7 @@ topics:
   - title: ""
     images:
       - "blog20231115_115.jpg"
+      - "blog20251122_091.jpg"
     comment: |
       原型制作：松村しのぶ
 ---

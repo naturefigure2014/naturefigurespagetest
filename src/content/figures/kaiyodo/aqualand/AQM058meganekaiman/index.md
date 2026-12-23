@@ -31,6 +31,10 @@ topics:
       - "img/kaiman_016.jpg"
     comment: |
       コチラは塗装したもの。
+  - title: ""
+    images:
+      - "img/blog20251122_092.jpg"
+      - "img/blog20251122_090.jpg"
   - title: "本体"
     images:
       - "img/kaiman_019.jpg"

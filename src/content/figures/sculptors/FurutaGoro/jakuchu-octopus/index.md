@@ -21,4 +21,5 @@ topics:
     images:
       - "blog20251122_011.jpg"
       - "blog20251122_012.jpg"
+      - "blog20251122_088.jpg"
 ---

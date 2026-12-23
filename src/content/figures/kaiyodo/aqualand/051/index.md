@@ -23,6 +23,7 @@ topics:
   - title: ""
     images:
       - "AQM-051.jpg"
+      - "blog20251122_093.jpg"
     comment: |
       原型制作：松村しのぶ HJ掲載：真・世界動物誌35「AQUALAND PART2」('91年12月)
 ---
