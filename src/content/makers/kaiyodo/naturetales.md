@@ -13,6 +13,10 @@ seriesSections:
       あ
     titleIds:
       - kaiyodo/naturetales/Tyrannosaurus
+      - kaiyodo/naturetales/greatwhiteshark
+      - kaiyodo/naturetales/giantpanda
+      - kaiyodo/naturetales/nilecrocodile
+      - kaiyodo/naturetales/gorilla
   - name: ネイチャーテイルズ
     description: あ
     descriptionMore: >-
