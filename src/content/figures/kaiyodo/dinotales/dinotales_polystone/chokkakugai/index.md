@@ -13,4 +13,10 @@ topics:
   comment: '出典：[愛媛県美術館 海洋堂展：松村さんの造形作品編](/test/blog/2023-11-16/)
 
     '
+- title: 展示作品
+  images:
+  - /images/blog/b94a1e4631b01f26079cd6a4c1c1d626d80b6395ff9abc075d3a78004659f4c8.webp
+  comment: '出典：[松村しのぶ特別展：古生物・幻獣編](/test/blog/2025/2025-09-21/)
+
+    '
 ---
