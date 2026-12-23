@@ -21,7 +21,7 @@ tags:
 figureTopImage: "blog20260811_028.jpg"
 coverImage: "blog20260811_028.jpg"
 topics:
-  - title: ""
+  - title: "ナゴヤレプタイルズワールド2026"
     images:
       - "blog20260811_028.jpg"
       - "blog20260811_015.jpg"

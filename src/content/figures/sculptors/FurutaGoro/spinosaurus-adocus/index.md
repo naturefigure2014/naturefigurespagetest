@@ -20,13 +20,13 @@ tags:
 figureTopImage: "ikimonoten014.jpg"
 coverImage: "ikimonoten014.jpg"
 topics:
-  - title: ""
+  - title: "海洋堂塗装造型師 いきもの展"
     images:
       - "ikimonoten014.jpg"
       - "ikimonoten015.jpg"
     comment: |
       2019年に和歌山でスピノサウルス類の歯が見つかったときに制作されたもの。 アドクス（福岡産のカメ）と戦っているものが原型で、３Dスキャンで大きくされたものもありました。
-  - title: ""
+  - title: "和歌山県立自然博物館"
     images:
       - "blog20200711_029.jpg"
     comment: |

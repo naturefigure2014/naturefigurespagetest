@@ -18,11 +18,11 @@ tags:
 figureTopImage: "img/ishikawagaeru001.jpg"
 coverImage: "img/ishikawagaeru001.jpg"
 topics:
-  - title: ""
+  - title: "古田悟郎のいきもの展"
     images:
       - "img/ishikawagaeru001.jpg"
       - "img/blog20251122_036.jpg"
-  - title: ""
+  - title: "古田悟郎のいきもの展"
     images:
       - "img/blog20251122_035.jpg"
       - "img/blog20251122_037.jpg"

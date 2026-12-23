@@ -20,7 +20,7 @@ tags:
 figureTopImage: "ikimonoten032.jpg"
 coverImage: "ikimonoten032.jpg"
 topics:
-  - title: ""
+  - title: "海洋堂塗装造型師 いきもの展"
     images:
       - "ikimonoten032.jpg"
     comment: |

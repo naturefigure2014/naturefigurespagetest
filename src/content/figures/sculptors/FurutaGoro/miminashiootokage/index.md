@@ -17,10 +17,10 @@ tags:
 figureTopImage: "ikimonoten004.jpg"
 coverImage: "ikimonoten004.jpg"
 topics:
-  - title: ""
+  - title: "海洋堂塗装造型師 いきもの展"
     images:
       - "ikimonoten004.jpg"
-  - title: ""
+  - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_067.jpg"
 ---
