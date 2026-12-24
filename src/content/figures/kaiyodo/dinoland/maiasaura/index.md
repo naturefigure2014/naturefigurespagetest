@@ -35,4 +35,10 @@ topics:
   comment: '出典：[福井県立恐竜博物館 その３](/test/blog/2020-11-27-3/)
 
     '
+- title: 展示作品
+  images:
+  - /images/blog/608cde3111474cf88ba5095cdf9c13a931fb4d700b06b1db4e1b9e054d378909.webp
+  comment: '出典：[巨大恐竜展：フィギュア編](/test/blog/2024/2024-12-15/)
+
+    '
 ---
