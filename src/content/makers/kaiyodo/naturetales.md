@@ -18,6 +18,9 @@ seriesSections:
       - kaiyodo/naturetales/nilecrocodile
       - kaiyodo/naturetales/gorilla
       - kaiyodo/naturetales/sailfish
+      - kaiyodo/naturetales/orcaandsealion2023
+      - kaiyodo/naturetales/humpbackwhale
+      - kaiyodo/naturetales/rightwhale
   - name: ネイチャーテイルズ
     description: あ
     descriptionMore: >-
