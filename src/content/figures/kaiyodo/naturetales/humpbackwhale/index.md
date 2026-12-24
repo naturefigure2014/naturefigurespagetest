@@ -1,0 +1,28 @@
+---
+title: "ザトウクジラ親子"
+collectionStatus: "exibition"
+description: ""
+contentType: figure
+maker: "海洋堂"
+sculptor: "松村しのぶ"
+seriesName: "ネイチャーテイルズ"
+species: "ザトウクジラ"
+speciesGroup: "クジラ・イルカ類"
+price: "-"
+releaseStart: "-"
+genre:
+  - "-"
+tags:
+  - "-"
+figureTopImage: "/images/blog/deace280a0d8b974f30d59bdd2ba2b4d13194ec36d69f1190d3a312db8fd9383.webp"
+coverImage: "/images/blog/deace280a0d8b974f30d59bdd2ba2b4d13194ec36d69f1190d3a312db8fd9383.webp"
+topics:
+  - title: "展示作品"
+    images:
+      - "/images/blog/deace280a0d8b974f30d59bdd2ba2b4d13194ec36d69f1190d3a312db8fd9383.webp"
+    comment: |
+      出典：[ワンフェス2024夏：海洋堂ブース](/test/blog/2024/2024-09-13/)
+---
+
+令和版ネイチャーテイルズのクジラ3部作のひとつ。かつてリリースされ、デジタル技術によって帰還した名作たちです。<br />
+出典：<a href="/test/blog/2024/2024-09-13/">ワンフェス2024夏：海洋堂ブース</a>
