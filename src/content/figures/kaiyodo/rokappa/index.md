@@ -61,6 +61,12 @@ topics:
       - "/images/blog/1f3b44d101c8308c4ade54cd14d140ad482cac3e430781cb991500dd8a4eaa18.webp"
     comment: |
       出典：[春休みその6(終)：フィギュアミュージアム黒壁ふたたび](/test/blog/2017-04-01/)
+  - title: 展示作品
+    images:
+    - /images/blog/3b9fcc8d868c5dd1d9334773c96f8756e4136cbb092ba9a5f7660da419cbe621.webp
+    comment: '出典：[海洋堂ホビー館四万十：「海洋堂の軌跡」編](/test/blog/2024/2024-08-20/)
+
+      '
 ---
 
 販売開始：2016年7月31日　価格：3,000円　原型制作：松村しのぶ<br />

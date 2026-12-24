@@ -70,6 +70,7 @@ seriesSections:
     titleIds:
       - kaiyodo/dinotales/dinotales_sofubi/2001/tyranno_normal
       - kaiyodo/dinotales/dinotales_sofubi/2001/tyranno_white
+      - kaiyodo/dinotales/dinotales_sofubi/2001/allo_white
       - kaiyodo/dinotales/dinotales_sofubi/2012/allo_green
       - kaiyodo/dinotales/dinotales_sofubi/2012/tyranno_brown      
 ---
