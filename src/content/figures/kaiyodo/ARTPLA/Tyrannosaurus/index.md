@@ -32,6 +32,10 @@ collectionImage: "img/tyranno034.jpg"
 resources:
   package:
     image: "img/tyranno032.jpg"
+topics:
+  - title: ""
+    images:
+      - "img/blog20251122_101.jpg"
 ---
 
 ### 概要
