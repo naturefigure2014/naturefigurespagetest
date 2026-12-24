@@ -40,4 +40,10 @@ topics:
   comment: '出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３](/test/blog/2021-08-27-3/)
 
     '
+- title: 展示作品
+  images:
+  - /images/blog/35e725f8ea42071f2fc86e37b8c5bed7a95372374b9ffeb2c9dae55ef47f62dc.webp
+  comment: '出典：[巨大恐竜展：フィギュア編](/test/blog/2024/2024-12-15/)
+
+    '
 ---
