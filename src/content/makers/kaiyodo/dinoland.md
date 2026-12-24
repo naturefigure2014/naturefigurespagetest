@@ -42,6 +42,7 @@ seriesSections:
     - kaiyodo/dinoland/35stegosaurs
     - kaiyodo/dinoland/maiasaura
     - kaiyodo/dinoland/brontosaurus
+    - kaiyodo/dinoland/35iguanodon
   - name: レジンキット(松村しのぶ)
     format: コレクション
     titleIds:
