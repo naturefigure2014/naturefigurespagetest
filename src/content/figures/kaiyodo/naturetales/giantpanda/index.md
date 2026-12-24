@@ -25,6 +25,12 @@ topics:
       - "/images/blog/eff6fdea45613f8276cb6ce640ac2caf21a98987ee2a199014673053a352176b.webp"
     comment: |
       出典：<a href="/test/blog/2025/2025-09-13/">松村しのぶ特別展：ネイチャーテイルズペイントマスター編</a>
+  - title: 展示作品
+    images:
+    - /images/blog/e0873e3c1f70cdcadd631e2309f5cfdbb24e0b7f521ea78ee5126a5bf7b7b312.webp
+    comment: '出典：[ワンフェス2024夏：海洋堂ブース](/test/blog/2024/2024-09-13/)
+
+      '
 ---
 
 もともと中国市場をターゲットにしたネイチャーテイルズ。そんな事情もあってラインナップされたパンダです。パンダもすごいが、竹の塗装も美しいですね。<br />
