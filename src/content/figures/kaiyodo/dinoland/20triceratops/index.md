@@ -34,4 +34,10 @@ topics:
   comment: '出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
 
     '
+- title: 展示作品
+  images:
+  - /images/blog/9fb9363395a27a21e02dd3394a3da2b96c8eb335ffcdea5095430f5970fa102e.webp
+  comment: '出典：[巨大恐竜展：フィギュア編](/test/blog/2024/2024-12-15/)
+
+    '
 ---
