@@ -2578,6 +2578,7 @@ groups:
     imageFigureId: kaiyodo/animatales/anima_japII/012
     icon: "●"
     species:
+      - "ワスレナグモ"
       - "トゲグモ"
       - "メキシカンレッドニータランチュラ"
       - "テナガカニムシ"

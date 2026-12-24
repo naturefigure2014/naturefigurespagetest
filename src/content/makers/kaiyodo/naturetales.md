@@ -17,7 +17,6 @@ seriesSections:
       - kaiyodo/naturetales/giantpanda
       - kaiyodo/naturetales/nilecrocodile
       - kaiyodo/naturetales/gorilla
-      - kaiyodo/naturetales/sailfish
       - kaiyodo/naturetales/orcaandsealion2023
       - kaiyodo/naturetales/humpbackwhale
       - kaiyodo/naturetales/rightwhale

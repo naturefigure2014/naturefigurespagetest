@@ -35,6 +35,13 @@ figureIds:
   - kaiyodo/naturetales/orcaandsealion
   - sculptors/MatsumuraShinobu/jackson-chameleon
   - sculptors/MatsumuraShinobu/oo-suzumebachi
+  - sculptors/MatsumuraShinobu/wasurenagumo
+  - sculptors/MatsumuraShinobu/gorilla-wildrush
+  - sculptors/MatsumuraShinobu/cheetah
+  - sculptors/MatsumuraShinobu/okapi
+  - sculptors/MatsumuraShinobu/cat-family
+  - sculptors/MatsumuraShinobu/cat-wildrush
+  - sculptors/MatsumuraShinobu/ten-musasabi
   - sculptors/MatsumuraShinobu/tyrannosaurus5
   - sculptors/MatsumuraShinobu/tyrannosaurus6
   - sculptors/MatsumuraShinobu/sue
@@ -108,6 +115,13 @@ lineupGroups:
       - kaiyodo/naturetales/orcaandsealion
       - sculptors/MatsumuraShinobu/jackson-chameleon
       - sculptors/MatsumuraShinobu/oo-suzumebachi
+      - sculptors/MatsumuraShinobu/wasurenagumo
+      - sculptors/MatsumuraShinobu/gorilla-wildrush
+      - sculptors/MatsumuraShinobu/cheetah
+      - sculptors/MatsumuraShinobu/okapi
+      - sculptors/MatsumuraShinobu/cat-family
+      - sculptors/MatsumuraShinobu/cat-wildrush
+      - sculptors/MatsumuraShinobu/ten-musasabi
   - title: "恐竜・古代生物・その他編"
     figureIds:
       - sculptors/MatsumuraShinobu/tyrannosaurus5

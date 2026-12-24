@@ -27,4 +27,9 @@ topics:
   - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_047.jpg"
+  - title: "ワンフェス2024夏"
+    images:
+      - "blog20240911_005.jpg"
+    comment: |
+      メイオラニアの小型版。
 ---

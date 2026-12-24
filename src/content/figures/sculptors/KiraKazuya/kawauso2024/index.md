@@ -1,32 +1,24 @@
 ---
-title: "カワウソ"
+title: "ニホンカワウソ"
 description: ""
 contentType: figure
-maker: "海洋堂"
+maker: "-"
 sculptor: "吉良かずや"
 seriesName: "-"
-species: "-"
-price: "300円"
-releaseStart: "2020.01"
+species: "ニホンカワウソ"
+price: "-"
+releaseStart: "2024.07"
 genre:
   - "-"
 tags:
   - "-"
-freetag:
-  - label: "公式サイト"
-    value: "コチラ"
-figureTopImage: ""
-coverImage: ""
+figureTopImage: "img/blog20240911_158.jpg"
+coverImage: "img/blog20240911_158.jpg"
 topics:
-  - title: "全体"
-    images: []
+  - title: "ワンフェス2024夏"
+    images:
+      - "img/blog20240911_158.jpg"
+      - "img/blog20240911_151.jpg"
     comment: |
-      ■概要<br />
-      			販売開始：2020年1月　販売元：海洋堂　価格：300円　原型制作：吉良かずや<br />
-      			公式サイト：コチラ<br />
+      塗装見本と未塗装キット。
 ---
-
-### 概要
-
-販売開始：2020年1月　販売元：海洋堂　価格：300円　原型制作：吉良かずや<br />
-公式サイト：コチラ<br />
