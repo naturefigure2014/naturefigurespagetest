@@ -35,4 +35,10 @@ topics:
   comment: '出典：[海洋堂ホビー館四万十：「海洋堂の軌跡」編](/test/blog/2024-08-20/)
 
     '
+- title: 展示作品
+  images:
+  - /images/blog/2deec34063673de04b86c2741673bbfc66551cb51282ec34fe77f8f3c4eb0bf9.webp
+  comment: '出典：[巨大恐竜展：フィギュア編](/test/blog/2024/2024-12-15/)
+
+    '
 ---
