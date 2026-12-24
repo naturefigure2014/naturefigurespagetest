@@ -34,4 +34,10 @@ topics:
   comment:
     天王寺動物園に展示されていました。
 
+- title: 展示作品
+  images:
+  - /images/blog/7a3ccc4c9df8fc6dd848b08c31f6d2329aa62038620e6d60202ee3c0eff2ee5b.webp
+  comment: '出典：[巨大恐竜展：フィギュア編](/test/blog/2024/2024-12-15/)
+
+    '
 ---
