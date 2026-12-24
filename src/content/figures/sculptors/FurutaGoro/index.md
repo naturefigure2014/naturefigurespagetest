@@ -20,12 +20,12 @@ figureIds:
   - sculptors/FurutaGoro/sinemys-gamera
   - sculptors/FurutaGoro/sinemys-gamera-exhibition
   - sculptors/FurutaGoro/santanachelys
+  - sculptors/FurutaGoro/satsumamukashiumigame
   - sculptors/FurutaGoro/archelon
   - sculptors/FurutaGoro/anomalochelys
   - sculptors/FurutaGoro/proganochelys
   - sculptors/FurutaGoro/microraptor-gui
   - sculptors/FurutaGoro/microraptor-gui-exhibition
-  - sculptors/FurutaGoro/microraptor-gui-branch
   - sculptors/FurutaGoro/sinornithosaurus
   - sculptors/FurutaGoro/archaeopteryx
   - sculptors/FurutaGoro/spinosaurus-adocus
@@ -68,6 +68,7 @@ figureIds:
   - sculptors/FurutaGoro/jakuchu-white-elephant
   - sculptors/FurutaGoro/jakuchu-octopus
   - sculptors/FurutaGoro/kabutomushi
+  - sculptors/FurutaGoro/neko
 coverImage: "img/furuta_header.jpg"
 collectionImage: "img/furuta_header.jpg"
 ---

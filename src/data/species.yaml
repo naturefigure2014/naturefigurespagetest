@@ -23,6 +23,7 @@ groups:
     imageFigureId: ikimon/daiza/kaiyukann/002
     icon: "♣"
     species:
+      - "ネコ"
       - "アゴヒゲアザラシ"
       - "アザラシ"
       - "アシカ"
@@ -176,6 +177,7 @@ groups:
         groups:
           - name: "ネコのなかま"
             species:
+              - "ネコ"
               - "アビシニアン"
               - "アメリカンショートヘアー"
               - "オリエンタルショートヘアー"
@@ -3024,6 +3026,7 @@ groups:
   古代の海生爬虫類:
     imageFigureId: ikimon/daiza/koseibutsu/007
     species:
+      - "プラコドゥス"
       - "ヘノドゥス"
       - "アルケロン"
       - "ワカヤマソウリュウ"
@@ -3611,6 +3614,7 @@ groups:
   古生物/古代の爬虫類:
     imageFigureId: ikimon/daiza/koseibutsu/007
     species:
+      - "サツマムカシウミガメ"
       - "スチュペンデミス"
       - "ドレパノサウルス"
       - "ディメトロドン"

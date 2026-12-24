@@ -30,4 +30,7 @@ topics:
   - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_064.jpg"
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_149.jpg"
 ---

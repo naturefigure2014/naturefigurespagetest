@@ -30,4 +30,11 @@ topics:
     images:
       - "blog20251122_004.jpg"
       - "blog20251122_018.jpg"
+    comment: |
+      blog20251122_004.jpgの左側が枝につかまった作品。
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "blog20240915_200.jpg"
+      - "blog20240915_198.jpg"
+      - "blog20240915_199.jpg"
 ---

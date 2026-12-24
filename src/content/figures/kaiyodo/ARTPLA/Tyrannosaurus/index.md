@@ -36,6 +36,12 @@ topics:
   - title: ""
     images:
       - "img/blog20251122_101.jpg"
+  - title: "海洋堂と恐竜フィギュア展"
+    images:
+      - "img/blog20240915_215.jpg"
+      - "img/blog20240915_208.jpg"
+    comment: |
+      古田悟郎による作例。
 ---
 
 ### 概要

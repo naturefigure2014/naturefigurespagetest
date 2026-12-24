@@ -8,6 +8,7 @@ kind: collection
 sculptor: "清水ゆう子"
 lineupLayout: large
 figureIds:
+  - sculptors/ShimizuYuko/placodus
   - sculptors/ShimizuYuko/housekikanahebi
   - sculptors/ShimizuYuko/mukashitokage
   - sculptors/ShimizuYuko/togeoagama

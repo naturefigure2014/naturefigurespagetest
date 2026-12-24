@@ -62,6 +62,10 @@ topics:
     '
 - title: 展示作品
   images:
+  - blog20240915_211.jpg
+  comment: '出典：[海洋堂と恐竜フィギュア展：常設展示](/test/blog/2024-09-21/)'
+- title: 展示作品
+  images:
   - blog20250906_003.jpg
   - blog20250906_069.jpg
   comment: '出典：[松村しのぶ特別展：古生物・幻獣編](/test/blog/2025-09-21/)
