@@ -21,6 +21,7 @@ seriesSections:
       - kaiyodo/naturetales/orcaandsealion2023
       - kaiyodo/naturetales/humpbackwhale
       - kaiyodo/naturetales/rightwhale
+      - kaiyodo/naturetales/bluemarlin
   - name: ネイチャーテイルズ
     description: あ
     descriptionMore: >-
