@@ -55,6 +55,12 @@ topics:
   comment: '出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
 
     '
+- title: 展示作品
+  images:
+  - /images/blog/a5d26b2ec539291db0592d50ffbbed8b51ad9895729a8c70fbb250f990b8c7db.webp
+  comment: '出典：[巨大恐竜展：フィギュア編](/test/blog/2024/2024-12-15/)
+
+    '
 ---
 
 原型制作：山下伸一<br />
