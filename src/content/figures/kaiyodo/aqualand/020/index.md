@@ -30,4 +30,10 @@ topics:
       - "blog20211127_124.jpg"
     comment: |
       原型制作：松村しのぶ
+  - title: 展示作品
+    images:
+    - /images/blog/a1b7a10dd913d2432c46cc1314f722692d193d79058221382b7d0dd204ab97b8.webp
+    comment: '出典：[海洋堂ホビー館四万十：水棲生物編](/test/blog/2024/2024-08-22/)
+
+      '
 ---

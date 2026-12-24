@@ -26,4 +26,10 @@ topics:
       - "matsumura018.jpg"
     comment: |
       原型制作：松村しのぶ
+  - title: 展示作品
+    images:
+    - /images/blog/537fc4a0dafd307b07ff51f85342a0831687a32515d0e0d2b5a6d9ebe919f9b4.webp
+    comment: '出典：[海洋堂ホビー館四万十：水棲生物編](/test/blog/2024/2024-08-22/)
+
+      '
 ---
