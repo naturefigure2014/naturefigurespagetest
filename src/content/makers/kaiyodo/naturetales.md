@@ -17,6 +17,7 @@ seriesSections:
       - kaiyodo/naturetales/giantpanda
       - kaiyodo/naturetales/nilecrocodile
       - kaiyodo/naturetales/gorilla
+      - kaiyodo/naturetales/sailfish
   - name: ネイチャーテイルズ
     description: あ
     descriptionMore: >-
