@@ -116,6 +116,12 @@ topics:
   comment: '出典：[「日本画と恐竜」展 in 海洋堂ホビーランド](/test/blog/2022-09-04-2/)
 
     '
+- title: 展示作品
+  images:
+  - /images/blog/48437dee42e46161ac130a5e89272ecba32c2240cffb68a9663c3b3baac1c4e9.webp
+  comment: '出典：[巨大恐竜展：フィギュア編](/test/blog/2024/2024-12-15/)
+
+    '
 ---
 
 ### 概要
