@@ -35,6 +35,12 @@ topics:
       - "img/nihonkanahebi010.jpg"
     comment: |
       愛媛県美術館 海洋堂展(2023/07)で撮影したもの。
+  - title: 展示作品
+    images:
+    - /images/blog/64788ca984c8dadee918f45f424b65bffd0e446c2bba112be833d1e398dc9683.webp
+    comment: '出典：[愛媛県美術館 海洋堂展：清水さんの作品編](/test/blog/2023/2023-11-19/)
+
+      '
 ---
 
 ### 概要
