@@ -9,10 +9,11 @@ titleHeading: 自然史モデルコレクション一覧
 seriesSections:
   - name: 自然史モデルコレクション
     format: コレクション
-    itemIds:
-      - kaiyodo/nature_history/cat
-      - kaiyodo/nature_history/giraffa
-      - kaiyodo/nature_history/ookuwagata
+    titleIds:
+      - id: kaiyodo/nature_history/cat
+      - id: kaiyodo/nature_history/giraffa
+      - id: kaiyodo/nature_history/hercules
+      - id: kaiyodo/nature_history/ookuwagata
 ---
 ### 概要
 海洋堂の自然史モデルコレクションを紹介します。
