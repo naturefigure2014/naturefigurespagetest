@@ -77,6 +77,15 @@ lineupGroups:
       - sculptors/ArakiKazunari/024
       - sculptors/ArakiKazunari/025
       - sculptors/ArakiKazunari/026
+      - sculptors/ArakiKazunari/monolophosaurus1994
+      - sculptors/ArakiKazunari/stegosaurus1989
+      - sculptors/ArakiKazunari/nigersaurus2011
+      - sculptors/ArakiKazunari/utahraptor1993
+      - sculptors/ArakiKazunari/spinosaurus2008
+      - sculptors/ArakiKazunari/tyrannosaurus1988
+      - sculptors/ArakiKazunari/chasmosaurus2003
+      - sculptors/ArakiKazunari/kamuisaurus2019
+      - sculptors/ArakiKazunari/albertosaurus1998
   - title: "DINOLAND"
     figureIds:
       - kaiyodo/dinoland/triceratops
