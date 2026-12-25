@@ -22,6 +22,12 @@ topics:
       - "/images/blog/699ec004d6a2adb817834b4cda93cc83636be8d606a1e6e6089a588fee38b679.webp"
     comment: |
       出典：[ワンフェス2024夏：海洋堂ブース](/test/blog/2024/2024-09-13/)
+  - title: パッケージ
+    images:
+    - /images/blog/9c4d7386e3440415668ab904879376c667d0de370de9aed79bb3be573090b0ac.webp
+    comment: '出典：[海洋堂ホビーロビー東京：ネイチャーテイルズ](/test/blog/2024/2024-01-26/)
+
+      '
 ---
 
 令和版ネイチャーテイルズのクジラ3部作のひとつ。かつてリリースされ、デジタル技術によって帰還した名作たちです。<br />
