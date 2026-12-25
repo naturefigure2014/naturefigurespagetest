@@ -42,6 +42,12 @@ topics:
       - "img/blog20240915_208.jpg"
     comment: |
       古田悟郎による作例。
+  - title: 展示作品
+    images:
+    - /images/blog/1e7a136cbbacb302f8c1cb89481cd7db780250bfdb2a3c0931b64cc80544e440.webp
+    comment: '出典：[海洋堂ホビーロビー東京：ソフビキットとARTPLA](/test/blog/2024/2024-01-28/)
+
+      '
 ---
 
 ### 概要
