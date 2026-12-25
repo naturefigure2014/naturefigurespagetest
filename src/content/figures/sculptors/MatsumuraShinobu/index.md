@@ -2,6 +2,7 @@
 title: "松村しのぶ 展示作品"
 contentType: title
 lineupShowEyebrow: true
+lineupFilterBySpecies: true
 titleId: sculptors/MatsumuraShinobu
 kind: collection
 sculptor: "松村しのぶ"

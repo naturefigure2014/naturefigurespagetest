@@ -12,6 +12,7 @@ import { renderTopicComment } from "../lib/topic-comment";
 import { groupLineup, orderLineupByFigureIds } from "../lib/lineup-groups.mjs";
 import MakerCardBadges from "./MakerCardBadges.astro";
 import { makerBreadcrumbSegment } from "../lib/breadcrumb";
+import { broadCategoriesForFigure, BROAD_CATEGORY_ORDER } from "../lib/broad-category";
 import RelatedTitlesCard from "./RelatedTitlesCard.astro";
 import ShareBox from "./ShareBox.astro";
 
@@ -35,6 +36,13 @@ const matchingFigures = figures
 const lineup = isSculptor && listedFigureIds.size > 0
   ? orderLineupByFigureIds(matchingFigures, entry.data.figureIds)
   : matchingFigures.sort((a, b) => (a.data.figureId ?? "").localeCompare(b.data.figureId ?? "", undefined, { numeric: true }) || compareContentId(a, b));
+const filterCategories = entry.data.lineupFilterBySpecies
+  ? BROAD_CATEGORY_ORDER.filter((c) => lineup.some((figure) => broadCategoriesForFigure(figure.data).includes(c)))
+  : entry.data.lineupFilter;
+const categoryOf = (figure: (typeof lineup)[number]) =>
+  entry.data.lineupFilterBySpecies
+    ? broadCategoriesForFigure(figure.data).join(" ")
+    : figure.data.filterTags?.[0] ?? "";
 const lineupSections = groupLineup(
   lineup,
   entry.data.lineupGroups,
@@ -163,8 +171,8 @@ const resourceSections = [
         </div>
       </section>
 
-      {entry.data.lineupFilter.length > 0 && (
-        <div class="series-filters"><label class="filter-select"><span>分類</span><select id="lineup-category"><option value="">すべて</option>{entry.data.lineupFilter.map((c) => <option value={c}>{c}</option>)}</select></label></div>
+      {filterCategories.length > 0 && (
+        <div class="series-filters"><label class="filter-select"><span>分類</span><select id="lineup-category"><option value="">すべて</option>{filterCategories.map((c) => <option value={c}>{c}</option>)}</select></label></div>
       )}
       <div class="title-lineup">
         {lineupSections.map(({ title, figures: sectionFigures }) => (
@@ -188,7 +196,7 @@ const resourceSections = [
                   throw new Error(`Lineup image "${imageOverride}" for "${figure.id}" in "${entry.id}" could not be resolved`);
                 }
                 return (
-                  <a class="lineup-item" data-category={entry.data.lineupFilter.length > 0 ? figure.data.filterTags?.[0] ?? "" : undefined} href={siteUrl(`/figures/${figure.id.replace(/\/index(?:\.md)?$/, "")}/`)}>
+                  <a class="lineup-item" data-category={filterCategories.length > 0 ? categoryOf(figure) : undefined} href={siteUrl(`/figures/${figure.id.replace(/\/index(?:\.md)?$/, "")}/`)}>
                     {image ? <img src={image} alt={figure.data.title} loading="lazy" /> : <span class="lineup-placeholder">{formatFigureId(figure.data.figureId)}</span>}
                     {image && figure.data.collectionStatus === "exibition" && <MakerCardBadges collectionStatus={figure.data.collectionStatus} />}
                     <span class="lineup-caption">
@@ -348,7 +356,7 @@ const resourceSections = [
     document.querySelectorAll(".title-lineup-section").forEach((section) => {
       let visible = 0;
       section.querySelectorAll(".lineup-item").forEach((el) => {
-        const show = !sel.value || el.dataset.category === sel.value;
+        const show = !sel.value || (el.dataset.category ?? "").split(" ").includes(sel.value);
         el.style.display = show ? "" : "none";
         if (show) visible++;
       });
