@@ -36,4 +36,10 @@ topics:
       - "netsukeWF2017S006.jpg"
     comment: |
       ３つとも食玩やカプセルフィギュアより一回り大きめで、満足感のあるサイズ。
+  - title: 展示作品
+    images:
+    - /images/blog/c2a117559d3e25411f73ea0bf537754f19179c590d375b39d50b9975e2099112.webp
+    comment: '出典：[兵庫県立歴史博物館 海洋堂と博物館：日本文化編](/test/blog/2023/2023-12-12/)
+
+      '
 ---

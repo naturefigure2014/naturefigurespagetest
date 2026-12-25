@@ -25,6 +25,13 @@ resources:
     image: "blog/img2021_07_12/blog20210820417.jpg"
     description: |
       ベンダーにお金を入れると出てくる・・・のではなく、店員さんの前で1,000円を入れるともらえました。 かっぱ館の探訪記はコチラ(2019)かコチラ(2021)。
+topics:
+- title: 展示作品
+  images:
+  - /images/blog/49f9f8ede2f97b4281b73b293dcede3e5744b0815666e1e6d76b4b72a9bb21c1.webp
+  comment: '出典：[兵庫県立歴史博物館 海洋堂と博物館：日本文化編](/test/blog/2023/2023-12-12/)
+
+    '
 ---
 
 ### 概要
