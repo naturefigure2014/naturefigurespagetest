@@ -27,4 +27,10 @@ topics:
   - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_068.jpg"
+  - title: 展示作品
+    images:
+    - /images/blog/142f083163e95dd02dfe4c0fd42ce291c40faf5d286847c8509640eba42c30f8.webp
+    comment: '出典：[愛媛県美術館 海洋堂展：古田さんの作品編](/test/blog/2023/2023-11-18/)
+
+      '
 ---

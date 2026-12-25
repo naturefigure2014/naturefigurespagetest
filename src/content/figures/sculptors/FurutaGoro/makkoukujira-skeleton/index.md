@@ -16,7 +16,7 @@ genre:
 tags:
   - "-"
 figureTopImage: "makkou.jpg"
-coverImage: "makkou.jpg"
+coverImage: "/images/blog/8790e63154ea18d58a2081343adc0ff6576fc86cd9d182cb8e4359ba287998c8.webp"
 topics:
   - title: "ホネホネサミット"
     images:
@@ -26,4 +26,11 @@ topics:
   - title: "古田悟郎のいきもの展"
     images:
       - "blog20251122_076.jpg"
+  - title: 展示作品
+    images:
+    - /images/blog/8790e63154ea18d58a2081343adc0ff6576fc86cd9d182cb8e4359ba287998c8.webp
+    - /images/blog/fb49284c5afc84ca3712dbee99ac11bb63174f4b355b31ea397c6d64281a4ce4.webp
+    comment: '出典：[愛媛県美術館 海洋堂展：古田さんの作品編](/test/blog/2023/2023-11-18/)
+
+      '
 ---

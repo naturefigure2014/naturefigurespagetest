@@ -9,6 +9,7 @@ kind: collection
 sculptor: "古田悟郎"
 lineupLayout: large
 figureIds:
+  - sculptors/FurutaGoro/perentie
   - sculptors/FurutaGoro/meiolania
   - sculptors/FurutaGoro/meiolania-espanola-netsuke
   - sculptors/FurutaGoro/stupendemys

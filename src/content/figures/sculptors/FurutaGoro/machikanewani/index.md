@@ -32,4 +32,10 @@ topics:
       - "blog20251122_071.jpg"
       - "blog20251122_073.jpg"
       - "blog20251122_075.jpg"
+  - title: 展示作品
+    images:
+    - /images/blog/9501dd97eceff95be88d6d59f28e77ef9a2f96579cd533a8fb9559401ded30a6.webp
+    comment: '出典：[愛媛県美術館 海洋堂展：古田さんの作品編](/test/blog/2023/2023-11-18/)
+
+      '
 ---
