@@ -29,6 +29,13 @@ resources:
   salesLocation:
     images:
       - "img/netsukeWF2017S019.jpg"
+topics:
+- title: 展示作品
+  images:
+  - /images/blog/e9b30444b3880eed141ac5a6c7a6ea36914c8f2877a774c071bfd0d9992a37e7.webp
+  comment: '出典：[兵庫県立歴史博物館 海洋堂と博物館：日本文化編](/test/blog/2023/2023-12-12/)
+
+    '
 ---
 
 ### 概要

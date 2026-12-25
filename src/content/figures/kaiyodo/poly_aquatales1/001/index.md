@@ -25,4 +25,10 @@ topics:
   - title: ""
     images:
       - "poly_aqua1_007.jpg"
+  - title: 展示作品
+    images:
+    - /images/blog/15e2229aa5c99edf7cd6e8690092cd44d860ad53eedd2f098500e2dd9db1fb14.webp
+    comment: '出典：[兵庫県立歴史博物館 海洋堂と博物館：ジオラマ編](/test/blog/2023/2023-12-14/)
+
+      '
 ---

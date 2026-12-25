@@ -26,4 +26,10 @@ topics:
       - "AQ-047.jpg"
     comment: |
       原型制作：松村しのぶ
+  - title: 展示作品
+    images:
+    - /images/blog/99057bb1e5cddbfcdf3b0d09ee89f365a447923e16c6aea2a8633fe5aeaf8663.webp
+    comment: '出典：[兵庫県立歴史博物館 海洋堂と博物館：ジオラマ編](/test/blog/2023/2023-12-14/)
+
+      '
 ---

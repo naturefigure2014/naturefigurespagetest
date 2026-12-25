@@ -27,4 +27,11 @@ topics:
   - title: ""
     images:
       - "blog20260712_006.jpg"
+  - title: 展示作品
+    images:
+    - /images/blog/1165c1b8d5b944d3062dc3fad77dba68ff3f0bacc9c6bddffc0fb692621365de.webp
+    - /images/blog/2387cb1207eb2d9b41194701e5f56fa77725cd612fa026b1f904c4bf519ffcf2.webp
+    comment: '出典：[兵庫県立歴史博物館 海洋堂と博物館：日本文化編](/test/blog/2023/2023-12-12/)
+
+      '
 ---
