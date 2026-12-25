@@ -8,6 +8,7 @@ import { resolveFigureImage } from "../lib/figure-images";
 import { formatFigureId } from "../lib/figure-id";
 import { makerBadgeClass, makerNames } from "../lib/maker";
 import { siteUrl } from "../lib/site-url";
+import { renderTopicComment } from "../lib/topic-comment";
 import { groupLineup, orderLineupByFigureIds } from "../lib/lineup-groups.mjs";
 import MakerCardBadges from "./MakerCardBadges.astro";
 import { makerBreadcrumbSegment } from "../lib/breadcrumb";
@@ -280,7 +281,7 @@ const resourceSections = [
                 })}
               </div>
             )}
-            {topic.comment && <p>{topic.comment}</p>}
+            {topic.comment && <p set:html={renderTopicComment(topic.comment)}></p>}
           </div>
         </section>
       ))}
