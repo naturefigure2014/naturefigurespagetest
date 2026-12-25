@@ -33,4 +33,10 @@ topics:
       - "/images/blog/c7a47098d34620a6b03d75e6afbf9259ef6432aa8b952891f3f16b216d75cb08.webp"
     comment: |
       出典：[松村しのぶ特別展：現生生物編](/test/blog/2025/2025-09-25/)
+  - title: 展示作品
+    images:
+    - /images/blog/cb0c85317e1436256f27ec2c22e1aef60df2114d0df237bcca9dbf00cb31056c.webp
+    comment: '出典：[愛媛県美術館 海洋堂展：松村さんの造形作品編](/test/blog/2023/2023-11-16/)
+
+      '
 ---
