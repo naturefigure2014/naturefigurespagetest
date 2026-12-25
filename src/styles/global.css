@@ -681,6 +681,7 @@ footer span { position: relative; z-index: 1; display: inline-block; padding: 5p
   .title-sidebar > .title-basic-card { order: 3; }
   .title-main > .title-description { order: 4; }
   .title-main > .series-filters { order: 5; }
+  .title-main > .series-filters .filter-select { display: block; width: min(100%, max(50%, 170px)); }
   .title-main > .title-lineup { order: 6; }
   .title-main > .title-resource-guide { order: 7; }
   .title-main > .title-resource-display-pop { order: 8; }
