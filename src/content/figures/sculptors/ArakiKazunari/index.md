@@ -44,6 +44,39 @@ tags:
   - "-"
 coverImage: "001/araki011.jpg"
 collectionImage: "001/araki011.jpg"
+lineupGroups:
+  - title: "DINOLAND以外"
+    figureIds:
+      - sculptors/ArakiKazunari/001
+      - sculptors/ArakiKazunari/002
+      - sculptors/ArakiKazunari/003
+      - sculptors/ArakiKazunari/004
+      - sculptors/ArakiKazunari/005
+      - sculptors/ArakiKazunari/006
+      - sculptors/ArakiKazunari/008
+      - sculptors/ArakiKazunari/010
+      - sculptors/ArakiKazunari/011
+      - sculptors/ArakiKazunari/013
+      - sculptors/ArakiKazunari/014
+      - sculptors/ArakiKazunari/015
+      - sculptors/ArakiKazunari/016
+      - sculptors/ArakiKazunari/017
+      - sculptors/ArakiKazunari/019
+      - sculptors/ArakiKazunari/020
+      - sculptors/ArakiKazunari/021
+      - sculptors/ArakiKazunari/023
+      - sculptors/ArakiKazunari/024
+      - sculptors/ArakiKazunari/025
+      - sculptors/ArakiKazunari/026
+  - title: "DINOLAND"
+    figureIds:
+      - kaiyodo/dinoland/triceratops
+      - kaiyodo/dinoland/20triceratops
+      - kaiyodo/dinoland/anchiceratops
+      - kaiyodo/dinoland/20stegosaurus
+      - kaiyodo/dinoland/brontosaurus
+      - kaiyodo/dinoland/mosasaurus
+      - kaiyodo/dinoland/archelon
 ---
 
 恐竜模型の第一人者のひとり、荒木一成さん。国内の多くの博物館に展示してある復元模型の製作を担当されています。かつてのガレージキット黎明期、荒木先生の登場により恐竜ガレージキットの水準は一気に上がったといわれています(<a href="https://ja.wikipedia.org/wiki/原型師">Wikipediaにものっています</a>)。海洋堂のガレージキット「DINOSOURS」「DINOLAND」の多くの原型を担当し、「モデルグラフィックス」では16年にもわたる連載を担当されていました。<br />
