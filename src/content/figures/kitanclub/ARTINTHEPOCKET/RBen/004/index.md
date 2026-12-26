@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kitanclub/ARTINTHEPOCKET/RBen
 figureId: "004"
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 sculptor: "RBen"
 species: "ヘラジカ"
 speciesGroup: "偶蹄類"

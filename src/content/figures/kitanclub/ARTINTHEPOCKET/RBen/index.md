@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: kitanclub/ARTINTHEPOCKET/RBen
 kind: series
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 figureIds:
   - kitanclub/ARTINTHEPOCKET/RBen/001
   - kitanclub/ARTINTHEPOCKET/RBen/002

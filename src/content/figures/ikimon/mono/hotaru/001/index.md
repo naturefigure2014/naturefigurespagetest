@@ -5,7 +5,7 @@ contentType: figure
 speciesImagePriority: 10
 titleId: ikimon/mono/hotaru
 figureId: "001"
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 sculptor: "クラフト・キリコ"
 executiveProducer: "佐藤純也"
 species: "ゲンジボタル"
