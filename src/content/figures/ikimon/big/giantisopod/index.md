@@ -2,7 +2,7 @@
 title: "ダイオウグソクムシ"
 description: ""
 contentType: figure
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2014.12"
 price: "9,800円"

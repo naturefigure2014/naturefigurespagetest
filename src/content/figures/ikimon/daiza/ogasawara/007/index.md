@@ -5,7 +5,7 @@ contentType: figure
 speciesImagePriority: 10
 titleId: ikimon/daiza/ogasawara
 figureId: "007"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "木村和未"
 species: "メグロ"
 price: "400円"

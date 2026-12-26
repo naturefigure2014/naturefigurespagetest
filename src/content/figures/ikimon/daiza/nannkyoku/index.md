@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/daiza/nannkyoku
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/daiza/nannkyoku/001
   - ikimon/daiza/nannkyoku/002

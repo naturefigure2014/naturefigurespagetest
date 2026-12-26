@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/tentomushi
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/mono/tentomushi/001
   - ikimon/mono/tentomushi/002

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/sawagani
 figureId: "008"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "岡村悠紀"
 executiveProducer: "佐藤純也"
 species: ""

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/daiza/kaeru
 figureId: "004"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 species: "カジカガエル"
 price: "300円"

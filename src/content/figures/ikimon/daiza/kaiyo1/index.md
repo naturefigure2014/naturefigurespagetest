@@ -7,7 +7,7 @@ relatedTitles:
   - ikimon/daiza/kaiyo1_tokuso
 titleId: ikimon/daiza/kaiyo1
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/daiza/kaiyo1/001
   - ikimon/daiza/kaiyo1/002

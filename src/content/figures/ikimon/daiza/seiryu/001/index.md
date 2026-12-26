@@ -5,7 +5,7 @@ contentType: figure
 speciesImagePriority: 10
 titleId: ikimon/daiza/seiryu
 figureId: "001"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 species: "アユ"
 price: "300円"

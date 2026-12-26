@@ -6,7 +6,7 @@ relatedTitles:
   - ikimon/daiza/kaeru_tokuso
 titleId: ikimon/daiza/kaeru
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/daiza/kaeru/001
   - ikimon/daiza/kaeru/002

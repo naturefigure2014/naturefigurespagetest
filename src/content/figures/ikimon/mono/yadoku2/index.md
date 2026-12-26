@@ -7,7 +7,7 @@ relatedTitles:
   - ikimon/mono/yadoku1
 titleId: ikimon/mono/yadoku2
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/mono/yadoku2/001
   - ikimon/mono/yadoku2/002

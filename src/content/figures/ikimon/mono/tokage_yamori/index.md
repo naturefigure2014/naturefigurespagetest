@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/tokage_yamori
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/mono/tokage_yamori/001
   - ikimon/mono/tokage_yamori/002

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kitanclub/gotochi
 figureId: "044"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "-"
 species: ""
 price: "700円"

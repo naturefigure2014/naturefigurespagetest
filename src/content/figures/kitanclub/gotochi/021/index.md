@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kitanclub/gotochi
 figureId: "021"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "真鍋正一"
 species: "-"
 price: "700円"

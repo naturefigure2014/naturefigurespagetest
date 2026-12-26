@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/fujitsubo
 figureId: "013"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "松田モデル"
 species: "ミョウガガイ"
 price: "200円"

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/amagaeru_kai
 figureId: "002"
-maker: "奇譚クラブ、いきもん"
+maker: "キタンクラブ、いきもん"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
 species: "ニホンアマガエル"

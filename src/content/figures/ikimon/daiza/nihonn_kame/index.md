@@ -6,7 +6,7 @@ relatedTitles:
   - ikimon/daiza/nihonn_kame_tokuso
 titleId: ikimon/daiza/nihonn_kame
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/daiza/nihonn_kame/001
   - ikimon/daiza/nihonn_kame/002

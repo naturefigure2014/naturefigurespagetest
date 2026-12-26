@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/daiza/seiryu
 figureId: "004"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 species: "ヤマメ"
 price: "300円"

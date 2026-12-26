@@ -5,7 +5,7 @@ contentType: figure
 speciesImagePriority: 10
 titleId: ikimon/daiza/sabanna
 figureId: "010"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 species: "ハダカデバネズミ"
 price: "300円"

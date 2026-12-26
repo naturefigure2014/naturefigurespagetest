@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/daiza/sabanna
 figureId: "001"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 species: "キリン"
 price: "300円"

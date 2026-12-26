@@ -1,5 +1,5 @@
 ---
-maker: 奇譚クラブ・いきもん
+maker: キタンクラブ・いきもん
 pageTitle: 奇譚クラブ・いきもん
 pageEnglish: ikimon
 seriesPageSlug: ikimon

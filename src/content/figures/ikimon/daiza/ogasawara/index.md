@@ -6,7 +6,7 @@ relatedTitles:
   - ikimon/daiza/ogasawara_tokuso
 titleId: ikimon/daiza/ogasawara
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/daiza/ogasawara/001
   - ikimon/daiza/ogasawara/002

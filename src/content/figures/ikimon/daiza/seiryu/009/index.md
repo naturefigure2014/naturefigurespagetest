@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/daiza/seiryu
 figureId: "009"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 species: "トウヨシノボリ"
 price: "300円"

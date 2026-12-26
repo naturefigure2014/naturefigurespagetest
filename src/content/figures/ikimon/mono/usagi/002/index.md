@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/usagi
 figureId: "002"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "菱山 聡"
 executiveProducer: "佐藤純也"
 species: "ネザーランドドワーフ"

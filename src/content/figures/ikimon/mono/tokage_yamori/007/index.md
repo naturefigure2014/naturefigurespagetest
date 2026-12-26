@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/tokage_yamori
 figureId: "007"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
 species: "ニホントカゲ"

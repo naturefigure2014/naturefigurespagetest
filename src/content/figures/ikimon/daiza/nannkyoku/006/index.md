@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/daiza/nannkyoku
 figureId: "006"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 species: "ヒョウアザラシ"
 price: "400円"

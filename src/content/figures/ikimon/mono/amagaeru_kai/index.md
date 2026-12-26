@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/amagaeru_kai
 kind: series
-maker: "奇譚クラブ、いきもん"
+maker: "キタンクラブ、いきもん"
 figureIds:
   - ikimon/mono/amagaeru_kai/001
   - ikimon/mono/amagaeru_kai/002

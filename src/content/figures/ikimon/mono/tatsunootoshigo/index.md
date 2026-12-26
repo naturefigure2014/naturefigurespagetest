@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/tatsunootoshigo
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/mono/tatsunootoshigo/001
   - ikimon/mono/tatsunootoshigo/002

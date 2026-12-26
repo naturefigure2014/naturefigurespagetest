@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/tsunogaeru
 figureId: "001"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "-"
 species: ""
 price: "200円"

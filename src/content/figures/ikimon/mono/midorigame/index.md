@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/midorigame
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/mono/midorigame/001
   - ikimon/mono/midorigame/002

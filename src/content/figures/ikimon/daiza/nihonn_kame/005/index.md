@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/daiza/nihonn_kame
 figureId: "005"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
 species: "リュウキュウヤマガメ"

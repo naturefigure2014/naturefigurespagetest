@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/neko
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/mono/neko/001
   - ikimon/mono/neko/002

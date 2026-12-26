@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/fujitsubo
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/mono/fujitsubo/001
   - ikimon/mono/fujitsubo/002

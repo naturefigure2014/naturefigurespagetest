@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kitanclub/gotochi
 figureId: "015"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "木村和未"
 species: "ライチョウ"
 price: "700円"

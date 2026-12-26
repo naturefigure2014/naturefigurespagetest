@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/daiza/ogasawara
 figureId: "002"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 species: "ミナミハンドウイルカ"
 price: "400円"

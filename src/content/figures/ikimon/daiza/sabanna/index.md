@@ -7,7 +7,7 @@ relatedTitles:
   - ikimon/daiza/sabanna_tokuso
 titleId: ikimon/daiza/sabanna
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/daiza/sabanna/001
   - ikimon/daiza/sabanna/002

@@ -5,7 +5,7 @@ description: ""
 contentType: title
 titleId: kitanclub/gotochi
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - kitanclub/gotochi/001
   - kitanclub/gotochi/002

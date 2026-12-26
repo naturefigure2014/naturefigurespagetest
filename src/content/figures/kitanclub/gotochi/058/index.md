@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kitanclub/gotochi
 figureId: "058"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "-"
 species: "ズワイガニ"
 price: "700円"

@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/daiza/tobasui3
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/daiza/tobasui3/001
   - ikimon/daiza/tobasui3/002

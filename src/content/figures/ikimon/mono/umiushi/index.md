@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/mono/umiushi
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/mono/umiushi/001
   - ikimon/mono/umiushi/002

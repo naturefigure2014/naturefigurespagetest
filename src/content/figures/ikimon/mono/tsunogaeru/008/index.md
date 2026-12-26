@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/tsunogaeru
 figureId: "008"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "-"
 species: "ベルツノガエル"
 price: "200円"

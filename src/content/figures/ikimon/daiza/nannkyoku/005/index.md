@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/daiza/nannkyoku
 figureId: "005"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 species: "シャチ"
 price: "400円"

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/tentomushi
 figureId: "007"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "クラフト・キリコ"
 executiveProducer: "佐藤純也"
 species: "キイロテントウ"

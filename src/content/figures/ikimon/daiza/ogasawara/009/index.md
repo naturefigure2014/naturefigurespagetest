@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/daiza/ogasawara
 figureId: "009"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW、木村和未"
 species: "-"
 price: "400円"

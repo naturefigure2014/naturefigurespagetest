@@ -5,7 +5,7 @@ contentType: figure
 speciesImagePriority: 10
 titleId: ikimon/daiza/kaiyo1
 figureId: "008"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
 speciesEntries:

@@ -6,7 +6,7 @@ relatedTitles:
   - ikimon/mono/sawagani_plus
 titleId: ikimon/mono/sawagani
 kind: series
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 figureIds:
   - ikimon/mono/sawagani/001
   - ikimon/mono/sawagani/002

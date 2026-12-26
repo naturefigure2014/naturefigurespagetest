@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/tatsunootoshigo
 figureId: "004"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "田辺高憲"
 executiveProducer: "佐藤純也"
 species: "オオウミウマ"

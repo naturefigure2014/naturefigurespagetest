@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/mono/fujitsubo
 figureId: "004"
-maker: "奇譚クラブ"
+maker: "キタンクラブ"
 sculptor: "松田モデル"
 species: "クロフジツボ"
 price: "200円"
