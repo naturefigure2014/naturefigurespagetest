@@ -1,6 +1,6 @@
 ---
 title: クリエイターから探す
-description: クリエイターやディーラーが手がけたフィギュアを紹介します。
+description: メーカーからたどり着けない作り手と、原型師ごとの仕事一覧。所属メーカーの製品・展示作品・個人作品を横断して紹介します。
 creators:
   - name: アクアプラント
     href: /figures/sculptors/aquaplant/
