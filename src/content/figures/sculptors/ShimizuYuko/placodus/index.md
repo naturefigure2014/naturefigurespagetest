@@ -7,8 +7,6 @@ titleId: sculptors/ShimizuYuko
 maker: "-"
 sculptor: "清水ゆう子"
 species: "プラコドゥス"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

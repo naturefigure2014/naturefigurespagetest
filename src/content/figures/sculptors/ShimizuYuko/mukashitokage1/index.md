@@ -8,8 +8,6 @@ maker: "-"
 sculptor: "清水ゆう子"
 species: "ムカシトカゲ"
 speciesGroup: "その他爬虫類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

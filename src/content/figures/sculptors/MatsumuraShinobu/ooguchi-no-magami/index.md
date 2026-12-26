@@ -8,8 +8,6 @@ maker: "-"
 sculptor: "松村しのぶ"
 species: "-"
 speciesGroup: "-"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

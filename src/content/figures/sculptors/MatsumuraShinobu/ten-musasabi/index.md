@@ -11,8 +11,6 @@ speciesEntries:
     speciesGroup: "食肉類"
   - species: "ムササビ"
     speciesGroup: "齧歯・兎類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

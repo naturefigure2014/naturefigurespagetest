@@ -9,8 +9,6 @@ maker: "-"
 sculptor: "古田悟郎"
 species: "イシカワガエル"
 speciesGroup: "カエル類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

@@ -9,7 +9,6 @@ figureIds:
   - sculptors/MatsumuraShinobu/ryutooni/001
   - sculptors/MatsumuraShinobu/ryutooni/002
 seriesName: "-"
-releaseStart: "-"
 price: "10,000円（キット版） 20,000円（完成品）"
 genre:
   - "-"

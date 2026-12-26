@@ -9,8 +9,6 @@ maker: "-"
 sculptor: "古田悟郎"
 species: "マチカネワニ"
 speciesGroup: "古生物/古代の爬虫類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

@@ -8,8 +8,6 @@ maker: "-"
 sculptor: "清水ゆう子"
 species: "イボイモリ"
 speciesGroup: "イモリ・サンショウウオ類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

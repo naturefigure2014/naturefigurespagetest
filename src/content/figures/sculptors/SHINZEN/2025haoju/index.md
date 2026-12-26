@@ -6,8 +6,6 @@ contentType: figure
 sculptor: "竹内しんぜん"
 seriesName: "-"
 species: "ティラノサウルス"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "リストロサウルス"
 speciesGroup: "古生物/古代の爬虫類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

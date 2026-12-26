@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "カッパ"
 speciesGroup: "-"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

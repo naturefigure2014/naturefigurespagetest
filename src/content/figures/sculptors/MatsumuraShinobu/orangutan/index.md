@@ -9,8 +9,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "オランウータン"
 speciesGroup: "霊長類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

@@ -9,8 +9,6 @@ maker: "-"
 sculptor: "古田悟郎"
 species: "ゾウ"
 speciesGroup: "ゾウ類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

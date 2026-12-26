@@ -6,7 +6,6 @@ maker: "-"
 sculptor: "吉良かずや"
 seriesName: "-"
 species: "ニホンカワウソ"
-price: "-"
 releaseStart: "2024.07"
 genre:
   - "-"

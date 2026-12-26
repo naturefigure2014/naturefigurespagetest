@@ -7,8 +7,6 @@ titleId: sculptors/MatsumuraShinobu
 maker: "-"
 sculptor: "松村しのぶ"
 species: "ワスレナグモ"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

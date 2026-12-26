@@ -9,8 +9,6 @@ maker: "-"
 sculptor: "古田悟郎"
 species: "スティラコサウルス"
 speciesGroup: "角竜類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ランフォリンクス"
 speciesGroup: "翼竜類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

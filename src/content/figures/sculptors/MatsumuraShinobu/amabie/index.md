@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "アマビエ"
 speciesGroup: "妖怪"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

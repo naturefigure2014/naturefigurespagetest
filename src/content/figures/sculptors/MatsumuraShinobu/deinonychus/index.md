@@ -7,8 +7,6 @@ titleId: sculptors/MatsumuraShinobu
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ディノニクス"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

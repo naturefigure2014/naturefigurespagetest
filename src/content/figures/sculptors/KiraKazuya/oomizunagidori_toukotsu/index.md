@@ -6,8 +6,6 @@ maker: "海洋堂"
 sculptor: "吉良かずや"
 seriesName: "-"
 species: "オオミズナギドリ"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "龍"
 speciesGroup: "-"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

@@ -9,8 +9,6 @@ maker: "-"
 sculptor: "古田悟郎"
 species: "マッコウクジラ"
 speciesGroup: "クジラ・イルカ類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

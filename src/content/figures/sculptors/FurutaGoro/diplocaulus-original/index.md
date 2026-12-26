@@ -9,8 +9,6 @@ maker: "-"
 sculptor: "古田悟郎"
 species: "ディプロカウルス"
 speciesGroup: "古代の両生類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

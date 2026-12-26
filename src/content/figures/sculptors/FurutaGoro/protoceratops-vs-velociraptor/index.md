@@ -12,8 +12,6 @@ speciesEntries:
     speciesGroup: "角竜類"
   - species: "ヴェロキラプトル"
     speciesGroup: "獣脚類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

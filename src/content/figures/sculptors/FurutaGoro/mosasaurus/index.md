@@ -9,8 +9,6 @@ maker: "-"
 sculptor: "古田悟郎"
 species: "モササウルス"
 speciesGroup: "古代の海生爬虫類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

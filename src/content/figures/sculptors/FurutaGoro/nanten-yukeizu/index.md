@@ -9,8 +9,6 @@ maker: "-"
 sculptor: "古田悟郎"
 species: "ニワトリ"
 speciesGroup: "キジ・ニワトリ類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:
