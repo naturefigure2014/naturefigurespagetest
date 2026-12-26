@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kitanclub/ARTINTHEPOCKET/moriguchi
 figureId: "003"
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 sculptor: "森口修"
 species: "ニホンネコ"
 speciesGroup: "食肉類"

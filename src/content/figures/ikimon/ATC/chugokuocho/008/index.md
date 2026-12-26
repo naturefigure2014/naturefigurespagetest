@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/ATC/chugokuocho
 figureId: "008"
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 sculptor: "現代美術二等兵 吉敷麻里亜"
 themes:
   - "中国の歴史"

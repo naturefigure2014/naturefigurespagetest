@@ -4,7 +4,7 @@ description: ""
 contentType: title
 titleId: ikimon/ATC/chugokuocho
 kind: series
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 figureIds:
   - ikimon/ATC/chugokuocho/001
   - ikimon/ATC/chugokuocho/002

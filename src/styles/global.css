@@ -57,9 +57,10 @@ h2 { margin-top: 2.5rem; }
 .maker-badge { letter-spacing: .03em; }
 .maker-kaiyodo { background: #1976b9; }
 .maker-bandai { background: #d94b3d; }
-.maker-takaratomy { background: #d48a20; }
+.maker-takaratomy { background: #005ca3; }
 .maker-re-ment { background: #7b5aa6; }
-.maker-kitan-club { background: #4f8a58; }
+.maker-kitan-club { background: #c62828; }
+.maker-yujin { background: #c62828; }
 .maker-default { background: #2c7a55; }
 .meta { color: #687c73; font-size: .9rem; }
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }

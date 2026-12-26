@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/ATC/chugokuocho
 figureId: "005"
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 sculptor: "松田モデル"
 themes:
   - "中国の歴史"

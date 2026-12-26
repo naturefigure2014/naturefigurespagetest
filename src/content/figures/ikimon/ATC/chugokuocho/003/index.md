@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/ATC/chugokuocho
 figureId: "003"
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 sculptor: "現代美術二等兵"
 themes:
   - "中国の歴史"

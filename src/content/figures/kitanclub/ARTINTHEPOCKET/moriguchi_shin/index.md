@@ -6,7 +6,7 @@ relatedTitles:
   - kitanclub/ARTINTHEPOCKET/moriguchi
 titleId: kitanclub/ARTINTHEPOCKET/moriguchi_shin
 kind: series
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 figureIds:
   - kitanclub/ARTINTHEPOCKET/moriguchi_shin/001
   - kitanclub/ARTINTHEPOCKET/moriguchi_shin/002

@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: ikimon/ATC/chugokuocho
 figureId: "004"
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 sculptor: "菱山 聡"
 themes:
   - "中国の歴史"

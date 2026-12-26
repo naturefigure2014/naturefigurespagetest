@@ -4,7 +4,7 @@ description: ""
 contentType: figure
 titleId: kitanclub/ARTINTHEPOCKET/RBen
 figureId: "002"
-maker: "キタンクラブ"
+maker: "奇譚クラブ"
 sculptor: "RBen"
 species: "ゾウ"
 speciesGroup: "ゾウ類"
