@@ -955,3 +955,8 @@ body.lightbox-open { overflow: hidden; }
 .series-filter > div { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .series-filter span { font-weight: 700; margin-right: 4px; }
 .series-filter .filter-button { width: auto; white-space: nowrap; padding: 7px 13px; border: 1px solid #e0e7e3; background: #fff; border-radius: 999px; }
+
+.sculptor-index-note { margin: 4px 0 0; font-size: .85rem; opacity: .75; }
+.sculptor-index-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 12px; }
+.sculptor-index-chip { border: 1px solid rgba(127,127,127,.4); border-radius: 999px; padding: 4px 10px; font-size: .85rem; text-decoration: none; color: inherit; }
+.sculptor-index-chip span { opacity: .6; font-size: .8em; }
