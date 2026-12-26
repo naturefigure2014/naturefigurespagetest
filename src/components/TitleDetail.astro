@@ -12,7 +12,7 @@ import { renderTopicComment } from "../lib/topic-comment";
 import { groupLineup, orderLineupByFigureIds } from "../lib/lineup-groups.mjs";
 import MakerCardBadges from "./MakerCardBadges.astro";
 import { makerBreadcrumbSegment } from "../lib/breadcrumb";
-import { broadCategoriesForFigure, BROAD_CATEGORY_ORDER } from "../lib/broad-category";
+import { broadCategoriesForFigure, BROAD_CATEGORY_ORDER, speciesGroupsForFigure, SPECIES_GROUP_ORDER } from "../lib/broad-category";
 import RelatedTitlesCard from "./RelatedTitlesCard.astro";
 import ShareBox from "./ShareBox.astro";
 
@@ -36,13 +36,17 @@ const matchingFigures = figures
 const lineup = isSculptor && listedFigureIds.size > 0
   ? orderLineupByFigureIds(matchingFigures, entry.data.figureIds)
   : matchingFigures.sort((a, b) => (a.data.figureId ?? "").localeCompare(b.data.figureId ?? "", undefined, { numeric: true }) || compareContentId(a, b));
-const filterCategories = entry.data.lineupFilterBySpecies
-  ? BROAD_CATEGORY_ORDER.filter((c) => lineup.some((figure) => broadCategoriesForFigure(figure.data).includes(c)))
-  : entry.data.lineupFilter;
+const filterCategories = entry.data.lineupFilterBySpeciesGroup
+  ? [...SPECIES_GROUP_ORDER, "その他"].filter((c) => lineup.some((figure) => speciesGroupsForFigure(figure.data).includes(c)))
+  : entry.data.lineupFilterBySpecies
+    ? BROAD_CATEGORY_ORDER.filter((c) => lineup.some((figure) => broadCategoriesForFigure(figure.data).includes(c)))
+    : entry.data.lineupFilter;
 const categoryOf = (figure: (typeof lineup)[number]) =>
-  entry.data.lineupFilterBySpecies
-    ? broadCategoriesForFigure(figure.data).join(" ")
-    : figure.data.filterTags?.[0] ?? "";
+  entry.data.lineupFilterBySpeciesGroup
+    ? speciesGroupsForFigure(figure.data).join(" ")
+    : entry.data.lineupFilterBySpecies
+      ? broadCategoriesForFigure(figure.data).join(" ")
+      : figure.data.filterTags?.[0] ?? "";
 const lineupSections = groupLineup(
   lineup,
   entry.data.lineupGroups,
