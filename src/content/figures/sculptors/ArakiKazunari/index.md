@@ -44,7 +44,6 @@ figureIds:
   - sculptors/ArakiKazunari/kamuisaurus2019
   - sculptors/ArakiKazunari/albertosaurus1998
 executiveProducer: "-"
-releaseStart: "-"
 price: "-"
 species: "-"
 genre:

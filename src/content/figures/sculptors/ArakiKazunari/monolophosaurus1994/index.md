@@ -9,7 +9,6 @@ sculptor: "荒木一成"
 species: "モノロフォサウルス"
 speciesGroup: "獣脚類"
 price: "-"
-releaseStart: "1994"
 genre:
   - "-"
 tags:

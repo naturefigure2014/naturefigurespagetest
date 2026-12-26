@@ -10,7 +10,6 @@ executiveProducer: "-"
 species: "ドロマエオサウルス"
 speciesGroup: "獣脚類"
 price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

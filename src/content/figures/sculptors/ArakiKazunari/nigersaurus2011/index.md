@@ -9,7 +9,6 @@ sculptor: "荒木一成"
 species: "ニジェールサウルス"
 speciesGroup: "竜脚類"
 price: "-"
-releaseStart: "2011"
 genre:
   - "-"
 tags:

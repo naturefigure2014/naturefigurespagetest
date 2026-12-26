@@ -13,7 +13,6 @@ speciesEntries:
   - species: "パキケファロサウルス"
     speciesGroup: "堅頭竜類"
 price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

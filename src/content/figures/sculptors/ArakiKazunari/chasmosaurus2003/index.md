@@ -9,7 +9,6 @@ sculptor: "荒木一成"
 species: "カスモサウルス"
 speciesGroup: "角竜類"
 price: "-"
-releaseStart: "2003"
 genre:
   - "-"
 tags:

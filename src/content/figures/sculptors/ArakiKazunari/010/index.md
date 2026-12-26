@@ -10,7 +10,6 @@ executiveProducer: "-"
 species: "トロサウルス"
 speciesGroup: "角竜類"
 price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

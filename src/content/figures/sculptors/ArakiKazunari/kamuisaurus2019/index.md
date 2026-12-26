@@ -9,7 +9,6 @@ sculptor: "荒木一成"
 species: "カムイサウルス"
 speciesGroup: "鳥脚類"
 price: "-"
-releaseStart: "2019"
 genre:
   - "-"
 tags:

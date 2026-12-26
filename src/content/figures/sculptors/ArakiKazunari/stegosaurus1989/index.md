@@ -9,7 +9,6 @@ sculptor: "荒木一成"
 species: "ステゴサウルス"
 speciesGroup: "装盾類"
 price: "-"
-releaseStart: "1989"
 genre:
   - "-"
 tags:

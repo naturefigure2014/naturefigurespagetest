@@ -10,7 +10,6 @@ executiveProducer: "-"
 species: "エウオプロケファルス"
 speciesGroup: "装盾類"
 price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

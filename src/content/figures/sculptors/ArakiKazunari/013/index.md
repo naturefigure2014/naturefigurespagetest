@@ -10,7 +10,6 @@ executiveProducer: "-"
 species: "スティラコサウルス"
 speciesGroup: "角竜類"
 price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

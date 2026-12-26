@@ -10,7 +10,6 @@ executiveProducer: "-"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

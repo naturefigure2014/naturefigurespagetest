@@ -10,7 +10,6 @@ executiveProducer: "-"
 species: "サルタサウルス"
 speciesGroup: "竜脚類"
 price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

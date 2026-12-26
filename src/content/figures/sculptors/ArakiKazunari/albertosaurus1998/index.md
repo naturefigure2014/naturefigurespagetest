@@ -9,7 +9,6 @@ sculptor: "荒木一成"
 species: "アルバートサウルス"
 speciesGroup: "獣脚類"
 price: "-"
-releaseStart: "1998"
 genre:
   - "-"
 tags:
