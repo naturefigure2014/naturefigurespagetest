@@ -12,7 +12,6 @@ speciesEntries:
     speciesGroup: "獣脚類"
   - species: "パキケファロサウルス"
     speciesGroup: "堅頭竜類"
-price: "-"
 genre:
   - "-"
 tags:

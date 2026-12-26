@@ -9,7 +9,6 @@ sculptor: "-"
 executiveProducer: "-"
 species: "マメンチサウルス"
 speciesGroup: "竜脚類"
-price: "-"
 genre:
   - "-"
 tags:

@@ -9,7 +9,6 @@ sculptor: "-"
 executiveProducer: "-"
 species: "エウオプロケファルス"
 speciesGroup: "装盾類"
-price: "-"
 genre:
   - "-"
 tags:

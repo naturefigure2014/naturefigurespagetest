@@ -8,7 +8,6 @@ maker: "-"
 sculptor: "荒木一成"
 species: "カスモサウルス"
 speciesGroup: "角竜類"
-price: "-"
 genre:
   - "-"
 tags:

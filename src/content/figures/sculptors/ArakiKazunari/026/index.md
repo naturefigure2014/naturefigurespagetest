@@ -14,7 +14,6 @@ speciesEntries:
     speciesGroup: "堅頭竜類"
   - species: "ホマロケファレ"
     speciesGroup: "堅頭竜類"
-price: "-"
 genre:
   - "-"
 tags:

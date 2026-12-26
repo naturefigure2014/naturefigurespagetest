@@ -9,7 +9,6 @@ sculptor: "-"
 executiveProducer: "-"
 species: "ドロマエオサウルス"
 speciesGroup: "獣脚類"
-price: "-"
 genre:
   - "-"
 tags:

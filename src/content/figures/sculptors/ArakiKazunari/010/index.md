@@ -9,7 +9,6 @@ sculptor: "-"
 executiveProducer: "-"
 species: "トロサウルス"
 speciesGroup: "角竜類"
-price: "-"
 genre:
   - "-"
 tags:

@@ -9,7 +9,6 @@ sculptor: "-"
 executiveProducer: "-"
 species: "クリオロフォサウルス"
 speciesGroup: "獣脚類"
-price: "-"
 genre:
   - "-"
 tags:

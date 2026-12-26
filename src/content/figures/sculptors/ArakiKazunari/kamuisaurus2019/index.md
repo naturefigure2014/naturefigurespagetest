@@ -8,7 +8,6 @@ maker: "-"
 sculptor: "荒木一成"
 species: "カムイサウルス"
 speciesGroup: "鳥脚類"
-price: "-"
 genre:
   - "-"
 tags:

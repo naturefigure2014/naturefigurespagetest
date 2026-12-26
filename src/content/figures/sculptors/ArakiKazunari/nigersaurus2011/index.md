@@ -8,7 +8,6 @@ maker: "-"
 sculptor: "荒木一成"
 species: "ニジェールサウルス"
 speciesGroup: "竜脚類"
-price: "-"
 genre:
   - "-"
 tags:

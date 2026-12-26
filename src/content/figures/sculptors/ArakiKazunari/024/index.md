@@ -9,7 +9,6 @@ sculptor: "-"
 executiveProducer: "-"
 species: "カマラサウルス"
 speciesGroup: "竜脚類"
-price: "-"
 genre:
   - "-"
 tags:
