@@ -9,8 +9,6 @@ sculptor: "-"
 executiveProducer: "-"
 species: "トリケラトプス"
 speciesGroup: "角竜類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

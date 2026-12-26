@@ -8,8 +8,6 @@ maker: "-"
 sculptor: "荒木一成"
 species: "スピノサウルス"
 speciesGroup: "獣脚類"
-price: "-"
-releaseStart: "2008"
 genre:
   - "-"
 tags:

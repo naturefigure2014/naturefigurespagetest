@@ -8,8 +8,6 @@ maker: "-"
 sculptor: "荒木一成"
 species: "ユタラプトル"
 speciesGroup: "獣脚類"
-price: "-"
-releaseStart: "1993"
 genre:
   - "-"
 tags:
