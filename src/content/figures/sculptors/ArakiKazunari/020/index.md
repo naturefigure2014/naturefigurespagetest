@@ -3,7 +3,6 @@ title: "エウオプロケファルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "020"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

@@ -3,7 +3,6 @@ title: "スティラコサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "013"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

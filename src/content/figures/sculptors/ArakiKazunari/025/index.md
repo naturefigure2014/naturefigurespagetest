@@ -3,7 +3,6 @@ title: "ティラノサウルスの胚 / パキケファロサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "025"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

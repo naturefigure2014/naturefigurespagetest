@@ -3,7 +3,6 @@ title: "サルタサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "021"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

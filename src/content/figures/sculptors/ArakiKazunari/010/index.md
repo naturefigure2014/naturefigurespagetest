@@ -3,7 +3,6 @@ title: "トロサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "010"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

@@ -3,7 +3,6 @@ title: "コンプソグナトゥス / ステゴケラス / ホマロケファレ
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "026"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

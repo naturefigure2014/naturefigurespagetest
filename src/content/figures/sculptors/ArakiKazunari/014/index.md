@@ -3,7 +3,6 @@ title: "セントロサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "014"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

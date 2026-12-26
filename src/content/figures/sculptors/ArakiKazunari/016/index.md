@@ -3,7 +3,6 @@ title: "ケントロサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "016"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

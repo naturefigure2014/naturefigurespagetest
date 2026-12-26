@@ -3,7 +3,6 @@ title: "パキリノサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "011"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

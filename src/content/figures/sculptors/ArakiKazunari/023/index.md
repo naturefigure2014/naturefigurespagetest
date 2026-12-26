@@ -3,7 +3,6 @@ title: "マメンチサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "023"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

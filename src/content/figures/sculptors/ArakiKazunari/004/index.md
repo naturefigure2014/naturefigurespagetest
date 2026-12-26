@@ -3,7 +3,6 @@ title: "ティラノサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "004"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

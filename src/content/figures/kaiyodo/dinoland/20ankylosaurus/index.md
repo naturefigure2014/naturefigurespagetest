@@ -30,6 +30,10 @@ topics:
   - img/ankylosaurusbook.jpg
 - title: 展示作品
   images:
+  - araki003.jpg
+  comment: 'フィギュアミュージアム黒壁で展示されていたもの（2016年2月）。'
+- title: 展示作品
+  images:
   - blog20240915_197.jpg
   comment: '出典：[海洋堂と恐竜フィギュア展：まだまだ続く作品たち](/test/blog/2024-09-20/)
 

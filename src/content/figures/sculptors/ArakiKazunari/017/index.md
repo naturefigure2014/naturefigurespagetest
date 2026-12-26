@@ -3,7 +3,6 @@ title: "ウエルホサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "017"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"

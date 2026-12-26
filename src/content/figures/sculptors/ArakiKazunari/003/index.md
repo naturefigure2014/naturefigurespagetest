@@ -3,7 +3,6 @@ title: "クリョロフォサウルス"
 description: ""
 contentType: figure
 titleId: sculptors/ArakiKazunari
-figureId: "003"
 maker: "海洋堂"
 sculptor: "-"
 executiveProducer: "-"
