@@ -8,7 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "-"
 speciesGroup: "-"
-price: "-"
 releaseStart: "2025"
 genre:
   - "-"

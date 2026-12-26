@@ -10,8 +10,6 @@ species: "-"
 themes:
   - "エヴァンゲリオン"
 speciesGroup: "-"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

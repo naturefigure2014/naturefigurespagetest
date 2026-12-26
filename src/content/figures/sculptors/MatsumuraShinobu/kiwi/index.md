@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "キーウィ"
 speciesGroup: "走鳥類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

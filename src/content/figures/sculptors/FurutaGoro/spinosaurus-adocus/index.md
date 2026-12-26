@@ -11,8 +11,6 @@ speciesEntries:
   - species: "スピノサウルス"
     speciesGroup: "獣脚類"
   - species: "アドクス"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

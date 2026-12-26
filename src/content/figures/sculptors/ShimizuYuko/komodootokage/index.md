@@ -8,8 +8,6 @@ maker: "-"
 sculptor: "清水ゆう子"
 species: "コモドオオトカゲ"
 speciesGroup: "トカゲ類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

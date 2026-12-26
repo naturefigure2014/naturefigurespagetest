@@ -8,8 +8,6 @@ titleId: sculptors/FurutaGoro
 maker: "-"
 sculptor: "古田悟郎"
 species: "アカンソステガ"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

@@ -15,8 +15,6 @@ speciesEntries:
     speciesGroup: "トカゲ類"
   - species: "ホウセキカナヘビ"
     speciesGroup: "トカゲ類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

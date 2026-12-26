@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "プテラスピス"
 speciesGroup: "古代魚類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

@@ -7,8 +7,6 @@ contentType: figure
 titleId: sculptors/FurutaGoro
 sculptor: "古田悟郎"
 species: "シノルニトサウルス"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

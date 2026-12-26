@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "始祖鳥"
 speciesGroup: "古代の鳥類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

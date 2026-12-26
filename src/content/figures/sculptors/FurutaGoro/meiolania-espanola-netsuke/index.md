@@ -11,8 +11,6 @@ speciesEntries:
   - species: "メイオラニア"
     speciesGroup: "古生物/古代の爬虫類"
   - species: "エスパニョラゾウガメ"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

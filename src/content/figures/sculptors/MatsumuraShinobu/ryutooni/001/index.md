@@ -7,7 +7,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "龍"
 price: "10,000円（キット版） 20,000円（完成品）"
-releaseStart: "-"
 genre:
   - "-"
 tags:

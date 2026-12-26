@@ -8,8 +8,6 @@ titleId: sculptors/FurutaGoro
 maker: "-"
 sculptor: "-"
 species: "ネコ"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

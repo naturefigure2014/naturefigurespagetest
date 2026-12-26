@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "清水ゆう子"
 species: "ガラパゴスリクイグアナ"
 speciesGroup: "トカゲ類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

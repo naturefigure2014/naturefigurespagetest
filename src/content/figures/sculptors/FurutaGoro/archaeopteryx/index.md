@@ -9,8 +9,6 @@ maker: "-"
 sculptor: "古田悟郎"
 species: "始祖鳥"
 speciesGroup: "古代の鳥類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

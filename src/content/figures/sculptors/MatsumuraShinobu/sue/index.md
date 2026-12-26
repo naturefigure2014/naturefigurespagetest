@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

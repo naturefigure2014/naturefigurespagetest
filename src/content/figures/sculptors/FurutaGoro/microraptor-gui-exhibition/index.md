@@ -9,8 +9,6 @@ maker: "-"
 sculptor: "古田悟郎"
 species: "ミクロラプトル・グイ"
 speciesGroup: "獣脚類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

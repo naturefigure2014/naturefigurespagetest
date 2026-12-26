@@ -10,7 +10,6 @@ figureIds:
   - sculptors/KiraKazuya/hakone/002
   - sculptors/KiraKazuya/hakone/007
 seriesName: "-"
-releaseStart: "-"
 price: "3,000円"
 species: "ハコネサンショウウオ"
 genre:

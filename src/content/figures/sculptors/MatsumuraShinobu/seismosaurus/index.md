@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "セイスモサウルス"
 speciesGroup: "竜脚類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

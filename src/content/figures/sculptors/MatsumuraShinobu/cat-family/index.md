@@ -7,8 +7,6 @@ titleId: sculptors/MatsumuraShinobu
 maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ネコ"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

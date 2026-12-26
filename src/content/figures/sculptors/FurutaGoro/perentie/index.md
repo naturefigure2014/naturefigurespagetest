@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "古田悟郎"
 species: "ペレンティオオトカゲ"
 speciesGroup: "トカゲ類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

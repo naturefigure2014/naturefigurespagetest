@@ -8,8 +8,6 @@ titleId: sculptors/FurutaGoro
 maker: "-"
 sculptor: "古田悟郎"
 species: "カブトムシ"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

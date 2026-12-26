@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "コンゴウインコ"
 speciesGroup: "オウム・インコ類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

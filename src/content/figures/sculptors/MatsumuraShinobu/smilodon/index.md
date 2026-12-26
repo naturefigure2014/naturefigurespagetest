@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "スミロドン"
 speciesGroup: "古代の哺乳類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

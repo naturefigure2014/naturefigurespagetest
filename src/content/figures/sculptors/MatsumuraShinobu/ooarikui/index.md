@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "オオアリクイ"
 speciesGroup: "その他哺乳類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:

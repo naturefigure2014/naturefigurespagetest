@@ -8,8 +8,6 @@ maker: "海洋堂"
 sculptor: "松村しのぶ"
 species: "ニホンカワウソ"
 speciesGroup: "食肉類"
-price: "-"
-releaseStart: "-"
 genre:
   - "-"
 tags:
