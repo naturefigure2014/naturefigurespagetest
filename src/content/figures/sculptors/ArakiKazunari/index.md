@@ -51,6 +51,7 @@ tags:
   - "-"
 coverImage: "001/araki011.jpg"
 collectionImage: "001/araki011.jpg"
+lineupFilterBySpeciesGroup: true
 lineupGroups:
   - title: "DINOLAND以外"
     figureIds:

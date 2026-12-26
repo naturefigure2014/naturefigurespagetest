@@ -1,4 +1,4 @@
-import { getSpeciesEntries, type SpeciesData } from "./species";
+import { getSpeciesEntries, getSpeciesGroups, type SpeciesData } from "./species";
 
 // species.yaml のグループを、ラインナップの分類フィルタ用の大分類に束ねる。
 // フィギュア側に filterTags 等の特殊タグは付けず、species から自動で引く。
@@ -28,4 +28,13 @@ export function broadCategoriesForFigure(data: SpeciesData): string[] {
   return Array.from(
     new Set(entries.map((entry) => categoryByGroup.get(entry.speciesGroup) ?? "その他")),
   );
+}
+
+// species.yaml のグループ名そのままの粒度で引く版。選択肢の並びは species.yaml のグループ順。
+export const SPECIES_GROUP_ORDER = Object.keys(getSpeciesGroups());
+
+export function speciesGroupsForFigure(data: SpeciesData): string[] {
+  const entries = getSpeciesEntries(data).filter((entry) => entry.species !== "-");
+  if (entries.length === 0) return ["その他"];
+  return Array.from(new Set(entries.map((entry) => entry.speciesGroup)));
 }
