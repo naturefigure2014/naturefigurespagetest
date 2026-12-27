@@ -7,13 +7,11 @@ import { getSortedCollection as getCollection } from "../../lib/content";
 import { resolveFigureImage } from "../../lib/figure-images";
 import { getCreatorFigures } from "../../lib/creator-figures.mjs";
 import { siteUrl } from "../../lib/site-url";
-import { sculptorIndex } from "../../lib/sculptor-index";
 
 const page = await getEntry("sculptors", "index");
 if (!page) throw new Error("クリエイター一覧のコンテンツが見つかりません。");
 const figures = await getCollection("figures");
 const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
-const sculptors = sculptorIndex(figures);
 ---
 
 <BaseLayout title={`${page.data.title} | NATURE FIGURE`}>
@@ -29,9 +27,6 @@ const sculptors = sculptorIndex(figures);
         </section>
       </div>
       <div class="maker-detail-series-list">
-        <section class="maker-detail-series">
-          <header><div><h2>作家・ディーラー</h2></div></header>
-        </section>
         {page.data.creators.map((creator) => (
           <section class="maker-detail-series">
             <header>
@@ -53,19 +48,6 @@ const sculptors = sculptorIndex(figures);
             </div>
           </section>
         ))}
-        <section class="maker-detail-series">
-          <header>
-            <div>
-              <h2>原型師索引</h2>
-              <p class="sculptor-index-note">原型制作としてクレジットされている全{sculptors.length}名。名前を押すと、その人の作品一覧へ。</p>
-            </div>
-          </header>
-          <div class="sculptor-index-chips">
-            {sculptors.map((sculptor) => (
-              <a class="sculptor-index-chip" href={siteUrl(`/sculptors/by/${sculptor.slug}/`)}>{sculptor.name} <span>{sculptor.count}</span></a>
-            ))}
-          </div>
-        </section>
       </div>
     </div>
   </div>

@@ -1,6 +1,6 @@
 ---
 title: クリエイターから探す
-description: メーカーからたどり着けない作り手と、原型師ごとの仕事一覧。所属メーカーの製品・展示作品・個人作品を横断して紹介します。
+description: メーカーを入り口にするとたどり着けない作り手の専用ページ。展示作品・個人作品が中心です。
 creators:
   - name: アクアプラント
     href: /figures/sculptors/aquaplant/
