@@ -968,3 +968,5 @@ body.lightbox-open { overflow: hidden; }
 .sculptor-list-count { margin-left: auto; opacity: .6; font-size: .9em; }
 .sculptor-list--pickup a { padding: 12px 4px; font-size: 1.25rem; font-weight: 700; }
 .sculptor-list--pickup img { width: 72px; height: 72px; object-fit: cover; border-radius: 8px; }
+
+.maker-pickup-grid.sculptor-works-grid > :nth-child(n) { display: block; }
