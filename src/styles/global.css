@@ -960,3 +960,11 @@ body.lightbox-open { overflow: hidden; }
 .sculptor-index-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 4px 0 12px; }
 .sculptor-index-chip { border: 1px solid rgba(127,127,127,.4); border-radius: 999px; padding: 4px 10px; font-size: .85rem; text-decoration: none; color: inherit; }
 .sculptor-index-chip span { opacity: .6; font-size: .8em; }
+
+.sculptor-list-heading { margin: 24px 0 8px; font-size: 1.1rem; }
+.sculptor-list { list-style: none; margin: 0; padding: 0; }
+.sculptor-list li { border-bottom: 1px solid rgba(127,127,127,.25); }
+.sculptor-list a { display: flex; align-items: center; gap: 12px; padding: 8px 4px; text-decoration: none; color: inherit; }
+.sculptor-list-count { margin-left: auto; opacity: .6; font-size: .9em; }
+.sculptor-list--pickup a { padding: 12px 4px; font-size: 1.25rem; font-weight: 700; }
+.sculptor-list--pickup img { width: 72px; height: 72px; object-fit: cover; border-radius: 8px; }

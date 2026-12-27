@@ -2,11 +2,33 @@
 import "../../styles/global.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { getSortedCollection as getCollection } from "../../lib/content";
+import { resolveFigureImage } from "../../lib/figure-images";
 import { sculptorIndex } from "../../lib/sculptor-index";
 import { siteUrl } from "../../lib/site-url";
 
+// 特別扱いのピックアップメンバー。専用ページの代表画像を使う。
+const PICKUP = [
+  { name: "松村しのぶ", folder: "sculptors/MatsumuraShinobu" },
+  { name: "荒木一成", folder: "sculptors/ArakiKazunari" },
+  { name: "古田悟郎", folder: "sculptors/FurutaGoro" },
+  { name: "清水ゆう子", folder: "sculptors/ShimizuYuko" },
+];
+
 const figures = await getCollection("figures");
 const sculptors = sculptorIndex(figures);
+const byName = new Map(sculptors.map((s) => [s.name, s]));
+const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
+const pickup = PICKUP.map((member) => {
+  const entry = byName.get(member.name);
+  const page = figures.find((f) => normalizeId(f.id) === member.folder);
+  return {
+    ...member,
+    slug: entry?.slug,
+    count: entry?.count ?? 0,
+    image: page ? resolveFigureImage(page.id, page.data.coverImage) : undefined,
+  };
+});
+const others = sculptors.filter((s) => !PICKUP.some((m) => m.name === s.name));
 ---
 
 <BaseLayout title="原型師から探す | NATURE FIGURE">
@@ -21,11 +43,29 @@ const sculptors = sculptorIndex(figures);
           </div>
         </section>
       </div>
-      <div class="sculptor-index-chips">
-        {sculptors.map((sculptor) => (
-          <a class="sculptor-index-chip" href={siteUrl(`/sculptors/by/${sculptor.slug}/`)}>{sculptor.name} <span>{sculptor.count}</span></a>
+      <h2 class="sculptor-list-heading">ピックアップ</h2>
+      <ul class="sculptor-list sculptor-list--pickup">
+        {pickup.map((member) => (
+          <li>
+            <a href={siteUrl(`/sculptors/by/${member.slug}/`)}>
+              {member.image && <img src={member.image} alt="" loading="lazy" />}
+              <span class="sculptor-list-name">{member.name}</span>
+              <span class="sculptor-list-count">{member.count.toLocaleString()}件</span>
+            </a>
+          </li>
         ))}
-      </div>
+      </ul>
+      <h2 class="sculptor-list-heading">すべての原型師</h2>
+      <ul class="sculptor-list">
+        {others.map((sculptor) => (
+          <li>
+            <a href={siteUrl(`/sculptors/by/${sculptor.slug}/`)}>
+              <span class="sculptor-list-name">{sculptor.name}</span>
+              <span class="sculptor-list-count">{sculptor.count.toLocaleString()}件</span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   </div>
 </BaseLayout>
