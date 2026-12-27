@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/dinotales/dinotales5
 figureId: "092A"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "エリオプス"
 speciesGroup: "古代の両生類"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/hitokokkaku
 figureId: "001"
 maker: "SO-TA"
-sculptor: "長汐 響"
+sculptor: "長汐響"
 species: "-"
 price: "500円"
 releaseStart: "2022.01"

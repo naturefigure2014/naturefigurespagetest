@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/asahiyama/asahiyama6
 figureId: "006"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "シロフクロウ"
 speciesGroup: "猛禽類"

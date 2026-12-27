@@ -7,7 +7,7 @@ figureId: "003"
 species: "カピバラ"
 speciesGroup: "齧歯・兎類"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 figureTopImage: "WR2_022.jpg"
 coverImage: "WR2_022.jpg"
 topics:

@@ -6,7 +6,7 @@ speciesImagePriority: 10
 titleId: ikimon/daiza/daiouika
 figureId: "001"
 maker: "-"
-sculptor: "菱山 聡"
+sculptor: "菱山聡"
 species: "ダイオウイカ"
 price: "-"
 releaseStart: "-"

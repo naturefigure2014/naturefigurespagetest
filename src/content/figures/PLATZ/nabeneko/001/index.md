@@ -5,7 +5,7 @@ contentType: figure
 titleId: PLATZ/nabeneko
 figureId: "001"
 maker: "PLATZ"
-sculptor: "竹内しんぜん（SHINZEN造形研究所）"
+sculptor: "竹内しんぜん"
 species: "ニホンネコ"
 speciesGroup: "食肉類"
 price: "500円"

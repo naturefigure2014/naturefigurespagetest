@@ -5,7 +5,7 @@ contentType: figure
 titleId: ikimon/ATC/chugokuocho
 figureId: "004"
 maker: "奇譚クラブ"
-sculptor: "菱山 聡"
+sculptor: "菱山聡"
 themes:
   - "中国の歴史"
 price: "400円"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Ueno
 figureId: "002"
 maker: "海洋堂"
-sculptor: "STUDIO蓮"
+sculptor: "Studio蓮"
 executiveProducer: "-"
 species: "考える人"
 speciesGroup: "-"

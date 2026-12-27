@@ -7,7 +7,7 @@ themes:
 titleId: kaiyodo/bussanntenn/Chugokushikoku
 figureId: "002"
 maker: "海洋堂"
-sculptor: "谷 明"
+sculptor: "谷明"
 executiveProducer: "-"
 species: "-"
 speciesGroup: "-"

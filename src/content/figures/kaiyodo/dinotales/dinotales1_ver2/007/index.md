@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/dinotales/dinotales1_ver2
 figureId: "007"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "パラサウロロフス"
 speciesGroup: "その他古生物"

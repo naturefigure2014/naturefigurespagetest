@@ -7,7 +7,7 @@ themes:
 titleId: kaiyodo/capsule/koukogaku1
 figureId: "005"
 maker: "海洋堂"
-sculptor: "ボーメ"
+sculptor: "BOME"
 executiveProducer: "-"
 species: "5. 埴輪 踊る人々"
 speciesGroup: "-"

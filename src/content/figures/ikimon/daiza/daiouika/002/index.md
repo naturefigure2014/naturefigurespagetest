@@ -5,7 +5,7 @@ contentType: figure
 titleId: ikimon/daiza/daiouika
 figureId: "002"
 maker: "-"
-sculptor: "菱山 聡"
+sculptor: "菱山聡"
 species: "-"
 price: "-"
 releaseStart: "-"

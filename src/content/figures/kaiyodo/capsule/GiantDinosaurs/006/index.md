@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/GiantDinosaurs
 figureId: "006"
 maker: "ニュートラルコーポレーション"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"

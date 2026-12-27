@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Hokkaido1
 figureId: "003"
 maker: "海洋堂"
-sculptor: "谷 明"
+sculptor: "谷明"
 executiveProducer: "-"
 species: "3. 寝台特急北斗星"
 speciesGroup: "-"

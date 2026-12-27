@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Chiba
 figureId: "002"
 maker: "海洋堂"
-sculptor: "渡辺結樹 (G-tempest)"
+sculptor: "渡辺結樹"
 executiveProducer: "-"
 species: "八街落花生"
 speciesGroup: "-"

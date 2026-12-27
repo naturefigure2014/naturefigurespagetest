@@ -7,7 +7,7 @@ figureId: "001"
 species: "アサヒガニ"
 speciesGroup: "カニ類"
 maker: "海洋堂"
-sculptor: "菅谷　中"
+sculptor: "菅谷中"
 figureTopImage: "kahaku007.jpg"
 coverImage: "kahaku007.jpg"
 topics:

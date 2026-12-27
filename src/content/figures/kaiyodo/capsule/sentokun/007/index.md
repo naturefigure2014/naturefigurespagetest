@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/sentokun
 figureId: "007"
 maker: "海洋堂"
-sculptor: "東田 万偶斎"
+sculptor: "東田万偶斎"
 executiveProducer: "-"
 species: "7. 清める巫女"
 speciesGroup: "-"

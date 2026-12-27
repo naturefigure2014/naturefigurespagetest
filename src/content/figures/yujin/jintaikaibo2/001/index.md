@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/jintaikaibo2
 figureId: "001"
 maker: "ユージン"
-sculptor: "木本 諒"
+sculptor: "木本諒"
 themes:
   - "骨格"
 price: "200円"

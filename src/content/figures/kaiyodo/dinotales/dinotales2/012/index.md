@@ -6,7 +6,7 @@ speciesImagePriority: 10
 titleId: kaiyodo/dinotales/dinotales2
 figureId: "012"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "始祖鳥"
 speciesGroup: "古代の鳥類"

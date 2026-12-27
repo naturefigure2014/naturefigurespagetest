@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Yamaguchi
 figureId: "008"
 maker: "海洋堂"
-sculptor: "片山ひろし"
+sculptor: "かたやまひろし"
 executiveProducer: "-"
 species: "高杉晋作"
 speciesGroup: "-"
