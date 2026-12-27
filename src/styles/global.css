@@ -968,3 +968,9 @@ body.lightbox-open { overflow: hidden; }
 .sculptor-list-count { margin-left: auto; opacity: .6; font-size: .9em; }
 .sculptor-list--pickup a { padding: 12px 4px; font-size: 1.25rem; font-weight: 700; }
 .sculptor-list--pickup img { width: 72px; height: 72px; object-fit: cover; border-radius: 8px; }
+
+.maker-pickup-grid.sculptor-works-grid > :nth-child(n) { display: block; }
+
+.sculptor-pagination { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 20px 0; }
+.sculptor-pagination a, .sculptor-pagination span { border: 1px solid rgba(127,127,127,.4); border-radius: 6px; padding: 4px 10px; text-decoration: none; color: inherit; }
+.sculptor-pagination span[aria-current] { font-weight: 700; background: rgba(127,127,127,.15); }
