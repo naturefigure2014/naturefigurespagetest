@@ -10,9 +10,17 @@ import { siteUrl } from "../../../../lib/site-url";
 export async function getStaticPaths({ paginate }) {
   const figures = await getCollection("figures");
   return sculptorIndex(figures).flatMap((sculptor) => {
-    const works = figures.filter((figure) =>
-      sculptorNames(figure.data.sculptor).some((name) => normalizeSculptorName(name) === sculptor.name),
-    );
+    const works = figures
+      .filter((figure) =>
+        sculptorNames(figure.data.sculptor).some((name) => normalizeSculptorName(name) === sculptor.name),
+      )
+      .sort((a, b) => {
+        const year = (f) => {
+          const m = String(f.data.releaseStart ?? "").match(/\d{4}/);
+          return m ? Number(m[0]) : -1;
+        };
+        return year(b) - year(a);
+      });
     return paginate(works, {
       params: { slug: sculptor.slug },
       pageSize: 100,
