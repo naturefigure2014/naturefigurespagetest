@@ -1,0 +1,65 @@
+---
+import "../../../../styles/global.css";
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import MakerCardBadges from "../../../../components/MakerCardBadges.astro";
+import { getSortedCollection as getCollection } from "../../../../lib/content";
+import { resolveFigureImage } from "../../../../lib/figure-images";
+import { normalizeSculptorName, sculptorIndex, sculptorNames } from "../../../../lib/sculptor-index";
+import { siteUrl } from "../../../../lib/site-url";
+
+export async function getStaticPaths({ paginate }) {
+  const figures = await getCollection("figures");
+  return sculptorIndex(figures).flatMap((sculptor) => {
+    const works = figures.filter((figure) =>
+      sculptorNames(figure.data.sculptor).some((name) => normalizeSculptorName(name) === sculptor.name),
+    );
+    return paginate(works, {
+      params: { slug: sculptor.slug },
+      pageSize: 100,
+      props: { sculptor, total: works.length },
+    });
+  });
+}
+
+const { page, sculptor, total } = Astro.props;
+const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
+const pageUrl = (n: number) => siteUrl(n === 1 ? `/sculptors/by/${sculptor.slug}/` : `/sculptors/by/${sculptor.slug}/${n}/`);
+---
+
+<BaseLayout title={`${sculptor.name} | NATURE FIGURE`}>
+  <div class="maker-detail">
+    <div class="maker-detail-content">
+      <div class="breadcrumb"><a href={siteUrl("/")}>ホーム</a> / <a href={siteUrl("/sculptor-index/")}>原型師から探す</a> / {sculptor.name}</div>
+      <div class="maker-detail-hero-wrap">
+        <section class="maker-detail-hero maker-detail-hero--compact">
+          <div>
+            <h1>{sculptor.name}</h1>
+            <p>原型制作としてクレジットされている作品 {total}件{page.lastPage > 1 && `（${page.currentPage} / ${page.lastPage}ページ）`}</p>
+          </div>
+        </section>
+      </div>
+      <div class="maker-pickup-grid sculptor-works-grid">
+        {page.data.map((figure) => {
+          const image = resolveFigureImage(figure.id, figure.data.coverImage);
+          return (
+            <a class="maker-pickup-card" href={siteUrl(`/figures/${normalizeId(figure.id)}/`)}>
+              {image ? <img src={image} alt="" loading="lazy" /> : <span class="maker-pickup-placeholder">NO DATA</span>}
+              {image && <MakerCardBadges collectionStatus={figure.data.collectionStatus} />}
+              <span class="maker-pickup-caption"><strong>{figure.data.shortTitle || figure.data.title}</strong></span>
+              <span class="maker-pickup-arrow" aria-hidden="true">›</span>
+            </a>
+          );
+        })}
+      </div>
+      {page.lastPage > 1 && (
+        <nav class="sculptor-pagination" aria-label="ページ送り">
+          {page.url.prev && <a href={siteUrl(page.url.prev)}>← 前へ</a>}
+          {Array.from({ length: page.lastPage }, (_, i) => i + 1).map((n) =>
+            n === page.currentPage ? <span aria-current="page">{n}</span> : <a href={pageUrl(n)}>{n}</a>,
+          )}
+          {page.url.next && <a href={siteUrl(page.url.next)}>次へ →</a>}
+        </nav>
+      )}
+    </div>
+  </div>
+</BaseLayout>
