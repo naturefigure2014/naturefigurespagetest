@@ -13,13 +13,22 @@ export interface SculptorEntry {
   count: number;
 }
 
-export function sculptorIndex<T extends { data: { sculptor?: string } }>(figures: T[]): SculptorEntry[] {
+// sculptor欄は単名（文字列）と複数名（配列）の両方を受ける。
+export const sculptorNames = (sculptor?: string | string[]): string[] =>
+  (Array.isArray(sculptor) ? sculptor : sculptor ? [sculptor] : [])
+    .map((name) => name.trim())
+    .filter((name) => name && name !== "-");
+
+export const formatSculptors = (sculptor?: string | string[]): string =>
+  sculptorNames(sculptor).join("、");
+
+export function sculptorIndex<T extends { data: { sculptor?: string | string[] } }>(figures: T[]): SculptorEntry[] {
   const counts = new Map<string, number>();
   for (const figure of figures) {
-    const raw = figure.data.sculptor?.trim();
-    if (!raw || raw === "-") continue;
-    const name = normalizeSculptorName(raw);
-    counts.set(name, (counts.get(name) ?? 0) + 1);
+    for (const raw of sculptorNames(figure.data.sculptor)) {
+      const name = normalizeSculptorName(raw);
+      counts.set(name, (counts.get(name) ?? 0) + 1);
+    }
   }
   return [...counts.entries()]
     .map(([name, count]) => ({ name, slug: sculptorSlug(name), count }))

@@ -4,6 +4,7 @@ import { type CollectionEntry } from "astro:content";
 import { getSortedCollection as getCollection } from "../lib/content";
 import { resolveFigureImage } from "../lib/figure-images";
 import { makerBadgeClass, makerNames } from "../lib/maker";
+import { formatSculptors } from "../lib/sculptor-index";
 import { siteUrl } from "../lib/site-url";
 import { isTitleForFigure } from "../lib/figure-title.mjs";
 
@@ -61,7 +62,7 @@ const figureMetadata = (figure: Figure) => {
 
   return {
     titleName,
-    sculptor: figure.data.sculptor || "-",
+    sculptor: formatSculptors(figure.data.sculptor) || "-",
     maker: makers.join("・"),
     makerClass: makerBadgeClass(makers[0] ?? ""),
     releaseYear

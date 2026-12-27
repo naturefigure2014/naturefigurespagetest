@@ -4,7 +4,7 @@ import BaseLayout from "../../../layouts/BaseLayout.astro";
 import MakerCardBadges from "../../../components/MakerCardBadges.astro";
 import { getSortedCollection as getCollection } from "../../../lib/content";
 import { resolveFigureImage } from "../../../lib/figure-images";
-import { normalizeSculptorName, sculptorIndex } from "../../../lib/sculptor-index";
+import { normalizeSculptorName, sculptorIndex, sculptorNames } from "../../../lib/sculptor-index";
 import { siteUrl } from "../../../lib/site-url";
 
 export async function getStaticPaths() {
@@ -19,7 +19,7 @@ const { sculptor } = Astro.props;
 const figures = await getCollection("figures");
 const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
 const works = figures.filter(
-  (figure) => figure.data.sculptor && normalizeSculptorName(figure.data.sculptor.trim()) === sculptor.name,
+  (figure) => sculptorNames(figure.data.sculptor).some((name) => normalizeSculptorName(name) === sculptor.name),
 );
 ---
 
