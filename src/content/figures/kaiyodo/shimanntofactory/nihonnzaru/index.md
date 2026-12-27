@@ -3,7 +3,7 @@ title: "海洋堂 高知：四万十ファクトリー ニホンザル ソフビ
 description: ""
 contentType: figure
 maker: "奇想天外"
-sculptor: "繪宙計畫-エソラケイカク- オリジナル製作：松村しのぶ"
+sculptor: "繪宙計畫-エソラケイカク-"
 executiveProducer: "-"
 seriesName: "-"
 species: "ニホンザル"

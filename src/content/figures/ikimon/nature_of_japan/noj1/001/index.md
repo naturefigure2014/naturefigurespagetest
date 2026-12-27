@@ -5,7 +5,11 @@ contentType: figure
 titleId: ikimon/nature_of_japan/noj1
 figureId: "001"
 maker: "いきもん"
-sculptor: "KOW、平田隆行、田辺高憲、吉敷麻里亜"
+sculptor:
+  - "KOW"
+  - "平田隆行"
+  - "田辺高憲"
+  - "吉敷麻里亜"
 species: "-"
 price: "500円"
 releaseStart: "2025.04"

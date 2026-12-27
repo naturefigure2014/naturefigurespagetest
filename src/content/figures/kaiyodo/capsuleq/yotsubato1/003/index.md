@@ -7,7 +7,9 @@ figureId: "003"
 species: "シャチ"
 speciesGroup: "クジラ・イルカ類"
 maker: "海洋堂"
-sculptor: "よつば・村田明玄／シャチ・松村しのぶ"
+sculptor:
+  - "村田明玄"
+  - "松村しのぶ"
 figureTopImage: "yotsubato1_001.jpg"
 coverImage: "yotsubato1_001.jpg"
 themes:

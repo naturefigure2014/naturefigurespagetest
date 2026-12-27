@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/OkamotoTaro/artpiece_hikarinokyoen
 figureId: "010"
 maker: "海洋堂"
-sculptor: "太陽の塔・寺岡邦明、岡本太郎・東田万偶斎"
+sculptor:
+  - "寺岡邦明"
+  - "東田万偶斎"
 executiveProducer: "-"
 species: "10. 岡本太郎と太陽の塔"
 speciesGroup: "-"

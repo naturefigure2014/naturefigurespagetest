@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/ARTPLA/Lion
 figureId: "004"
 maker: "海洋堂"
-sculptor: "村井太郎（飼育員）、水田帆南（掃除用具）"
+sculptor:
+  - "村井太郎"
+  - "水田帆南"
 executiveProducer: "-"
 species: "飼育員"
 speciesGroup: "その他の動物"

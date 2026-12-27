@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/higashiyama
 figureId: "007"
 maker: "海洋堂"
-sculptor: "松本栄一郎(ズーボ) 寺岡邦明(スカイタワー)"
+sculptor:
+  - "松本栄一郎"
+  - "寺岡邦明"
 executiveProducer: "-"
 species: "ズーボ"
 speciesGroup: "-"

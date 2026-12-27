@@ -5,7 +5,9 @@ contentType: figure
 titleId: ikimon/daiza/ogasawara_tokuso
 figureId: "006"
 maker: "いきもん"
-sculptor: "KOW、木村和未"
+sculptor:
+  - "KOW"
+  - "木村和未"
 speciesEntries:
   - species: "ユウゼン"
     speciesGroup: "チョウチョウウオ・キンチャクダイ類"

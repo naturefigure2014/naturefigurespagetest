@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/asahiyama/asahiyama2
 figureId: "002"
 maker: "海洋堂"
-sculptor: "田熊勝夫（シロクマ）、松本栄一郎（看板）"
+sculptor:
+  - "田熊勝夫"
+  - "松本栄一郎"
 executiveProducer: "-"
 species: "ホッキョクグマ"
 speciesGroup: "食肉類"

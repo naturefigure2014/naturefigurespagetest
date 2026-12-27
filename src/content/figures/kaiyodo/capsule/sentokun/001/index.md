@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/sentokun
 figureId: "001"
 maker: "海洋堂"
-sculptor: "松村しのぶ / 東田 万偶斎（せんとくん）"
+sculptor:
+  - "松村しのぶ"
+  - "東田万偶斎"
 executiveProducer: "-"
 species: "ニホンジカ"
 speciesGroup: "偶蹄類"

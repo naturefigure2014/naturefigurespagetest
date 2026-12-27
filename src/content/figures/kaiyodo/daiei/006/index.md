@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/daiei
 figureId: "006"
 maker: "海洋堂"
-sculptor: "木下隆志/田熊勝夫"
+sculptor:
+  - "木下隆志"
+  - "田熊勝夫"
 executiveProducer: "-"
 species: "-"
 speciesGroup: "-"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/jintaikaibo3
 figureId: "001"
 maker: "ユージン"
-sculptor: "木本 諒（EXPO）"
+sculptor: "木本諒"
 themes:
   - "筋肉"
 price: "300円"

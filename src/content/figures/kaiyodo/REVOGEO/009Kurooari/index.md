@@ -4,7 +4,9 @@ description: ""
 contentType: figure
 
 maker: "海洋堂"
-sculptor: "木下隆志、水田帆南"
+sculptor:
+  - "木下隆志"
+  - "水田帆南"
 executiveProducer: "-"
 seriesName: "REVOGEO 全地球立体生物目録[リボジオ]"
 species: "クロオオアリ"

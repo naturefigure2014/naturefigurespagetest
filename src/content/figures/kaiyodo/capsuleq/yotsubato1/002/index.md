@@ -7,7 +7,9 @@ figureId: "002"
 species: "コアリクイ"
 speciesGroup: "異節類"
 maker: "海洋堂"
-sculptor: "よつば・村田明玄／ミナミコアリクイ・松村しのぶ"
+sculptor:
+  - "村田明玄"
+  - "松村しのぶ"
 figureTopImage: "yotsubato1_004.jpg"
 coverImage: "yotsubato1_004.jpg"
 themes:

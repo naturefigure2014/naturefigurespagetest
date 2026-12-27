@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/ARTPLA/Lion
 figureId: "003"
 maker: "海洋堂"
-sculptor: "吉良かずや（ゾウガメ）、大津敦哉（バケツ・容器）"
+sculptor:
+  - "吉良かずや"
+  - "大津敦哉"
 executiveProducer: "-"
 species: "ゾウガメ"
 speciesGroup: "カメ類"

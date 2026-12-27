@@ -8,7 +8,9 @@ speciesEntries:
   - species: "ウシ"
   - species: "カイウサギ"
 maker: "海洋堂"
-sculptor: "山本聖士（ウシ）、田熊勝夫（カイウサギ）"
+sculptor:
+  - "山本聖士"
+  - "田熊勝夫"
 figureTopImage: "sango008.jpg"
 coverImage: "sango008.jpg"
 topics:

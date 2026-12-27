@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Michinoku2
 figureId: "002"
 maker: "海洋堂"
-sculptor: "寒河江弘・渡辺結樹"
+sculptor:
+  - "寒河江弘"
+  - "渡辺結樹"
 executiveProducer: "-"
 species: "スパリゾートハワイアンズ"
 speciesGroup: "-"

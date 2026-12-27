@@ -5,7 +5,9 @@ contentType: figure
 titleId: ikimon/ATC/chugokuocho
 figureId: "007"
 maker: "奇譚クラブ"
-sculptor: "松田モデル 菱山 聡"
+sculptor:
+  - "松田モデル"
+  - "菱山聡"
 themes:
   - "中国の歴史"
 price: "400円"

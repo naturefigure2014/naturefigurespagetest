@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Osaka
 figureId: "012"
 maker: "海洋堂"
-sculptor: "かやまひろし/海洋堂造形部"
+sculptor:
+  - "かたやまひろし"
+  - "海洋堂造形部"
 executiveProducer: "-"
 species: "海洋堂本社"
 speciesGroup: "-"

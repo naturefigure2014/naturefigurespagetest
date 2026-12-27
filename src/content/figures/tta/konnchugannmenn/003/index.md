@@ -5,7 +5,9 @@ contentType: figure
 titleId: tta/konnchugannmenn
 figureId: "003"
 maker: "タカラトミーアーツ"
-sculptor: "スクラッチモデリスト 長汐 響/上條詠一"
+sculptor:
+  - "長汐響"
+  - "上條詠一"
 species: "オオカマキリ"
 price: "300円"
 releaseStart: "2011.07"

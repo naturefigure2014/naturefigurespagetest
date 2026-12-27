@@ -5,7 +5,9 @@ contentType: figure
 titleId: ikimon/daiza/ogasawara_tokuso
 figureId: "004"
 maker: "いきもん"
-sculptor: "KOW、木村和未"
+sculptor:
+  - "KOW"
+  - "木村和未"
 species: "ムラサキオカヤドカリ"
 price: "500円"
 releaseStart: "2025.07"

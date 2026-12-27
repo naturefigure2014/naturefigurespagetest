@@ -5,7 +5,9 @@ contentType: figure
 titleId: ikimon/daiza/koseibutsu
 figureId: "001"
 maker: "いきもん"
-sculptor: "現代美術二等兵、KOW"
+sculptor:
+  - "現代美術二等兵"
+  - "KOW"
 species: "-"
 price: "500円"
 releaseStart: "2025.06"

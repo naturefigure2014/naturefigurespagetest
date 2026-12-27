@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/8_exhibition
 figureId: "003"
 maker: "海洋堂"
-sculptor: "菅谷 中 オリジナル："
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "テリジノサウルス"
 speciesGroup: "獣脚類"

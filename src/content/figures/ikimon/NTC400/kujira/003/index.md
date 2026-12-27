@@ -5,7 +5,9 @@ contentType: figure
 titleId: ikimon/NTC400/kujira
 figureId: "003"
 maker: "いきもん"
-sculptor: "KOW 原型制作協力：真鯱"
+sculptor:
+  - "KOW"
+  - "真鯱"
 executiveProducer: "佐藤純也"
 species: "シャチ"
 price: "400円"
