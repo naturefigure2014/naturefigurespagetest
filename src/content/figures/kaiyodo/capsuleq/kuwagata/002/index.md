@@ -7,7 +7,9 @@ figureId: "002"
 species: "ミヤマクワガタ"
 speciesGroup: "カブトムシ・クワガタ類"
 maker: "海洋堂"
-sculptor: "松村しのぶ/木下隆志"
+sculptor:
+  - "松村しのぶ"
+  - "木下隆志"
 figureTopImage: "kuwagata012.jpg"
 coverImage: "kuwagata012.jpg"
 topics:

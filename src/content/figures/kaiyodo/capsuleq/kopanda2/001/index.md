@@ -7,7 +7,9 @@ figureId: "001"
 species: "ジャイアントパンダ"
 speciesGroup: "食肉類"
 maker: "海洋堂"
-sculptor: "松村しのぶ（ころりんパンダ）、神尾直樹（かご）"
+sculptor:
+  - "松村しのぶ"
+  - "神尾直樹"
 figureTopImage: "kopanda2_001.jpg"
 coverImage: "kopanda2_001.jpg"
 topics:

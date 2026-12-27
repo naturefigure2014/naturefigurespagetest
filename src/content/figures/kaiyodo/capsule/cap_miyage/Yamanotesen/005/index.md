@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Yamanotesen
 figureId: "005"
 maker: "海洋堂"
-sculptor: "大嶋優木（オリジナル製作）大津敦哉（フィニッシュ）"
+sculptor:
+  - "大嶋優木"
+  - "大津敦哉"
 executiveProducer: "-"
 species: "秋葉原駅「秋葉原電気街」"
 speciesGroup: "-"

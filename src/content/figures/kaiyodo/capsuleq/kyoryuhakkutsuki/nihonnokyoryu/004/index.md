@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/nihonnokyoryu
 figureId: "004"
 maker: "海洋堂"
-sculptor: "山本聖士 発掘場所：北海道"
+sculptor: "山本聖士"
 executiveProducer: "-"
 species: "プテラノドン"
 speciesGroup: "翼竜類"

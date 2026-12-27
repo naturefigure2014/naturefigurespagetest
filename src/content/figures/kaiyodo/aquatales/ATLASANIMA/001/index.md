@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/ATLASANIMA
 figureId: "001"
 maker: "海洋堂"
-sculptor: "村田明玄 原型塗装：清水ゆう子"
+sculptor: "村田明玄"
 executiveProducer: "-"
 species: "シュモクザメ"
 speciesGroup: "サメ・エイ類"

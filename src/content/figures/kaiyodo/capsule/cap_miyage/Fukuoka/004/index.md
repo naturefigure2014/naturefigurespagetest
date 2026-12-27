@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Fukuoka
 figureId: "004"
 maker: "海洋堂"
-sculptor: "市原俊成（500系） 寺岡邦明（車両基地）"
+sculptor:
+  - "市原俊成"
+  - "寺岡邦明"
 executiveProducer: "-"
 species: "500 TYPE EVA"
 speciesGroup: "-"

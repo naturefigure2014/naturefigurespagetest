@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Okinawa
 figureId: "003"
 maker: "海洋堂"
-sculptor: "松本栄一郎(ジンベエザメ)、田熊勝夫(ダイバー)"
+sculptor:
+  - "松本栄一郎"
+  - "田熊勝夫"
 executiveProducer: "-"
 species: "ジンベエザメ"
 speciesGroup: "サメ・エイ類"

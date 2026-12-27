@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/sentokun
 figureId: "005"
 maker: "海洋堂"
-sculptor: "村田明玄 / 東田 万偶斎（せんとくん）"
+sculptor:
+  - "村田明玄"
+  - "東田万偶斎"
 executiveProducer: "-"
 species: "5. 伐折羅大将"
 speciesGroup: "-"

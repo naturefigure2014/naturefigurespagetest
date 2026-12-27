@@ -8,6 +8,7 @@ import { resolveFigureImage } from "../../lib/figure-images";
 import { resolveBlogCoverImage } from "../../lib/blog-images";
 import { isWork } from "../../lib/works";
 import { formatFigureId } from "../../lib/figure-id";
+import { formatSculptors } from "../../lib/sculptor-index";
 import { makerBadgeClass, makerNames } from "../../lib/maker";
 import { siteUrl } from "../../lib/site-url";
 import { renderTopicComment } from "../../lib/topic-comment";
@@ -454,7 +455,7 @@ const resourceSections = [
             <><dt>販売開始</dt><dd>{title?.data.releaseStart ?? entry.data.releaseStart}</dd></>
           )}
           {(title?.data.price ?? entry.data.price) && <><dt>価格</dt><dd>{title?.data.price ?? entry.data.price}</dd></>}
-          {entry.data.sculptor && <><dt>原型制作</dt><dd>{entry.data.sculptor}</dd></>}
+          {formatSculptors(entry.data.sculptor) && <><dt>原型制作</dt><dd>{formatSculptors(entry.data.sculptor)}</dd></>}
           {titleSeriesNames.length > 0 && (
             <>
               <dt>シリーズ名</dt>

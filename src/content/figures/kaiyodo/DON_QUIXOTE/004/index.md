@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/DON_QUIXOTE
 figureId: "004"
 maker: "海洋堂"
-sculptor: "村田明玄 造形企画制作：海洋堂"
+sculptor: "村田明玄"
 executiveProducer: "-"
 species: "-"
 speciesGroup: "-"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/nihonnokyoryu
 figureId: "002"
 maker: "海洋堂"
-sculptor: "山本聖士 発掘場所：北海道"
+sculptor: "山本聖士"
 executiveProducer: "-"
 species: "テリジノサウルス"
 speciesGroup: "獣脚類"

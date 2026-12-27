@@ -7,7 +7,9 @@ figureId: "005"
 species: ""
 speciesGroup: ""
 maker: "海洋堂"
-sculptor: "よつば・村田明玄／アビシニアコロブス・松村しのぶ"
+sculptor:
+  - "村田明玄"
+  - "松村しのぶ"
 figureTopImage: ""
 coverImage: ""
 themes:

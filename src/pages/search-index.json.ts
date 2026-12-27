@@ -1,5 +1,6 @@
 import { getSortedCollection } from "../lib/content";
 import { makerNames } from "../lib/maker";
+import { sculptorNames } from "../lib/sculptor-index";
 import { siteUrl } from "../lib/site-url";
 
 const normalizeContentId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
@@ -31,7 +32,7 @@ export async function GET() {
       ...species,
       data.speciesGroup,
       data.scientificName,
-      data.sculptor,
+      ...sculptorNames(data.sculptor),
       ...seriesNames,
       ...data.series,
       ...data.tags,

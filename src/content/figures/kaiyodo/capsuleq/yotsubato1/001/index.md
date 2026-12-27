@@ -7,7 +7,9 @@ figureId: "001"
 species: ""
 speciesGroup: ""
 maker: "海洋堂"
-sculptor: "よつば・ＢＯＭＥ／ダルメシアン・松村しのぶ"
+sculptor:
+  - "BOME"
+  - "松村しのぶ"
 figureTopImage: ""
 coverImage: ""
 themes:

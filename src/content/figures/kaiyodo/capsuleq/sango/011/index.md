@@ -6,7 +6,10 @@ titleId: kaiyodo/capsuleq/sango
 figureId: "011"
 species: ""
 maker: "海洋堂"
-sculptor: "松本栄一郎（農夫）、山本聖士（アヒル）、田熊勝夫（ニワトリ）"
+sculptor:
+  - "松本栄一郎"
+  - "山本聖士"
+  - "田熊勝夫"
 figureTopImage: ""
 coverImage: ""
 topics: []

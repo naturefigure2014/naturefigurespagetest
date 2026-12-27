@@ -5,7 +5,12 @@ contentType: figure
 titleId: UHA/collectclub/kodaibunmei3
 figureId: "004"
 maker: "-"
-sculptor: "河野嘉之（T.K.C.S.） 渓由葵夫（T.K.C.S.） 杉田晋（ハードパック） （株）アイビ・プロテック （株）プレッサント・エンジェルズ"
+sculptor:
+  - "河野嘉之"
+  - "渓由葵夫"
+  - "杉田晋"
+  - "アイビ・プロテック"
+  - "プレッサント・エンジェルズ"
 species: "-"
 speciesGroup: "-"
 price: "-"

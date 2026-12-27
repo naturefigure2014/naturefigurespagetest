@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/sentokun
 figureId: "003"
 maker: "海洋堂"
-sculptor: "香川雅彦 / 東田 万偶斎（せんとくん）"
+sculptor:
+  - "香川雅彦"
+  - "東田万偶斎"
 executiveProducer: "-"
 species: "3. 海を渡る遣唐使船"
 speciesGroup: "-"

@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/capsule/sentokun
 figureId: "004"
 maker: "海洋堂"
-sculptor: "市原俊成 / 東田 万偶斎（せんとくん）"
+sculptor:
+  - "市原俊成"
+  - "東田万偶斎"
 executiveProducer: "-"
 species: "4. 五重小塔"
 speciesGroup: "-"

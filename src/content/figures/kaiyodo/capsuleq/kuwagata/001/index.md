@@ -7,7 +7,9 @@ figureId: "001"
 species: "オオクワガタ"
 speciesGroup: "カブトムシ・クワガタ類"
 maker: "海洋堂"
-sculptor: "松村しのぶ/田熊勝夫"
+sculptor:
+  - "松村しのぶ"
+  - "田熊勝夫"
 figureTopImage: "kuwagata005.jpg"
 coverImage: "kuwagata005.jpg"
 topics:

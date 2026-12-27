@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/8_exhibition
 figureId: "004"
 maker: "海洋堂"
-sculptor: "木下隆志 オリジナル："
+sculptor: "木下隆志"
 executiveProducer: "-"
 species: "カマラサウルス"
 speciesGroup: "竜脚類"

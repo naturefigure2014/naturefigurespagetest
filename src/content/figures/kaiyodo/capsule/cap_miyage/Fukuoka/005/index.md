@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Fukuoka
 figureId: "005"
 maker: "海洋堂"
-sculptor: "かたやまひろし モデルイラスト制作：BLACKBOX"
+sculptor: "かたやまひろし"
 executiveProducer: "-"
 species: "博多華丸・大吉"
 speciesGroup: "-"

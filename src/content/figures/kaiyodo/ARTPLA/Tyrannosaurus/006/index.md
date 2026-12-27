@@ -5,7 +5,9 @@ contentType: figure
 titleId: kaiyodo/ARTPLA/Tyrannosaurus
 figureId: "006"
 maker: "海洋堂"
-sculptor: "水田帆南・ねんど星人(RYO)"
+sculptor:
+  - "水田帆南"
+  - "ねんど星人（RYO）"
 executiveProducer: "-"
 species: "ウシ"
 speciesGroup: "偶蹄類"

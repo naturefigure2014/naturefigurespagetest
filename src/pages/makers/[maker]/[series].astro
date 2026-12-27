@@ -6,6 +6,7 @@ import { render } from "astro:content";
 import { getSortedCollection as getCollection } from "../../../lib/content";
 import { resolveFigureImage } from "../../../lib/figure-images";
 import { siteUrl } from "../../../lib/site-url";
+import { sculptorNames } from "../../../lib/sculptor-index";
 import { cacheKeyFor } from "../../../lib/cache-key.mjs";
 import { getSpeciesEntries, getSpeciesTaxonomy, getSpeciesTaxonomyGroups } from "../../../lib/species";
 
@@ -170,7 +171,7 @@ const regionOptions = [...new Set(allTitles.flatMap((t) => t.data.filterTags ?? 
 const categoryOrder = ["哺乳類", "鳥類", "爬虫類", "両生類", "魚類", "昆虫", "甲殻類", "その他節足動物", "軟体動物", "その他"];
 const categoryOptions = [...new Set(allTitles.map(categoryOf).filter(Boolean))]
   .sort((a, b) => (categoryOrder.indexOf(a) === -1 ? categoryOrder.length : categoryOrder.indexOf(a)) - (categoryOrder.indexOf(b) === -1 ? categoryOrder.length : categoryOrder.indexOf(b)));
-const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).filter((v) => v && v !== "？" && v !== "？？？" && v !== "-"))];
+const sculptorOptions = [...new Set(filterEntries.flatMap((t) => sculptorNames(t.data.sculptor)).filter((v) => v !== "？" && v !== "？？？"))];
 ---
 
 <BaseLayout title={page.data.maker === page.data.pageTitle ? `${page.data.pageTitle} | NATURE FIGURE` : `${page.data.pageTitle ?? "シリーズ"} | ${page.data.maker} | NATURE FIGURE`}>
@@ -239,7 +240,7 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
                     ? resolveFigureImage(card.sourceId, card.image === "coverImage" ? entryById.get(normalizeId(card.sourceId))?.data.coverImage : card.image)
                     : undefined;
                   return (
-                    <a class="maker-detail-card" data-size={source ? (source.data.filterTags ?? []).join(" ") : undefined} data-sculptor={source ? source.data.sculptor ?? "" : undefined} href={card.href.startsWith("/") ? siteUrl(card.href) : card.href}>
+                    <a class="maker-detail-card" data-size={source ? (source.data.filterTags ?? []).join(" ") : undefined} data-sculptor={source ? sculptorNames(source.data.sculptor).join("|") : undefined} href={card.href.startsWith("/") ? siteUrl(card.href) : card.href}>
                       {image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">NO DATA</span>}
                       {image && <MakerCardBadges badges={card.badges} collectionStatus={card.sourceId ? entryById.get(normalizeId(card.sourceId))?.data.collectionStatus : undefined} />}
                       <strong>{card.name}</strong>
@@ -249,7 +250,7 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
                 {titles.map((title) => {
                   const image = resolveFigureImage(title.id, title.data.coverImage);
                   return (
-                    <a class="maker-detail-card" data-size={(title.data.filterTags ?? []).join(" ")} data-sculptor={title.data.sculptor ?? ""} data-category={categoryOf(title)} href={siteUrl(`/figures/${normalizeId(title.id)}/`)}>
+                    <a class="maker-detail-card" data-size={(title.data.filterTags ?? []).join(" ")} data-sculptor={sculptorNames(title.data.sculptor).join("|")} data-category={categoryOf(title)} href={siteUrl(`/figures/${normalizeId(title.id)}/`)}>
                       {image ? <img src={image} alt="" /> : <span class="maker-detail-card-placeholder">NO DATA</span>}
                       {image && <MakerCardBadges badges={badgesForTitle(section, title.id)} collectionStatus={title.data.collectionStatus} />}
                       <strong>
@@ -274,7 +275,7 @@ const sculptorOptions = [...new Set(filterEntries.map((t) => t.data.sculptor).fi
       document.querySelectorAll(".maker-detail-card[data-size]").forEach((card) => {
         const el = card as HTMLElement;
         el.style.display = (size === "すべて" || (el.dataset.size ?? "").split(" ").includes(size)) &&
-          (sculptor === "すべて" || el.dataset.sculptor === sculptor) && (category === "すべて" || el.dataset.category === category) && (region === "すべて" || (el.dataset.size ?? "").split(" ").includes(region)) ? "" : "none";
+          (sculptor === "すべて" || (el.dataset.sculptor ?? "").split("|").includes(sculptor)) && (category === "すべて" || el.dataset.category === category) && (region === "すべて" || (el.dataset.size ?? "").split(" ").includes(region)) ? "" : "none";
       });
       const filtering = size !== "すべて" || sculptor !== "すべて" || category !== "すべて" || region !== "すべて";
       document.querySelectorAll(".maker-detail-series").forEach((section) => {
