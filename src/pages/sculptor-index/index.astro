@@ -1,0 +1,31 @@
+---
+import "../../styles/global.css";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getSortedCollection as getCollection } from "../../lib/content";
+import { sculptorIndex } from "../../lib/sculptor-index";
+import { siteUrl } from "../../lib/site-url";
+
+const figures = await getCollection("figures");
+const sculptors = sculptorIndex(figures);
+---
+
+<BaseLayout title="原型師から探す | NATURE FIGURE">
+  <div class="maker-detail">
+    <div class="maker-detail-content">
+      <div class="breadcrumb"><a href={siteUrl("/")}>ホーム</a> / 原型師から探す</div>
+      <div class="maker-detail-hero-wrap">
+        <section class="maker-detail-hero maker-detail-hero--compact">
+          <div>
+            <h1>原型師から探す</h1>
+            <p>メーカー製品の原型も含め、原型制作としてクレジットされている全{sculptors.length}名。名前を押すと、クレジットのある全作品一覧へ。</p>
+          </div>
+        </section>
+      </div>
+      <div class="sculptor-index-chips">
+        {sculptors.map((sculptor) => (
+          <a class="sculptor-index-chip" href={siteUrl(`/sculptors/by/${sculptor.slug}/`)}>{sculptor.name} <span>{sculptor.count}</span></a>
+        ))}
+      </div>
+    </div>
+  </div>
+</BaseLayout>
