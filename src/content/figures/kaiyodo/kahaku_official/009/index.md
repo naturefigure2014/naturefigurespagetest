@@ -7,7 +7,7 @@ figureId: "009"
 species: "ティラノサウルス"
 speciesGroup: "獣脚類"
 maker: "海洋堂"
-sculptor: "菅谷　中"
+sculptor: "菅谷中"
 figureTopImage: "kahaku026.jpg"
 coverImage: "kahaku026.jpg"
 topics:

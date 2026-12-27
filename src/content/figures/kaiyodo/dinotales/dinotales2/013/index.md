@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/dinotales/dinotales2
 figureId: "013"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "タニストロフェウス"
 speciesGroup: "古代の海生爬虫類"

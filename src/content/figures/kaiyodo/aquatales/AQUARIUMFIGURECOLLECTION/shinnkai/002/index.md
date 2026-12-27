@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai
 figureId: "002"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "松村しのぶ"
 species: "コウモリダコ"
 speciesGroup: "タコ類"

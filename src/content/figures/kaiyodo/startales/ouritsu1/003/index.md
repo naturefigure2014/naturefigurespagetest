@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/startales/ouritsu1
 figureId: "003"
 maker: "海洋堂"
-sculptor: "千種 巽"
+sculptor: "千種巽"
 executiveProducer: "-"
 species: "-"
 speciesGroup: "-"

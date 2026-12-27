@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/dinotales/dinotales3
 figureId: "024"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "コペプテリクス"
 speciesGroup: "古代の鳥類"

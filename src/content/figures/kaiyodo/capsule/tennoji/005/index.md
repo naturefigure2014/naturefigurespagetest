@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/tennoji
 figureId: "005"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "ヨウスコウワニ"
 speciesGroup: "ワニ類"

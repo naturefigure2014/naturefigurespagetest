@@ -1,5 +1,5 @@
 ---
-sculptor: "SHINZEN造形研究所"
+sculptor: "竹内しんぜん"
 title: "SHINZEN造形研究所"
 description: ""
 contentType: title

@@ -5,7 +5,7 @@ contentType: figure
 titleId: ikimon/mono/usagi
 figureId: "008"
 maker: "奇譚クラブ"
-sculptor: "菱山 聡"
+sculptor: "菱山聡"
 executiveProducer: "佐藤純也"
 species: "ネザーランドドワーフ"
 price: "200円"

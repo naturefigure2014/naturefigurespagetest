@@ -5,7 +5,7 @@ description: ""
 contentType: figure
 figureId: "AQS-016"
 maker: "海洋堂"
-sculptor: "佐藤 拓"
+sculptor: "佐藤拓"
 seriesName: "水生動物モデルコレクション[アクアランド]"
 series:
   - AQUALAND

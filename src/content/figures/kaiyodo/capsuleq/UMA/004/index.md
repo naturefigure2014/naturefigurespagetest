@@ -7,7 +7,7 @@ figureId: "004"
 species: "ツチノコ"
 speciesGroup: "UMA"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 figureTopImage: "uma007.jpg"
 coverImage: "uma007.jpg"
 topics:

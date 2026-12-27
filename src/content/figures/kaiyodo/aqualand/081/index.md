@@ -7,7 +7,7 @@ contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"
 figureId: "AQS-081"
 maker: "海洋堂"
-sculptor: "片山 浩"
+sculptor: "かたやまひろし"
 executiveProducer: "-"
 species: "カツオ"
 speciesGroup: "マグロ・カツオ類"

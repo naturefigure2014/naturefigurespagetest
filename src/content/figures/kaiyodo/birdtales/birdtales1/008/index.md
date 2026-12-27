@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/birdtales/birdtales1
 figureId: "008"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "メジロ"
 speciesGroup: "小鳥・身近な鳥"

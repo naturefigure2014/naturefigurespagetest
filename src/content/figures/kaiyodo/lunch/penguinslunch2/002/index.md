@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/lunch/penguinslunch2
 figureId: "002"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "ロイヤルペンギン"
 speciesGroup: "ペンギン類"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Kochi
 figureId: "007"
 maker: "海洋堂"
-sculptor: "谷 明"
+sculptor: "谷明"
 executiveProducer: "-"
 species: "鉄道ホビートレイン"
 speciesGroup: "-"

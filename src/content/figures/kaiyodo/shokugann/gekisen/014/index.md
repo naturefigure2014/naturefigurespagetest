@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/gekisen
 figureId: "014"
 maker: "海洋堂"
-sculptor: "杉田 晋"
+sculptor: "杉田晋"
 executiveProducer: "-"
 species: "-"
 speciesGroup: "-"

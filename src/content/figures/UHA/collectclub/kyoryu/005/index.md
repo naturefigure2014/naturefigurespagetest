@@ -5,7 +5,7 @@ contentType: figure
 titleId: UHA/collectclub/kyoryu
 figureId: "005"
 maker: "UHA味覚糖"
-sculptor: "林 雪真紗"
+sculptor: "林雪真紗"
 species: "プラティベロドン"
 speciesGroup: "古代の哺乳類"
 price: "-"

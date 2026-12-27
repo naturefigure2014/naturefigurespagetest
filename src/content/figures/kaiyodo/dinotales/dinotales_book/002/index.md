@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/dinotales/dinotales_book
 figureId: "002"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "-"
 speciesGroup: "-"

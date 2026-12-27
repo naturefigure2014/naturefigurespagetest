@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Tokaido2
 figureId: "006"
 maker: "海洋堂"
-sculptor: "渡辺結樹（G-tempest）"
+sculptor: "渡辺結樹"
 executiveProducer: "-"
 species: "黒船電車"
 speciesGroup: "-"

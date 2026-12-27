@@ -7,7 +7,7 @@ contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"
 figureId: "AQS-037"
 maker: "海洋堂"
-sculptor: "Bome"
+sculptor: "BOME"
 executiveProducer: "-"
 species: "オウムガイ"
 speciesGroup: "オウムガイ類"

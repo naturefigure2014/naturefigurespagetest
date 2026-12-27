@@ -7,7 +7,7 @@ figureId: "002"
 species: "コツメカワウソ"
 speciesGroup: "食肉類"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 figureTopImage: "WR4_016.jpg"
 coverImage: "WR4_016.jpg"
 topics:

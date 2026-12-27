@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/TokyoLandmark
 figureId: "005"
 maker: "海洋堂"
-sculptor: "渡辺結樹 (G-tempest)"
+sculptor: "渡辺結樹"
 executiveProducer: "-"
 species: "5. 東京タワー"
 speciesGroup: "-"

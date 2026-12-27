@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/CapOne/Doraemon
 figureId: "005"
 maker: "海洋堂"
-sculptor: "Studio 蓮"
+sculptor: "Studio蓮"
 executiveProducer: "-"
 themes:
   - "ドラえもん"

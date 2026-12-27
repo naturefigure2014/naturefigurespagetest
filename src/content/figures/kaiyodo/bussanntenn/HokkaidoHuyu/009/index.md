@@ -7,7 +7,7 @@ themes:
 titleId: kaiyodo/bussanntenn/HokkaidoHuyu
 figureId: "009"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "ゴマフアザラシ"
 speciesGroup: "食肉類"

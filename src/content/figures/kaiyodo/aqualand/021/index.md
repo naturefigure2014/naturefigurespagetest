@@ -7,7 +7,7 @@ contentType: figure
 seriesName: "水生動物モデルコレクション[アクアランド]"
 figureId: "AQS-021"
 maker: "海洋堂"
-sculptor: "佐藤 拓"
+sculptor: "佐藤拓"
 executiveProducer: "-"
 species: "シーラカンス"
 speciesGroup: "古代魚類"

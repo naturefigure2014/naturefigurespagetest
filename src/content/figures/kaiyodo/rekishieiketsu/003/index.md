@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/rekishieiketsu
 figureId: "003"
 maker: "海洋堂"
-sculptor: "森 謙次"
+sculptor: "森謙次"
 executiveProducer: "-"
 themes:
   - "戦国甲冑"

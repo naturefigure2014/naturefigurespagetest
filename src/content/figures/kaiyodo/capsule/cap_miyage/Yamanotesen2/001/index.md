@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/capsule/cap_miyage/Yamanotesen2
 figureId: "001"
 maker: "海洋堂"
-sculptor: "渡辺結樹(G-tempest)"
+sculptor: "渡辺結樹"
 executiveProducer: "-"
 species: "浜松町駅 『東京タワー』"
 speciesGroup: "-"

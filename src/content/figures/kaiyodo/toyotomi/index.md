@@ -3,7 +3,7 @@ title: "フィギュアミュージアム黒壁 長浜黒壁文化考現学 長�
 description: ""
 contentType: figure
 maker: "海洋堂"
-sculptor: "杉田 晋"
+sculptor: "杉田晋"
 executiveProducer: "-"
 seriesName: "-"
 species: "-"

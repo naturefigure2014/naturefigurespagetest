@@ -5,7 +5,7 @@ description: ""
 contentType: figure
 figureTopImage: img/daiouika002.jpg
 maker: "海洋堂"
-sculptor: 菅谷　中
+sculptor: "菅谷中"
 executiveProducer: 松村しのぶ
 species: ダイオウイカ
 speciesGroup: "イカ類"

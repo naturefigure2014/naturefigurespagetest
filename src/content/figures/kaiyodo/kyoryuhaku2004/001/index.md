@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/kyoryuhaku2004
 figureId: "001"
 maker: "海洋堂"
-sculptor: "菅谷　中"
+sculptor: "菅谷中"
 
 species: "スジェチュアノサウルス"
 speciesGroup: "獣脚類"

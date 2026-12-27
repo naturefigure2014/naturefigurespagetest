@@ -7,7 +7,7 @@ figureId: "005"
 species: "コモドオオトカゲ"
 speciesGroup: "トカゲ類"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 figureTopImage: "WR4_009.jpg"
 coverImage: "WR4_009.jpg"
 topics:

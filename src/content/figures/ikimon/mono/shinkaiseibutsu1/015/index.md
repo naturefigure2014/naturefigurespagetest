@@ -5,7 +5,7 @@ contentType: figure
 titleId: ikimon/mono/shinkaiseibutsu1
 figureId: "015"
 maker: "いきもん"
-sculptor: "杉原 亨"
+sculptor: "杉原亨"
 species: "ウロコフネタマガイ"
 price: "400円 公式ページ： コチラ"
 releaseStart: "2017.06"

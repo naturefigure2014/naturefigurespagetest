@@ -5,7 +5,7 @@ contentType: figure
 titleId: UHA/collectclub/kyoryu
 figureId: "002"
 maker: "UHA味覚糖"
-sculptor: "林 雪真紗"
+sculptor: "林雪真紗"
 species: "-"
 speciesGroup: "-"
 price: "-"

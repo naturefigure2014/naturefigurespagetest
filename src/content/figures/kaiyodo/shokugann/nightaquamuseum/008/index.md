@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/nightaquamuseum
 figureId: "008"
 maker: "海洋堂"
-sculptor: "菅谷 中"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "クレナイホシエソ"
 speciesGroup: "深海魚類"

@@ -3,7 +3,7 @@ title: "THE DINOSAUR スティラコサウルス"
 description: ""
 contentType: figure
 maker: "ハピネット"
-sculptor: "SHINEN(SHINZEN造形研究所)"
+sculptor: "竹内しんぜん"
 seriesName: "-"
 species: "スティラコサウルス"
 speciesGroup: "角竜類"
