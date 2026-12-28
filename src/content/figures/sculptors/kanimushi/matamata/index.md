@@ -2,7 +2,7 @@
 title: 'マタマタ ガレージキット'
 description: ''
 contentType: 'figure'
-sculptor: '生物部 蟹蟲修造'
+sculptor: "蟹蟲修造"
 species: 'マタマタ'
 freetag:
   - label: '購入'
