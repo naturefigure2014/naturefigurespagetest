@@ -179,6 +179,9 @@ const resourceSections = [
         </div>
       </section>
 
+      {filterCategories.length > 0 && (
+        <div class="series-filters"><label class="filter-select"><span>分類</span><select id="lineup-category"><option value="">すべて</option>{filterCategories.map((c) => <option value={c}>{c}</option>)}</select></label></div>
+      )}
       {entry.data.lineupTopHeading && lineupTopFigures.length > 0 && (
         <section class="title-section lineup-top-section">
           <div class="title-section-header">
@@ -205,9 +208,6 @@ const resourceSections = [
         </section>
       )}
 
-      {filterCategories.length > 0 && (
-        <div class="series-filters"><label class="filter-select"><span>分類</span><select id="lineup-category"><option value="">すべて</option>{filterCategories.map((c) => <option value={c}>{c}</option>)}</select></label></div>
-      )}
       {entry.data.lineupParentHeading && (
         <section class="title-section lineup-parent-section">
           <div class="title-section-header">
