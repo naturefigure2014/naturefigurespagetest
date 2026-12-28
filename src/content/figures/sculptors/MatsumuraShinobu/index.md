@@ -1,6 +1,9 @@
 ---
 title: "原型師：松村しのぶ"
 lineupParentHeading: "展示作品・名作キット"
+lineupTopHeading: "コレクション"
+lineupTopFigureIds:
+  - sculptors/MatsumuraShinobu/ryutooni
 contentType: title
 lineupShowEyebrow: true
 lineupFilterBySpecies: true

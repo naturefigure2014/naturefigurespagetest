@@ -48,6 +48,9 @@ const categoryOf = (figure: (typeof lineup)[number]) =>
     : entry.data.lineupFilterBySpecies
       ? broadCategoriesForFigure(figure.data).join(" ")
       : figure.data.filterTags?.[0] ?? "";
+const lineupTopFigures = entry.data.lineupTopFigureIds
+  .map((id) => figures.find((figure) => normalizeContentId(figure.id) === normalizeContentId(id)))
+  .filter((figure) => figure !== undefined);
 const lineupSections = groupLineup(
   lineup,
   entry.data.lineupGroups,
@@ -175,6 +178,32 @@ const resourceSections = [
           <Content />
         </div>
       </section>
+
+      {entry.data.lineupTopHeading && lineupTopFigures.length > 0 && (
+        <section class="title-section">
+          <div class="title-section-header">
+            <span class="topic-marker"></span>
+            <h2>{entry.data.lineupTopHeading}</h2>
+          </div>
+          <div class:list={["lineup-grid", { "lineup-grid-large": entry.data.lineupLayout === "large" }]}>
+            {lineupTopFigures.map((figure) => {
+              const image = resolveFigureImage(
+                figure.id,
+                figure.data.coverImage ?? figure.data.topics.flatMap((topic) => topic.images)[0]
+              );
+              return (
+                <a class="lineup-item" href={siteUrl(`/figures/${figure.id.replace(/\/index(?:\.md)?$/, "")}/`)}>
+                  {image ? <img src={image} alt={figure.data.title} loading="lazy" /> : <span class="lineup-placeholder">{formatFigureId(figure.data.figureId)}</span>}
+                  <span class="lineup-caption">
+                    <em>{formatFigureId(figure.data.figureId)}</em>
+                    <strong>{figure.data.title}</strong>
+                  </span>
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      )}
 
       {filterCategories.length > 0 && (
         <div class="series-filters"><label class="filter-select"><span>分類</span><select id="lineup-category"><option value="">すべて</option>{filterCategories.map((c) => <option value={c}>{c}</option>)}</select></label></div>
