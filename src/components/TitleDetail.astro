@@ -17,7 +17,7 @@ import { broadCategoriesForFigure, BROAD_CATEGORY_ORDER, speciesGroupsForFigure,
 import RelatedTitlesCard from "./RelatedTitlesCard.astro";
 import ShareBox from "./ShareBox.astro";
 
-const { entry } = Astro.props;
+const { entry, sculptorIndexEntry } = Astro.props;
 const { Content } = await render(entry);
 const figures = await getCollection("figures");
 const normalizeContentId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
@@ -216,6 +216,23 @@ const resourceSections = [
           </section>
         ))}
       </div>
+
+      {sculptorIndexEntry && (
+        <section class="title-section">
+          <div class="title-section-header">
+            <span class="topic-marker"></span>
+            <h2>製品原型含むすべてのフィギュア</h2>
+          </div>
+          <ul class="sculptor-list">
+            <li>
+              <a href={siteUrl(`/sculptors/by/${sculptorIndexEntry.slug}/`)}>
+                <span class="sculptor-list-name">{sculptorIndexEntry.name}</span>
+                <span class="sculptor-list-count">{sculptorIndexEntry.count.toLocaleString()}件</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+      )}
 
       {resourceSections.map(([heading, sectionKey, resource]) => {
         const resourceImages = resource?.images?.length

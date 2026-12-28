@@ -6,6 +6,7 @@ lineupShowEyebrow: true
 titleId: sculptors/ShimizuYuko
 kind: collection
 sculptor: "清水ゆう子"
+sculptorIndexName: "清水ゆう子"
 lineupLayout: large
 figureIds:
   - sculptors/ShimizuYuko/shinawani-tokage

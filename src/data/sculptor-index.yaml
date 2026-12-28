@@ -1,0 +1,13 @@
+sculptors:
+  - name: "松村しのぶ"
+    page: "sculptors/MatsumuraShinobu"
+    pickup: true
+  - name: "荒木一成"
+    page: "sculptors/ArakiKazunari"
+    pickup: true
+  - name: "古田悟郎"
+    page: "sculptors/FurutaGoro"
+    pickup: true
+  - name: "清水ゆう子"
+    page: "sculptors/ShimizuYuko"
+    pickup: true

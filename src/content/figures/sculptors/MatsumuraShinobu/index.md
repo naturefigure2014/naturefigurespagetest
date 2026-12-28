@@ -6,6 +6,7 @@ lineupFilterBySpecies: true
 titleId: sculptors/MatsumuraShinobu
 kind: collection
 sculptor: "松村しのぶ"
+sculptorIndexName: "松村しのぶ"
 lineupLayout: large
 figureIds:
   - sculptors/MatsumuraShinobu/afrikazou1

@@ -13,6 +13,12 @@ export interface SculptorEntry {
   count: number;
 }
 
+export interface SculptorIndexSetting {
+  name: string;
+  page?: string;
+  pickup: boolean;
+}
+
 // sculptor欄は単名（文字列）と複数名（配列）の両方を受ける。
 export const sculptorNames = (sculptor?: string | string[]): string[] =>
   (Array.isArray(sculptor) ? sculptor : sculptor ? [sculptor] : [])
@@ -33,4 +39,47 @@ export function sculptorIndex<T extends { data: { sculptor?: string | string[] }
   return [...counts.entries()]
     .map(([name, count]) => ({ name, slug: sculptorSlug(name), count }))
     .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "ja"));
+}
+
+export function getSculptorIndexEntry(sculptors: SculptorEntry[], name: string): SculptorEntry {
+  const entry = sculptors.find((sculptor) => sculptor.name === normalizeSculptorName(name));
+  if (!entry) throw new Error(`Sculptor index entry not found: "${name}"`);
+  return entry;
+}
+
+export function sculptorIndexSettings(
+  config: unknown,
+  sculptors: SculptorEntry[],
+  figures: { id: string; data: { contentType: string } }[],
+): SculptorIndexSetting[] {
+  if (!config || typeof config !== "object" || !("sculptors" in config) || !Array.isArray(config.sculptors)) {
+    throw new Error("Sculptor index configuration must contain a sculptors array");
+  }
+  const seen = new Set<string>();
+  return config.sculptors.map((setting: unknown) => {
+    if (!setting || typeof setting !== "object" || !("name" in setting) ||
+        typeof setting.name !== "string" || !setting.name.trim()) {
+      throw new Error("Sculptor index configuration requires a name");
+    }
+    if ("pickup" in setting && typeof setting.pickup !== "boolean") {
+      throw new Error(`Invalid pickup setting for "${setting.name}"`);
+    }
+    if ("page" in setting && (typeof setting.page !== "string" || !setting.page.trim())) {
+      throw new Error(`Invalid page for "${setting.name}"`);
+    }
+    const name = getSculptorIndexEntry(sculptors, setting.name).name;
+    if (seen.has(name)) throw new Error(`Duplicate sculptor index setting: "${name}"`);
+    seen.add(name);
+    const page = "page" in setting && typeof setting.page === "string" ? setting.page.trim() : undefined;
+    if (page && !figures.some((figure) =>
+      figure.id.replace(/\/index(?:\.md)?$/, "") === page && figure.data.contentType === "title"
+    )) {
+      throw new Error(`Sculptor index page not found: "${page}"`);
+    }
+    return { name, page, pickup: "pickup" in setting && setting.pickup === true };
+  });
+}
+
+export function sculptorIndexHref(sculptor: SculptorEntry, setting?: SculptorIndexSetting): string {
+  return setting?.page ? `/figures/${setting.page}/` : `/sculptors/by/${sculptor.slug}/`;
 }

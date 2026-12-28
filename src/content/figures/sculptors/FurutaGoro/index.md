@@ -7,6 +7,7 @@ lineupFilter: ["カメ", "恐竜・翼竜", "古代の爬虫類", "両生類", "
 titleId: sculptors/FurutaGoro
 kind: collection
 sculptor: "古田悟郎"
+sculptorIndexName: "古田悟郎"
 lineupLayout: large
 figureIds:
   - sculptors/FurutaGoro/perentie
