@@ -60,6 +60,7 @@ const figures = defineCollection({
     salesPeriod: z.string().regex(/^\d{4}\.\d{2}\.\d{2}-\d{4}\.\d{2}\.\d{2}$/).optional(),
     figureIds: z.array(z.string()).default([]),
     lineupHeading: z.string().optional(),
+    lineupParentHeading: z.string().optional(),
     lineupLayout: z.enum(["large"]).optional(),
     lineupShowEyebrow: z.boolean().optional(),
     // ラインナップの分類フィルタ選択肢。書いたタイトルページだけに表示し、各フィギュアのfilterTags[0]と突き合わせる。

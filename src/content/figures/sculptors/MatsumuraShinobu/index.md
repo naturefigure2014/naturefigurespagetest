@@ -1,5 +1,6 @@
 ---
-title: "松村しのぶ 展示作品"
+title: "原型師：松村しのぶ"
+lineupParentHeading: "展示作品・名作キット"
 contentType: title
 lineupShowEyebrow: true
 lineupFilterBySpecies: true

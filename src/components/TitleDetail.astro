@@ -179,15 +179,25 @@ const resourceSections = [
       {filterCategories.length > 0 && (
         <div class="series-filters"><label class="filter-select"><span>分類</span><select id="lineup-category"><option value="">すべて</option>{filterCategories.map((c) => <option value={c}>{c}</option>)}</select></label></div>
       )}
+      {entry.data.lineupParentHeading && (
+        <section class="title-section">
+          <div class="title-section-header">
+            <span class="topic-marker"></span>
+            <h2>{entry.data.lineupParentHeading}</h2>
+          </div>
+        </section>
+      )}
       <div class="title-lineup">
         {lineupSections.map(({ title, figures: sectionFigures }) => (
           <section class="title-section title-lineup-section">
-            {title.trim() && (
+            {title.trim() && (entry.data.lineupParentHeading ? (
+              <h3 class="lineup-subheading">{title}</h3>
+            ) : (
               <div class="title-section-header">
                 <span class="topic-marker"></span>
                 <h2>{title}</h2>
               </div>
-            )}
+            ))}
             <div class:list={["lineup-grid", { "lineup-grid-large": entry.data.lineupLayout === "large" }]}>
               {sectionFigures.map((figure) => {
                 const imageOverride = entry.data.lineupImages[normalizeContentId(figure.id)];
