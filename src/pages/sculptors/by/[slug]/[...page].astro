@@ -11,8 +11,10 @@ export async function getStaticPaths({ paginate }) {
   const figures = await getCollection("figures");
   return sculptorIndex(figures).flatMap((sculptor) => {
     const works = figures
-      .filter((figure) =>
-        sculptorNames(figure.data.sculptor).some((name) => normalizeSculptorName(name) === sculptor.name),
+      .filter(
+        (figure) =>
+          figure.data.contentType === "figure" &&
+          sculptorNames(figure.data.sculptor).some((name) => normalizeSculptorName(name) === sculptor.name),
       )
       .sort((a, b) => {
         const year = (f) => {

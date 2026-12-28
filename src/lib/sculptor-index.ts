@@ -28,9 +28,10 @@ export const sculptorNames = (sculptor?: string | string[]): string[] =>
 export const formatSculptors = (sculptor?: string | string[]): string =>
   sculptorNames(sculptor).join("、");
 
-export function sculptorIndex<T extends { data: { sculptor?: string | string[] } }>(figures: T[]): SculptorEntry[] {
+export function sculptorIndex<T extends { data: { sculptor?: string | string[]; contentType?: string } }>(figures: T[]): SculptorEntry[] {
   const counts = new Map<string, number>();
   for (const figure of figures) {
+    if (figure.data.contentType !== "figure") continue;
     for (const raw of sculptorNames(figure.data.sculptor)) {
       const name = normalizeSculptorName(raw);
       counts.set(name, (counts.get(name) ?? 0) + 1);
