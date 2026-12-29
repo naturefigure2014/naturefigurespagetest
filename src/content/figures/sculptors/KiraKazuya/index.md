@@ -12,6 +12,7 @@ figureIds:
   - sculptors/KiraKazuya/hakone
   - sculptors/KiraKazuya/kawauso2024
   - sculptors/KiraKazuya/oomizunagidori_toukotsu
+  - sculptors/KiraKazuya/nihonkawauso-toukotsu
 coverImage: "img/kira_header.jpg"
 collectionImage: "img/kira_header.jpg"
 ---

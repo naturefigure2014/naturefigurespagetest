@@ -18,6 +18,8 @@ figureIds:
   - sculptors/SHINZEN/2021ieji
   - sculptors/SHINZEN/velociraptor
   - sculptors/SHINZEN/kawauso
+  - sculptors/SHINZEN/tengu
+  - sculptors/SHINZEN/gorgosaurus
 coverImage: "2025haoju/img/haoju001.jpg"
 ---
 

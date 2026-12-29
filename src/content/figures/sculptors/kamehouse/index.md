@@ -7,6 +7,7 @@ titleId: 'sculptors/kamehouse'
 kind: 'collection'
 figureIds:
   - 'sculptors/kamehouse/001'
+  - sculptors/kamehouse/hoshagame
 coverImage: '001/ishigame_p005.jpg'
 ---
 

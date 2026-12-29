@@ -31,6 +31,11 @@ topics:
       - 'ooyoroi007.jpg'
     comment: |
       塗装過程。最初は完全にチョコバナナ味のアイスクリームでした。
+  - title: "展示作品"
+    images:
+      - "/images/blog/2f84616436e1151bcef4292037862c4ad906197cdcf135a4a388628a81d82afa.webp"
+    comment: |
+      出典：[いきもにあ2023 【後編】現生生物多め編](/test/blog/2023/2023-12-30/)
 ---
 
 ### 制作について
