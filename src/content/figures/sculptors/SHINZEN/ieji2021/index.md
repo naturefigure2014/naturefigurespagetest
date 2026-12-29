@@ -6,7 +6,7 @@ contentType: figure
 titleId: sculptors/SHINZEN
 sculptor: "竹内しんぜん"
 species: "トラ"
-speciesGroup: "ネコ科"
+speciesGroup: "食肉類"
 genre:
   - "-"
 tags:
