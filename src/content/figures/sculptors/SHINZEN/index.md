@@ -13,6 +13,8 @@ figureIds:
   - sculptors/SHINZEN/2018shizuku
   - sculptors/SHINZEN/2016koma
   - sculptors/SHINZEN/2015tyranno
+  - sculptors/SHINZEN/africanelephant
+  - sculptors/SHINZEN/ieji2021
 coverImage: "2025haoju/img/haoju001.jpg"
 ---
 
