@@ -1,5 +1,6 @@
 ---
 sculptor: "竹内しんぜん"
+sculptorIndexName: "竹内しんぜん"
 title: "SHINZEN造形研究所"
 description: ""
 contentType: title
