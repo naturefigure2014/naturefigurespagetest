@@ -2,6 +2,8 @@
 title: "原型師：松村しのぶ"
 lineupParentHeading: "展示作品・名作キット"
 lineupTopHeading: "コレクション"
+lineupTopDescription: "最近の松村さんは、個人名義でワンフェスにて作品を販売しています。"
+lineupTopDescriptionMore: "「海洋堂製」とするか微妙なものをここに掲載します。"
 lineupTopFigureIds:
   - sculptors/MatsumuraShinobu/ryutooni
 contentType: title
