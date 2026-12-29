@@ -16,6 +16,8 @@ figureIds:
   - sculptors/SHINZEN/2015tyranno
   - sculptors/SHINZEN/africanelephant
   - sculptors/SHINZEN/2021ieji
+  - sculptors/SHINZEN/velociraptor
+  - sculptors/SHINZEN/kawauso
 coverImage: "2025haoju/img/haoju001.jpg"
 ---
 

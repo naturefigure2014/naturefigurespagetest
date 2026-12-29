@@ -13,6 +13,10 @@ figureIds:
   - 'sculptors/figurecara/mukademinoumiushi'
   - 'sculptors/figurecara/ookawauso'
   - 'sculptors/figurecara/glyptonotus'
+  - 'sculptors/figurecara/umiiguana'
+  - 'sculptors/figurecara/yogantokage'
+  - 'sculptors/figurecara/tarairon'
+  - 'sculptors/figurecara/torafushako'
 freetag: []
 coverImage: 'tsumebakei/img/tsumebakei001.jpg'
 ---

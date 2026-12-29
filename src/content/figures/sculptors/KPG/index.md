@@ -9,6 +9,7 @@ figureIds:
   - 'sculptors/KPG/spinosaurus_vignette'
   - 'sculptors/KPG/dromaeosaurus_vignette'
   - 'sculptors/KPG/chasmosaurus'
+  - 'sculptors/KPG/allosaurus'
 coverImage: 'spinosaurus_vignette/img/spinosaurus_vignette026.jpg'
 ---
 
