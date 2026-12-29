@@ -1,5 +1,16 @@
 ---
-title: "古田悟郎さんの作品"
+title: "原型・塗装師：古田悟郎"
+lineupParentHeading: "展示作品"
+lineupTopHeading: "コレクション"
+lineupTopFigureIds:
+  - sculptors/FurutaGoro/diplocaulus
+  - sculptors/FurutaGoro/diplocaulus_mini
+  - sculptors/FurutaGoro/kouhironagakubigame
+  - sculptors/FurutaGoro/matamata
+  - sculptors/FurutaGoro/ooatamagame
+  - sculptors/FurutaGoro/osagame
+  - sculptors/FurutaGoro/ryukyuyamagame
+  - sculptors/FurutaGoro/tenguzaru
 description: ""
 contentType: title
 lineupShowEyebrow: true
