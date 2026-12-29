@@ -55,6 +55,11 @@ topics:
       - "img/wani008.jpg"
     comment: |
       手のひらまでウロコ造形がびっしり。スペースの問題から、組み立てはまだ先になりそうです・・・。
+  - title: "展示作品"
+    images:
+      - "/images/blog/4a80adb4761325908e0de7fd5d7f963235dc65296e2d2868d00e5fe705e8fbed.webp"
+    comment: |
+      出典：[岡本太郎アートの夢 21世紀のフィギュア造形](/test/blog/2024/2024-01-07/)
 ---
 
 
