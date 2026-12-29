@@ -1,5 +1,5 @@
 ---
-title: "原型師：清水ゆう子"
+title: "原型師・塗装師：清水ゆう子"
 lineupParentHeading: "展示作品"
 lineupTopHeading: "コレクション"
 lineupTopFigureIds:
