@@ -188,6 +188,17 @@ const resourceSections = [
             <span class="topic-marker"></span>
             <h2>{entry.data.lineupTopHeading}</h2>
           </div>
+          {entry.data.lineupTopDescription && (
+            <div class="lineup-heading-description">
+              <p>{entry.data.lineupTopDescription}</p>
+              {entry.data.lineupTopDescriptionMore && (
+                <details>
+                  <summary>続きを読む</summary>
+                  <p>{entry.data.lineupTopDescriptionMore}</p>
+                </details>
+              )}
+            </div>
+          )}
           <div class:list={["lineup-grid", { "lineup-grid-large": entry.data.lineupLayout === "large" }]}>
             {lineupTopFigures.map((figure) => {
               const image = resolveFigureImage(
@@ -214,6 +225,17 @@ const resourceSections = [
             <span class="topic-marker"></span>
             <h2>{entry.data.lineupParentHeading}</h2>
           </div>
+          {entry.data.lineupParentDescription && (
+            <div class="lineup-heading-description">
+              <p>{entry.data.lineupParentDescription}</p>
+              {entry.data.lineupParentDescriptionMore && (
+                <details>
+                  <summary>続きを読む</summary>
+                  <p>{entry.data.lineupParentDescriptionMore}</p>
+                </details>
+              )}
+            </div>
+          )}
         </section>
       )}
       <div class="title-lineup">
