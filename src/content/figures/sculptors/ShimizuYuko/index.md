@@ -1,5 +1,14 @@
 ---
-title: "清水ゆう子さんの作品"
+title: "原型師・塗装師：清水ゆう子"
+lineupParentHeading: "展示作品"
+lineupTopHeading: "コレクション"
+lineupTopFigureIds:
+  - sculptors/ShimizuYuko/housekikanahebi
+  - sculptors/ShimizuYuko/iboimori_tokotsu
+  - sculptors/ShimizuYuko/mizuootokage
+  - sculptors/ShimizuYuko/mukashitokage
+  - sculptors/ShimizuYuko/nihonkanahebi
+  - sculptors/ShimizuYuko/togeoagama
 description: ""
 contentType: title
 lineupShowEyebrow: true
@@ -12,12 +21,6 @@ figureIds:
   - sculptors/ShimizuYuko/shinawani-tokage
   - sculptors/ShimizuYuko/galapagos-rikuiguana
   - sculptors/ShimizuYuko/placodus
-  - sculptors/ShimizuYuko/housekikanahebi
-  - sculptors/ShimizuYuko/mukashitokage
-  - sculptors/ShimizuYuko/togeoagama
-  - sculptors/ShimizuYuko/mizuootokage
-  - sculptors/ShimizuYuko/iboimori_tokotsu
-  - sculptors/ShimizuYuko/nihonkanahebi
   - sculptors/ShimizuYuko/mukashitokage1
   - sculptors/ShimizuYuko/iboimori-kokkaku
   - sculptors/ShimizuYuko/togeoagama1
