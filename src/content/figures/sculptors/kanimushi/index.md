@@ -22,6 +22,7 @@ figureIds:
   - 'sculptors/kanimushi/026'
   - 'sculptors/kanimushi/027'
   - 'sculptors/kanimushi/028'
+  - 'sculptors/kanimushi/chameleon'
 coverImage: 'pirarucu/img/pirarucu001.jpg'
 ---
 
