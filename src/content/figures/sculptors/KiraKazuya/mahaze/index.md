@@ -44,6 +44,11 @@ topics:
     images:
       - "img/mahaze007.jpg"
       - "img/mahaze006.jpg"
+  - title: "展示作品"
+    images:
+      - "/images/blog/28cf675eff93b15a2b5f9796ecd737171ca62c8e63c6a30131ceeacc402d2064.webp"
+    comment: |
+      出典：[いきもにあ2025：現生生物多め編](/test/blog/2025/2025-12-14/)
 ---
 
 原型制作：吉良かずや<br />

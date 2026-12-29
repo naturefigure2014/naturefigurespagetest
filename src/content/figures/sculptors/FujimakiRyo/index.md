@@ -8,6 +8,8 @@ kind: 'collection'
 figureIds:
   - 'sculptors/FujimakiRyo/babyT-Rex'
   - 'sculptors/FujimakiRyo/002'
+  - 'sculptors/FujimakiRyo/triceratops'
+  - 'sculptors/FujimakiRyo/spermwhale'
 executiveProducer: '-'
 coverImage: 'babyT-Rex/img/babyT-Rex001.jpg'
 ---

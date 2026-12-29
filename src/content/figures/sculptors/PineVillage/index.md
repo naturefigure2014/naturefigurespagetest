@@ -7,6 +7,7 @@ titleId: 'sculptors/PineVillage'
 kind: 'collection'
 figureIds:
   - 'sculptors/PineVillage/001'
+  - 'sculptors/PineVillage/desmostylus'
 coverImage: '001/glyptodon002.jpg'
 ---
 

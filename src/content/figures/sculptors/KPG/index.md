@@ -8,6 +8,7 @@ kind: 'collection'
 figureIds:
   - 'sculptors/KPG/spinosaurus_vignette'
   - 'sculptors/KPG/dromaeosaurus_vignette'
+  - 'sculptors/KPG/chasmosaurus'
 coverImage: 'spinosaurus_vignette/img/spinosaurus_vignette026.jpg'
 ---
 

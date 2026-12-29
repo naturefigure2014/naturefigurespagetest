@@ -2546,6 +2546,7 @@ groups:
       - "フチゾリネッタイコシビロダンゴムシ"
       - "アルビノダンゴムシ"
       - "ダンゴムシ"
+      - "グリプトノトゥス"
   フジツボ類:
     imageFigureId: ikimon/mono/fujitsubo/001
     icon: "◎"

@@ -12,6 +12,7 @@ figureIds:
   - 'sculptors/figurecara/ceratoserolis'
   - 'sculptors/figurecara/mukademinoumiushi'
   - 'sculptors/figurecara/ookawauso'
+  - 'sculptors/figurecara/glyptonotus'
 freetag: []
 coverImage: 'tsumebakei/img/tsumebakei001.jpg'
 ---
