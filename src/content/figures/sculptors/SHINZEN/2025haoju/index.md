@@ -32,6 +32,11 @@ topics:
   - title: "塗装見本"
     images:
       - "img/haoju008.jpg"
+  - title: "展示作品"
+    images:
+      - "/images/blog/214efc44ba45a6542cf109efd68140425268abf7a51c6bf630fcaa7af33e5960.webp"
+    comment: |
+      出典：[いきもにあ2025：古生物多め編](/test/blog/2025/2025-12-13/)
 ---
 
 原型制作：竹内しんぜん<br />

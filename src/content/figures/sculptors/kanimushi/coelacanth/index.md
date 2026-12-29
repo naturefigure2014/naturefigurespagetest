@@ -23,6 +23,11 @@ topics:
       - 'img/coelacanth005.jpg'
       - 'img/coelacanth006.jpg'
       - 'img/coelacanth007.jpg'
+  - title: "展示作品"
+    images:
+      - "/images/blog/6b311bb7d1e3dc38e39f1f66df716a22178acc0c36def77470d640ff65ea7c7d.webp"
+    comment: |
+      出典：[いきもにあ2025：現生生物多め編](/test/blog/2025/2025-12-14/)
 titleId: 'sculptors/kanimushi'
 ---
 

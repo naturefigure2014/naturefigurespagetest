@@ -28,6 +28,11 @@ topics:
     images:
       - 'img/babyT-Rex009.jpg'
     comment: "いきもにあ2025で撮影したもの。\nワンフェス2024夏で撮影したもの。"
+  - title: "展示作品"
+    images:
+      - "/images/blog/70f8c8ab8f9edd921891d6b3a4964e80ca5c9a6a36d9164a497655f05f5404b5.webp"
+    comment: |
+      出典：[いきもにあ2025：古生物多め編](/test/blog/2025/2025-12-13/)
 titleId: 'sculptors/FujimakiRyo'
 ---
 
