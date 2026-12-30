@@ -24,4 +24,9 @@ topics:
       - "blog20251122_013.jpg"
       - "blog20251122_015.jpg"
       - "blog20251122_016.jpg"
+  - title: "展示作品"
+    images:
+      - "/images/blog/ebb35a256035679bd9a37ed791d195b99c29726c07f449eed4a4bbd11de66ec6.webp"
+    comment: |
+      出典：[いきもにあ2018](/test/blog/2018/2018-12-02/)
 ---

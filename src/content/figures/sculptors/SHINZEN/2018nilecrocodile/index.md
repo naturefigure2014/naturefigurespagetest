@@ -65,6 +65,11 @@ topics:
       - "/images/blog/5f51f0d53e0f482c5841ffaaba1d545d1efb3f7220871fbf3f375ec7d0d29e6d.webp"
     comment: |
       出典：[いきもにあ2019 その１](/test/blog/2019/2019-12-01/)
+  - title: "展示作品"
+    images:
+      - "/images/blog/323c69e4821f2f684cce5625448120fc1a72264841a9fe6245ff6edbd9f5e99c.webp"
+    comment: |
+      出典：[いきもにあ2018](/test/blog/2018/2018-12-02/)
 ---
 
 

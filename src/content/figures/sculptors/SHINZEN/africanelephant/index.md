@@ -24,6 +24,11 @@ topics:
       - "/images/blog/fdb92142ce3dec949675acba3a66b0be5dffe97baf5adfa778c9eda3619dcf4a.webp"
     comment: |
       出典：[いきもにあ2019 その１](/test/blog/2019/2019-12-01/)
+  - title: "展示作品"
+    images:
+      - "/images/blog/5ff53de0a1d4ea0a96de805dd9aeae16d606ae1e873fa42dea08aa1cc32c48f8.webp"
+    comment: |
+      出典：[いきもにあ2018](/test/blog/2018/2018-12-02/)
 ---
 
 竹内しんぜんさんのアフリカゾウ親子です。<br />

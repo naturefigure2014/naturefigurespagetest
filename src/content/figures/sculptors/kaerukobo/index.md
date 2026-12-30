@@ -8,6 +8,7 @@ kind: 'collection'
 figureIds:
   - 'sculptors/kaerukobo/001'
   - 'sculptors/kaerukobo/takobune'
+  - 'sculptors/kaerukobo/snakehead'
 coverImage: '001/oosann002.jpg'
 ---
 
