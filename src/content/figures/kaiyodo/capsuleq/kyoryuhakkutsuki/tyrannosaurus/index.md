@@ -39,7 +39,7 @@ coverImage: "img/tyrannosaurus018.jpg"
 collectionImage: "img/tyrannosaurus018.jpg"
 resources:
   guide:
-    image: "img/tyrannobook1.jpg"
+    image: "img/tyrannobook1_small.jpg"
 ---
 
 ### 概要

@@ -35,7 +35,7 @@ coverImage: "img/kumamoto024.jpg"
 collectionImage: "img/kumamoto024.jpg"
 resources:
   guide:
-    image: "cap_miyage/img/kumamotobook1.jpg"
+    image: "../cap_miyage/img/kumamotobook1_small.jpg"
     description: |
       裏面のおすすめ施設のご紹介もフィギュアごとに異なっています。
   capsule:

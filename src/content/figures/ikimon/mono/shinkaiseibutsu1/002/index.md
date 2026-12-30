@@ -8,8 +8,6 @@ figureId: "002"
 maker: "いきもん"
 sculptor:
   - "KOW"
-  - "田辺高憲"
-  - "杉原"
 species: "シーラカンス"
 price: "400円 公式ページ： コチラ"
 releaseStart: "2017.06"
@@ -24,4 +22,10 @@ topics:
     images:
       - "shinkai011.jpg"
       - "shinkai012.jpg"
+  - title: ""
+    images:
+      - "shinkai014.jpg"
+      - "shinkai013.jpg"
+    comment: |
+      原型制作：KOW お待ちかねのKOW氏によるシーラカンス。うろこの一枚いちまいはもちろん、ボディラインがとても良いですね。
 ---

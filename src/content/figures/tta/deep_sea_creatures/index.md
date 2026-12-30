@@ -25,7 +25,7 @@ coverImage: "img/takaratomy042.jpg"
 collectionImage: "img/takaratomy042.jpg"
 resources:
   displayPop:
-    image: "img/shinnkaiseibutsubook.jpg"
+    image: "img/shinnkaiseibutsubook_small.jpg"
 ---
 
 販売開始時期：2015年8月　価格：200円　発売元：タカラトミーアーツ<br />

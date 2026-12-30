@@ -41,7 +41,7 @@ collectionImage: "img/hakuaki016.jpg"
 resources:
   guide:
     images:
-      - "img/hakuakibook.jpg"
+      - "img/hakuakibook_small.jpg"
       - "img/hakuakibook3.jpg"
       - "img/hakuakibook4.jpg"
 ---

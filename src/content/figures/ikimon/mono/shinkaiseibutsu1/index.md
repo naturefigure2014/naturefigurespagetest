@@ -17,13 +17,6 @@ figureIds:
   - ikimon/mono/shinkaiseibutsu1/006
   - ikimon/mono/shinkaiseibutsu1/007
   - ikimon/mono/shinkaiseibutsu1/008
-  - ikimon/mono/shinkaiseibutsu1/009
-  - ikimon/mono/shinkaiseibutsu1/010
-  - ikimon/mono/shinkaiseibutsu1/011
-  - ikimon/mono/shinkaiseibutsu1/012
-  - ikimon/mono/shinkaiseibutsu1/013
-  - ikimon/mono/shinkaiseibutsu1/014
-  - ikimon/mono/shinkaiseibutsu1/015
 seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2017.06"
 price: "400円 公式ページ： コチラ"

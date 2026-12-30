@@ -41,7 +41,7 @@ coverImage: "img/hokkaido3_001.jpg"
 collectionImage: "img/hokkaido3_001.jpg"
 resources:
   guide:
-    image: "img/hokkaido3book2.jpg"
+    image: "img/hokkaido3book2_small.jpg"
 ---
 
 ### 概要

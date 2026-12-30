@@ -41,7 +41,7 @@ coverImage: "img/asahiyama1_061.jpg"
 collectionImage: "img/asahiyama1_061.jpg"
 resources:
   guide:
-    image: "img/asahiyama1book.jpg"
+    image: "img/asahiyama1book_small.jpg"
   displayPop:
     image: "img/asahiyama1_062.jpg"
 ---

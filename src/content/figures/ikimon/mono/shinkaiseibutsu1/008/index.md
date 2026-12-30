@@ -6,9 +6,7 @@ titleId: ikimon/mono/shinkaiseibutsu1
 figureId: "008"
 maker: "いきもん"
 sculptor:
-  - "KOW"
-  - "田辺高憲"
-  - "杉原"
+  - "杉原亨"
 species: "ウロコフネタマガイ"
 price: "400円 公式ページ： コチラ"
 releaseStart: "2017.06"

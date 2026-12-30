@@ -23,7 +23,7 @@ coverImage: "img/kino_ama_perfect006.jpg"
 collectionImage: "img/kino_ama_perfect006.jpg"
 resources:
   guide:
-    image: "img/kinoamapbook.jpg"
+    image: "img/kinoamapbook_small.jpg"
     description: |
       初版と比べて色がかわりました。 やっぱりどこぞのメーカーと違ってしっかり解説をつける姿勢には好感が持てます。
   package:

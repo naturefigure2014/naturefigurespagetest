@@ -7,9 +7,7 @@ titleId: ikimon/mono/shinkaiseibutsu1
 figureId: "007"
 maker: "いきもん"
 sculptor:
-  - "KOW"
-  - "田辺高憲"
-  - "杉原"
+  - "杉原亨"
 species: "ウロコフネタマガイ"
 price: "400円 公式ページ： コチラ"
 releaseStart: "2017.06"
@@ -24,6 +22,10 @@ topics:
     images:
       - "shinkai015.jpg"
       - "shinkai016.jpg"
+  - title: ""
+    images:
+      - "shinkai018.jpg"
+      - "shinkai017.jpg"
     comment: |
-      以下クローズアップ（ﾎﾞｰﾙﾁｪｰﾝははずしてあります）。
+      原型制作：杉原 亨 スケーリーフットでおなじみのウロコフネタマガイは実物大で立体化。大きい分、ウロコの造形も細かいです。今後もカラバリが登場します。
 ---
