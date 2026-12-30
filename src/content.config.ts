@@ -130,7 +130,9 @@ const seriesCardBadge = z.object({
   label: z.enum(["serieseNo", "limited", "notOwned", "exibition"]),
   text: z.string().optional(),
   backgroundColor: z.string().regex(/^#(?:[\da-fA-F]{3}|[\da-fA-F]{6}|[\da-fA-F]{8})$/).optional(),
-  textColor: z.string().regex(/^#(?:[\da-fA-F]{3}|[\da-fA-F]{6}|[\da-fA-F]{8})$/).optional()
+  textColor: z.string().regex(/^#(?:[\da-fA-F]{3}|[\da-fA-F]{6}|[\da-fA-F]{8})$/).optional(),
+  // 表示場所。省略時はバッジ種別ごとの既定（未入手・展示品は bottom-left、他は top-left）
+  position: z.enum(["top-left", "top-right", "bottom-left", "bottom-right"]).optional()
 });
 
 const works = defineCollection({
