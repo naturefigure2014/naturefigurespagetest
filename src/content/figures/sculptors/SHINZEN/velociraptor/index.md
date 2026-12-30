@@ -19,6 +19,12 @@ topics:
       - "/images/blog/f6e9cac36f4420e344ffaad15a8bdfe2669cd5e46fdc5963b24e122e92f8ad5c.webp"
     comment: |
       出典：[いきもにあ2024 【前編】古生物多め編](/test/blog/2024/2024-12-28/)
+  - title: "展示作品"
+    images:
+      - "/images/blog/3cd5d37eab510bcdab7460e0240c91dae821bb426e0cda9009c73edf3b936f05.webp"
+    comment: |
+      出典：[ワンフェス2024夏：一般ディーラーブース](/test/blog/2024/2024-09-11/)
+
 ---
 
 竹内しんぜんさんの新作ヴェロキラプトルです。<br />

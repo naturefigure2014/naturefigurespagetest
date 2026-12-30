@@ -30,4 +30,10 @@ topics:
       - "blog20240911_005.jpg"
     comment: |
       メイオラニアの小型版。
+  - title: "展示作品"
+    images:
+      - "/images/blog/5396fb365569e8e812d1c01e0ea31e47a09315b5b7bd920fab7319ebae4b57e6.webp"
+    comment: |
+      出典：[ワンフェス2024夏：一般ディーラーブース](/test/blog/2024/2024-09-11/)
+
 ---

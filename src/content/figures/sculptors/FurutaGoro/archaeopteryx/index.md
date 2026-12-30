@@ -26,4 +26,10 @@ topics:
     images:
       - "blog20251122_005.jpg"
       - "blog20251122_006.jpg"
+  - title: "展示作品"
+    images:
+      - "/images/blog/796501f2da6d764d615722c4d50af4133aeef0a4422d7fa42c0ee3c65d421413.webp"
+    comment: |
+      出典：[ワンフェス2024夏：一般ディーラーブース](/test/blog/2024/2024-09-11/)
+
 ---

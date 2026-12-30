@@ -33,6 +33,11 @@ topics:
       - "/images/blog/70f8c8ab8f9edd921891d6b3a4964e80ca5c9a6a36d9164a497655f05f5404b5.webp"
     comment: |
       出典：[いきもにあ2025：古生物多め編](/test/blog/2025/2025-12-13/)
+  - title: "展示作品"
+    images:
+      - "/images/blog/ad432ff4c1e548d6505db910c392998cab391de22a408774fc8f61b6408661cd.webp"
+    comment: |
+      出典：[ワンフェス2024夏：一般ディーラーブース](/test/blog/2024/2024-09-11/)
 titleId: 'sculptors/FujimakiRyo'
 ---
 

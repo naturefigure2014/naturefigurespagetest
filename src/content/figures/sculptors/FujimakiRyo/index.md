@@ -10,6 +10,7 @@ figureIds:
   - 'sculptors/FujimakiRyo/002'
   - 'sculptors/FujimakiRyo/triceratops'
   - 'sculptors/FujimakiRyo/spermwhale'
+  - 'sculptors/FujimakiRyo/raptor-anatomy'
 executiveProducer: '-'
 coverImage: 'babyT-Rex/img/babyT-Rex001.jpg'
 ---
