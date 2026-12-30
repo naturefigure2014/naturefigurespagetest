@@ -23,4 +23,9 @@ topics:
       - "kabuto029.jpg"
     comment: |
       原型制作：松本栄一郎
+  - title: "展示作品"
+    images:
+      - "/images/blog/47fc5e2754dde47962aa4fd165bca548df67c196dfb3f7a4e774e21416a2c51.webp"
+    comment: |
+      出典：[いきもにあ2019 その１](/test/blog/2019/2019-12-01/)
 ---

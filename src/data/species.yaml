@@ -751,6 +751,7 @@ groups:
       - "ニシアカガシラエボシドリ"
       - "ドードー"
       - "ハシブトガラス"
+      - "カラス"
   オウム・インコ類:
     imageFigureId: kaiyodo/animatales/anima_jap6/158
     icon: "◇"
@@ -799,6 +800,7 @@ groups:
       - "メンフクロウ"
       - "ワシミミズク"
       - "ハリスホーク"
+      - "タカ"
     subdivisions:
       - name: "タカ科"
         species:
@@ -809,6 +811,7 @@ groups:
           - "オオワシ"
           - "オジロワシ"
           - "カンムリワシ"
+          - "タカ"
       - name: "フクロウ科"
         species:
           - "コミミズク"
