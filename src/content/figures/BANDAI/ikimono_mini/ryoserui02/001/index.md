@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/ryoserui02
 figureId: "001"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "アカメアマガエル"
 speciesGroup: "カエル類"
 price: "500円"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/kodaigyo
 figureId: "003"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "アリゲーターガー"
 speciesGroup: "古代魚類"
 price: "500円 原型、彩色：守亜"

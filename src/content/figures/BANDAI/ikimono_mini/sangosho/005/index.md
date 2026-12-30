@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/sangosho
 figureId: "005"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "アオウミガメ"
 speciesGroup: "カメ類"
 price: "500円"

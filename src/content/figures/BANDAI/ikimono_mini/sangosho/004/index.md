@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/sangosho
 figureId: "004"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "ナンヨウマンタ"
 price: "500円"
 releaseStart: "2025.08"

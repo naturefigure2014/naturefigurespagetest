@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/ryoserui02
 figureId: "002"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "アマゾンツノガエル"
 price: "500円"
 releaseStart: "2025.03"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/same
 figureId: "004"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "ワニグチツノザメ"
 price: "500円"
 releaseStart: "2023.04"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/ryoserui02
 figureId: "005"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "アカハライモリ"
 speciesGroup: "イモリ・サンショウウオ類"
 price: "500円"
