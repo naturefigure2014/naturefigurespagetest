@@ -60,6 +60,11 @@ topics:
       - "/images/blog/4a80adb4761325908e0de7fd5d7f963235dc65296e2d2868d00e5fe705e8fbed.webp"
     comment: |
       出典：[岡本太郎アートの夢 21世紀のフィギュア造形](/test/blog/2024/2024-01-07/)
+  - title: "展示作品"
+    images:
+      - "/images/blog/5f51f0d53e0f482c5841ffaaba1d545d1efb3f7220871fbf3f375ec7d0d29e6d.webp"
+    comment: |
+      出典：[いきもにあ2019 その１](/test/blog/2019/2019-12-01/)
 ---
 
 

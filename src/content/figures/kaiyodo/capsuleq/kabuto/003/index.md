@@ -33,4 +33,9 @@ topics:
       - "anima_chocoq_book_012.jpg"
     comment: |
       海洋堂のヘラクレスは超・久しぶり。小学二年生2002年6月号に付属した「Wonder Figure Collection」（2002・木下さん）以来。
+  - title: "展示作品"
+    images:
+      - "/images/blog/47fc5e2754dde47962aa4fd165bca548df67c196dfb3f7a4e774e21416a2c51.webp"
+    comment: |
+      出典：[いきもにあ2019 その１](/test/blog/2019/2019-12-01/)
 ---
