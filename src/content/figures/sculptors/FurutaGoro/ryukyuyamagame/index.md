@@ -33,6 +33,12 @@ topics:
       - "img/ryukyuyamagame004.jpg"
       - "img/ryukyuyamagame005.jpg"
       - "img/ryukyuyamagame006.jpg"
+  - title: "展示作品"
+    images:
+      - "/images/blog/3aabeef38220b0f8231adc6f119da743a4dc0ffb34924ff3b7c58b5b7094b0e8.webp"
+    comment: |
+      出典：[ワンフェス2024夏：一般ディーラーブース](/test/blog/2024/2024-09-11/)
+
 ---
 
 ### 概要

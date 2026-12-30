@@ -149,6 +149,12 @@ topics:
       - "/images/blog/cbec4074b82ef2894c2bdf2e3f8dd2a55ff8ec4546d793e94532021ac2d28a3f.webp"
     comment: |
       出典：<a href="/test/blog/2025/2025-09-13/">松村しのぶ特別展：ネイチャーテイルズペイントマスター編</a>
+  - title: "展示作品"
+    images:
+      - "/images/blog/37b9f2d5920616478d003758728f2bbd44532954c7ce88fa5c046b8f21ed6e71.webp"
+    comment: |
+      出典：[ワンフェス2024夏：海洋堂ブース](/test/blog/2024/2024-09-13/)
+
 ---
 
 ### 概要

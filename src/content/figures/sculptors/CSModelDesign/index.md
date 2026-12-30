@@ -13,6 +13,8 @@ figureIds:
   - 'sculptors/CSModelDesign/012'
   - 'sculptors/CSModelDesign/013'
   - 'sculptors/CSModelDesign/Tsukimura/Tyranno2021'
+  - 'sculptors/CSModelDesign/deinocheirus'
+  - 'sculptors/CSModelDesign/triceratops'
 coverImage: '008/kabuto_anatomy002.jpg'
 ---
 

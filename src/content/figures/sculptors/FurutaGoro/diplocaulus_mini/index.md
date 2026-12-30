@@ -35,6 +35,12 @@ topics:
   - title: ""
     images:
       - "img/diplocaulus_mini010.jpg"
+  - title: "購入品"
+    images:
+      - "/images/blog/c93c79ac27a4f5c1b25b3ec5c4e74b5f2c11702d64393a525a959d84199a8f93.webp"
+    comment: |
+      出典：[ワンフェス2024夏：一般ディーラーブース](/test/blog/2024/2024-09-11/)
+
 ---
 
 ### 概要
