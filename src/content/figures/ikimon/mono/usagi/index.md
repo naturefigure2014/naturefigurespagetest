@@ -34,7 +34,7 @@ freetag:
   - label: "公式サイト"
     value: "コチラ"
     url: "http://naturetechnicolour.com/ntc_18/"
-  - label: "聡 企画総指揮"
+  - label: "企画総指揮"
     value: "佐藤純也"
   - label: "取材協力"
     value: "うさぎのしっぽ"
