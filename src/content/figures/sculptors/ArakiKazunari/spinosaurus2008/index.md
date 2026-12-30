@@ -19,6 +19,7 @@ topics:
     images:
       - "/images/blog/47527d9407b6c5ce763247e0c9bbc1e0677b325adae31dd1351a8068390fae04.webp"
       - "/images/blog/df8774682d987380678c44628a6a5b9652e8aaf12e668e8bcea2362d2d22a2d9.webp"
+      - "spinosaurus2008-crop1.webp"
     comment: |
       出典：[恐竜＆地球の生きもの進化展【後編】荒木一成 恐竜模型の世界](/test/blog/2023/2023-11-04/)
 ---

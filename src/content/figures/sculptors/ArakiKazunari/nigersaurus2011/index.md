@@ -18,6 +18,7 @@ topics:
   - title: "展示作品"
     images:
       - "/images/blog/6153354cf89638f48e32383df4dd5d2a0fa135303a85bba08d42e588eda79244.webp"
+      - "nigersaurus2011-crop1.webp"
     comment: |
       出典：[恐竜＆地球の生きもの進化展【後編】荒木一成 恐竜模型の世界](/test/blog/2023/2023-11-04/)
 ---
