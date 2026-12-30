@@ -36,7 +36,7 @@ topics:
       背中が黄緑で腹にいくほど黄色なグラデーション塗装。 複眼のメタリックな塗装もいいですね。
   - title: ""
     images:
-      - "tagame010.jpg"
+      - "../../../kaiyodo/REVOGEO/005Tagame/img/tagame010.jpg"
     comment: |
       本サイト初めてのギンヤンマフィギュアかと思いきや、ヤゴのみリボジオで入手済みでした。
 ---

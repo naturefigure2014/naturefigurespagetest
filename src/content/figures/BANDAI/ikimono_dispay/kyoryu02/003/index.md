@@ -36,7 +36,7 @@ topics:
       ワニも細かく造型されていますね。
   - title: ""
     images:
-      - "styracosaurus014.jpg"
+      - "../../../../Happinet/styracosaurus/img/styracosaurus014.jpg"
     comment: |
       しんぜんさんのスティラコサウルスとして、かつてハピネットから販売されたものを所持しています。
 ---
