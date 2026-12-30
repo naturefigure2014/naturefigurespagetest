@@ -31,4 +31,4 @@ resources:
 			日本人なら一度は見たことのある有名なものから、北斎の自画像まで幅広くラインナップしています。<br />
 			<br />
 			■関連フィギュア<br />
-			<a href="../../miniQ/gakibonkei">河鍋暁斎 画鬼盆景</a><br />
+			<a href="../../capsule/miniQ/gakibonkei/">河鍋暁斎 画鬼盆景</a><br />

@@ -43,8 +43,8 @@ topics:
       根付シリーズや大型スタチューなど、本作以前にも守亜さんによって制作されたオオサンショウウオは多数存在します。
   - title: ""
     images:
-      - "oosann2_004.jpg"
-      - "osanshouo035.jpg"
+      - "../../../../sculptors/aquaplant/006/oosann2_004.jpg"
+      - "../../../ikimono_repti/osanshouo_repti/001/osanshouo035.jpg"
   - title: ""
     images:
       - "ryoserui01_026.jpg"

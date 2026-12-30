@@ -8,7 +8,6 @@ maker: "海洋堂高知・四万十ファクトリー"
 figureIds:
   - sculptors/KiraKazuya/hakone/001
   - sculptors/KiraKazuya/hakone/002
-  - sculptors/KiraKazuya/hakone/007
 seriesName: "-"
 price: "3,000円"
 species: "ハコネサンショウウオ"

@@ -93,7 +93,7 @@ resources:
 ### 書籍
 <br />
 前回まで発売された<a href="../../books/chocolasaurs/chocolaoficialfanbook">公式ファンブック</a>はこの弾では発売されていない上、その他関連書籍もなく、原型（塗装見本）の大きな写真は見ることが出来ません。<br />
-（→タルボサウルスは自分で塗装見本を目指して<a href="../../production/dinotales_repaint">リペイント</a>してみました。）<br />
+（→タルボサウルスは自分で塗装見本を目指して<a href="../../../works/dinotales_repaint/">リペイント</a>してみました。）<br />
 
 ### イベント
 <br />

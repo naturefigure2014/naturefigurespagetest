@@ -123,7 +123,7 @@ resources:
 ### キャンペーン
 <br />
 今回からシールにポイントが付いていないため、パッケージのバーコードを集めて送ると以下が当たりました。<br />
-・<a href="../dinotales1_sp/index.html#5">コレクションＢＯＸ</a>　（1000名）<br />
+・<a href="../dinotales1_sp/">コレクションＢＯＸ</a>　（1000名）<br />
 ・DINOLANDの<a href="../../go_out/kaiyodo_HLK/img/HLK014.jpg">アロサウルス</a>（ソフビ完成品、白）（200名）<br />
 
 ### 次回作

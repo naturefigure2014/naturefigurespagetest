@@ -19,7 +19,7 @@ topics:
       原型制作：村田明玄 読み方は「つきにかり」。 歌川広重によって描かれた日本画。 雁（かり）とはガンのこと。 マガンは日本の動物Iにて収録されています。
   - title: ""
     images:
-      - "anima_japI_020.jpg"
+      - "../../../animatales/anima_japI/004/anima_japI_020.jpg"
     comment: |
       
 ---

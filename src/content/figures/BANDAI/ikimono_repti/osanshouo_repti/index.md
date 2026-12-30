@@ -49,8 +49,8 @@ relatedPostEmbed: |
 
 ### 関連フィギュア（守亜さん原型製作）
 
-<a href="../leafyseadragon">いきもの大図鑑プレミアム リーフィーシードラゴン</a><br />
-<a href="../ikimono_mini/kodaigyo">いきもの大図鑑ミニコレクション 古代魚</a><br />
-<a href="../ikimono_mini/same">いきもの大図鑑ミニコレクション サメ</a><br />
-<a href="../../favorite/softmodel/ancientfish">フェバリットソフトモデル 古代魚</a><br />
-<a href="../../nonmaker/aquaplant">守亜さんの根付・ガレージキット</a><br />
+<a href="../../ikimono_premium/leafyseadragon/">いきもの大図鑑プレミアム リーフィーシードラゴン</a><br />
+<a href="../../ikimono_mini/kodaigyo/">いきもの大図鑑ミニコレクション 古代魚</a><br />
+<a href="../../ikimono_mini/same/">いきもの大図鑑ミニコレクション サメ</a><br />
+<a href="../../../favorite/softmodel/ancientfish/">フェバリットソフトモデル 古代魚</a><br />
+<a href="../../../sculptors/aquaplant/">守亜さんの根付・ガレージキット</a><br />

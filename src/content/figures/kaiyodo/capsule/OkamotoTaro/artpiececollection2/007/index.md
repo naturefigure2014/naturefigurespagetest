@@ -15,15 +15,15 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "TaroMP001.jpg"
-coverImage: "TaroMP001.jpg"
+figureTopImage: "../../masterpiece/003/TaroMP001.jpg"
+coverImage: "../../masterpiece/003/TaroMP001.jpg"
 themes:
   - "岡本太郎"
 topics:
   - title: ""
     images:
-      - "TaroMP001.jpg"
-      - "TaroMP002.jpg"
+      - "../../masterpiece/003/TaroMP001.jpg"
+      - "../../masterpiece/003/TaroMP002.jpg"
     comment: |
       原型制作：香川雅彦 フィギュアは「傑作選」のもの。
 ---

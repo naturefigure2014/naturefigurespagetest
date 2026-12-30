@@ -31,7 +31,7 @@ coverImage: "img/shinnkai027.jpg"
 collectionImage: "img/shinnkai027.jpg"
 resources:
   guide:
-    image: "aqua/AQUARIUMFIGURECOLLECTION/shinnkai/img/shinnkai2bokk.jpg"
+    image: "../../kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai/img/shinnkai2bokk.jpg"
 ---
 
 ### 概要

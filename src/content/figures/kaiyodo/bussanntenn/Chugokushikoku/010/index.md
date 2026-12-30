@@ -17,13 +17,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "bussanntenn026.jpg"
-coverImage: "bussanntenn026.jpg"
+figureTopImage: "../../img/bussanntenn026.jpg"
+coverImage: "../../img/bussanntenn026.jpg"
 topics:
   - title: ""
     images:
-      - "bussanntenn026.jpg"
-      - "bussanntenn027.jpg"
+      - "../../img/bussanntenn026.jpg"
+      - "../../img/bussanntenn027.jpg"
     comment: |
       原型制作：木下隆志 Aカラーが成魚なのに対し、Bカラーは模様のある幼魚。
 ---

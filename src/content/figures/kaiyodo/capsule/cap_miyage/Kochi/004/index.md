@@ -29,14 +29,14 @@ topics:
       原型制作：松村しのぶ 高知の海にはクジラやイルカが定住しており、ホエールウォッチングにてその姿を見ることが出来ます。 ニタリクジラはすらっとした体形から「海の貴婦人」と呼ばれ、名前は「ナガスクジラに似たイワシクジラ」という意味。 掲載画像はシーズン１のもの。
   - title: ""
     images:
-      - "cap_miyage017.jpg"
-      - "cap_miyage018.jpg"
+      - "../../img/cap_miyage017.jpg"
+      - "../../img/cap_miyage018.jpg"
     comment: |
       日本の動物3で作られた原型は、砂浜美術館(2013)と本作に流用されました。 写真は左から本作、日本の動物Ⅳ（別原型）、砂浜美術館。
   - title: ""
     images:
-      - "cap_miyage019.jpg"
-      - "cap_miyage020.jpg"
+      - "../../img/cap_miyage019.jpg"
+      - "../../img/cap_miyage020.jpg"
     comment: |
       塗装はそれぞれ違います。
 ---

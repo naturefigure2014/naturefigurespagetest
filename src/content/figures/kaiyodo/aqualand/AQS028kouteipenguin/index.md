@@ -51,5 +51,5 @@ topics:
 販売元：海洋堂　原型制作：松村しのぶ<br />
 ホビーロビー東京のリニューアル記念に再販されました。<br />
 ただし、再販ではポリストーン製となっています。<br />
-フィギュアミュージアム黒壁では、<a href="../../../kaiyodo_syokugann/museum_limited">これの縮小版</a>が入手できました。<br />
+フィギュアミュージアム黒壁では、<a href="../../shokugann/museum_limited/">これの縮小版</a>が入手できました。<br />
 <a href="../index.html">&gt;&gt;アクアランド一覧へ戻る</a><br />

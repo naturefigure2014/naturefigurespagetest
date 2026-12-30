@@ -37,5 +37,5 @@ topics:
       リペイントしたもの。 ナショナルジオグラフィックの表紙（2017年11月号）を参考に塗装。 土台の色もナショジオカラー。
   - title: ""
     images:
-      - "saizen014.jpg"
+      - "../../../../../works/dinotales_repaint/015/saizen014.jpg"
 ---

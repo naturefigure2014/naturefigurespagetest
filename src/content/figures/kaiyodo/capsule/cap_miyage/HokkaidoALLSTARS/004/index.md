@@ -17,13 +17,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "hokkaido2_001.jpg"
-coverImage: "hokkaido2_001.jpg"
+figureTopImage: "../../Hokkaido2/003/hokkaido2_001.jpg"
+coverImage: "../../Hokkaido2/003/hokkaido2_001.jpg"
 topics:
   - title: ""
     images:
-      - "hokkaido2_001.jpg"
-      - "hokkaido2_002.jpg"
+      - "../../Hokkaido2/003/hokkaido2_001.jpg"
+      - "../../Hokkaido2/003/hokkaido2_002.jpg"
     comment: |
       原型制作：田熊勝夫 Vol.2より再録
 ---

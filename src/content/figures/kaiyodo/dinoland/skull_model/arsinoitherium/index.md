@@ -11,7 +11,7 @@ topics:
 - title: 展示作品
   images:
   - blog20240915_100.jpg
-  comment: '出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
+  comment: '出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024/2024-09-17/)
 
     '
 - title: ''

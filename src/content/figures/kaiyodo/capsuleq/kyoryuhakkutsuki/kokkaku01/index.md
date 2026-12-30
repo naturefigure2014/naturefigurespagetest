@@ -52,7 +52,7 @@ resources:
 
 販売開始：2018年3月　販売元：海洋堂　価格：400円　公式サイト：<a href="http://kaiyodo.co.jp/items/capsuleq/dinosaur-skeleton/">コチラ</a><br />
 原型制作：山本聖士　造形監修：松村しのぶ<br />
-<a href="../hakuaki">前作</a>から2年ぶりの「恐竜発掘記」の新作は、台座付きの全身骨格たち。<a href="../../../kaiyodo_Capsule/kyoryuhaku2016">恐竜博2016ﾌｨｷﾞｭｱ</a>や<a href="../../../aqua/AQUARIUMFIGURECOLLECTION/shinnkai2">深海生物</a>と同じくネームプレート付き台座を採用しており、「展示室」感が出ていますね。<br />
+<a href="../hakuaki">前作</a>から2年ぶりの「恐竜発掘記」の新作は、台座付きの全身骨格たち。<a href="../../../capsule/kyoryuhaku2016/">恐竜博2016ﾌｨｷﾞｭｱ</a>や<a href="../../../aquatales/AQUARIUMFIGURECOLLECTION/shinnkai2/">深海生物</a>と同じくネームプレート付き台座を採用しており、「展示室」感が出ていますね。<br />
 なお、発表時のタイトルは「恐竜復元骨格博物館」でしたが、変更されました。<br />
 
 ### 続編は・・・？
@@ -65,7 +65,7 @@ resources:
 
 ### マイナーチェンジ版
 
-2020年12月に、台座の仕様を変更したマイナーチェンジ版が、<a href="../../../kaiyodo_syokugann/F-Toys/kyoryumaster/index.html">F-Toysから「恐竜マスター」</a>としてリリースされました。<br />
+2020年12月に、台座の仕様を変更したマイナーチェンジ版が、<a href="../../../shokugann/F-Toys/kyoryumaster/">F-Toysから「恐竜マスター」</a>としてリリースされました。<br />
 
 ### 復刻版
 

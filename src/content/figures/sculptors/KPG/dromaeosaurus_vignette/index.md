@@ -47,6 +47,6 @@ titleId: 'sculptors/KPG'
 原型制作：ogyhara<br />
 購入：いきもにあ2025（の後の通販）<br />
 キット素材：レジン<br />
-<a href="../spinosaurus_vignette/index.html">スピノサウルスヴィネット</a>からちょうど1年、ディフォルメヴィネットの第2弾として制作されたのが本作。<br />
+<a href="../spinosaurus_vignette/">スピノサウルスヴィネット</a>からちょうど1年、ディフォルメヴィネットの第2弾として制作されたのが本作。<br />
 博物マニア2025の新作として販売されました。<br />
-<a href="../index.html">[K←PG]のページに戻る&gt;&gt;</a>
+<a href="../">[K←PG]のページに戻る&gt;&gt;</a>

@@ -48,6 +48,6 @@ topics:
       個人的には思い出深い本作。 ラインナップ全部をリペイントしたのでそちらも載せておきましょう。 タルボサウルスはチョコラザウルス第４弾の塗装見本っぽくリペイントしたもの。
   - title: ""
     images:
-      - "saizen004.jpg"
+      - "../../../../../works/dinotales_repaint/017/saizen004.jpg"
       - "cuttingedge_new034.jpg"
 ---

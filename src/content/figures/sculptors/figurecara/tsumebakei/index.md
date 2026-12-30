@@ -34,6 +34,6 @@ titleId: 'sculptors/figurecara'
 ---
 
 原型制作：ごいち<br />
-購入：<a href="../../../blog/blog20251214.html">いきもにあ2025</a><br />
+購入：<a href="../../../../blog/2025/2025-12-14/">いきもにあ2025</a><br />
 キット素材：3Dプリンタ出力品<br />
 <a href="../../figurecara">[フィギュアカラ生物群]のページに戻る&gt;&gt;</a>

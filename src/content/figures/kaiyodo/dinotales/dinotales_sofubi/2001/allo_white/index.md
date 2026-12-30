@@ -18,7 +18,7 @@ topics:
   - title: "展示品"
     images:
       - "HLK014.jpg"
-      - "dino1_sp007.jpg"
+      - "../../../dinotales1_sp/001/dino1_sp007.jpg"
     comment: |
       ホビーロビー門真(2016, 10) 
 

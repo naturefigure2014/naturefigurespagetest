@@ -70,5 +70,5 @@ resources:
 
 ### 海洋堂ルネサンス
 
-90年代の松村さんの雑誌連載名を冠した「<a href="../../../kaiyodo_Capsule/CapQ/WILDRUSH1">ワイルドラッシュ</a>」、ガレージキットメーカー時代からの海洋堂の理念であった「アートプラ」、そして再び動き出した「<a href="https://twitter.com/kaiyodo_PR/status/1614072400148303872" target="_blank">ネイチャーテイルズ</a>」。<br />
+90年代の松村さんの雑誌連載名を冠した「<a href="../../capsuleq/WILDRUSH1/">ワイルドラッシュ</a>」、ガレージキットメーカー時代からの海洋堂の理念であった「アートプラ」、そして再び動き出した「<a href="https://twitter.com/kaiyodo_PR/status/1614072400148303872" target="_blank">ネイチャーテイルズ</a>」。<br />
 かつてのタイトルたちが再び、姿を変えてやってきます。<br />

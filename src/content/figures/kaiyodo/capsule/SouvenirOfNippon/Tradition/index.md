@@ -63,7 +63,7 @@ topics:
 販売開始：2010年10月　価格：300円　<a href="http://hltitakucorner.blog66.fc2.com/blog-entry-825.html?sp" target="_blank">HLTのブログ</a><br />
 初版は羽田空港内「THE STUDY ROOM」のガチャマシーンで全6種が販売されました。<br />
 このときは付属の解説書にも「羽田空港限定」の記載がありました（実際には羽田空港以外のTHE STUDY ROOMでも売られたらしい）。<br />
-<a href="../../../kaiyodo_Kit_Prepaint/kahaku_official">科博所蔵品再現モデル</a>(2004)や<a href="../../kokuritsu_capsule">国立科学博物館カプセルミュージアム</a>(2007)のように、解説書には「THE
+<a href="../../../kahaku_official/">科博所蔵品再現モデル</a>(2004)や<a href="../../kokuritsu_capsule">国立科学博物館カプセルミュージアム</a>(2007)のように、解説書には「THE
 STUDY ROOM」の表記があります。<br />
 
 ### 2回目

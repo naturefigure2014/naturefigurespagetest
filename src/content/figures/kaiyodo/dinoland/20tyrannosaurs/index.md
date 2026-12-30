@@ -99,19 +99,19 @@ topics:
 - title: 展示作品
   images:
   - /images/blog/f86fb21c4d6fe6543d162abaae2d42fd8fae27788196beac90bb826447e4808b.webp
-  comment: '出典：[福井県立恐竜博物館 その３](/test/blog/2020-11-27-3/)
+  comment: '出典：[福井県立恐竜博物館 その３](/test/blog/2020/2020-11-27-3/)
 
     '
 - title: 展示作品
   images:
   - /images/blog/54698c0982ade7aa12fb315d44926373f3f805af29d55204688cab397002636b.webp
-  comment: '出典：[海洋堂と虫虫展 in 海洋堂ホビーランド、松村さん講演会 その3](/test/blog/2022-05-08-3/)
+  comment: '出典：[海洋堂と虫虫展 in 海洋堂ホビーランド、松村さん講演会 その3](/test/blog/2022/2022-05-08-3/)
 
     '
 - title: 展示作品
   images:
   - blog20240915_088.jpg
-  comment: '出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
+  comment: '出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024/2024-09-16/)
 
     '
 ---

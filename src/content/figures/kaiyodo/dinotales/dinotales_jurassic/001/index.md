@@ -24,7 +24,7 @@ topics:
       - "jurassic015.jpg"
   - title: ""
     images:
-      - "dino2002ampm_015.jpg"
+      - "../../dinotales_2002_ampm/img/dino2002ampm_015.jpg"
     comment: |
       原型制作：松村しのぶ おなじみの第1弾のティラノも5色目です。
 ---

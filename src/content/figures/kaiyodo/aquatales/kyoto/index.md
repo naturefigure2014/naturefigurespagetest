@@ -52,4 +52,4 @@ resources:
 
 ### 関連フィギュア
 <br />
-同年8月には同じく京都水族館限定の、<a href="../../kaiyodo_Kit_Prepaint/kyoto_oosansyouo">ポリストーン製のオオサンショウウオ</a>が販売されました。
+同年8月には同じく京都水族館限定の、<a href="../../kyoto_oosansyouo/">ポリストーン製のオオサンショウウオ</a>が販売されました。

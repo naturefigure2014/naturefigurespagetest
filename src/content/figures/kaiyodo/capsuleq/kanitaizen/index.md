@@ -33,6 +33,6 @@ resources:
 			公式サイト：<a href="http://www.capsuleq.in/m/catalog/crab_daizen/index.htm" target="_blank">コチラ</a><br />
 			ハサミが可動する半アクションフィギュア仕様。海洋堂の得意分野ですね。<br />
 			型抜きの問題か、一部見本よりモールドが荒いところがあるような・・・？<br />
-			ラインナップのうち4種類は<a href="../../../anima/anima_jap3">チョコエッグ</a>、<a href="../../../aqua/komekko2">黒潮コメッコ</a>、<a href="../../../aqua/zuroku/zuroku5">カプセルアクアリウム</a>で見かけましたが、もちろん新規造形。ヘイケガニは他のメーカーでもなかなか立体化されないので珍しい。。<br />
+			ラインナップのうち4種類は<a href="../../animatales/anima_jap3/">チョコエッグ</a>、<a href="../../aquatales/komekko2/">黒潮コメッコ</a>、<a href="../../aquatales/zuroku/zuroku5/">カプセルアクアリウム</a>で見かけましたが、もちろん新規造形。ヘイケガニは他のメーカーでもなかなか立体化されないので珍しい。。<br />
 			「Japanese Crab Figure Collection 
 			1」の記載があるように、次の弾も構想していたのでしょう。

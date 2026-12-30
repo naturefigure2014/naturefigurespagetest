@@ -27,7 +27,7 @@ topics:
       海洋堂のオオクワガタはチョコエッグ日本の動物1、それの原型を3D出力したミクロアニマルなど。
   - title: ""
     images:
-      - "anima_jap1_023.jpg"
+      - "../../../animatales/anima_jap1/014/anima_jap1_023.jpg"
       - "kuwagata009.jpg"
     comment: |
       

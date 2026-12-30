@@ -55,13 +55,13 @@ resources:
 topics:
   - title: "解説書(誘い)"
     images:
-      - "img/enosui2book1.jpg"
-      - "img/enosui2book2.jpg"
+      - "016/enosui2book1.jpg"
+      - "016/enosui2book2.jpg"
     comment: |
       表絵は2種類。
   - title: "解説書(図録)"
     images:
-      - "img/enosui2kobetsu.jpg"
+      - "017/enosui2kobetsu.jpg"
     comment: |
       水族館版は個別解説書付き。
 ---

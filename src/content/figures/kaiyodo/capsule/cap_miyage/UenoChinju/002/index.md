@@ -15,13 +15,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "chinju1_005.jpg"
-coverImage: "chinju1_005.jpg"
+figureTopImage: "../../../../capsuleq/chinnzyu1/005/chinju1_005.jpg"
+coverImage: "../../../../capsuleq/chinnzyu1/005/chinju1_005.jpg"
 topics:
   - title: ""
     images:
-      - "chinju1_005.jpg"
-      - "chinju1_006.jpg"
+      - "../../../../capsuleq/chinnzyu1/005/chinju1_005.jpg"
+      - "../../../../capsuleq/chinnzyu1/005/chinju1_006.jpg"
     comment: |
       原型制作：山本聖士
 ---

@@ -15,14 +15,14 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "museum007.jpg"
-coverImage: "museum007.jpg"
+figureTopImage: "../../../shokugann/museum_limited/002/museum007.jpg"
+coverImage: "../../../shokugann/museum_limited/002/museum007.jpg"
 topics:
   - title: ""
     images:
-      - "museum007.jpg"
-      - "museum009.jpg"
+      - "../../../shokugann/museum_limited/002/museum007.jpg"
+      - "../../../shokugann/museum_limited/002/museum009.jpg"
   - title: ""
     images:
-      - "museum008.jpg"
+      - "../../../shokugann/museum_limited/002/museum008.jpg"
 ---

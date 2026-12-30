@@ -79,7 +79,7 @@ topics:
     images:
       - "inochidama_toso037.jpg"
     comment: |
-      コガネグモ。 今回のいのち球、過去の造形を流用しているハズなので、「<a href="../../CapQ/kumokore">クモコレ！</a>」にラインナップされていたコガネグモにしてみました。
+      コガネグモ。 今回のいのち球、過去の造形を流用しているハズなので、「<a href="../../../capsuleq/kumokore/">クモコレ！</a>」にラインナップされていたコガネグモにしてみました。
   - title: ""
     images:
       - "inochidama_toso038.jpg"

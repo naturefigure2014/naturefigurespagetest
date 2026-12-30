@@ -17,13 +17,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "tottori002.jpg"
-coverImage: "tottori002.jpg"
+figureTopImage: "../../img/tottori002.jpg"
+coverImage: "../../img/tottori002.jpg"
 topics:
   - title: ""
     images:
-      - "tottori002.jpg"
-      - "tottori001.jpg"
+      - "../../img/tottori002.jpg"
+      - "../../img/tottori001.jpg"
     comment: |
       原型制作：松本栄一郎 鳥取砂丘では「らくだや」にてラクダに乗ることができるほか、写真撮影もできます。 逆に言えば、撮影にもお金がかかるのでご注意を。 フィギュアのタイトルは砂丘ですが、実質ラクダがメイン。 ヒトコブラクダとフタコブラクダがいます。
   - title: ""

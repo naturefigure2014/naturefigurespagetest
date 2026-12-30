@@ -24,7 +24,7 @@ coverImage: "../chocoq_zassi/img/anima_chocoq_book004.jpg"
 collectionImage: "../chocoq_zassi/img/anima_chocoq_book004.jpg"
 resources:
   guide:
-    image: "chocoq_zassi/img/chocoqqhyakka.jpg"
+    image: "../chocoq_zassi/img/chocoqqhyakka.jpg"
     description: |
       解説書も付属しました。
   package:

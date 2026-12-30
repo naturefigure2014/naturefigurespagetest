@@ -22,5 +22,5 @@ topics:
       - "kansyo_kai014.jpg"
   - title: ""
     images:
-      - "genn_kanshogyo024.jpg"
+      - "../../kannshogyo/013/genn_kanshogyo024.jpg"
 ---

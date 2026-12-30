@@ -22,7 +22,7 @@ topics:
 - title: 展示作品
   images:
   - blog20240915_205.jpg
-  comment: '出典：[海洋堂と恐竜フィギュア展：松村さんの作品](/test/blog/2024-09-18/)
+  comment: '出典：[海洋堂と恐竜フィギュア展：松村さんの作品](/test/blog/2024/2024-09-18/)
 
     '
 - title: ''
@@ -35,7 +35,7 @@ topics:
 - title: 展示作品
   images:
   - blog20240820_343.jpg
-  comment: '出典：[海洋堂ホビー館四万十：松村さんの作品編](/test/blog/2024-08-24/)
+  comment: '出典：[海洋堂ホビー館四万十：松村さんの作品編](/test/blog/2024/2024-08-24/)
 
     '
 - title: 展示作品

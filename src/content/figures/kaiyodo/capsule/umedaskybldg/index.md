@@ -58,5 +58,5 @@ resources:
 公式サイト：<a href="https://kaiyodo.co.jp/items/capsule/umeda_skybldg/" target="_blank">コチラ</a><br />
 大阪・梅田のランドマーク、「梅田スカイビル」のガチャ。<br />
 その独特な形状は一見ビルとは思えず、クリスタルカラーやゴールドカラー版はもはや謎のオブジェです。しかし実際に行ってみると確かにこんなだったなぁと思い出が蘇ります。<br />
-<a href="../../blog/blog20210711.html">探訪記はコチラ</a>。<br />
+<a href="../../../../blog/2021/2021-07-11/">探訪記はコチラ</a>。<br />
 このガチャは<a href="https://www.sankei.com/article/20171217-RDLBB6ELZVPPTDT4CKIYWWKCCM/" target="_blank">８ヶ月で３万６千個売り上げた</a>そうです。<br />

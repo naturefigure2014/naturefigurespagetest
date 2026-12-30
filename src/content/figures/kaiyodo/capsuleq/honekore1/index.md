@@ -46,4 +46,4 @@ resources:
 			<a href="../honekore2">下巻はコチラ</a>。<br />
 			<br />
 			■関連<br />
-			2014年には同じ仕様で「<a href="../../taikonohonyurui">太古の哺乳類 頭骨ストラップ</a>」が発売されました。<br />
+			2014年には同じ仕様で「<a href="../../capsule/taikonohonyurui/">太古の哺乳類 頭骨ストラップ</a>」が発売されました。<br />

@@ -47,7 +47,7 @@ relatedPostEmbed: |
 標本スキャン：株式会社JMC<br />
 彩色：三浦二郎（Count blue）<br />
 公式サイト：<a href="https://parks2.bandainamco-am.co.jp/item/PRE_4582769934667.html?utm_source=gashapon.jp&amp;utm_medium=special&amp;utm_campaign=dangomushi" target="_blank">コチラ</a><br />
-2025年9月、「<a href="../kuwagata02_advance">アドバンス クワガタ02</a>」のガシャポンオンライン版が発送遅延を理由にキャンセル可能になることが５ちゃんねるでは話題となっていた中、発表されたのが本作でした。<br />
+2025年9月、「<a href="../../ikimono_advance/kuwagata02_advance/">アドバンス クワガタ02</a>」のガシャポンオンライン版が発送遅延を理由にキャンセル可能になることが５ちゃんねるでは話題となっていた中、発表されたのが本作でした。<br />
 ノコギリクワガタの仲間が多くラインナップされているタイトルです。<br />
 
 ### カプセル/オンラインの差異
@@ -63,7 +63,7 @@ relatedPostEmbed: |
 
 ### いきもの大図鑑のギラファ
 
-<a href="../ikimono_mini/konchu01">いきもの大図鑑ミニコレクション昆虫01</a>(2022)<br />
-<a href="../ikimono_mini/konchu03">いきもの大図鑑ミニコレクション昆虫03</a>(2023)<br />
+<a href="../../ikimono_mini/konchu01/">いきもの大図鑑ミニコレクション昆虫01</a>(2022)<br />
+<a href="../../ikimono_mini/konchu03/">いきもの大図鑑ミニコレクション昆虫03</a>(2023)<br />
 <a href="../giraffa">いきもの大図鑑プレミアム</a>(2024)<br />
-<a href="../giraffe_mandibularis_advance">いきもの大図鑑アドバンス</a>(2025)
+<a href="../../ikimono_advance/giraffe_mandibularis_advance/">いきもの大図鑑アドバンス</a>(2025)

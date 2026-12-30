@@ -34,7 +34,7 @@ coverImage: "img/asahiyama3_048.jpg"
 collectionImage: "img/asahiyama3_048.jpg"
 resources:
   guide:
-    image: "img/asahiyama2book.jpg"
+    image: "../asahiyama2/img/asahiyama2book.jpg"
     description: |
       カプセル・ズー1弾とは大きくレイアウトが変更になりました。
   displayPop:
@@ -50,7 +50,7 @@ resources:
 ### タカラトミー
 
 特筆すべき点として、記載されている発売元が「タカラトミー」であることが挙げられます。2009年にユージンを含む４社が合併して「タカラトミーアーツ」となり、ユージンのガチャ事業を引き継いでいます。本作の発売元の「タカラトミー」がこれを指しているのか、あるいは文字通り「タカラトミー」本体を指しているのかは不明です。<br />
-ユージンの「原色図鑑シリーズ」では、<a href="../../../yujin/asahiyama">「原色旭山動物園立体図鑑1」</a>(2007)の後、第２弾も計画されていたようですが実現しませんでした。<br />
+ユージンの「原色図鑑シリーズ」では、<a href="../../../../yujin/asahiyama/">「原色旭山動物園立体図鑑1」</a>(2007)の後、第２弾も計画されていたようですが実現しませんでした。<br />
 
 ### そしてケンエレファントへ
 

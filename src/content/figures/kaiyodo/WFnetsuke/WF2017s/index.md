@@ -50,6 +50,6 @@ topics:
 
 ### 関連フィギュア
 
-<a href="../../../kaiyodo_Capsule/shimannto">四万十根付</a><br />
+<a href="../../capsule/shimannto/">四万十根付</a><br />
 <a href="../WF2017w">海洋堂所属原型師オリジナル根付</a><br />
 <a href="../../rokappa">海洋堂かっぱ館限定　老河伯</a><br />

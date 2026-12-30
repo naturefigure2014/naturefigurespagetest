@@ -30,14 +30,14 @@ topics:
       ワイルドラッシュのネコちゃんたちと。 これまでにもトラフィギュアはいくつかありましたが、実はベンガルトラは初めて。
   - title: ""
     images:
-      - "reddata001.jpg"
-      - "zoorasia020.jpg"
+      - "../../../shokugann/reddataanimals/006/reddata001.jpg"
+      - "../../../lunch/zoorasia/008/zoorasia020.jpg"
     comment: |
       レッド・データ・アニマルズ(2000)はアムールトラ、ズーラシアランチ(2004)はスマトラトラ。 今回のベンガルトラの縞模様は、他のトラに比べて少なめであることが分かります。
   - title: ""
     images:
-      - "asahiyama1_019.jpg"
-      - "tennoji018.jpg"
+      - "../../../capsule/asahiyama/asahiyama1/img/asahiyama1_019.jpg"
+      - "../../../capsule/tennoji/002/tennoji018.jpg"
     comment: |
       旭山カプセルズー(2007)・天王寺カプセルズー(2018)はどちらもアムールトラで、顔を強調した作りになっています。トラの全身が立体化されたのは19年ぶりなんですね。
 ---

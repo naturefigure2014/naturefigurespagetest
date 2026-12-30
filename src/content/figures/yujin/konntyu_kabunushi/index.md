@@ -35,5 +35,5 @@ collectionImage: "img/kabunushi001.jpg"
 <a href="../konntyu1">昆虫図鑑１</a><br />
 <a href="../konntyu1_kai">昆虫図鑑１【改訂増補版】</a><br />
 <a href="../konntyu2">昆虫図鑑２</a><br />
-<a href="../konntyu3/index.html">昆虫図鑑３</a><br />
+<a href="../konntyu3/">昆虫図鑑３</a><br />
 <a href="../konntyu4">昆虫図鑑４</a><br />

@@ -39,7 +39,7 @@ topics:
 <a href="http://kitan.jp/products/moriguchiosamu_cat" target="_blank">
 公式サイト</a><br />
 【概要】<br />
-かつて「<a href="../../../ntc/mono/neko">ネイチャーテクニカラーMONO</a>」として森口さんのネコを販売したキタンから、<a href="http://kitan.jp/products/products_cat/art-in-the-pocket" target="_blank">「ART
+かつて「<a href="../../../ikimon/mono/neko/">ネイチャーテクニカラーMONO</a>」として森口さんのネコを販売したキタンから、<a href="http://kitan.jp/products/products_cat/art-in-the-pocket" target="_blank">「ART
 IN THE POCKET」シリーズ</a>として新たにネコのフィギュアが発売。<br />
 このシリーズ、<a href="http://kitan.jp/blog/2019/01/29/14406" target="_blank">公式サイト</a>によると『「ART」「MANGA」「HISTORY」の３つの要素を軸に、こだわりの高品質フィギュアラインとして“ポケットに入る小さなアート”をコンセプトにした新シリーズ』とのこと。<br />
 フィギュア自体は<a href="http://www7a.biglobe.ne.jp/~sculptor/index.html" target="_blank">森口さんの公式ページ</a>や、各種イベントで販売しているガレージキットの原型をそのまま縮小しているようです（分割法は違う）。<br />

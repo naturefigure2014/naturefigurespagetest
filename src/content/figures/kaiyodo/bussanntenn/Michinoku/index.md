@@ -43,7 +43,7 @@ collectionImage: "img/michinoku028.jpg"
 resources:
   guide:
     images:
-      - "img/michinokubook2.jpg"
+      - "../img/michinokubook2.jpg"
       - "../img/michinokubook1.jpg"
   package:
     images:

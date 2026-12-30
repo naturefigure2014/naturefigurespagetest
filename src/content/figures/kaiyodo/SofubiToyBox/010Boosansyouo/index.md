@@ -33,7 +33,7 @@ topics:
       - "img/oosannsyouuoB003.jpg"
       - "img/oosannsyouuoB001.jpg"
       - "img/oosannsyouuoB002.jpg"
-      - "img/furuta002.jpg"
+      - "../../../sculptors/FurutaGoro/_legacy/furuta002.jpg"
     comment: |
       こちらはオリジナル版(ホネホネサミット2017で撮影)。 このサイズもいつか販売してほしいな。
 ---

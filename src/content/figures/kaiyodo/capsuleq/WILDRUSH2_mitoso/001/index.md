@@ -7,6 +7,6 @@ figureId: "001"
 species: ""
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-figureTopImage: "WR2_010.jpg"
-coverImage: "WR2_010.jpg"
+figureTopImage: "../../WILDRUSH2/001/WR2_010.jpg"
+coverImage: "../../WILDRUSH2/001/WR2_010.jpg"
 ---

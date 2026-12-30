@@ -50,7 +50,7 @@ relatedPostEmbed: |
 
 本作は2021年の企画展「超サメ展」に合わせて販売開始されたと思われます。
 アクアワールドで販売されたリアル系フィギュアの限定ガチャと言えば、かつては海洋堂製品がありました。
-「<a href="../../../aqua/zuroku/zuroku1">日本水族館立体生物図鑑1</a>」（2007)、「<a href="../../../aqua/zuroku/zuroku2">2</a>」(2008）では、アクアワールド大洗の名前がプリントされたボトルキャップ、「<a href="../../../aqua/AQUARIUMFIGURECOLLECTION/aquarium_of_japan">日本の水族館</a>」（2015）では、同水族館限定でシロワニが混入しました。
+「<a href="../../kaiyodo/aquatales/zuroku/zuroku1/">日本水族館立体生物図鑑1</a>」（2007)、「<a href="../../kaiyodo/aquatales/zuroku/zuroku2/">2</a>」(2008）では、アクアワールド大洗の名前がプリントされたボトルキャップ、「<a href="../../kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan/">日本の水族館</a>」（2015）では、同水族館限定でシロワニが混入しました。
 <br />
 本作はこれらに替わり、より同館のコンセプトに特化したラインナップとなっています。<br />
 

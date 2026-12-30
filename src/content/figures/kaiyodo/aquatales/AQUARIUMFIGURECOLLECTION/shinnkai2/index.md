@@ -70,11 +70,11 @@ resources:
 
 ### 次回作？
 <br />
-2018年に<a href="../../../blog/blog20170807.html">海の主役たち</a>が発表されましたが、販売元が違うので続編ではありません。<br />
-（株）コトノネから販売される新作としては<a href="../aquarium_of_japan_2019/index.html">「日本の水族館」台座付き版</a>となりました。<br />
+2018年に<a href="../../../../../blog/2017/2017-08-07/">海の主役たち</a>が発表されましたが、販売元が違うので続編ではありません。<br />
+（株）コトノネから販売される新作としては<a href="../aquarium_of_japan_2019/">「日本の水族館」台座付き版</a>となりました。<br />
 <br />
 関連シリーズ：<br />
 <a href="../../miu1">深海生物(Deep Odyssey1)</a>、<a href="../../miu2">深海生物2(Deep Odyssey
 2)</a>、<a href="../../zuroku/deep_sea_life">深海生物（カプセルアクアリウム）</a>、<a href="../shinnkai">深海生物（２０１６）</a><br />
 近年の特別展限定ガチャ：<br />
-<a href="../../../kaiyodo_Capsule/uchuhenochosen">宇宙への挑戦</a>（２０１４）、<a href="../../../kaiyodo_Capsule/seimeishinnka">生命進化立体図鑑</a>（２０１５）、<a href="../../../kaiyodo_Capsule/kyoryuhaku2016">恐竜博</a>（２０１６）<br />
+<a href="../../../capsule/uchuhenochosen/">宇宙への挑戦</a>（２０１４）、<a href="../../../capsule/seimeishinnka/">生命進化立体図鑑</a>（２０１５）、<a href="../../../capsule/kyoryuhaku2016/">恐竜博</a>（２０１６）<br />

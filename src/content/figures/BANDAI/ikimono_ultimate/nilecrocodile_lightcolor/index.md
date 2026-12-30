@@ -40,7 +40,7 @@ topics:
       ガシャポンブログによると、しんぜんさんのナイルワニのキットをイベントで見かけたことをきっかけに、本作の開発が始まったそうです。
   - title: ""
     images:
-      - "img/blog20181202_032.jpg"
+      - "../../../sculptors/SHINZEN/2018nilecrocodile/img/blog20181202_032.jpg"
     comment: |
       バンダイのナイルワニは見送りました。まだキットを組み立ててないので。 pic.twitter.com/eaxGNG4OVG— いっちー@ﾈｲﾁｬｰﾌｨｷﾞｭｱ (@aquarium_ninja) June 1, 2022
   - title: ""

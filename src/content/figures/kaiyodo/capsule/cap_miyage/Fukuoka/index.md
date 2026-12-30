@@ -60,7 +60,7 @@ resources:
 
 ### 関連フィギュア
 <br />
-<a href="../../../kaiyodo_syokugann/bussanntenn/Kyusyu">
+<a href="../../../bussanntenn/Kyusyu/">
 [フィギュア版]九州物産展</a><br />
 <a href="../Kyusyu">九州フィギュアみやげ</a><br />
 

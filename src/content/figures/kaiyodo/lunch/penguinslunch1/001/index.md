@@ -22,8 +22,8 @@ topics:
     images:
       - "penguin008.jpg"
       - "penguin009.jpg"
-      - "penguin022.jpg"
-      - "penguin023.jpg"
+      - "../002/penguin022.jpg"
+      - "../002/penguin023.jpg"
     comment: |
       原型製作：松村しのぶ
 ---

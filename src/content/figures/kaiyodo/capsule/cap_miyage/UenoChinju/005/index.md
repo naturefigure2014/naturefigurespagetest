@@ -15,13 +15,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "chinju1_012.jpg"
-coverImage: "chinju1_012.jpg"
+figureTopImage: "../../../../capsuleq/chinnzyu1/004/chinju1_012.jpg"
+coverImage: "../../../../capsuleq/chinnzyu1/004/chinju1_012.jpg"
 topics:
   - title: ""
     images:
-      - "chinju1_012.jpg"
-      - "chinju1_013.jpg"
+      - "../../../../capsuleq/chinnzyu1/004/chinju1_012.jpg"
+      - "../../../../capsuleq/chinnzyu1/004/chinju1_013.jpg"
     comment: |
       原型制作：菅谷中
 ---

@@ -42,5 +42,5 @@ topics:
       リペイントしたもの。 ホウセキカナヘビをモデルにしましたが、やりすぎた・・・。
   - title: ""
     images:
-      - "saizen020.jpg"
+      - "../../../../../works/dinotales_repaint/014/saizen020.jpg"
 ---

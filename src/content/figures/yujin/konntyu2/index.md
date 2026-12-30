@@ -60,4 +60,4 @@ resources:
 
 ### 次回作
 
-<a href="../konntyu1_kai/index.html">原色日本昆虫図鑑1【改訂増補版】</a><br />
+<a href="../konntyu1_kai/">原色日本昆虫図鑑1【改訂増補版】</a><br />

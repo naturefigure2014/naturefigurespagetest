@@ -30,7 +30,7 @@ topics:
       個人的お気に入りポイントは頭の向き。 よくあるヘラクレスフィギュアは「背中のツノ」と「頭のツノ」が平行になっていますが、コイツは腹が浮いているので頭を下に向けてツノがガパっと開いています。 このVラインが美しい。
   - title: ""
     images:
-      - "anima_chocoq_book_012.jpg"
+      - "../../../animatales/chocoq_zassi/img/anima_chocoq_book_012.jpg"
     comment: |
       海洋堂のヘラクレスは超・久しぶり。小学二年生2002年6月号に付属した「Wonder Figure Collection」（2002・木下さん）以来。
   - title: "展示作品"

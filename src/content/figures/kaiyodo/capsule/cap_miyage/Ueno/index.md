@@ -56,7 +56,7 @@ resources:
 ### 関連フィギュア
 <br />
 <a href="../../kokuritsu_capsule">国立科学博物館カプセルミュージアム</a><br />
-<a href="../../../kaiyodo_Kit_Prepaint/kahaku_official">
+<a href="../../../kahaku_official/">
 科博所蔵品再現モデル</a><br />
 <a href="../../koukogaku1">考古学ミニチュア</a><br />
 <a href="../UenoChinju">上野珍獣動物園</a><br />

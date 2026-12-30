@@ -54,7 +54,7 @@ JR九州エージェンシー３０周年記念としてリリースされまし
 
 ### 関連フィギュア
 <br />
-<a href="../../../kaiyodo_syokugann/bussanntenn/Kyusyu">
+<a href="../../../bussanntenn/Kyusyu/">
 [フィギュア版]九州物産展</a><br />
 <a href="../Fukuoka">福岡フィギュアみやげ</a><br />
 

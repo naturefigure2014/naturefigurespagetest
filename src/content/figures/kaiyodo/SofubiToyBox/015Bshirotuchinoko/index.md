@@ -39,8 +39,8 @@ topics:
       ようやくそろった3種。口内、目、舌はそれぞれ違った塗装になっています。 しかしこう見てみると、やはり蛇というよりは脚が退化したトカゲに近いように見えますね。 Wikipediaではアオジタトカゲが正体の仮説のひとつとして挙げられています。
   - title: ""
     images:
-      - "img/anima_classic057.jpg"
-      - "img/syutenn064.jpg"
+      - "../../animatales/chocoegg_classic/025/anima_classic057.jpg"
+      - "../../animatales/syutenn/030/syutenn064.jpg"
     comment: |
       さて海洋堂のツチノコといえばチョコエッグ。チョコエッグ・クラシックのツチノコはアルビノとして黄色の柄でした。 シロヘビと言えば週天では岩国のシロヘビ（アオダイショウのアルビノ）がラインナップ。
 ---

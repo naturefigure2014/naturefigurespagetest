@@ -41,4 +41,4 @@ resources:
 			ティラノサウルスとゼロ戦のみ、パッケージが変わって1350円で再販されました。<br />
 			<br />
 			■関連フィギュア<br />
-			<a href="../../kaiyodo_Capsule/kokuritsu_capsule">国立科学博物館カプセルミュージアム</a>
+			<a href="../capsule/kokuritsu_capsule/">国立科学博物館カプセルミュージアム</a>

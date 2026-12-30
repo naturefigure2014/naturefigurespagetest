@@ -120,7 +120,7 @@ topics:
 彩色：田中寛晃（C.S.Model Design）<br />
 公式サイト：<a href="https://gashapon.jp/dangomushi/special/giraffe_stag_beet/" target="_blank">コチラ</a><br />
 「いきもの大図鑑プレミアム」から「<a href="../hercules">ヘラクレスオオカブト</a>」に続き、世界最長のクワガタ、ギラファノコギリクワガタが登場。<br />
-本作の発表と予約開始が、「<a href="../hercules_advance">アドバンス版ヘラクレス</a>」の予約販売と同時ということもあり、５ちゃんでは「またすぐにアドバンス版が出るのでは？」という声もありました。<br />
+本作の発表と予約開始が、「<a href="../../ikimono_advance/hercules_advance/">アドバンス版ヘラクレス</a>」の予約販売と同時ということもあり、５ちゃんでは「またすぐにアドバンス版が出るのでは？」という声もありました。<br />
 とはいえ、そんなものは待ってられないので今回も迷わず購入です。<br />
 
 ### 7,700円のガチャ
@@ -131,5 +131,5 @@ topics:
 
 ### フル可動ギラファ
 
-似たような仕様の製品として、<a href="../../kaiyodo_Kit_Prepaint/REVOGEO/007Giraffa">海洋堂の「リボジオ」のギラファ</a>が記憶に新しいですね。<br />
+似たような仕様の製品として、<a href="../../../kaiyodo/REVOGEO/007Giraffa/">海洋堂の「リボジオ」のギラファ</a>が記憶に新しいですね。<br />
 本作との比較はページ下部参照。<br />

@@ -98,7 +98,7 @@ CTスキャン：株式会社JMC<br />
 公式サイト：<a href="https://gashapon.jp/dangomushi/special/birgus_latro/" target="_blank">コチラ</a><br />
 いきもの大図鑑プレミアムからフル可動ヤシガニが登場しました。<br />
 甲殻類は可動フィギュアと相性がよく、今回は可動箇所が60箇所もあります。<br />
-海洋堂の<a href="../../kaiyodo_Kit_Prepaint/REVOGEO/002Akategani">リボジオ「アカテガニ」</a>は、ポーズ固定のためにあえて可動箇所を減らしていましたが、こちらは正反対のコンセプトと言えます。<br />
+海洋堂の<a href="../../../kaiyodo/REVOGEO/002Akategani/">リボジオ「アカテガニ」</a>は、ポーズ固定のためにあえて可動箇所を減らしていましたが、こちらは正反対のコンセプトと言えます。<br />
 
 ### 制作協力
 

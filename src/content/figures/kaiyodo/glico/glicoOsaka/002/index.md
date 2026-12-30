@@ -43,7 +43,7 @@ topics:
       ちなみに、「青春の塔」は、後に海洋堂から改めてフィギュア化されています。
   - title: ""
     images:
-      - "TaroAPC2_005.jpg"
+      - "../../../capsule/OkamotoTaro/artpiececollection2/002/TaroAPC2_005.jpg"
     comment: |
       01.太陽の塔の半分くらいのスケール。 ※画像はシークレットの太陽の塔。 本作では15種のラインナップのうち、３つに太陽の塔を含んでいるのだ。
   - title: ""

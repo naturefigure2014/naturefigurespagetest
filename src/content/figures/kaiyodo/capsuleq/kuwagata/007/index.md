@@ -30,7 +30,7 @@ topics:
       チョコQ日本の動物７ではオオクワのさなぎもいましたね。
   - title: ""
     images:
-      - "ani_jap7_013.jpg"
+      - "../../../animatales/anima_jap7/S04b/ani_jap7_013.jpg"
     comment: |
       
 ---

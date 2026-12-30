@@ -40,5 +40,5 @@ collectionImage: "img/GiantDinosaurs_SpecialFigureBOX018.jpg"
 ### 関連フィギュア
 
 <a href="../GiantDinosaurs">ジャイアント・ダイナソー カプセルフィギュア</a><br />
-<a href="../../kaiyodo_Kit_Prepaint/patagotitan/index.html">
+<a href="../../patagotitan/">
 パタゴティタン・マヨルム 骨格レリーフフィギュア</a><br />

@@ -77,4 +77,4 @@ resources:
 
 ### 直後の出来事②
 
-この後、同時期に発表・発売されたのが、<a href="../../kaiyodo_syokugann/zoorasia">ズーラシアランチ</a>（3/27園内、4/10一般）、<a href="../../aqua/enosui/enosui1">新江ノ島水族館への誘い(</a>4/5)、<a href="../../kaiyodo_syokugann/birdtales1">バードテイルズ</a>(4/18?)の3種。結局、日本の動物９弾が発表されたのは、7月の東京キャラクターショーでした。<br />
+この後、同時期に発表・発売されたのが、<a href="../../lunch/zoorasia/">ズーラシアランチ</a>（3/27園内、4/10一般）、<a href="../../aquatales/enosui/enosui1/">新江ノ島水族館への誘い(</a>4/5)、<a href="../../birdtales/birdtales1/">バードテイルズ</a>(4/18?)の3種。結局、日本の動物９弾が発表されたのは、7月の東京キャラクターショーでした。<br />

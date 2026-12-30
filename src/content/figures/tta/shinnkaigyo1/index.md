@@ -30,7 +30,7 @@ coverImage: "img/shinnkai012.jpg"
 collectionImage: "img/shinnkai012.jpg"
 resources:
   guide:
-    image: "aqua/AQUARIUMFIGURECOLLECTION/shinnkai/img/shinnkai1book.jpg"
+    image: "../../kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai/img/shinnkai1book.jpg"
 ---
 
 ### 概要

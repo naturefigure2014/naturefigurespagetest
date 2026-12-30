@@ -97,8 +97,8 @@ topics:
       ジャクソンカメレオンはケニアなど、アフリカ大陸側に生息します。 海を隔てて生息し、本来出会わない2種。 勝負！
   - title: ""
     images:
-      - "img/kamereon001.jpg"
-      - "img/kamereon002.jpg"
+      - "../../../works/PAINTTRY03/img/kamereon001.jpg"
+      - "../../../works/PAINTTRY03/img/kamereon002.jpg"
     comment: |
       こちらは守亜さんのキットを塗装したもの。詳細はコチラ。
 relatedPostEmbed: |

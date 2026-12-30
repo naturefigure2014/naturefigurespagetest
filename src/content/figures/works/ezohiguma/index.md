@@ -30,4 +30,4 @@ topics:
       - "img/ezohiguma004.jpg"
 ---
 
-<a href="../../anima/anima_japVI">日本の動物Ⅵ</a>のエゾヒグマを改造。合わせ目消しと再塗装。<a href="http://www.capsuleq.in/m/catalog/2014_6.20nihon6/YV4O7869.jpg">塗装見本</a>とは少し違ったカラーにしてみました。アニマテイルズは素材がたくさんあるので、これからも挑戦していきましょう。<br />
+<a href="../../kaiyodo/animatales/anima_japVI/">日本の動物Ⅵ</a>のエゾヒグマを改造。合わせ目消しと再塗装。<a href="http://www.capsuleq.in/m/catalog/2014_6.20nihon6/YV4O7869.jpg">塗装見本</a>とは少し違ったカラーにしてみました。アニマテイルズは素材がたくさんあるので、これからも挑戦していきましょう。<br />

@@ -26,13 +26,13 @@ topics:
 - title: 展示作品
   images:
   - blog20240915_095.jpg
-  comment: '出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
+  comment: '出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024/2024-09-17/)
 
     '
 - title: 展示作品
   images:
   - /images/blog/5e84fb22531fb5ca0d097c657f7940184d0525f6e0a64c06be6545e8f67fcfca.webp
-  comment: '出典：[海洋堂ホビー館四万十：「海洋堂の軌跡」編](/test/blog/2024-08-20/)
+  comment: '出典：[海洋堂ホビー館四万十：「海洋堂の軌跡」編](/test/blog/2024/2024-08-20/)
 
     '
 - title: 展示作品

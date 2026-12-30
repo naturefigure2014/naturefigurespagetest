@@ -41,12 +41,12 @@ resources:
 topics:
   - title: "ディスプレイPOP"
     images:
-      - "img/capqanima7dp1.jpg"
-      - "img/capqanima7dp2.jpg"
+      - "009/capqanima7dp1.jpg"
+      - "009/capqanima7dp2.jpg"
 ---
 
 販売開始時期：2014年9月　価格：300円　造形企画制作：海洋堂　原型制作：松村しのぶ<br />
 「密林に光るヤマネコの目」ヤマネコをはじめ多数の固有種が棲む島々<br />
 <a href="../anima_japII">日本の動物II</a>が沖縄本島を含む沖縄諸島だったのに対し、今回はさらに南の南西諸島の動物たちがテーマ。おなじみのヤマネコやハコガメに加えて蛾やダンゴ虫などマニアックなラインナップ。発売当時、評判の良い弾でした。シークレットが変わりましたがまた妖怪でした。<br />
 カプセルQ日本の動物シリーズ：<br />
-<a href="../anima_japI/index.html">I 東北/北限のサル</a>、<a href="../anima_japII/index.html">II 沖縄奄美/やんばるの森</a>、<a href="../anima_japIII/index.html">III 東京/巨大都市と離島</a>、<a href="../anima_japIV/index.html">IV 四国/最後の清流の郷</a>、<a href="../anima_japV/index.html">V 琵琶湖/母なる古代湖</a>、<a href="../anima_japVI/index.html">VI 北海道/蝦夷地の哺乳類</a>、VII 八重山諸島/ヤマネコの島、<a href="../anima_japVIII/index.html">VIII 日本アルプス／雷鳥の棲む岳</a>、<a href="../anima_japEX/index.html">別巻 外来生物/新たな仲間たち</a>
+<a href="../anima_japI/">I 東北/北限のサル</a>、<a href="../anima_japII/">II 沖縄奄美/やんばるの森</a>、<a href="../anima_japIII/">III 東京/巨大都市と離島</a>、<a href="../anima_japIV/">IV 四国/最後の清流の郷</a>、<a href="../anima_japV/">V 琵琶湖/母なる古代湖</a>、<a href="../anima_japVI/">VI 北海道/蝦夷地の哺乳類</a>、VII 八重山諸島/ヤマネコの島、<a href="../anima_japVIII/">VIII 日本アルプス／雷鳥の棲む岳</a>、<a href="../anima_japEX/">別巻 外来生物/新たな仲間たち</a>

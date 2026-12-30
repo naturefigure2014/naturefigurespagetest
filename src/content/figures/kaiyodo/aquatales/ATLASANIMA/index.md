@@ -44,7 +44,7 @@ resources:
       - "img/atlasanimabook1.jpg"
       - "img/atlasanimabook2.jpg"
   capsule:
-    image: "enosui/enosui2/img/enosui2cap.jpg"
+    image: "../enosui/enosui2/img/enosui2cap.jpg"
 ---
 
 ### 概要

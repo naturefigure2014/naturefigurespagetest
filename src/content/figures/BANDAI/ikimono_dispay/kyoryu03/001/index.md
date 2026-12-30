@@ -44,5 +44,5 @@ topics:
       しんぜんさんの他のアロサウルスとして、手のひらガレージキットの胸像を持っています。
   - title: ""
     images:
-      - "tenohira001.jpg"
+      - "../../../../sculptors/SHINZEN/2003tenohiraallo/img/tenohira001.jpg"
 ---

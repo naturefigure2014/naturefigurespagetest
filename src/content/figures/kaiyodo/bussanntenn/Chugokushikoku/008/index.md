@@ -17,13 +17,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "bussanntenn053.jpg"
-coverImage: "bussanntenn053.jpg"
+figureTopImage: "../../img/bussanntenn053.jpg"
+coverImage: "../../img/bussanntenn053.jpg"
 topics:
   - title: ""
     images:
-      - "bussanntenn053.jpg"
-      - "bussanntenn054.jpg"
+      - "../../img/bussanntenn053.jpg"
+      - "../../img/bussanntenn054.jpg"
     comment: |
       原型制作：山本聖士 フグを「福」につながる「ふく」と呼び、フグの皮を使った提灯（ちょうちん）を縁起物としています。 トラフグ以外にも、シマフグやハコフグで作ることもあるようです。 フィギュアはトラフグのちょうちん。 同じく下関の民芸品であるフグ形の土鈴（どれい）も付属。
 ---

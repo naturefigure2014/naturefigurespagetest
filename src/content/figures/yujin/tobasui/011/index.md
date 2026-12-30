@@ -24,5 +24,5 @@ topics:
       ↓海水魚図鑑1
   - title: ""
     images:
-      - "genn_kaisuigyo1_007.jpg"
+      - "../../kaisuigyo1/010/genn_kaisuigyo1_007.jpg"
 ---

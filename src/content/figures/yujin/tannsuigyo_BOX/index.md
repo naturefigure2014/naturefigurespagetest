@@ -7,7 +7,6 @@ relatedTitles:
   - yujin/tannsuigyo2
   - yujin/tannsuigyo1_kai
   - yujin/tannsuigyo2_kai
-titleId: yujin/tannsuigyo2_BOX
 kind: series
 maker: "ユージン"
 figureIds:

@@ -73,12 +73,12 @@ SEASON２はワンフェス2017夏で公開されました。<br />
 
 ### 次作
 <br />
-<a href="../Osaka/index.html">大阪フィギュアみやげ</a><br />
+<a href="../Osaka/">大阪フィギュアみやげ</a><br />
 
 ### 関連作品
 <br />
-<a href="../../../kaiyodo_syokugann/bussanntenn/Chugokushikoku">
+<a href="../../../bussanntenn/Chugokushikoku/">
 [フィギュア版]中国四国物産展</a>(2007)<br />
-<a href="../../../kaiyodo_syokugann/sakamotoryoma">坂本龍馬 -その軌生涯の軌跡-</a>(2010)<br />
+<a href="../../../shokugann/sakamotoryoma/">坂本龍馬 -その軌生涯の軌跡-</a>(2010)<br />
 <a href="../../shimannto">四万十根付</a>(2013)<br />
-<a href="../../../kaiyodo_Kit_Prepaint/nitarikuzira">砂浜美術館</a>(2013)<br />
+<a href="../../../nitarikuzira/">砂浜美術館</a>(2013)<br />

@@ -28,7 +28,7 @@ topics:
   - title: ""
     images:
       - "img/tyrannoC007.jpg"
-      - "img/tyranno_old.jpg"
+      - "../../../sculptors/MatsumuraShinobu/img/tyranno_old.jpg"
     comment: |
       クラシックカラーとは、ブリアン画のカラーリングのこと。ブリアン画は図鑑などの模写で多用されており、かつてのちびっ子たちはティラノサウルスといえばこのカラー・・・ということなのでしょう。 右は松村さんによるブリアン画ティラノ。頭が赤いのが特徴。
   - title: ""

@@ -33,4 +33,4 @@ resources:
 			原型師の記載はありません。<br />
 			<br />
 			■関連フィギュア<br />
-			<a href="../../SouvenirOfNippon/kumadori">日本のお土産 歌舞伎 隈取り根付</a><br />
+			<a href="../../capsule/SouvenirOfNippon/kumadori/">日本のお土産 歌舞伎 隈取り根付</a><br />

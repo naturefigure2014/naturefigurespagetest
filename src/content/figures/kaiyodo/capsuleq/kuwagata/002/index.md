@@ -26,7 +26,7 @@ topics:
       チョコQ日本の動物11では「エゾ型」がラインナップされていました。
   - title: ""
     images:
-      - "ani_jap11_026.jpg"
+      - "../../../animatales/anima_jap11/013/ani_jap11_026.jpg"
     comment: |
       
 ---

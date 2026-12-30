@@ -54,9 +54,9 @@ resources:
 
 ### 初版からの変更点
 
-フィギュア本体の刻印や、解説書の変更点は<a href="../noj1/index.html#11">前回と同じ</a>。			<br />
+フィギュア本体の刻印や、解説書の変更点は<a href="../noj1/">前回と同じ</a>。			<br />
 
 ### 関連フィギュア
 
-<a href="../noj1/index.html">日本のいきもの01</a><br />
-<a href="../noj2/index.html">日本のいきもの02</a><br />
+<a href="../noj1/">日本のいきもの01</a><br />
+<a href="../noj2/">日本のいきもの02</a><br />

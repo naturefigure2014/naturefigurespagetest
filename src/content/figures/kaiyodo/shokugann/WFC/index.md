@@ -22,5 +22,5 @@ collectionImage: "003/anima_chocoq_book_012.jpg"
 ---
 
 「小学二年生」2002年4月～6月号に「ワンダーフィギュアコレクション」としてネイチャーフィギュアが連続で付属しました。<br />
-タイミング的には「<a href="../../anima/syutenn">週刊日本の天然記念物</a>」が販売開始した頃です。<br />
-また、翌年2003年には<a href="../../anima/chocoq_zassi/index.html">4誌同時にアニマテイルズが付属しました</a>。<br />
+タイミング的には「<a href="../../animatales/syutenn/">週刊日本の天然記念物</a>」が販売開始した頃です。<br />
+また、翌年2003年には<a href="../../animatales/chocoq_zassi/">4誌同時にアニマテイルズが付属しました</a>。<br />

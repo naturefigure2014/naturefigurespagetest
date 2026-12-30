@@ -46,4 +46,4 @@ RUSH 74回より）。<br />
 <br />
 <a href="../../masterarts/matsumura/img/matsumura062.jpg">大サイズ完成品</a><br />
 小サイズポリストーン製<br />
-<a href="../../kaiyodo_Capsule/dragonfigure">カプセルサイズPVC製</a>組み立て式<br />
+<a href="../../capsule/dragonfigure/">カプセルサイズPVC製</a>組み立て式<br />

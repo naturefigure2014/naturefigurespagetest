@@ -30,15 +30,15 @@ freetag:
     value: "(株)ケンエレファント"
   - label: "造形・企画制作"
     value: "海洋堂"
-coverImage: "img/chinju1_009.jpg"
-collectionImage: "img/chinju1_009.jpg"
+coverImage: "../../../capsuleq/chinnzyu1/001/chinju1_009.jpg"
+collectionImage: "../../../capsuleq/chinnzyu1/001/chinju1_009.jpg"
 resources:
   guide:
-    image: "img/uenochinjubook.jpg"
+    image: "../img/uenochinjubook.jpg"
 ---
 
 ### 概要
 <br />
 販売場所：上野駅など　販売開始時期：2017年6月24日　価格：400円<br />
 企画制作・発売元：(株)ケンエレファント　造形・企画制作：海洋堂<br />
-上野動物園で見られる動物たちのシリーズ・・・、なんですが、ラインナップはカプセルQミュージアム「<a href="../../CapQ/chinnzyu1">珍獣動物園</a>」にソフビトイボックスのパンダの縮小版を追加しただけ。<br />
+上野動物園で見られる動物たちのシリーズ・・・、なんですが、ラインナップはカプセルQミュージアム「<a href="../../../capsuleq/chinnzyu1/">珍獣動物園</a>」にソフビトイボックスのパンダの縮小版を追加しただけ。<br />

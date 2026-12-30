@@ -17,13 +17,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "bussanntenn032.jpg"
-coverImage: "bussanntenn032.jpg"
+figureTopImage: "../../img/bussanntenn032.jpg"
+coverImage: "../../img/bussanntenn032.jpg"
 topics:
   - title: ""
     images:
-      - "bussanntenn032.jpg"
-      - "bussanntenn033.jpg"
+      - "../../img/bussanntenn032.jpg"
+      - "../../img/bussanntenn033.jpg"
     comment: |
       原型制作：松村しのぶ 青森県下北半島に生息するニホンザルは、地球上で最も北に住むサル。 寒さ対策のため、体毛はもふもふ。 フィギュアは親子で立体化。北限のサルとしては「週刊日本の天然記念物」や「カプセルQ」でも立体化されています。
 ---

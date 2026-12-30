@@ -46,7 +46,7 @@ topics:
       フィギュアも会場の復元骨格と同じく、対決シーンになっています。
   - title: ""
     images:
-      - "Gorgosaurus008.jpg"
+      - "../../../dinotales/dinotales_gorgosaurus/img/Gorgosaurus008.jpg"
     comment: |
       海洋堂製ゴルゴサウルスといえば、名作「ゴルゴサウルス胸像」(2001)。 今回、久々のゴルゴサウルスフィギュアです。
 ---

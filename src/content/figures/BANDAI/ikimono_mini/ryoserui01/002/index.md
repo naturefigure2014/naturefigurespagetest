@@ -32,6 +32,6 @@ topics:
       そういえば、昔アクリジョンと守亜さんのアマガエルがセットになった「ペイントトライ」というモノがありました。 こちらも、葉っぱに乗ったアマガエル。
   - title: ""
     images:
-      - "amagaeru_pnt012.jpg"
-      - "amagaeru_pnt013.jpg"
+      - "../../../../works/PAINTTRY03/img/amagaeru_pnt012.jpg"
+      - "../../../../works/PAINTTRY03/img/amagaeru_pnt013.jpg"
 ---

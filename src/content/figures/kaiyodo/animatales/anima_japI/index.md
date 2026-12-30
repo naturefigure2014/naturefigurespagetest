@@ -47,7 +47,7 @@ resources:
 topics:
   - title: "ディスプレイPOP"
     images:
-      - "img/capqanima1dp.jpg"
+      - "013/capqanima1dp.jpg"
 ---
 
 【海洋堂カプセルQミュージアム　日本の動物コレクション　１：東北/北限のサル】<br />
@@ -58,4 +58,4 @@ topics:
 カプセルQシリーズにおける日本の動物シリーズはこれまでと違い、テーマを持ったラインナップとなっています。第1弾はニホンザルを入れるためなのか、東北からスタート。<br />
 <br />
 カプセルQ日本の動物シリーズ：<br />
-I 東北/北限のサル、<a href="../anima_japII/index.html">II 沖縄奄美/やんばるの森</a>、<a href="../anima_japIII/index.html">III 東京/巨大都市と離島</a>、<a href="../anima_japIV/index.html">IV 四国/最後の清流の郷</a>、<a href="../anima_japV/index.html">V 琵琶湖/母なる古代湖</a>、<a href="../anima_japVI/index.html">VI 北海道/蝦夷地の哺乳類</a>、<a href="../anima_japVII/index.html">VII 八重山諸島/ヤマネコの島</a>、<a href="../anima_japVIII/index.html">VIII 日本アルプス／雷鳥の棲む岳</a>、<a href="../anima_japEX/index.html">別巻 外来生物/新たな仲間たち</a>
+I 東北/北限のサル、<a href="../anima_japII/">II 沖縄奄美/やんばるの森</a>、<a href="../anima_japIII/">III 東京/巨大都市と離島</a>、<a href="../anima_japIV/">IV 四国/最後の清流の郷</a>、<a href="../anima_japV/">V 琵琶湖/母なる古代湖</a>、<a href="../anima_japVI/">VI 北海道/蝦夷地の哺乳類</a>、<a href="../anima_japVII/">VII 八重山諸島/ヤマネコの島</a>、<a href="../anima_japVIII/">VIII 日本アルプス／雷鳥の棲む岳</a>、<a href="../anima_japEX/">別巻 外来生物/新たな仲間たち</a>

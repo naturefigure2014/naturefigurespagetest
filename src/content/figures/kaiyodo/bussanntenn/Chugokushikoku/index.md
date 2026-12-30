@@ -42,10 +42,10 @@ collectionImage: "img/chugokushikoku013.jpg"
 resources:
   guide:
     images:
-      - "img/chugokubook1.jpg"
+      - "../img/chugokubook1.jpg"
       - "../img/chugokubook2.jpg"
   package:
-    image: "img/chugokuhako.jpg"
+    image: "../img/chugokuhako.jpg"
 ---
 
 ### 概要
@@ -53,8 +53,8 @@ resources:
 販売開始：2007年1月　キャンペーン事務局：（株）ケンエレファント　造形企画制作：海洋堂<br />
 サッポロビールに付属した[フィギュア版]物産展シリーズ最後の弾。<br />
 最終作は中国・四国というなかなか広い範囲をテーマにしています。<br />
-残念ながら[フィギュア版]物産展シリーズで全国制覇することは出来ませんでしたが、同じくケンエレファント×海洋堂のタッグで、「<a href="../../../kaiyodo_Capsule/cap_miyage/Hokkaido1/index.html">北海道フィギュアみやげ</a>」(2012)を皮切りに「フィギュアみやげ」シリーズが始まります。<br />
+残念ながら[フィギュア版]物産展シリーズで全国制覇することは出来ませんでしたが、同じくケンエレファント×海洋堂のタッグで、「<a href="../../capsule/cap_miyage/Hokkaido1/">北海道フィギュアみやげ</a>」(2012)を皮切りに「フィギュアみやげ」シリーズが始まります。<br />
 
 ### 関連フィギュア
 <br />
-<a href="../../../kaiyodo_Capsule/cap_miyage/Kochi">高知フィギュアみやげ</a><br />
+<a href="../../capsule/cap_miyage/Kochi/">高知フィギュアみやげ</a><br />

@@ -49,4 +49,4 @@ collectionImage: "001/don010.jpg"
 ### 関連ページ
 
 <a href="../../books/kaiyodo_etc/susumekaiyodo">海洋堂大博覧会図録「進め海洋堂」</a><br />
-<a href="../../anima/chocoq_takashimaya">アメリカザリガニ（海洋堂大博覧会限定版）</a>
+<a href="../animatales/chocoq_takashimaya/">アメリカザリガニ（海洋堂大博覧会限定版）</a>

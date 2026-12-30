@@ -62,8 +62,8 @@ topics:
 ### 概要
 
 販売開始：2024年7月　販売元：ニュートラルコーポレーション　価格：4,950円　原型制作：吉良かずや　監修：福井県立恐竜博物館<br />
-「<a href="../../blog/blog20241214.html">巨大恐竜展</a>」で販売された限定フィギュア。<br />
-同時に販売されていた<a href="../../kaiyodo_Capsule/GiantDinosaurs">カプセルフィギュア</a>と同じ原型データを使用していますが、サイズが大きいため細かな部分まで再現されています。<br />
+「<a href="../../../blog/2024/2024-12-14/">巨大恐竜展</a>」で販売された限定フィギュア。<br />
+同時に販売されていた<a href="../capsule/GiantDinosaurs/">カプセルフィギュア</a>と同じ原型データを使用していますが、サイズが大きいため細かな部分まで再現されています。<br />
 
 ### ポリストーン製フィギュア
 
@@ -72,7 +72,7 @@ topics:
 
 ### 関連フィギュア
 
-<a href="../../kaiyodo_Capsule/GiantDinosaurs">ジャイアント・ダイナソー
+<a href="../capsule/GiantDinosaurs/">ジャイアント・ダイナソー
 カプセルフィギュア</a><br />
-<a href="../../kaiyodo_Capsule/GiantDinosaurs_SpecialFigureBOX/index.html">
+<a href="../capsule/GiantDinosaurs_SpecialFigureBOX/">
 スペシャルフィギュアボックス</a><br />

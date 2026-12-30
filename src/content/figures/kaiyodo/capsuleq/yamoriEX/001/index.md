@@ -29,7 +29,7 @@ topics:
       どっかで見たことあるカラーだなぁと思ったら、いにしえの「チョコエッグ」だ…。
   - title: ""
     images:
-      - "anima_pet1_022.jpg"
+      - "../../../animatales/anima_pet1/008/anima_pet1_022.jpg"
     comment: |
       
 ---

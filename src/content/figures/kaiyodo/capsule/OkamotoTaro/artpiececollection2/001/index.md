@@ -15,15 +15,15 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "TaroMP014.jpg"
-coverImage: "TaroMP014.jpg"
+figureTopImage: "../../masterpiece/001/TaroMP014.jpg"
+coverImage: "../../masterpiece/001/TaroMP014.jpg"
 themes:
   - "岡本太郎"
 topics:
   - title: ""
     images:
-      - "TaroMP014.jpg"
-      - "TaroMP015.jpg"
+      - "../../masterpiece/001/TaroMP014.jpg"
+      - "../../masterpiece/001/TaroMP015.jpg"
     comment: |
       原型制作：木下隆志 フィギュアは「傑作選」のもの。 最も有名な岡本太郎作品と言えましょう。 1970年の日本万国博覧会（EXPO'70・大阪万博）に制作され、現在でも万博記念公園に残されています。
   - title: ""

@@ -59,8 +59,8 @@ relatedPostEmbed: |
 かつての海洋堂スピリット、忘れないで欲しいところ。<br />
 <br />
 【関連フィギュア】<br />
-<a href="../../kaiyodo_syokugann/daiei">大英博物館 古代エジプトの遺産</a>(2003)<br />
-<a href="../../kaiyodo_Kit_Prepaint/Mummy_the_inside_story">
+<a href="../../daiei/">大英博物館 古代エジプトの遺産</a>(2003)<br />
+<a href="../../Mummy_the_inside_story/">
 大英博物館　バーチャルマミー</a>(2006)<br />
 <a href="../greece">大英博物館　古代ギリシャ展</a>(2011)<br />
-<a href="../CapQ/egypt">エジプトの秘宝１</a>(2015)<br />
+<a href="../../capsuleq/egypt/">エジプトの秘宝１</a>(2015)<br />

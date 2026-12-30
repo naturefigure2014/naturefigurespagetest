@@ -42,7 +42,7 @@ collectionImage: "img/hokkaido050.jpg"
 resources:
   guide:
     images:
-      - "img/hokkaidobook2.jpg"
+      - "../img/hokkaidobook2.jpg"
       - "../img/hokkaidobook1.jpg"
 ---
 

@@ -41,7 +41,7 @@ collectionImage: "img/kyusyu060.jpg"
 resources:
   guide:
     images:
-      - "img/kyusyubook1.jpg"
+      - "../img/kyusyubook1.jpg"
       - "../img/kyusyubook2.jpg"
 ---
 
@@ -57,6 +57,6 @@ resources:
 
 ### 関連フィギュア
 <br />
-<a href="../../../kaiyodo_Capsule/kumamoto_kiko">くまもとカプセル紀行</a><br />
-<a href="../../../kaiyodo_Capsule/cap_miyage/Fukuoka">福岡フィギュアみやげ</a><br />
-<a href="../../../kaiyodo_Capsule/cap_miyage/Kyusyu">九州フィギュアみやげ</a><br />
+<a href="../../capsule/kumamoto_kiko/">くまもとカプセル紀行</a><br />
+<a href="../../capsule/cap_miyage/Fukuoka/">福岡フィギュアみやげ</a><br />
+<a href="../../capsule/cap_miyage/Kyusyu/">九州フィギュアみやげ</a><br />

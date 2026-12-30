@@ -24,6 +24,6 @@ topics:
       初版 比較
   - title: ""
     images:
-      - "genn_tannsuigyo2_syohan029.jpg"
+      - "../../tannsuigyo2/010/genn_tannsuigyo2_syohan029.jpg"
       - "genn_tannsuigyo2_kai007.jpg"
 ---

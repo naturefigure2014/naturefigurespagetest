@@ -45,7 +45,7 @@ resources:
 監修：豊平両生爬虫類研究所　企画総指揮：佐藤純也<br />
 原型製作：KOW<br />
 公式サイト：<a href="https://naturetechnicolour.com/ntc_52/" target="_blank">コチラ</a><br />
-「<a href="../seiryu/index.html">日本の清流</a>」から5年後にリリースされた復刻版。<br />
+「<a href="../seiryu/">日本の清流</a>」から5年後にリリースされた復刻版。<br />
 初版にはなかった英語タイトル「CLEAR STREAMS IN JAPAN」が掲げられています。
 美しい日本の清流の生きものたちを再びレビュー。<br />
 

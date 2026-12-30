@@ -24,7 +24,7 @@ topics:
       海洋堂製品としては、「チョコQ どうぶつ奇想天外！編」(2003)にラインナップされていました。 ああ懐かしい。
   - title: ""
     images:
-      - "amazing_051.jpg"
+      - "../../../animatales/chocoq_amazing/023/amazing_051.jpg"
     comment: |
       
 ---

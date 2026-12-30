@@ -87,7 +87,7 @@ topics:
 - title: 展示作品
   images:
   - /images/blog/ba7307e29f4362f2f79a4d5e29305d47e412c47453cb92c111c7acf3d1867bdd.webp
-  comment: '出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28/)
+  comment: '出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022/2022-08-28/)
 
     '
 - title: 展示作品

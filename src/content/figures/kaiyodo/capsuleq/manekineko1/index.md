@@ -40,9 +40,9 @@ resources:
 			公式サイト：<a href="https://kaiyodo.co.jp/items/capsule/manekineko/" target="_blank">コチラ</a><br />
 			日本を代表する縁起物の一つである「招き猫」。<br />
 			一般的な招き猫はまんまるのデフォルメされたネコですが、本作ではややリアル寄りなネコになっています。<br />
-			<a href="../../../anima/anima_pet4#29">チョコQペット動物4のシークレット</a>も座布団に載った招き猫でしたが、そちらはさらにリアル寄りでした。<br />
+			<a href="../../animatales/anima_pet4/">チョコQペット動物4のシークレット</a>も座布団に載った招き猫でしたが、そちらはさらにリアル寄りでした。<br />
 			<br />
 			■続編<br />
-			<a href="../manekineko2/index.html">まねきねこ大全２</a><br />
+			<a href="../manekineko2/">まねきねこ大全２</a><br />
 			同年１１月には続編がリリースされています。<br />
 			当初から分割リリースの予定だったのかな。<br />

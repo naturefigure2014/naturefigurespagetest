@@ -27,25 +27,25 @@ topics:
 - title: 展示作品
   images:
   - blog20240915_109.jpg
-  comment: '出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024-09-17/)
+  comment: '出典：[海洋堂と恐竜フィギュア展：恐竜大行進](/test/blog/2024/2024-09-17/)
 
     '
 - title: 展示作品
   images:
   - /images/blog/f86fb21c4d6fe6543d162abaae2d42fd8fae27788196beac90bb826447e4808b.webp
-  comment: '出典：[福井県立恐竜博物館 その３](/test/blog/2020-11-27-3/)
+  comment: '出典：[福井県立恐竜博物館 その３](/test/blog/2020/2020-11-27-3/)
 
     '
 - title: 展示作品
   images:
   - /images/blog/d86eab8e767b9457d80030bfeb30049e0f921edbb719a313bc3568d4b5c28276.webp
-  comment: '出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１](/test/blog/2021-08-27/)
+  comment: '出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その１](/test/blog/2021/2021-08-27/)
 
     '
 - title: 展示作品
   images:
   - /images/blog/843cc06eadaba7e7c609fbd7a380faba021b5062e6e955436c725e4ba9fd661d.webp
-  comment: '出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３](/test/blog/2021-08-27-3/)
+  comment: '出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３](/test/blog/2021/2021-08-27-3/)
 
     '
 ---

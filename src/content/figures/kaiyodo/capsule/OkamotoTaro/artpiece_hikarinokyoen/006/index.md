@@ -15,15 +15,15 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "TaroMP007.jpg"
-coverImage: "TaroMP007.jpg"
+figureTopImage: "../../masterpiece/005/TaroMP007.jpg"
+coverImage: "../../masterpiece/005/TaroMP007.jpg"
 themes:
   - "岡本太郎"
 topics:
   - title: ""
     images:
-      - "TaroMP007.jpg"
-      - "TaroMP008.jpg"
+      - "../../masterpiece/005/TaroMP007.jpg"
+      - "../../masterpiece/005/TaroMP008.jpg"
     comment: |
       原型制作：香川雅彦 犬型の鉢植え。 背中に植木を置くことができ、植木も１つ付属。
 ---

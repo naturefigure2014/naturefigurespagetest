@@ -15,15 +15,15 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "TaroMP010.jpg"
-coverImage: "TaroMP010.jpg"
+figureTopImage: "../../masterpiece/002/TaroMP010.jpg"
+coverImage: "../../masterpiece/002/TaroMP010.jpg"
 themes:
   - "岡本太郎"
 topics:
   - title: ""
     images:
-      - "TaroMP010.jpg"
-      - "TaroMP011.jpg"
+      - "../../masterpiece/002/TaroMP010.jpg"
+      - "../../masterpiece/002/TaroMP011.jpg"
     comment: |
       原型制作：田熊勝夫 フィギュアは「傑作選」のもの。
 ---

@@ -36,7 +36,7 @@ resources:
 
 販売開始：2021年6月　発売元：Qualia　価格：400円　公式サイト：<a href="https://qualia-45.jp/distinations/dino_sf/" target="_blank">コチラ</a><br />
 海洋生物ガチャや水族館ガチャ界隈で勢いのあるQualiaから恐竜ガチャが登場。<br />
-原型制作はリアル生物フィギュアに定評のある<a href="../../nonmaker/CSModelDesign">C.SModel
+原型制作はリアル生物フィギュアに定評のある<a href="../../sculptors/CSModelDesign/">C.SModel
 Design</a>のお二人。<br />
 造形はティラノをツキムラさん、それ以外をタナカさんが担当していますが、ラインナップの選定やポージングはお二人で決めたようです。<br />
 ギミックやジオラマなぞいらぬ、造形を味わえぃ！、と言わんばかりのシンプルなコンセプトがステキです。<br />

@@ -67,7 +67,7 @@ topics:
 
 ### 関連フィギュア
 <br />
-<a href="../../../kaiyodo_syokugann/bussanntenn/Okinawa">
+<a href="../../../bussanntenn/Okinawa/">
 [フィギュア版]沖縄物産展</a><br />
 
 ### 次作

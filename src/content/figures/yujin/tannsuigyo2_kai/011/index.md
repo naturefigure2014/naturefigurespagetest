@@ -24,5 +24,5 @@ topics:
       初版
   - title: ""
     images:
-      - "genn_tannsuigyo2_syohan031.jpg"
+      - "../../tannsuigyo2/011/genn_tannsuigyo2_syohan031.jpg"
 ---

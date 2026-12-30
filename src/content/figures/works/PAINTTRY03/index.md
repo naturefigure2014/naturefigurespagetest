@@ -58,4 +58,4 @@ topics:
 ---
 
 制作：No.3：2018/06　No.4：2019/03<br />
-MR.カラーでおなじみのMR.HOBBYから販売されている塗装キット「<a href="http://www.mr-hobby.com/itemList.php?cId=9">ペイントトライ</a>」のNo.3。フィギュアはなんと守亜さん制作。この価格でこのサイズの<a href="../../nonmaker/aquaplant">守亜さん</a>のフィギュアが、塗料付きで買えるのは大変お得。付属の塗料はアクリジョン。<br />
+MR.カラーでおなじみのMR.HOBBYから販売されている塗装キット「<a href="http://www.mr-hobby.com/itemList.php?cId=9">ペイントトライ</a>」のNo.3。フィギュアはなんと守亜さん制作。この価格でこのサイズの<a href="../../sculptors/aquaplant/">守亜さん</a>のフィギュアが、塗料付きで買えるのは大変お得。付属の塗料はアクリジョン。<br />

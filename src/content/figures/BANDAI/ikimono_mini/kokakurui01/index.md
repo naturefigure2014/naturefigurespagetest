@@ -53,5 +53,5 @@ CTスキャン：株式会社JMC<br />
 
 ### 関連フィギュア
 
-<a href="../../kani_advance">いきもの大図鑑アドバンス カニ</a><br />
-<a href="../../yashigani">いきもの大図鑑プレミアム ヤシガニ</a>
+<a href="../../ikimono_advance/kani_advance/">いきもの大図鑑アドバンス カニ</a><br />
+<a href="../../ikimono_premium/yashigani/">いきもの大図鑑プレミアム ヤシガニ</a>

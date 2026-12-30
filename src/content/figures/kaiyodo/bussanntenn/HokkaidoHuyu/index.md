@@ -41,7 +41,7 @@ collectionImage: "img/hokkaidohuyu053.jpg"
 resources:
   guide:
     images:
-      - "img/hokkaido2book1.jpg"
+      - "../img/hokkaido2book1.jpg"
       - "../img/hokkaido2book2.jpg"
   package:
     image: "img/hokkaidohuyu055.jpg"

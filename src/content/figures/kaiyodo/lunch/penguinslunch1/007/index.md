@@ -22,8 +22,8 @@ topics:
     images:
       - "penguin020.jpg"
       - "penguin021.jpg"
-      - "penguin010.jpg"
-      - "penguin011.jpg"
+      - "../008/penguin010.jpg"
+      - "../008/penguin011.jpg"
     comment: |
       原型製作：山本聖士
 ---

@@ -9,13 +9,13 @@ figureTopImage: "/images/blog/aafb02825dd680aaf9ee9f4134d0f803356a7d3e2982905a1a
 coverImage: "/images/blog/aafb02825dd680aaf9ee9f4134d0f803356a7d3e2982905a1a10838f34f764fc.webp"
 topics:
 - title: 展示作品
-  comment: '出典：[海洋堂ホビー館四万十：「海洋堂の軌跡」編](/test/blog/2024-08-20/)
+  comment: '出典：[海洋堂ホビー館四万十：「海洋堂の軌跡」編](/test/blog/2024/2024-08-20/)
 
     '
 - title: 展示作品
   images:
   - blog20240915_178.jpg
-  comment: '出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024-09-16/)
+  comment: '出典：[海洋堂と恐竜フィギュア展：ガレージキットたち](/test/blog/2024/2024-09-16/)
 
     '
 ---

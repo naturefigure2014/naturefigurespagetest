@@ -30,7 +30,7 @@ topics:
       「イロンデル号科学探査報告」(1889-1950)に掲載された「地獄の吸血イカ」。 実際は赤みを帯びた体色ですが、深海から引き上げられて黒ずんだようです。 当然、額にある大きな口などない。
   - title: ""
     images:
-      - "shinnkai010.jpg"
+      - "../../AQUARIUMFIGURECOLLECTION/shinnkai/002/shinnkai010.jpg"
     comment: |
       海洋堂からは何度かフィギュア化されています。
 ---

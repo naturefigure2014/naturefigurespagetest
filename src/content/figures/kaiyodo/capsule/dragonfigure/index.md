@@ -34,7 +34,7 @@ collectionImage: "img/dragon004.jpg"
 topics:
   - title: "ディスプレイポップ（Ver.2）"
     images:
-      - "img/dragon001.jpg"
+      - "008/dragon001.jpg"
 ---
 
 ### 概要

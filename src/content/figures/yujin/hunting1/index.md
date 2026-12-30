@@ -50,4 +50,4 @@ resources:
 
 ### 次回作
 
-<a href="../hunting2/index.html">ハンティング・トロフィー２</a><br />
+<a href="../hunting2/">ハンティング・トロフィー２</a><br />

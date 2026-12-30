@@ -43,5 +43,5 @@ topics:
       私がリペイントしたもの。 こちらもナショジオに掲載されていたイラストを参考にしました。
   - title: ""
     images:
-      - "saizen001.jpg"
+      - "../../../../../works/dinotales_repaint/018/saizen001.jpg"
 ---

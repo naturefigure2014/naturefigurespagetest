@@ -62,4 +62,4 @@ resources:
 ### 関連フィギュア
 <br />
 <a href="../../TokyoLandmark">東京ランドマーク</a><br />
-<a href="../Tokyo/index.html">東京フィギュアみやげ</a><br />
+<a href="../Tokyo/">東京フィギュアみやげ</a><br />

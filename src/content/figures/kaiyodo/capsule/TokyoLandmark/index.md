@@ -51,7 +51,7 @@ resources:
 topics:
   - title: "解説書（初版）"
     images:
-      - "img/TLbook2.jpg"
+      - "008/TLbook2.jpg"
 ---
 
 ### 概要
@@ -67,4 +67,4 @@ HLTのブログ</a><br />
 
 ### 関連フィギュア
 <br />
-<a href="../../aqua/sumida">すみだ水族館フィギュアコレクション</a>(2012)
+<a href="../../aquatales/sumida/">すみだ水族館フィギュアコレクション</a>(2012)

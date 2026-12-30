@@ -41,7 +41,7 @@ coverImage: "img/hokkaido1_037.jpg"
 collectionImage: "img/hokkaido1_037.jpg"
 resources:
   guide:
-    image: "img/hokkaido1book2.jpg"
+    image: "../img/hokkaido1book2.jpg"
     description: |
       はがきサイズの解説書はファイリングもしやすい。 北海道フィギュアみやげはVol.3までこのサイズが採用されます。
 ---
@@ -69,9 +69,9 @@ resources:
 
 ### 関連シリーズ
 <br />
-<a href="../../../kaiyodo_syokugann/bussanntenn/Hokkaido">
+<a href="../../../bussanntenn/Hokkaido/">
 [フィギュア版]北海道大物産展</a><br />
-<a href="../../../kaiyodo_syokugann/bussanntenn/HokkaidoHuyu">
+<a href="../../../bussanntenn/HokkaidoHuyu/">
 [フィギュア版]冬の北海道大物産展</a><br />
 
 ### 次弾

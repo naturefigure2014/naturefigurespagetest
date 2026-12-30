@@ -17,13 +17,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "hokkaido3_015.jpg"
-coverImage: "hokkaido3_015.jpg"
+figureTopImage: "../../Hokkaido3/003/hokkaido3_015.jpg"
+coverImage: "../../Hokkaido3/003/hokkaido3_015.jpg"
 topics:
   - title: ""
     images:
-      - "hokkaido3_015.jpg"
-      - "hokkaido3_016.jpg"
+      - "../../Hokkaido3/003/hokkaido3_015.jpg"
+      - "../../Hokkaido3/003/hokkaido3_016.jpg"
     comment: |
       原型制作：松本栄一郎 Vol.3より再録
 ---

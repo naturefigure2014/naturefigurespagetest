@@ -54,7 +54,7 @@ resources:
 
 ### 関連フィギュア
 <br />
-<a href="../../../anima/anima_japVIII">日本の動物VIII 日本アルプス/雷鳥の棲む岳</a><br />
+<a href="../../../animatales/anima_japVIII/">日本の動物VIII 日本アルプス/雷鳥の棲む岳</a><br />
 
 ### 次作
 <br />

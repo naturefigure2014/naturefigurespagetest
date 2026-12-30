@@ -50,7 +50,7 @@ resources:
 
 販売開始：2015年7月　販売元：海洋堂　価格：400円　造形総指揮：松村しのぶ<br />
 2015年8月に公開された「ジュラシック・ワールド」に合わせてきたと思われるラインナップ。<br />
-「ジュラシック・パーク3」公開時（2001）は<a href="../../../kaiyodo_syokugann/jurassicpark3">コカコーラのおまけ</a>、「JURASSIC PARK INSTITUTE TOUR」（2003）では<a href="../../dinotales_jurassic">チョコラザウルスの限定版</a>がタイアップとして展開されましたが、今回は公式なタイアップではないようです。<br />
+「ジュラシック・パーク3」公開時（2001）は<a href="../../../shokugann/jurassicpark3/">コカコーラのおまけ</a>、「JURASSIC PARK INSTITUTE TOUR」（2003）では<a href="../../../dinotales/dinotales_jurassic/">チョコラザウルスの限定版</a>がタイアップとして展開されましたが、今回は公式なタイアップではないようです。<br />
 
 ### 変わり始めた恐竜発掘記
 

@@ -66,9 +66,9 @@ resources:
 
 ### 直近の出来事
 
-２月のワンフェスでは<a href="../../aqua/enosui/enosui2">新江ノ島水族館立体生物図録２</a>の情報が公開<br />
-５月には<a href="../../kaiyodo_syokugann/birdtales2">バードテイルズ２</a>が公開<br />
-７月<a href="../../kaiyodo_syokugann/fabre">ファーブル昆虫記</a>、<a href="../anima_pet5">ペット動物５</a>が公開<br />
+２月のワンフェスでは<a href="../../aquatales/enosui/enosui2/">新江ノ島水族館立体生物図録２</a>の情報が公開<br />
+５月には<a href="../../birdtales/birdtales2/">バードテイルズ２</a>が公開<br />
+７月<a href="../../shokugann/fabre/">ファーブル昆虫記</a>、<a href="../anima_pet5">ペット動物５</a>が公開<br />
 
 ### 次弾
 

@@ -25,14 +25,14 @@ topics:
       やはり天然記念物ということもあり、実は海洋堂ではカブトムシよりもフィギュアに恵まれています。 どれも原型は松村さんで、それぞれが完全新規なのか、既存製品の改修なのかはよく分かりません。
   - title: ""
     images:
-      - "syutenn010.jpg"
-      - "syutenn012.jpg"
+      - "../../../animatales/syutenn/009/syutenn010.jpg"
+      - "../../../animatales/syutenn/009/syutenn012.jpg"
     comment: |
       まずは週刊日本の天然記念物（2002）。塗装はよりリアリティを高めるためか、やや渋め。
   - title: ""
     images:
-      - "kokuritsu_cap008.jpg"
-      - "kokuritsu_cap009.jpg"
+      - "../../../capsule/kokuritsu_capsule/004/kokuritsu_cap008.jpg"
+      - "../../../capsule/kokuritsu_capsule/004/kokuritsu_cap009.jpg"
     comment: |
       国立科学博物館カプセルミュージアム（2007）は胸部の緑が明るめ。 知らない人から見たらどれも同じと言われそうですね・・・。
   - title: ""

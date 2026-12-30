@@ -86,7 +86,7 @@ topics:
 原型：蟹蟲修造（アオジタトカゲ）<br />
 公式サイト：<a href="https://1kuji.com/products/reptiles2" target="_blank">コチラ</a><br />
 爬虫類と両生類をテーマにした一番くじの第2弾。<br />
-今回は本サイトでおなじみの<a href="../../nonmaker/kanimushi">蟹蟲修造さん</a>がA賞、C賞、ラストワン賞の原型・彩色を担当されています。<br />
+今回は本サイトでおなじみの<a href="../../sculptors/kanimushi/">蟹蟲修造さん</a>がA賞、C賞、ラストワン賞の原型・彩色を担当されています。<br />
 
 ### バンダイの生き物フィギュア
 

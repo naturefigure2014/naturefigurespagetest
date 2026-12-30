@@ -66,4 +66,4 @@ MODEL SERIES」がありました。<br />
 <br />
 今ではかなりお手ごろ（？）な値段に見えますが、販売に苦戦したのか恐竜博などのイベントで半額でたたき売りされていたというウワサも・・・。そもそもこんな大きなもの買って帰るのはちょっとしんどいと思うのですが。<br />
 <br />
-グリフォンからは他に<a href="../T_rex/index.html">真島さんのティラノサウルス</a>が発売されていますが、ホームページに記載されている<a href="http://www.master-fossil.jp/product/detail/04EXB-0003/">山崎さんのディクラヌルス</a>（三葉虫）、<a href="http://www.master-fossil.jp/product/detail/04EXC-0001/">赤尾さんのアノマロカリス</a>は発売に至っていません。また、<a href="http://kennel-ind.extrem.ne.jp/blog/?p=782">イベント</a>ではモササウルスやカルノタウルス、ディプロカウルスなどが発表されていましたが、それらも未発売。いつか発売してくれないかなぁ。<br />
+グリフォンからは他に<a href="../T_rex/">真島さんのティラノサウルス</a>が発売されていますが、ホームページに記載されている<a href="http://www.master-fossil.jp/product/detail/04EXB-0003/">山崎さんのディクラヌルス</a>（三葉虫）、<a href="http://www.master-fossil.jp/product/detail/04EXC-0001/">赤尾さんのアノマロカリス</a>は発売に至っていません。また、<a href="http://kennel-ind.extrem.ne.jp/blog/?p=782">イベント</a>ではモササウルスやカルノタウルス、ディプロカウルスなどが発表されていましたが、それらも未発売。いつか発売してくれないかなぁ。<br />

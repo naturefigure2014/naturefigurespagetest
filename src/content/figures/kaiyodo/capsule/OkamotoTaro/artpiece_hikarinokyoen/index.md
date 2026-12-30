@@ -44,7 +44,7 @@ resources:
 
 販売開始：2013年1月　販売元：海洋堂　価格：400円<br />
 公式サイト：<a href="https://kaiyodo.co.jp/items/capsule/art-piece-led/" target="_blank">コチラ</a><br />
-2013年1月に始動した「カプセルQミュージアム」の最初のラインナップは「<a href="../../../anima/anima_japI">日本の動物コレクション１</a>」、「<a href="../../../dino/capq/tyrannosaurus">恐竜発掘記１</a>」、そして本作「岡本太郎アートピース集」でした。<br />
+2013年1月に始動した「カプセルQミュージアム」の最初のラインナップは「<a href="../../../animatales/anima_japI/">日本の動物コレクション１</a>」、「<a href="../../../dino/capq/tyrannosaurus">恐竜発掘記１</a>」、そして本作「岡本太郎アートピース集」でした。<br />
 
 ### 次回作
 
@@ -52,5 +52,5 @@ resources:
 
 ### 関連フィギュア
 
-<a href="../artpiececollection1/index.html">岡本太郎 アートピースコレクション [第1集]</a><br />
-<a href="../artpiececollection2/index.html">岡本太郎 アートピースコレクション [第2集]</a><br />
+<a href="../artpiececollection1/">岡本太郎 アートピースコレクション [第1集]</a><br />
+<a href="../artpiececollection2/">岡本太郎 アートピースコレクション [第2集]</a><br />

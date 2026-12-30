@@ -46,7 +46,7 @@ topics:
       荒木先生のティラノサウルス（疾走）フィギュア（カバヤ・恐竜コレクション）。
   - title: ""
     images:
-      - "img/kyoryucollection001.jpg"
+      - "../../kabaya/kyoryucollection1/003/kyoryucollection001.jpg"
       - "img/ga_tyrannobook1.jpg"
       - "img/ga_tyrannobook2.jpg"
 ---

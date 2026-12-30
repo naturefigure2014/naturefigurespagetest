@@ -43,7 +43,7 @@ resources:
 原型制作：<span class="css-901oao css-16my406 r-gwet1z r-ad9z0x r-bcqeeo r-qvutc0">三浦二郎（COUNT
 BLUE）<br />
 公式サイト：<a href="http://www.for-co.com/catalog/2019_1_2.pdf" target="_blank">コチラ（カタログ）</a></span><br />
-<a href="../../lightupfigure2">ライトアップフィギュア</a>でおなじみのフォーコーポレーションの新作はディフォルメ恐竜。カタログで発見した時は、やけに気合が入っている造形だなぁと思ったら、原型は<a href="http://countblue.lolipop.jp/" target="_blank">COUNT
+<a href="../lightupfigure2/">ライトアップフィギュア</a>でおなじみのフォーコーポレーションの新作はディフォルメ恐竜。カタログで発見した時は、やけに気合が入っている造形だなぁと思ったら、原型は<a href="http://countblue.lolipop.jp/" target="_blank">COUNT
 BLUE</a>の三浦さん（ビバリウムガイドの連載で知っていた）。<br />
 500円するだけあり、製品版でもかなり細かいモールドも再現できています。素材も硬めのPVCなので、この手のフィギュアにありがちなヘタりの心配もなさそうです。<br />
 共通の土台にはどう見てもネームプレート的な用途のための平面がありますが、特にそういったシールは入っていませんでした。<br />

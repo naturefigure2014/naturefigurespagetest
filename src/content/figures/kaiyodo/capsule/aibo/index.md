@@ -43,5 +43,5 @@ EXPO 2002</a>」では最新AIBOだけでなく歴代AIBOも展示され、本�
 
 ### 続編
 <br />
-<a href="../../kaiyodo_syokugann/MyHappyAIBO/index.html">MY HAPPY
+<a href="../../shokugann/MyHappyAIBO/">MY HAPPY
 AIBO</a><br />

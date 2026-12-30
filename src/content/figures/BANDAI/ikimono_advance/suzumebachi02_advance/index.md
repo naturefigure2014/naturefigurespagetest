@@ -54,4 +54,4 @@ resources:
 
 ### 関連フィギュア
 
-<a href="../suzumebachi">すずめばち</a>(2020)<br />
+<a href="../../ikimono/suzumebachi/">すずめばち</a>(2020)<br />

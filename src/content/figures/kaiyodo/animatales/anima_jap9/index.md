@@ -63,4 +63,4 @@ THE・食玩マガジンに<a href="../chocoq_shokuganmagazine">サワガニと�
 
 ### 直後の出来事（次弾）
 
-<a href="../chocoq_sp/index.html">海洋堂大博覧会（スペシャルエディション）</a>
+<a href="../chocoq_sp/">海洋堂大博覧会（スペシャルエディション）</a>

@@ -22,8 +22,8 @@ topics:
     images:
       - "penguin2_009.jpg"
       - "penguin2_010.jpg"
-      - "penguin2_001.jpg"
-      - "penguin2_002.jpg"
+      - "../008/penguin2_001.jpg"
+      - "../008/penguin2_002.jpg"
     comment: |
       原型製作：菅谷 中
 ---

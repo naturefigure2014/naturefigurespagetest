@@ -45,7 +45,7 @@ collectionImage: "img/okinawa058.jpg"
 resources:
   guide:
     images:
-      - "img/okinawabook1.jpg"
+      - "../img/okinawabook1.jpg"
       - "../img/okinawabook2.jpg"
   package:
     image: "img/okinawa005.jpg"
@@ -60,7 +60,7 @@ resources:
 
 ### 関連シリーズ
 <br />
-<a href="../../../kaiyodo_Capsule/cap_miyage/Okinawa">沖縄フィギュアみやげ</a><br />
+<a href="../../capsule/cap_miyage/Okinawa/">沖縄フィギュアみやげ</a><br />
 
 ### 次弾
 <br />

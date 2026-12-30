@@ -42,6 +42,6 @@ topics:
       NTCの発足前にリリースされていた「ご当地解剖図鑑」では、全く同じポーズのハブ（こちらはKOWさんによるもの）がラインナップされています。
   - title: ""
     images:
-      - "gotochi076_012.jpg"
-      - "gotochi076_013.jpg"
+      - "../../../../kitanclub/gotochi/076/gotochi076_012.jpg"
+      - "../../../../kitanclub/gotochi/076/gotochi076_013.jpg"
 ---

@@ -15,13 +15,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "chinju1_003.jpg"
-coverImage: "chinju1_003.jpg"
+figureTopImage: "../../../../capsuleq/chinnzyu1/002/chinju1_003.jpg"
+coverImage: "../../../../capsuleq/chinnzyu1/002/chinju1_003.jpg"
 topics:
   - title: ""
     images:
-      - "chinju1_003.jpg"
-      - "chinju1_004.jpg"
+      - "../../../../capsuleq/chinnzyu1/002/chinju1_003.jpg"
+      - "../../../../capsuleq/chinnzyu1/002/chinju1_004.jpg"
     comment: |
       原型制作：寺岡邦明
 ---

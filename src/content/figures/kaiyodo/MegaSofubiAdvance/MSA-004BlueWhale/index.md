@@ -72,8 +72,8 @@ topics:
       ホビーロビー門真のショーケース。こういうディスプレイ憧れる。
   - title: ""
     images:
-      - "img/matsumura024.jpg"
-      - "img/go_out014.jpg"
+      - "../../aqualand/100/matsumura024.jpg"
+      - "/images/blog/go_out/kaiyodo_nagoya/go_out014.jpg"
     comment: |
       各地で見つけた当時版。前者はマッドな仕上がりですね。 キット版出たらこういう塗装したい。
 ---

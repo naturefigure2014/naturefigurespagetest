@@ -41,7 +41,7 @@ coverImage: "img/hokkaido2_026.jpg"
 collectionImage: "img/hokkaido2_026.jpg"
 resources:
   guide:
-    image: "img/hokkaido2book2.jpg"
+    image: "../../../bussanntenn/img/hokkaido2book2.jpg"
 ---
 
 ### 概要

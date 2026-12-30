@@ -62,4 +62,4 @@ topics:
 			公式サイト：<a href="http://union-creative.jp/kaiyodo/5755/">ユニオンクリエイティブのページ</a>、<a href="http://kaiyodo.co.jp/items/sofubitoybox/kyd-svt001/">海洋堂のページ</a><br />
 			ソフビトイボックス第一弾は松村氏によるゴリラ。可動部は11箇所。発売当時は東山動植物園のイケメンゴリラが大ブームでした。サイズは海洋堂製のほかのアクションフィギュアと同じくらいです。<br />
 			かつて海洋堂からゴリラのアクションフィギュアが発売予定でしたが、結局発売されることはありませんでした（後述）。今回のゴリラはそちらの原型を使用しているかもしれません。<br />
-			他の松村氏のゴリラはコチラ→<a href="../../../kaiyodo_syokugann/reddataanimals">ﾚｯﾄﾞﾃﾞｰﾀｱﾆﾏﾙｽﾞ</a>、<a href="../../../kaiyodo_Capsule/higashiyama">東山動植物園ｶﾌﾟｾﾙﾌｨｷﾞｭｱ</a><br />
+			他の松村氏のゴリラはコチラ→<a href="../../shokugann/reddataanimals/">ﾚｯﾄﾞﾃﾞｰﾀｱﾆﾏﾙｽﾞ</a>、<a href="../../capsule/higashiyama/">東山動植物園ｶﾌﾟｾﾙﾌｨｷﾞｭｱ</a><br />

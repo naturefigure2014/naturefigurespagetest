@@ -23,4 +23,4 @@ collectionImage: "001/kabaya005.jpg"
 ---
 
 お菓子メーカーのカバヤからも多くのネイチャー系フィギュアが発売されました。<br />
-<a href="amazon/index.html">大神秘アマゾン</a>、<a href="kyoryucollection1/index.html">恐竜コレクション</a>以外はまだあまり持っていないのでこちらにまとめて掲載します。<br />
+<a href="amazon/">大神秘アマゾン</a>、<a href="kyoryucollection1/">恐竜コレクション</a>以外はまだあまり持っていないのでこちらにまとめて掲載します。<br />

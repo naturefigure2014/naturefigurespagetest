@@ -8,6 +8,6 @@ species: ""
 speciesGroup: ""
 maker: "海洋堂"
 sculptor: "松村しのぶ"
-figureTopImage: "WR2_018.jpg"
-coverImage: "WR2_018.jpg"
+figureTopImage: "../../WILDRUSH2/004/WR2_018.jpg"
+coverImage: "../../WILDRUSH2/004/WR2_018.jpg"
 ---

@@ -13,16 +13,16 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "hunting019.jpg"
-coverImage: "hunting019.jpg"
+figureTopImage: "../../hunting1/img/hunting019.jpg"
+coverImage: "../../hunting1/img/hunting019.jpg"
 topics:
   - title: ""
     images:
-      - "hunting019.jpg"
-      - "hunting020.jpg"
+      - "../../hunting1/img/hunting019.jpg"
+      - "../../hunting1/img/hunting020.jpg"
   - title: ""
     images:
-      - "hunting021.jpg"
+      - "../../hunting1/img/hunting021.jpg"
     comment: |
       ※プレートが黒い、総集編のもの。 チーターやワニなど、さまざまな動物達に狩られるイメージのあるインパラ。 アフリカの生態系を支えているのでしょう。 角のねじねじがいい感じです。このサイズならでは。
 ---

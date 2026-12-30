@@ -34,7 +34,7 @@ topics:
   - title: ""
     images:
       - "shinkaigyo016.jpg"
-      - "shinnkai028.jpg"
+      - "../../../../tta/shinnkaigyo1/001/shinnkai028.jpg"
     comment: |
       タカラトミーの深海魚(2010)もありましたね。こちらは、くるっと身体を巻いていました。
 ---

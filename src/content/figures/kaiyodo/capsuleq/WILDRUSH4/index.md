@@ -20,7 +20,6 @@ figureIds:
   - kaiyodo/capsuleq/WILDRUSH4/003
   - kaiyodo/capsuleq/WILDRUSH4/004
   - kaiyodo/capsuleq/WILDRUSH4/005
-  - kaiyodo/capsuleq/WILDRUSH4/007
 executiveProducer: 松村しのぶ
 releaseStart: "2019.12"
 price: "400円"

@@ -14,11 +14,11 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "anima_chocoq_book004.jpg"
-coverImage: "anima_chocoq_book004.jpg"
+figureTopImage: "../../chocoq_zassi/img/anima_chocoq_book004.jpg"
+coverImage: "../../chocoq_zassi/img/anima_chocoq_book004.jpg"
 topics:
   - title: ""
     images:
-      - "anima_chocoq_book004.jpg"
-      - "anima_chocoq_book005.jpg"
+      - "../../chocoq_zassi/img/anima_chocoq_book004.jpg"
+      - "../../chocoq_zassi/img/anima_chocoq_book005.jpg"
 ---

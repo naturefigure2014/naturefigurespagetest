@@ -54,4 +54,4 @@ resources:
 
 ### 海洋堂と岡本太郎
 
-その後、海洋堂から様々なサイズの<a href="../../kaiyodo_Capsule/OkamotoTaro/artpiececollection2">太陽の塔、岡本太郎作品のフィギュアがリリースされます</a>。本作はその原点と言えるかもしれません。<br />
+その後、海洋堂から様々なサイズの<a href="../../capsule/OkamotoTaro/artpiececollection2/">太陽の塔、岡本太郎作品のフィギュアがリリースされます</a>。本作はその原点と言えるかもしれません。<br />

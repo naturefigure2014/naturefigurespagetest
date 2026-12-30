@@ -70,25 +70,25 @@ topics:
 - title: 展示作品
   images:
   - /images/blog/24f81e3bef943c7be68fda6d4ab1024576f86ebe34125c5da678b5881351e075.webp
-  comment: '出典：[静岡① 東海大学海洋学部博物館と三保の松原](/test/blog/2021-11-27/)
+  comment: '出典：[静岡① 東海大学海洋学部博物館と三保の松原](/test/blog/2021/2021-11-27/)
 
     '
 - title: 展示作品
   images:
   - /images/blog/681ecc80d2e4bfa23654383d056b87e9899539b243392d29bcee3f22b130594d.webp
-  comment: '出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３](/test/blog/2021-08-27-3/)
+  comment: '出典：[夏休み2021⑥ 高知・南国エリア 海洋堂スペースファクトリーなんこく その３](/test/blog/2021/2021-08-27-3/)
 
     '
 - title: 展示作品
   images:
   - /images/blog/35bb9bbb93fe358ab1be19ab2e1abb98b690621e46296f9f7dc96fc9f4e7713d.webp
-  comment: '出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022-08-28-2/)
+  comment: '出典：[海洋堂フィギュア展 in メイカーズピア](/test/blog/2022/2022-08-28-2/)
 
     '
 - title: 展示作品
   images:
   - /images/blog/953e8a894c4f3a2547ad442cc4893db039307660b4763d55bcbd62b34ac57ed7.webp
-  comment: '出典：[愛媛県美術館 海洋堂展：古田さんの作品編](/test/blog/2023-11-18/)
+  comment: '出典：[愛媛県美術館 海洋堂展：古田さんの作品編](/test/blog/2023/2023-11-18/)
 
     '
 ---

@@ -29,9 +29,9 @@ coverImage: "img/sameei023.jpg"
 collectionImage: "img/sameei023.jpg"
 resources:
   guide:
-    image: "sameei/img/sameeibook.jpg"
+    image: "img/sameeibook.jpg"
   displayPop:
-    image: "sameei/img/sameeiDP.jpg"
+    image: "img/sameeiDP.jpg"
     description: |
       地球生命紀行のシークレットはディスプレイポップには載らないが、付属のミニブックには載るという運用のようです。
 ---

@@ -60,7 +60,7 @@ topics:
     images:
       - "/images/blog/1f3b44d101c8308c4ade54cd14d140ad482cac3e430781cb991500dd8a4eaa18.webp"
     comment: |
-      出典：[春休みその6(終)：フィギュアミュージアム黒壁ふたたび](/test/blog/2017-04-01/)
+      出典：[春休みその6(終)：フィギュアミュージアム黒壁ふたたび](/test/blog/2017/2017-04-01/)
   - title: 展示作品
     images:
     - /images/blog/3b9fcc8d868c5dd1d9334773c96f8756e4136cbb092ba9a5f7660da419cbe621.webp

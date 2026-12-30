@@ -17,13 +17,13 @@ tags:
   - "-"
 themes:
   - "宇宙人"
-figureTopImage: "ouritsu2black015.jpg"
-coverImage: "ouritsu2black015.jpg"
+figureTopImage: "../../ouritsu2_Black/008/ouritsu2black015.jpg"
+coverImage: "../../ouritsu2_Black/008/ouritsu2black015.jpg"
 topics:
   - title: ""
     images:
-      - "ouritsu2black015.jpg"
-      - "ouritsu2black016.jpg"
+      - "../../ouritsu2_Black/008/ouritsu2black015.jpg"
+      - "../../ouritsu2_Black/008/ouritsu2black016.jpg"
     comment: |
       原型制作：松本栄一郎 【黒のフロンティア】と同じ。
 ---

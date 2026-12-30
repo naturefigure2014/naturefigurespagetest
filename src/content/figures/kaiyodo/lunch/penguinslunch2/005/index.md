@@ -22,8 +22,8 @@ topics:
     images:
       - "penguin2_018.jpg"
       - "penguin2_019.jpg"
-      - "penguin2_011.jpg"
-      - "penguin2_012.jpg"
+      - "../006/penguin2_011.jpg"
+      - "../006/penguin2_012.jpg"
     comment: |
       原型製作：松本栄一郎
 ---

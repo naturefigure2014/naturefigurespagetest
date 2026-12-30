@@ -31,7 +31,7 @@ collectionImage: "img/kopanda2_021.jpg"
 			ラインナップは2タイプのパンダに対して、付属する小物がそれぞれ2タイプの計4セットからなっています。<br />
 			<br />
 			■仕様<br />
-			本作のパンダは首と四肢が可動式。<a href="../../../kaiyodo_Kit_Prepaint/SofubiToyBox/003Panda">ソフビトイボックス</a>や<a href="../../cap_miyage/index.html#ueno">上野フィギュアみやげ</a>など、海洋堂のパンダは可動にされがちなイメージがあります。<br />
+			本作のパンダは首と四肢が可動式。<a href="../../SofubiToyBox/003Panda/">ソフビトイボックス</a>や<a href="../../cap_miyage/index.html#ueno">上野フィギュアみやげ</a>など、海洋堂のパンダは可動にされがちなイメージがあります。<br />
 			<span class="aCOpRe"><span>無理なく様々な姿勢をとらせられるからでしょう。<br />
 			<br />
 			■塗装<br />

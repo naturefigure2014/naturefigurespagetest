@@ -25,7 +25,7 @@ topics:
       クリアパーツを使用したジオラマ風土台がリアル。 クリア素材ゆえ、底面の刻印が透けて見えてしまうのが惜しい。
   - title: ""
     images:
-      - "gomphotherium002.jpg"
+      - "../../../capsule/taikonohonyurui/003/gomphotherium002.jpg"
     comment: |
       関連フィギュアとして、近縁種のゴンフォテリウムの頭骨。 「太古の哺乳類 頭骨ストラップ」に収録。
 ---

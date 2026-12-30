@@ -17,13 +17,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "hokkaido1_013.jpg"
-coverImage: "hokkaido1_013.jpg"
+figureTopImage: "../../Hokkaido1/007/hokkaido1_013.jpg"
+coverImage: "../../Hokkaido1/007/hokkaido1_013.jpg"
 topics:
   - title: ""
     images:
-      - "hokkaido1_013.jpg"
-      - "hokkaido1_014.jpg"
+      - "../../Hokkaido1/007/hokkaido1_013.jpg"
+      - "../../Hokkaido1/007/hokkaido1_014.jpg"
     comment: |
       原型制作：寺岡邦明 Vol.1より再録
 ---

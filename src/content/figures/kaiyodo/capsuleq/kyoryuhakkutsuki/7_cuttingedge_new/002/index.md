@@ -42,5 +42,5 @@ topics:
       最後はリペイント品。 「Dinotalesのカルノタウルス」を意識してリペイントしたもの。
   - title: ""
     images:
-      - "saizen009.jpg"
+      - "../../../../../works/dinotales_repaint/016/saizen009.jpg"
 ---

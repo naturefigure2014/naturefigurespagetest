@@ -33,4 +33,4 @@ resources:
 ジュラシックシリーズの恐竜たちは映画オリジナルの要素が取り込まれているので、リアル恐竜フィギュア（ここでの「リアル」は学術的に正しいと言う意味で）というよりキャラクターフィギュアに近いですね。<br />
 版権モノでこのサイズ、この価格でいけるのはさすがの大手タカラトミーと言ったところ。<br />
 JP・JW関連フィギュア：<br />
-<a href="../../dino/dinotales_jurassic">ジュラシックパーク限定チョコラザウルス</a>、<a href="../../kaiyodo_syokugann/jurassicpark3">ジュラシックパーク３ｽﾍﾟｼｬﾙﾌｨｷﾞｭｱｺﾚｸｼｮﾝ</a>、<a href="../../dino/capq/hakuaki">恐竜発掘記白亜紀</a><br />
+<a href="../../kaiyodo/dinotales/dinotales_jurassic/">ジュラシックパーク限定チョコラザウルス</a>、<a href="../../kaiyodo/shokugann/jurassicpark3/">ジュラシックパーク３ｽﾍﾟｼｬﾙﾌｨｷﾞｭｱｺﾚｸｼｮﾝ</a>、<a href="../../kaiyodo/capsuleq/kyoryuhakkutsuki/hakuaki/">恐竜発掘記白亜紀</a><br />

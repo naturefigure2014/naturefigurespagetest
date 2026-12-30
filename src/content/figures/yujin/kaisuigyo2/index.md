@@ -50,4 +50,4 @@ resources:
 監修：豊平両生爬虫類研究所<br />
 公式サイト：<a href="http://www.takaratomy-arts.co.jp/items/item.html?n=Y935268" target="_blank">コチラ</a><br />
 原色図鑑シリーズ12。「1」と比べて地味な色合いなのは、前回が熱帯の海がテーマだったのに対し、今回は日本近海だからでしょう。今回は台座にカラバリはありませんが、今までに無い面白いも台座がいくつか増えています。<br />
-<a href="../kaisuigyo1">原色海水魚図鑑１</a>、<a href="../kaisuigyo_nagoya/index.html">原色海水魚図鑑名古屋港水族館ｽﾍﾟｼｬﾙｱｿｰﾄ</a>
+<a href="../kaisuigyo1">原色海水魚図鑑１</a>、<a href="../kaisuigyo_nagoya/">原色海水魚図鑑名古屋港水族館ｽﾍﾟｼｬﾙｱｿｰﾄ</a>

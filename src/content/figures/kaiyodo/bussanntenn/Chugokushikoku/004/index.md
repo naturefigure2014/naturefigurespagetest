@@ -17,13 +17,13 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "bussanntenn051.jpg"
-coverImage: "bussanntenn051.jpg"
+figureTopImage: "../../img/bussanntenn051.jpg"
+coverImage: "../../img/bussanntenn051.jpg"
 topics:
   - title: ""
     images:
-      - "bussanntenn051.jpg"
-      - "bussanntenn052.jpg"
+      - "../../img/bussanntenn051.jpg"
+      - "../../img/bussanntenn052.jpg"
     comment: |
       原型制作：木下隆志 海の上に浮かぶ鳥居は、腐りにくいクスの木で6本足で作られています。 海はコバルトブルーのクリアパーツで表現。
   - title: ""

@@ -59,4 +59,4 @@ topics:
 販売開始時期：2018年5月　価格：3,564円　販売元：ユニオンクリエイティブ　<br />
 			企画制作：海洋堂　原型制作：SHINZEN<br />
 			公式サイト：<a href="http://union-creative.jp/kaiyodo/10049/">ユニオンクリエイティブのページ</a>、<a href="https://kaiyodo.ecq.sc/top/kyd-stb018a.html">海洋堂のページ</a><br />
-			久しぶりのソフビトイボックスはティラノサウルスが登場。可動部は10箇所。原型は<a href="../../../kaiyodo_Capsule/kyoryuhaku2016">恐竜博のスピノ</a>や<a href="../../../kaiyodo_Capsule/CapQ/fushigipet">ハリネズミ</a>を担当したSHINZENさん。造形、塗装ともに大満足の出来。細かな部分をきちんと製品版でも表現できており、今後のソフビトイにも期待が持てますね。はやくもBカラー、Cカラーが予定されています。<br />
+			久しぶりのソフビトイボックスはティラノサウルスが登場。可動部は10箇所。原型は<a href="../../capsule/kyoryuhaku2016/">恐竜博のスピノ</a>や<a href="../../capsuleq/fushigipet/">ハリネズミ</a>を担当したSHINZENさん。造形、塗装ともに大満足の出来。細かな部分をきちんと製品版でも表現できており、今後のソフビトイにも期待が持てますね。はやくもBカラー、Cカラーが予定されています。<br />

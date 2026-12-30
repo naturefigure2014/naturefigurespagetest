@@ -40,5 +40,5 @@ resources:
 
 ### 関連フィギュア
 <br />
-<a href="../umanosuke/index.html">馬之助ストラップ</a><br />
+<a href="../umanosuke/">馬之助ストラップ</a><br />
 <a href="../shimannto">ホビー館四万十オープン記念限定オリジナルフィギュア</a><br />
