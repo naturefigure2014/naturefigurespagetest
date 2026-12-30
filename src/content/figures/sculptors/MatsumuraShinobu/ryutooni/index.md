@@ -16,17 +16,6 @@ tags:
   - "-"
 coverImage: "img/ryutooni017.jpg"
 collectionImage: "img/ryutooni017.jpg"
-topics:
-  - title: "購入品"
-    images:
-      - "/images/blog/1e5c1c2cb6083b7fc11eae99caf491bdf08851b8cf8db68935eaec250cfb0c19.webp"
-    comment: |
-      出典：[ワンフェス2024夏：一般ディーラーブース](/test/blog/2024/2024-09-11/)
-  - title: "展示作品"
-    images:
-      - "/images/blog/133a65f05aa8f11f327f9f112fc1033b5060088598ed6b566853aad292450d14.webp"
-    comment: |
-      出典：[ワンフェス2024夏：一般ディーラーブース](/test/blog/2024/2024-09-11/)
 ---
 
 ### 概要
