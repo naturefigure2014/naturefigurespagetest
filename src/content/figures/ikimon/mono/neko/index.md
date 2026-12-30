@@ -30,7 +30,7 @@ tags:
 freetag:
   - label: "公式サイト"
     value: "MONO 、 MONO+"
-  - label: "修 企画総指揮"
+  - label: "企画総指揮"
     value: "佐藤純也"
 coverImage: "img/neko040.jpg"
 collectionImage: "img/neko040.jpg"

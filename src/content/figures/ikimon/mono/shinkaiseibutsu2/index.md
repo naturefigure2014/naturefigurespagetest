@@ -30,7 +30,7 @@ tags:
 freetag:
   - label: "公式ページ"
     value: "コチラ"
-  - label: "亨 企画総指揮"
+  - label: "企画総指揮"
     value: "佐藤純也"
 coverImage: "img/shinkai2_025.jpg"
 collectionImage: "img/shinkai2_025.jpg"
@@ -41,7 +41,7 @@ resources:
 
 販売開始時期：2017年7月　価格：400円　公式ページ：<a href="http://naturetechnicolour.com/ntc_61/" target="_blank">コチラ</a><br />
 原型製作：KOW、田辺高憲、杉原
-亨　企画総指揮：佐藤純也　発売元：いきもん<br />
+企画総指揮：佐藤純也　発売元：いきもん<br />
 <a href="../shinkaiseibutsu1">深海生物1</a>から一ヶ月、早くも第2弾が登場。第1弾に入りきらなかったダイオウホウズキイカとアカマンボウに加え、第1弾のカラバリと過去のシリーズからダイオウグソクムシを再録。<br />
 上記の２種やインドネシアカラーのシーラカンスなど、今回もマニアックなラインナップ。ちなみにMONOシリーズで「2」が出ているのはキノコとヤドクガエルだけでした。<br />
 <a href="https://twitter.com/indiana1974/status/466114878994796544">
