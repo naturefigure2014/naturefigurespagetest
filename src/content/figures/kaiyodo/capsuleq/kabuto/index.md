@@ -29,6 +29,11 @@ topics:
       - "img/kabuto020.jpg"
     comment: |
       今回驚いたのはこの厳重な梱包。 脚は透明なブリスターに固定されて、破損の心配はありません。 最近品質あがっていますよね。
+  - title: "展示作品"
+    images:
+      - "/images/blog/7fb8dc44208b35f4ec9c7df378f230088db47a5ba18598269ed4d71ad0567414.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その１](/test/blog/2020/2020-02-09/)
 ---
 
 ■概要<br />

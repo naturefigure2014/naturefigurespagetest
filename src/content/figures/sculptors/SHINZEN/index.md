@@ -24,6 +24,10 @@ figureIds:
   - sculptors/SHINZEN/tyrannosaurus-bust
   - sculptors/SHINZEN/champsosaurus
   - sculptors/SHINZEN/suzume
+  - sculptors/SHINZEN/siren
+  - sculptors/SHINZEN/lion-cub
+  - sculptors/SHINZEN/men-tora
+  - sculptors/SHINZEN/hige
 coverImage: "2025haoju/img/haoju001.jpg"
 ---
 

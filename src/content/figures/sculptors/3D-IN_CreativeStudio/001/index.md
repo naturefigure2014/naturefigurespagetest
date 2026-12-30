@@ -39,4 +39,9 @@ topics:
   - title: ''
     images: []
     comment: "塗装には高い技術が必要。コイツを塗るためにウデを磨いていこう。\n"
+  - title: "購入品"
+    images:
+      - "/images/blog/dd069b601d555b4c1f5bd303ff2f1bf155066838c0f33df53fedb794cc550731.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その2](/test/blog/2020/2020-02-09-2/)
 ---

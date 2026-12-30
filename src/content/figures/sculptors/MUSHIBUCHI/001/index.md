@@ -45,4 +45,9 @@ topics:
   - title: ''
     images: []
     comment: "完成見本と、その他のラインナップ。\n"
+  - title: "購入品"
+    images:
+      - "/images/blog/bc5f555662ea788942c2007fbd3d36092f4154d77b939fd4a771c007f735736b.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その2](/test/blog/2020/2020-02-09-2/)
 ---

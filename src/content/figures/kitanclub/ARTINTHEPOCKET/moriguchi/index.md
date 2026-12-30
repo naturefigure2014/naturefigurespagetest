@@ -27,6 +27,12 @@ resources:
     image: "img/neko011.jpg"
     description: |
       作家さんを尊重しているなぁと感心したのがこのミニブック。 ガレージキットの箱や公式ページなどのデザインと同じなんですよ。
+topics:
+  - title: "展示作品"
+    images:
+      - "/images/blog/0e3bafafed269c8251764adec1ce8189a466341007f46a0281c717ccad342e3d.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その2](/test/blog/2020/2020-02-09-2/)
 ---
 
 販売開始時期：2020年4月　発売元：キタンクラブ　価格：500円　原型制作：森口修<br />

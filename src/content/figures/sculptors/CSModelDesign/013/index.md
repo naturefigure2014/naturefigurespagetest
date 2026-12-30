@@ -28,4 +28,9 @@ topics:
     images:
       - 'sauro008.jpg'
     comment: "ツキムラさんによる塗装例。\n"
+  - title: "購入品"
+    images:
+      - "/images/blog/4a57bbf0676a78b164f04448744cf3679cfa8998ecd1416df055cfdc1c2feb0d.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その2](/test/blog/2020/2020-02-09-2/)
 ---
