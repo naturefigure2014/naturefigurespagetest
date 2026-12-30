@@ -798,6 +798,7 @@ groups:
       - "メガネフクロウ"
       - "メンフクロウ"
       - "ワシミミズク"
+      - "ハリスホーク"
     subdivisions:
       - name: "タカ科"
         species:
@@ -2541,6 +2542,7 @@ groups:
       - "ソメンヤドカリ"
       - "ホンヤドカリ"
       - "ムラサキオカヤドカリ"
+      - "ヤドカリ"
   ダンゴムシ・ワラジムシ類:
     imageFigureId: ikimon/mono/gusoku/001
     icon: "◉"
@@ -3102,6 +3104,7 @@ groups:
       - "アンドリューサルクス"
       - "グリプトドン"
       - "ドエディクルス"
+      - "エラスモテリウム"
     subdivisions:
       - name: "ヒト科"
         species:
@@ -3647,6 +3650,7 @@ groups:
       - "サンタナケリス"
       - "オドントケリス"
       - "アドクス"
+      - "チャンプソサウルス"
 
 
 # Taxonomy category keys define pages; group references point to the groups mapping.

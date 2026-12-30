@@ -11,6 +11,8 @@ figureIds:
   - 'sculptors/haniwaya/006'
   - 'sculptors/haniwaya/007'
   - 'sculptors/haniwaya/008'
+  - sculptors/haniwaya/yadokari
+  - sculptors/haniwaya/kiwi-skeleton
 coverImage: 'schlegel/img/schlegel011.jpg'
 ---
 
