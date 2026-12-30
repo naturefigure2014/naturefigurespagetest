@@ -24,6 +24,8 @@ figureIds:
   - 'sculptors/kanimushi/028'
   - 'sculptors/kanimushi/chameleon'
   - sculptors/kanimushi/harrishawk
+  - sculptors/kanimushi/houraieso
+  - sculptors/kanimushi/nagakubigame
 coverImage: 'pirarucu/img/pirarucu001.jpg'
 ---
 

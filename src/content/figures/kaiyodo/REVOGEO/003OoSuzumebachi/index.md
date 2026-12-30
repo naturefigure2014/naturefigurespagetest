@@ -132,6 +132,16 @@ topics:
       - "img/suzumebachi016.jpg"
     comment: |
       シリーズが始まってまだ２年のリボジオシリーズ。 今後はタガメ、ギラファが予定されています。 各メーカーから可動いきものフィギュア・プラモが販売される中、老舗ネイチャーモデルメーカとして、どんな製品を展開していくのかに注目です。
+  - title: "展示作品"
+    images:
+      - "/images/blog/a9bc3fd033d4f5d3c84f38edbe15b2c1a9d9e533fe456ad9aa1f8de18ae8c215.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その１](/test/blog/2020/2020-02-09/)
+  - title: "展示作品"
+    images:
+      - "/images/blog/c4382e65e70054504a53dc3423fccb556e23ded78ee7aca255945d68fb0da519.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その１](/test/blog/2020/2020-02-09/)
 ---
 
 海洋堂 REVOGEO 全地球立体生物目録[リボジオ] オオスズメバチ<br />

@@ -7,6 +7,8 @@ titleId: 'sculptors/MUSHIBUCHI'
 kind: 'collection'
 figureIds:
   - 'sculptors/MUSHIBUCHI/001'
+  - sculptors/MUSHIBUCHI/ookamakiri
+  - sculptors/MUSHIBUCHI/oosuzumebachi
 coverImage: '001/daikoku013.jpg'
 ---
 

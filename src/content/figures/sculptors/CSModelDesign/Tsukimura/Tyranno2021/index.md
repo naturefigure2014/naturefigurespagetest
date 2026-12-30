@@ -32,6 +32,11 @@ topics:
       - 'img/Tyranno2021_009.jpg'
       - 'img/Tyranno2021_010.jpg'
       - 'img/Tyranno2021_011.jpg'
+  - title: "展示作品"
+    images:
+      - "/images/blog/cc4efb0282f7cdd8148a03c734e1d9235a8a1ae375790c63ad8380ef1c948377.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その2](/test/blog/2020/2020-02-09-2/)
 titleId: 'sculptors/CSModelDesign'
 ---
 

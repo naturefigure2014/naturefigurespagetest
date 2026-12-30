@@ -14,6 +14,7 @@ figureIds:
   - sculptors/haniwaya/yadokari
   - sculptors/haniwaya/kiwi-skeleton
   - 'sculptors/haniwaya/tagame'
+  - sculptors/haniwaya/wanigame-netsuke
 coverImage: 'schlegel/img/schlegel011.jpg'
 ---
 

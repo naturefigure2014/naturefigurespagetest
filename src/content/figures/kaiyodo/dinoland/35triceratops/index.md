@@ -96,6 +96,11 @@ topics:
   comment: '出典：[巨大恐竜展：フィギュア編](/test/blog/2024/2024-12-15/)
 
     '
+- title: "展示作品"
+  images:
+    - "/images/blog/9b98980c85a18ac860e92404274f8be22ed6d79e6fb698e2e1a088c14f52780b.webp"
+  comment: |
+    出典：[【レポ】ワンフェス2020冬 その１](/test/blog/2020/2020-02-09/)
 ---
 
 ### 概要

@@ -24,4 +24,9 @@ topics:
     images:
       - 'mimisenzanko007.jpg'
     comment: "サイズ感、造形力ともにアップしています。\n"
+  - title: "展示作品"
+    images:
+      - "/images/blog/9b052f17614ee1e620db24026d1deeec5248b0863cd8703c25117dd8d62f8295.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その2](/test/blog/2020/2020-02-09-2/)
 ---

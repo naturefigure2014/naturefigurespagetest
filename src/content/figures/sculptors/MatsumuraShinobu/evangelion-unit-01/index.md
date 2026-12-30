@@ -34,4 +34,14 @@ topics:
     comment: |
       出典：[ワンフェス2024夏：一般ディーラーブース](/test/blog/2024/2024-09-11/)
 
+  - title: "展示作品"
+    images:
+      - "/images/blog/a1d675d32b4ec89b341898af59d8be213246290411976bb99897fe18a415a58b.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その１](/test/blog/2020/2020-02-09/)
+  - title: "展示作品"
+    images:
+      - "/images/blog/40f5cb33840d12130c215f9228953877f99413f604f27f68faaed6df80572ffa.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その１](/test/blog/2020/2020-02-09/)
 ---

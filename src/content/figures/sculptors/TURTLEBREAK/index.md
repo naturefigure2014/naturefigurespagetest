@@ -8,6 +8,7 @@ kind: 'collection'
 figureIds:
   - 'sculptors/TURTLEBREAK/001'
   - 'sculptors/TURTLEBREAK/002'
+  - sculptors/TURTLEBREAK/pachyrhinosaurus
 coverImage: '001/machikane001.jpg'
 ---
 

@@ -32,6 +32,16 @@ topics:
     images:
       - "img/imokore4_book.jpg"
     comment: |
+  - title: "展示作品"
+    images:
+      - "/images/blog/3a0189844b5bbf59d775558340dbd6f15db5fdbbd45d4c1372a41289a7d9a846.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その１](/test/blog/2020/2020-02-09/)
+  - title: "展示作品"
+    images:
+      - "/images/blog/895405c6a2230f84b8e2f818a6c2de9d487e518a111a942fe3f3ae071bc379f1.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その１](/test/blog/2020/2020-02-09/)
 ---
 
 販売開始：2020年7月　販売元：海洋堂　価格：400円　造形総指揮：松村しのぶ　<a href="https://kaiyodo.co.jp/items/capsuleq/cqm123/" target="_blank">公式サイト</a><br />

@@ -39,6 +39,12 @@ resources:
       - "img/gakibonkei_022.jpg"
     description: |
       1BOXでそろいました（髑髏と蜥蜴がダブり）。 1BOXでコンプ確定なら今後も楽ですね。
+topics:
+  - title: "展示作品"
+    images:
+      - "/images/blog/e858b379609e1885a00cceab5c29e3c67ace44a6e80a6ca2a2e496825fc82dd3.webp"
+    comment: |
+      出典：[【レポ】ワンフェス2020冬 その１](/test/blog/2020/2020-02-09/)
 ---
 
 ### 概要
