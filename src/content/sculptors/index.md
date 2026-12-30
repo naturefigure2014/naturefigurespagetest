@@ -67,4 +67,8 @@ creators:
     href: /figures/sculptors/tochigiyakobo/
   - name: 3D-IN Creative Studio
     href: /figures/sculptors/3D-IN_CreativeStudio/
+  - name: 樹山
+    href: /figures/sculptors/kiyama/
+  - name: T.G.K
+    href: /figures/sculptors/TGK/
 ---
