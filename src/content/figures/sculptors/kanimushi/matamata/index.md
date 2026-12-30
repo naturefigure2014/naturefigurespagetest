@@ -42,6 +42,11 @@ topics:
   - title: ''
     images:
       - 'img/matamata009.jpg'
+  - title: "展示作品"
+    images:
+      - "/images/blog/5a3950348ffcb66ef691f67087051f7040d021ab1648d3f7dafb4e03e458a8ce.webp"
+    comment: |
+      出典：[いきもにあ2022](/test/blog/2022/2022-12-18/)
 titleId: 'sculptors/kanimushi'
 ---
 

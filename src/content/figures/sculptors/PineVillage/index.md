@@ -9,6 +9,7 @@ figureIds:
   - 'sculptors/PineVillage/001'
   - 'sculptors/PineVillage/desmostylus'
   - 'sculptors/PineVillage/dimetrodon'
+  - sculptors/PineVillage/elasmotherium
 coverImage: '001/glyptodon002.jpg'
 ---
 

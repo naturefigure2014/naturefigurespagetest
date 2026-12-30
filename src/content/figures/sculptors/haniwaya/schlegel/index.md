@@ -49,8 +49,11 @@ topics:
     images:
       - 'img/schlegel014.jpg'
   - title: '販売ブースの様子'
-    images: []
-    comment: 'いきもにあ2022で撮影。'
+    images:
+      - "/images/blog/bf061897a90787f5ffa8db6c6730405cea1b884b7433ec75f68f05e967409c29.webp"
+    comment: |
+      いきもにあ2022で撮影。ミヤコヒキガエルも写っています。
+      出典：[いきもにあ2022](/test/blog/2022/2022-12-18/)
 titleId: 'sculptors/haniwaya'
 ---
 

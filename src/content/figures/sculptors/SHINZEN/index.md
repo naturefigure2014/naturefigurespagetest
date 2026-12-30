@@ -20,6 +20,10 @@ figureIds:
   - sculptors/SHINZEN/kawauso
   - sculptors/SHINZEN/tengu
   - sculptors/SHINZEN/gorgosaurus
+  - sculptors/SHINZEN/triceratops
+  - sculptors/SHINZEN/tyrannosaurus-bust
+  - sculptors/SHINZEN/champsosaurus
+  - sculptors/SHINZEN/suzume
 coverImage: "2025haoju/img/haoju001.jpg"
 ---
 
