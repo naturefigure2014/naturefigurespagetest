@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/ryoserui01
 figureId: "001"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "オオサンショウウオ"
 speciesGroup: "イモリ・サンショウウオ類"
 price: "500円"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/kodaigyo
 figureId: "004"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "ラブカ"
 speciesGroup: "サメ・エイ類"
 price: "500円 原型、彩色：守亜"

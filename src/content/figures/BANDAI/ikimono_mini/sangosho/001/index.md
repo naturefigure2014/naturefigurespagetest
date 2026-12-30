@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/sangosho
 figureId: "001"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "メガネモチノウオ"
 speciesGroup: "スズキ目の魚類"
 price: "500円"

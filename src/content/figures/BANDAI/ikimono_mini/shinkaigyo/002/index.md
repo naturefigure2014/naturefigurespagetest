@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/shinkaigyo
 figureId: "002"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "ミズウオ"
 speciesGroup: "深海魚類"
 price: "500円"

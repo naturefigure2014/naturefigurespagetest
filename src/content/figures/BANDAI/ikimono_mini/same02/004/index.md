@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/same02
 figureId: "004"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "ノコギリザメ"
 speciesGroup: "サメ・エイ類"
 price: "500円"

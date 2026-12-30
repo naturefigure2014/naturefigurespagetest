@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/kame01
 figureId: "005"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "ミシシッピアカミミガメ"
 speciesGroup: "カメ類"
 price: "500円"

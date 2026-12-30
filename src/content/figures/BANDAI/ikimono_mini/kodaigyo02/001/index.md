@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/kodaigyo02
 figureId: "001"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "シルバーアロワナ"
 price: "500円"
 releaseStart: "2023.10"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/kodaigyo02
 figureId: "002"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "ポリプテルス・エンドリケリー"
 speciesGroup: "古代魚類"
 price: "500円"

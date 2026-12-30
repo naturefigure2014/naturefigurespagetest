@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/ryoserui01
 figureId: "004"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "ニホンヒキガエル"
 speciesGroup: "カエル類"
 price: "500円"

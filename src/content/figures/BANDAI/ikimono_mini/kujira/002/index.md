@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/kujira
 figureId: "002"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "ザトウクジラ"
 speciesGroup: "クジラ・イルカ類"
 price: "500円"

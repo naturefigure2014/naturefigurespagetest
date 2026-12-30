@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_mini/kodaigyo02
 figureId: "005"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "ダイヤモンドポルカドットスティングレイ"
 price: "500円"
 releaseStart: "2023.10"
