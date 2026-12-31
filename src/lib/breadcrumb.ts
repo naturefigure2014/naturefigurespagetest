@@ -9,19 +9,19 @@ const MAKER_PAGE_PATHS: Record<string, string> = {
   "海洋堂高知": "/makers/kaiyodo/",
   "海洋堂高知・四万十ファクトリー": "/makers/kaiyodo/",
   "海洋堂高知/南国堂": "/makers/kaiyodo/",
-  "バンダイ": "/makers/BANDAI/BANDAI/",
-  "BANDAI SPIRITS": "/makers/BANDAI/BANDAI/",
-  "いきもん": "/makers/ikimon/ikimon/",
-  "奇譚クラブ": "/makers/ikimon/ikimon/",
-  "キタンクラブ": "/makers/ikimon/ikimon/",
-  "奇譚クラブ、いきもん": "/makers/ikimon/ikimon/",
-  "ユージン": "/makers/TTA_yujin/TTA_yujin/",
-  "タカラトミーアーツ": "/makers/TTA_yujin/TTA_yujin/",
-  "ユージン・タカラトミー": "/makers/TTA_yujin/TTA_yujin/",
-  "エポック社": "/makers/epoch/epoch/",
-  "エポック社ラクーン事業部": "/makers/epoch/epoch/",
-  "SO-TA": "/makers/SO-TA/SO-TA/",
-  "スタジオソータ": "/makers/SO-TA/SO-TA/"
+  "バンダイ": "/makers/BANDAI/",
+  "BANDAI SPIRITS": "/makers/BANDAI/",
+  "いきもん": "/makers/ikimon/",
+  "奇譚クラブ": "/makers/ikimon/",
+  "キタンクラブ": "/makers/ikimon/",
+  "奇譚クラブ、いきもん": "/makers/ikimon/",
+  "ユージン": "/makers/TTA_yujin/",
+  "タカラトミーアーツ": "/makers/TTA_yujin/",
+  "ユージン・タカラトミー": "/makers/TTA_yujin/",
+  "エポック社": "/makers/epoch/",
+  "エポック社ラクーン事業部": "/makers/epoch/",
+  "SO-TA": "/makers/SO-TA/",
+  "スタジオソータ": "/makers/SO-TA/"
 };
 
 const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
@@ -57,7 +57,7 @@ export function makerBreadcrumbSegment(
   // 専用ページがないメーカーは、その他のメーカーのページへリンクする。
   const path =
     (names.length === 1 ? MAKER_PAGE_PATHS[names[0]] : undefined) ??
-    "/makers/etc/etc/";
+    "/makers/etc/";
   return { label, href: siteUrl(path) };
 }
 
