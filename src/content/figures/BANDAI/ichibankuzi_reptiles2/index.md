@@ -1,5 +1,6 @@
 ---
 title: "一番くじ 爬虫類＆両生類～Tiny Friends～vol.2"
+sculptor: "蟹蟲修造"
 description: ""
 contentType: figure
 maker: "バンダイ"
