@@ -4,7 +4,7 @@ sculptor: "樹山"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
-titleId: sculptors/kiyama
+titleId: sculptors/gangubako
 species: "カラス"
 speciesGroup: "カラス・ハト類"
 genre:

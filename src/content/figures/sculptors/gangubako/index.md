@@ -1,15 +1,15 @@
 ---
 sculptor: "樹山"
-title: '樹山'
+title: '玩具箱'
 description: ''
 contentType: 'title'
-titleId: 'sculptors/kiyama'
+titleId: 'sculptors/gangubako'
 kind: 'collection'
 figureIds:
-  - sculptors/kiyama/ookami
-  - sculptors/kiyama/karasu
-  - sculptors/kiyama/tanuki
-  - sculptors/kiyama/taka
+  - sculptors/gangubako/ookami
+  - sculptors/gangubako/karasu
+  - sculptors/gangubako/tanuki
+  - sculptors/gangubako/taka
 coverImage: '/images/blog/371282b969a1ef6fa9d68ad53e0b66772ebdae54c8b974b47e89dcede5c88d2a.webp'
 ---
 
