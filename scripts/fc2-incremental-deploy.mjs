@@ -1,5 +1,5 @@
 import { createHash, randomBytes } from "node:crypto";
-import { createReadStream } from "node:fs";
+import { createReadStream, existsSync } from "node:fs";
 import { copyFile, link, mkdir, mkdtemp, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
@@ -114,36 +114,75 @@ async function writeAndVerifyState(localPath, text, ftpClient) {
   }
 }
 
-export async function deploy({ root, dryRun = false, forceFull = false, ftpClient = ftp, tempRoot = tmpdir() }) {
-  const temp = await mkdtemp(path.join(tempRoot, "fc2-deploy-"));
+async function loadPreviousState(ftpClient, statePath, forceFull) {
+  if (forceFull) {
+    console.log("Full deployment requested; transferring all files.");
+    return null;
+  }
+  try {
+    ftpClient(`get /test/${stateName} -o ${quote(statePath)}`, true);
+  } catch (error) {
+    if (!isMissingStateError(error)) {
+      throw new Error(`Cannot retrieve FC2 deployment state; deployment stopped: ${error.message}`);
+    }
+    console.log("No previous FC2 deployment state found; transferring all files.");
+    return null;
+  }
+  try {
+    return parseState(await readFile(statePath, "utf8"));
+  } catch (error) {
+    console.warn(`Cannot trust FC2 deployment state: ${error.message}; transferring all files.`);
+    return null;
+  }
+}
+
+async function stageFiles(root, files, stage) {
+  await mkdir(stage, { recursive: true });
+  for (const file of files) {
+    const destination = path.join(stage, ...file.split("/"));
+    await mkdir(path.dirname(destination), { recursive: true });
+    const source = path.join(root, ...file.split("/"));
+    try {
+      await link(source, destination);
+    } catch (error) {
+      if (error.code === "ENOENT") throw new Error(`Build output is missing a file that must be transferred: ${file}`);
+      if (error.code !== "EXDEV") throw error;
+      await copyFile(source, destination);
+    }
+  }
+}
+
+// Runs in the build job: keeps only the files that differ from the FTP state, so the artifact stays small.
+export async function prepare({ root, outDir, forceFull = false, ftpClient = ftp, tempRoot = tmpdir() }) {
+  const temp = await mkdtemp(path.join(tempRoot, "fc2-prepare-"));
   try {
     const manifest = await buildManifest(root);
+    const previous = await loadPreviousState(ftpClient, path.join(temp, stateName), forceFull);
+    const changed = changedFiles(manifest, previous);
+    console.log(`Files: ${Object.keys(manifest.files).length}; included in delta: ${changed.length}.`);
+    await rm(outDir, { recursive: true, force: true });
+    await stageFiles(root, changed, path.join(outDir, "files"));
+    await writeFile(path.join(outDir, "manifest.json"), JSON.stringify(manifest), "utf8");
+  } finally {
+    await rm(temp, { recursive: true, force: true });
+  }
+}
+
+export async function deploy({ root, manifest: providedManifest = null, dryRun = false, forceFull = false, ftpClient = ftp, tempRoot = tmpdir() }) {
+  const temp = await mkdtemp(path.join(tempRoot, "fc2-deploy-"));
+  try {
+    const manifest = providedManifest ?? await buildManifest(root);
     const statePath = path.join(temp, stateName);
-    let previous = null;
-    if (forceFull) {
-      console.log("Full deployment requested; transferring all files.");
-    } else {
-      let stateExists = true;
-      try {
-        ftpClient(`get /test/${stateName} -o ${quote(statePath)}`, true);
-      } catch (error) {
-        if (!isMissingStateError(error)) {
-          throw new Error(`Cannot retrieve FC2 deployment state; deployment stopped: ${error.message}`);
-        }
-        stateExists = false;
-        console.log("No previous FC2 deployment state found; transferring all files.");
-      }
-      if (stateExists) {
-        const stateText = await readFile(statePath, "utf8");
-        try {
-          previous = parseState(stateText);
-        } catch (error) {
-          console.warn(`Cannot trust FC2 deployment state: ${error.message}; transferring all files.`);
+    const previous = await loadPreviousState(ftpClient, statePath, forceFull);
+    const changed = changedFiles(manifest, previous);
+    console.log(`Files: ${Object.keys(manifest.files).length}; to transfer: ${changed.length}; unchanged: ${Object.keys(manifest.files).length - changed.length}.`);
+    if (providedManifest) {
+      for (const file of changed) {
+        if (!existsSync(path.join(root, ...file.split("/")))) {
+          throw new Error(`The FC2 state changed after the build and the delta lacks ${file}; re-run the build to deploy.`);
         }
       }
     }
-    const changed = changedFiles(manifest, previous);
-    console.log(`Files: ${Object.keys(manifest.files).length}; to transfer: ${changed.length}; unchanged: ${Object.keys(manifest.files).length - changed.length}.`);
     if (dryRun) {
       for (const file of changed) console.log(`Would transfer: ${file}`);
       return;
@@ -154,18 +193,7 @@ export async function deploy({ root, dryRun = false, forceFull = false, ftpClien
     }
 
     const stage = path.join(temp, "stage");
-    await mkdir(stage);
-    for (const file of changed) {
-      const destination = path.join(stage, ...file.split("/"));
-      await mkdir(path.dirname(destination), { recursive: true });
-      const source = path.join(root, ...file.split("/"));
-      try {
-        await link(source, destination);
-      } catch (error) {
-        if (error.code !== "EXDEV") throw error;
-        await copyFile(source, destination);
-      }
-    }
+    await stageFiles(root, changed, stage);
     const probeName = `fc2-deploy-probe-${randomBytes(16).toString("hex")}.txt`;
     if (Object.hasOwn(manifest.files, probeName)) throw new Error(`Reserved deployment filename: ${probeName}`);
     const probeText = randomBytes(32).toString("hex");
@@ -185,12 +213,17 @@ export async function deploy({ root, dryRun = false, forceFull = false, ftpClien
   }
 }
 
+async function deployDelta({ dir, dryRun, forceFull }) {
+  const manifest = parseState(await readFile(path.join(dir, "manifest.json"), "utf8"));
+  await deploy({ root: path.join(dir, "files"), manifest, dryRun, forceFull });
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  deploy({
-    root: path.resolve("dist"),
-    dryRun: process.env.DRY_RUN === "true",
-    forceFull: process.env.FORCE_FULL === "true"
-  }).catch((error) => {
+  const forceFull = process.env.FORCE_FULL === "true";
+  const run = process.argv[2] === "prepare"
+    ? prepare({ root: path.resolve("dist"), outDir: path.resolve("fc2-delta"), forceFull })
+    : deployDelta({ dir: path.resolve("fc2-delta"), dryRun: process.env.DRY_RUN === "true", forceFull });
+  run.catch((error) => {
     console.error(`FC2 deployment failed: ${error.message}`);
     process.exitCode = 1;
   });

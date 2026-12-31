@@ -4,7 +4,7 @@ import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, write
 import { mkdtemp, mkdir, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
-import { buildManifest, changedFiles, deploy, parseState } from "./fc2-incremental-deploy.mjs";
+import { buildManifest, changedFiles, deploy, parseState, prepare } from "./fc2-incremental-deploy.mjs";
 
 test("hash comparison detects same-size changes and validates state", async (t) => {
   const dir = await mkdtemp(path.join(tmpdir(), "fc2-hash-test-"));
@@ -170,4 +170,42 @@ test("deploy handles unchanged files, failed transfers, dry runs, and full recov
   assert.equal(mirrors, mirrorsBeforeFull + 1);
   assert.deepEqual(transferred.sort(), ["index.html", "sub/image.jpg"]);
   assert.ok(existsSync(path.join(remote, "fc2-deploy-state.json")));
+});
+
+test("prepare keeps only changed files and deploy rejects a delta that no longer covers the FTP state", async (t) => {
+  const dir = await mkdtemp(path.join(tmpdir(), "fc2-delta-test-"));
+  t.after(() => rm(dir, { recursive: true, force: true }));
+  const root = path.join(dir, "dist");
+  const outDir = path.join(dir, "delta");
+  const statePath = path.join(dir, "remote-state.json");
+  await mkdir(root);
+  await writeFile(path.join(root, "a.html"), "a");
+  await writeFile(path.join(root, "b.html"), "b");
+  const ftpClient = (command) => {
+    const get = /^get \/test\/fc2-deploy-state\.json -o "([^"]+)"$/.exec(command);
+    if (!get) throw new Error(`Unexpected FTP command: ${command}`);
+    if (!existsSync(statePath)) {
+      const error = new Error("missing");
+      error.stderr = "550 No such file";
+      throw error;
+    }
+    cpSync(statePath, get[1]);
+    return "";
+  };
+  const deltaFiles = () => readdirSync(path.join(outDir, "files")).sort();
+
+  await prepare({ root, outDir, ftpClient, tempRoot: dir });
+  assert.deepEqual(deltaFiles(), ["a.html", "b.html"]);
+
+  writeFileSync(statePath, JSON.stringify(await buildManifest(root)));
+  await writeFile(path.join(root, "b.html"), "b2");
+  await prepare({ root, outDir, ftpClient, tempRoot: dir });
+  assert.deepEqual(deltaFiles(), ["b.html"]);
+
+  writeFileSync(statePath, JSON.stringify({ version: 2, complete: false }));
+  const manifest = JSON.parse(readFileSync(path.join(outDir, "manifest.json"), "utf8"));
+  await assert.rejects(
+    deploy({ root: path.join(outDir, "files"), manifest, ftpClient, tempRoot: dir }),
+    /delta lacks a\.html/
+  );
 });

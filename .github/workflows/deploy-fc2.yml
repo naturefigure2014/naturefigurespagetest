@@ -15,7 +15,7 @@ on:
         type: boolean
         default: false
       artifact_run_id:
-        description: "Reuse fc2-site-dist from a previous run instead of rebuilding"
+        description: "Reuse fc2-site-delta from a previous run instead of rebuilding"
         type: string
         default: ""
       force_full:
@@ -100,11 +100,26 @@ jobs:
             exit 1
           fi
 
-      - name: Save FC2 build artifact
+      - name: Install lftp
+        run: |
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq lftp
+
+      - name: Prepare FC2 delta (files that differ from the FTP state)
+        timeout-minutes: 30
+        env:
+          FTP_SERVER: ${{ secrets.FC2_FTP_SERVER }}
+          FTP_USERNAME: ${{ secrets.FC2_FTP_USERNAME }}
+          LFTP_PASSWORD: ${{ secrets.FC2_FTP_PASSWORD }}
+          FORCE_FULL: ${{ github.event_name == 'workflow_dispatch' && inputs.force_full }}
+        run: node scripts/fc2-incremental-deploy.mjs prepare
+
+      - name: Save FC2 delta artifact
         uses: actions/upload-artifact@v4
         with:
-          name: fc2-site-dist
-          path: ./dist/
+          name: fc2-site-delta
+          path: ./fc2-delta/
           if-no-files-found: error
           retention-days: 7
           compression-level: 0
@@ -121,19 +136,21 @@ jobs:
       - name: Checkout deployment scripts
         uses: actions/checkout@v4
 
-      - name: Download FC2 build artifact
+      - name: Download FC2 delta artifact
         if: ${{ github.event_name == 'push' || inputs.artifact_run_id == '' }}
+        timeout-minutes: 20
         uses: actions/download-artifact@v4
         with:
-          name: fc2-site-dist
-          path: ./dist/
+          name: fc2-site-delta
+          path: ./fc2-delta/
 
-      - name: Download FC2 build artifact from previous run
+      - name: Download FC2 delta artifact from previous run
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.artifact_run_id != '' }}
+        timeout-minutes: 20
         uses: actions/download-artifact@v4
         with:
-          name: fc2-site-dist
-          path: ./dist/
+          name: fc2-site-delta
+          path: ./fc2-delta/
           github-token: ${{ secrets.GITHUB_TOKEN }}
           repository: ${{ github.repository }}
           run-id: ${{ inputs.artifact_run_id }}
