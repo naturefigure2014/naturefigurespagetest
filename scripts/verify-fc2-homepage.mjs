@@ -33,6 +33,8 @@ export async function verifyHomepage(url, { fetchPage = fetch, wait = sleep } = 
         return;
       }
       failure = `HTTP ${response.status}; missing markers: ${missing.length ? missing.join(", ") : "none"}; response length: ${body.length}`;
+      const location = response.headers?.get("location");
+      if (location) failure += `; location: ${location}`;
     }
 
     console.warn(`Homepage verification attempt ${attempt}/${maxAttempts}: ${failure}`);
