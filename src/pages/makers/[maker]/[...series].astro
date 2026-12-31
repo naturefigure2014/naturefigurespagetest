@@ -63,7 +63,7 @@ export async function getStaticPaths() {
       );
     });
     return {
-      params: { maker, series: entry.data.seriesPageSlug },
+      params: { maker, series: maker === entry.data.seriesPageSlug ? undefined : entry.data.seriesPageSlug },
       props: { entry },
       cacheKey: cacheKeyFor([entry, ...keyFigures])
     };
