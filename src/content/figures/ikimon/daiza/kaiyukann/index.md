@@ -2,6 +2,9 @@
 title: "海遊館ミュージアム"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/etc/kaiyukan_syohan
+  - ikimon/daiza/umigame
 titleId: ikimon/daiza/kaiyukann
 kind: series
 maker: "海遊館"

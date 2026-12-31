@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/daiza/sabanna
+  - ikimon/daiza/seiryu_tokuso
 titleId: ikimon/daiza/sabanna_tokuso
 kind: series
 maker: "いきもん"

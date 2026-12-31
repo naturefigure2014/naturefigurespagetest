@@ -2,6 +2,9 @@
 title: "高知四万十ファクトリー 松村しのぶ オリジナル根付"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/shimannto
+  - kaiyodo/WFnetsuke/WF2017w
 titleId: kaiyodo/WFnetsuke/WF2017s
 kind: series
 maker: "海洋堂"

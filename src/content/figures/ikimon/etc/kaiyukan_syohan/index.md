@@ -2,6 +2,9 @@
 title: "奇譚クラブ 海遊館ミュージアム(初版)"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/kaiyukann
+  - ikimon/daiza/kaiyo1
 titleId: ikimon/etc/kaiyukan_syohan
 kind: series
 maker: "株式会社藤二誠"

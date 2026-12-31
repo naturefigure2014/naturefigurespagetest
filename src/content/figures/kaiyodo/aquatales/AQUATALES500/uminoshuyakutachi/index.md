@@ -2,6 +2,9 @@
 title: "アクアテイルズ　海の主役たち"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/komekko1
+  - kaiyodo/aquatales/zuroku/zuroku3
 titleId: kaiyodo/aquatales/AQUATALES500/uminoshuyakutachi
 kind: series
 maker: "海洋堂"

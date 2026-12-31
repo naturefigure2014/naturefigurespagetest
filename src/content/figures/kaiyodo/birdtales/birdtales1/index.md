@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/birdtales/birdtales2
+  - kaiyodo/birdtales/birdtales3
 titleId: kaiyodo/birdtales/birdtales1
 kind: series
 maker: "海洋堂"

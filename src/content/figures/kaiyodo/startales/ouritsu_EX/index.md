@@ -3,6 +3,9 @@ seriesName: "STAR TALES"
 title: "図録 王立科学博物館"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/startales/ouritsu1
+  - kaiyodo/startales/ouritsu2_Black
 titleId: kaiyodo/startales/ouritsu_EX
 kind: series
 maker: "海洋堂"

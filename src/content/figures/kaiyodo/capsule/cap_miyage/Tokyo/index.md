@@ -4,6 +4,9 @@ title: "東京フィギュアみやげ"
 filterTags: ["関東"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/startales/ouritsu1
+  - kaiyodo/capsule/cap_miyage/Kandamyojin
 titleId: kaiyodo/capsule/cap_miyage/Tokyo
 kind: series
 maker: "海洋堂"

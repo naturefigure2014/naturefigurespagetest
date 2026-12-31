@@ -3,6 +3,9 @@ titleEyebrow: "海洋堂×北陸製菓"
 title: "大英博物館 古代エジプトの遺産"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/egypt
+  - UHA/collectclub/kodaibunmei1
 titleId: kaiyodo/daiei
 kind: series
 maker: "海洋堂"

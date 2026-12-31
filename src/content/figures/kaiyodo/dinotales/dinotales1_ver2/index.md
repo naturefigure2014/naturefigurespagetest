@@ -5,6 +5,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/dinotales/dinotales1
+  - kaiyodo/dinotales/dinotales3
 titleId: kaiyodo/dinotales/dinotales1_ver2
 kind: series
 maker: "海洋堂"

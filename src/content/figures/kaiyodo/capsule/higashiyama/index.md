@@ -3,6 +3,9 @@ title: "東山動植物園 CAPSULE ZOO"
 shortTitle: "東山カプセルズー"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/asahiyama/asahiyama1
+  - kaiyodo/capsule/kyoryuhaku2016
 titleId: kaiyodo/capsule/higashiyama
 kind: series
 maker: "海洋堂"

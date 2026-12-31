@@ -2,6 +2,9 @@
 title: "特別展 ミイラ 「永遠の命」を求めて　オフィシャルカプセルフィギュア"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/daiei
+  - kaiyodo/capsuleq/egypt
 titleId: kaiyodo/capsule/mummy2019
 kind: series
 maker: "海洋堂"

@@ -22,6 +22,7 @@ coverImage: "img/chinju1_017.jpg"
 collectionImage: "001/chinju1_009.jpg"
 relatedTitles:
   - kaiyodo/capsuleq/chinnzyu2
+  - kaiyodo/capsule/cap_miyage/UenoChinju
 resources:
   guide:
     images:

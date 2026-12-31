@@ -4,6 +4,9 @@ title: "[フィギュア版]冬の北海道大物産展"
 filterTags: ["北海道"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/bussanntenn/Hokkaido
+  - kaiyodo/bussanntenn/Chugokushikoku
 titleId: kaiyodo/bussanntenn/HokkaidoHuyu
 kind: series
 maker: "海洋堂"

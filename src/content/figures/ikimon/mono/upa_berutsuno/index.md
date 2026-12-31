@@ -3,6 +3,9 @@ title: "ウーパールーパーとベルツノガエルとアカメアマガエ
 titleSubtitle: "ボールチェーン＆マグネット"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/tsunogaeru
+  - ikimon/mono/tonosamagaeru
 titleId: ikimon/mono/upa_berutsuno
 kind: series
 maker: "いきもん"

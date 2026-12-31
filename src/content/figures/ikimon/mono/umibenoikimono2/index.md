@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/mono/umibenoikimono
+  - ikimon/mono/dangouo
 titleId: ikimon/mono/umibenoikimono2
 kind: series
 maker: "いきもん"

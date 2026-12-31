@@ -3,6 +3,9 @@ title: "海洋堂 天王寺動物園公式 カプセルフィギュア TENNOJI C
 shortTitle: "天王寺カプセルズー"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/higashiyama
+  - kaiyodo/capsule/asahiyama/asahiyama1
 titleId: kaiyodo/capsule/tennoji
 kind: series
 maker: "海洋堂"

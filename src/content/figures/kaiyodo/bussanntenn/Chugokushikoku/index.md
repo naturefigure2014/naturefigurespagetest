@@ -4,6 +4,9 @@ title: "[フィギュア版]中国四国物産展"
 filterTags: ["中国", "四国"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Hokkaido1
+  - kaiyodo/capsule/cap_miyage/Kochi
 titleId: kaiyodo/bussanntenn/Chugokushikoku
 kind: series
 maker: "海洋堂"

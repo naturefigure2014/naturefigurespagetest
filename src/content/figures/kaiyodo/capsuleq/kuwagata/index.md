@@ -2,6 +2,9 @@
 title: "日本クワガタムシ大全"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/shokugann/fabre
+  - kaiyodo/capsuleq/kabuto
 kind: series
 maker: "海洋堂"
 genre:

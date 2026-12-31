@@ -4,6 +4,9 @@ title: "高知フィギュアみやげ"
 filterTags: ["四国"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/bussanntenn/Chugokushikoku
+  - kaiyodo/shokugann/sakamotoryoma
 titleId: kaiyodo/capsule/cap_miyage/Kochi
 kind: series
 maker: "海洋堂"

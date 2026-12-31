@@ -2,6 +2,9 @@
 title: "オーストラリア"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/NTC400/same
+  - ikimon/NTC400/kujira
 titleId: ikimon/NTC400/Australia
 kind: series
 maker: "いきもん"

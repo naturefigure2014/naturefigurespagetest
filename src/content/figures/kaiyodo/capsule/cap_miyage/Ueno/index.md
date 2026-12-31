@@ -4,6 +4,9 @@ title: "上野フィギュアみやげ"
 filterTags: ["関東"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/kokuritsu_capsule
+  - kaiyodo/capsule/cap_miyage/UenoChinju
 titleId: kaiyodo/capsule/cap_miyage/Ueno
 kind: series
 maker: "海洋堂"

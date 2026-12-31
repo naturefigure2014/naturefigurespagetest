@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsuleq/honekore2
+  - kaiyodo/capsule/taikonohonyurui
 kind: series
 maker: "海洋堂"
 genre:

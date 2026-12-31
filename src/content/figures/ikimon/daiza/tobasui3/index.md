@@ -2,6 +2,9 @@
 title: "鳥羽水族館立体コレクション3 -人魚の海・コーラルリーフダイビング-"
 description: ""
 contentType: title
+relatedTitles:
+  - etc/seimeinokodou
+  - yujin/tobasui
 titleId: ikimon/daiza/tobasui3
 kind: series
 maker: "奇譚クラブ"

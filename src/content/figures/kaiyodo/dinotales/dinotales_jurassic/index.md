@@ -3,6 +3,9 @@ title: "チョコラザウルス 恐竜・古代生物フィギュアコレク�
 shortTitle: "チョコラザウルス JURASSIC PARK INSTITUTE TOUR 限定版"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/dinotales/dinotales4
+  - kaiyodo/dinotales/dinotales_2002
 titleId: kaiyodo/dinotales/dinotales_jurassic
 kind: series
 maker: "海洋堂"

@@ -6,6 +6,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsule/cap_miyage/Michinoku2
+  - kaiyodo/bussanntenn/Michinoku
 titleId: kaiyodo/capsule/cap_miyage/Michinoku1
 kind: series
 maker: "海洋堂"

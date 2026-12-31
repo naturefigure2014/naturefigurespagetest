@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsuleq/imokore4
+  - kaiyodo/capsuleq/imokore1
 genre:
   - animals
 kind: series

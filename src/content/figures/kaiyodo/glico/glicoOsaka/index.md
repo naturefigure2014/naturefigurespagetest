@@ -3,6 +3,9 @@ titleEyebrow: "江崎グリコ×海洋堂"
 title: "タイムスリップグリコ 大阪万博編"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/glico/creatorsGlico
+  - kaiyodo/capsule/OkamotoTaro/artpiececollection2
 titleId: kaiyodo/glico/glicoOsaka
 kind: series
 maker: "海洋堂"

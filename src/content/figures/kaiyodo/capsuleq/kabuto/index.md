@@ -2,6 +2,9 @@
 title: "カブトムシ大全"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kuwagata
+  - kaiyodo/capsuleq/WILDRUSH4
 kind: series
 maker: "海洋堂"
 genre:

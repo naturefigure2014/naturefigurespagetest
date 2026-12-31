@@ -6,6 +6,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/animatales/anima_japII
+  - kaiyodo/animatales/anima_japIII
 kind: series
 maker: "海洋堂"
 series:

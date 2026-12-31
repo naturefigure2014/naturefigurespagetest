@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsuleq/manekineko2
+  - kaiyodo/animatales/anima_pet4
 kind: series
 maker: "海洋堂"
 genre:

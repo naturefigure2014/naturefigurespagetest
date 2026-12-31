@@ -4,6 +4,9 @@ title: "THE ROYAL MUSEUM OF SCIENCE 王立科学博物館 第一展示場【月�
 shortTitle: "王立科学博物館 第一展示場"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/startales/ouritsu2_Black
+  - kaiyodo/startales/ouritsu2_White
 titleId: kaiyodo/startales/ouritsu1
 kind: series
 maker: "海洋堂"

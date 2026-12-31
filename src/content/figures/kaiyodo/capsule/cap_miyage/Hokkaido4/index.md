@@ -6,6 +6,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsule/cap_miyage/Hokkaido3
+  - kaiyodo/capsule/asahiyama/asahiyama4
 titleId: kaiyodo/capsule/cap_miyage/Hokkaido4
 kind: series
 maker: "海洋堂"

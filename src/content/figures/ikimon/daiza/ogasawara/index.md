@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/daiza/ogasawara_tokuso
+  - ikimon/daiza/nannkyoku
 titleId: ikimon/daiza/ogasawara
 kind: series
 maker: "奇譚クラブ"

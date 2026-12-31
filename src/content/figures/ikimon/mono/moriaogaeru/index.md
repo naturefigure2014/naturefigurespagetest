@@ -2,6 +2,9 @@
 title: "川内村のモリアオガエル マグネット×ストラップ"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/nature_of_japan/noj1
+  - ikimon/mono/amagaeru_kai
 titleId: ikimon/mono/moriaogaeru
 kind: series
 maker: "奇譚クラブ"

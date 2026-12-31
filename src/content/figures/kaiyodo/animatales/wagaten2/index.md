@@ -2,6 +2,9 @@
 title: "わがままな天然列島 大地の動物シリーズ ブースターパック2 孤島の爪牙"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/wagaten1
+  - kaiyodo/animatales/wagaten3
 titleId: kaiyodo/animatales/wagaten2
 kind: series
 maker: "海洋堂"

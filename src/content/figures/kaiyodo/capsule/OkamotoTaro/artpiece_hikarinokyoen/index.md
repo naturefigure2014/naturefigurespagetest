@@ -2,6 +2,9 @@
 title: "岡本太郎 アートピース集 ～光の饗宴～"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/OkamotoTaro/artpiececollection1
+  - kaiyodo/capsule/OkamotoTaro/artpiececollection2
 titleId: kaiyodo/capsule/OkamotoTaro/artpiece_hikarinokyoen
 kind: series
 maker: "海洋堂"

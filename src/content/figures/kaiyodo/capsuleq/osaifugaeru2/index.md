@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsuleq/osaifugaeru1
+  - kaiyodo/capsuleq/osaifugame
 genre:
   - animals
   - culture

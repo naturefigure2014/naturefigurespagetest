@@ -4,6 +4,9 @@ title: "大阪フィギュアみやげ"
 filterTags: ["近畿"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/tennoji
+  - kaiyodo/capsule/umedaskybldg
 titleId: kaiyodo/capsule/cap_miyage/Osaka
 kind: series
 maker: "海洋堂"

@@ -5,6 +5,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/aquatales/komekko2
+  - kaiyodo/aquatales/miu2
 titleId: kaiyodo/aquatales/komekko1
 kind: series
 maker: "海洋堂"

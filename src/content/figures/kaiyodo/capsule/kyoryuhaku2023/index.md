@@ -2,6 +2,9 @@
 title: "特別展「恐竜博2023」 オフィシャルカプセルフィギュア"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/kyoryuhaku2016
+  - kaiyodo/capsule/kyoryuhaku2019
 titleId: kaiyodo/capsule/kyoryuhaku2023
 kind: series
 maker: "海洋堂"

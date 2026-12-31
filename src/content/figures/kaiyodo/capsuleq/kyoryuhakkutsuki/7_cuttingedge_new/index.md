@@ -2,6 +2,9 @@
 title: "恐竜発掘記７ 新・恐竜造形最前線"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/10_hunter
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/7_cuttingedge
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/7_cuttingedge_new
 kind: series
 maker: "海洋堂"

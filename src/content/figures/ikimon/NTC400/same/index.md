@@ -2,6 +2,9 @@
 title: "サメ"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/NTC400/kujira
+  - ikimon/NTC400/Australia
 titleId: ikimon/NTC400/same
 kind: series
 maker: "いきもん"

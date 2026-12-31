@@ -2,6 +2,9 @@
 title: "日本ペット動物大全 第一集"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/yamori1
+  - kaiyodo/capsuleq/fushigipet
 genre:
   - animals
 kind: series

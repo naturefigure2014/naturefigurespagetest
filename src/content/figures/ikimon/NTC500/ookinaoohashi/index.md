@@ -2,6 +2,9 @@
 title: "大きなオオハシ"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/NTC500/ookinahikigaeru
+  - ikimon/FLOCKY/fukuragaeru
 titleId: ikimon/NTC500/ookinaoohashi
 kind: series
 maker: "いきもん"

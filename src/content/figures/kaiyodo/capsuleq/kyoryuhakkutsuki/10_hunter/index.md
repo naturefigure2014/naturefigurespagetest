@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsuleq/kyoryuhakkutsuki/9_carnivore
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/kokkaku01
 titleId: kaiyodo/capsuleq/kyoryuhakkutsuki/10_hunter
 kind: series
 maker: "海洋堂"

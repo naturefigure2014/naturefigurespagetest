@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/daiza/seiryu
+  - ikimon/daiza/seiryu_tokuso
 titleId: ikimon/daiza/seiryu_zouhotokuso
 kind: series
 maker: "いきもん"

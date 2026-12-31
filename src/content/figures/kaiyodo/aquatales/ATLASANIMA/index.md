@@ -2,6 +2,9 @@
 title: "世界博物画立体図録 ATLAS ANIMA 3D"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/enosui/enosui1
+  - kaiyodo/aquatales/enosui/enosui2
 titleId: kaiyodo/aquatales/ATLASANIMA
 kind: series
 maker: "海洋堂"

@@ -4,6 +4,9 @@ title: "ハムスターズランチ【ひま種】 ハムスターフィギュ�
 shortTitle: "ハムスターズランチ【ひま種】"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/lunch/penguinslunch1
+  - kaiyodo/lunch/penguinslunch2
 titleId: kaiyodo/lunch/HamstersLunchi
 kind: series
 maker: "海洋堂"

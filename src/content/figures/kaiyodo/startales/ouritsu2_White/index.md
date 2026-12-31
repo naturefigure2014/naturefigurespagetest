@@ -4,6 +4,9 @@ title: "THE ROYAL MUSEUM OF SCIENCE 王立科学博物館 第二展示場【白�
 shortTitle: "王立科学博物館 第二展示場【白のパイオニア】"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/startales/ouritsu1
+  - kaiyodo/startales/ouritsu2_Black
 titleId: kaiyodo/startales/ouritsu2_White
 kind: series
 maker: "海洋堂"

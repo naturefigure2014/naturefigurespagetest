@@ -6,6 +6,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/bussanntenn/Okinawa2
+  - kaiyodo/capsule/cap_miyage/Okinawa
 titleId: kaiyodo/bussanntenn/Okinawa
 kind: series
 maker: "海洋堂"

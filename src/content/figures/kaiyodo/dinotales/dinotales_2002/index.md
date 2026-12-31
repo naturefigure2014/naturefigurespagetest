@@ -3,6 +3,9 @@ title: "チョコラザウルス 恐竜・古代生物フィギュアコレク�
 shortTitle: "チョコラザウルス 世界最大の恐竜博2002"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/dinotales/dinotales_2002_ampm
+  - kaiyodo/dinotales/dinotales_2002_seismosaurus
 titleId: kaiyodo/dinotales/dinotales_2002
 kind: series
 maker: "海洋堂"

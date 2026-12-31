@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/aquatales/miu2
+  - kaiyodo/aquatales/enosui/enosui1
 titleId: kaiyodo/aquatales/miu1
 kind: series
 maker: "海洋堂"

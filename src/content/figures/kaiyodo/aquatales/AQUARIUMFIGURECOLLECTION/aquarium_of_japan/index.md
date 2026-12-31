@@ -2,6 +2,9 @@
 title: "日本の水族館"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai
+  - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan_2019
 titleId: kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan
 kind: series
 maker: "海洋堂"

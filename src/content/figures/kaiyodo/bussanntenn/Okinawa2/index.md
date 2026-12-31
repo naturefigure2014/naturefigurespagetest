@@ -6,6 +6,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/bussanntenn/Okinawa
+  - kaiyodo/bussanntenn/Michinoku
 titleId: kaiyodo/bussanntenn/Okinawa2
 kind: series
 maker: "海洋堂"

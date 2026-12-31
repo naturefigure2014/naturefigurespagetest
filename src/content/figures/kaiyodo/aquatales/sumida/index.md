@@ -2,6 +2,9 @@
 title: "すみだ水族館フィギュアコレクション"
 description: ""
 contentType: title
+relatedTitles:
+  - Qualia/tobasui
+  - FOR/shikoku
 titleId: kaiyodo/aquatales/sumida
 kind: series
 maker: "海洋堂"

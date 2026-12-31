@@ -4,6 +4,9 @@ title: "福岡フィギュアみやげ"
 filterTags: ["九州・沖縄"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Kyusyu
+  - kaiyodo/bussanntenn/Kyusyu
 titleId: kaiyodo/capsule/cap_miyage/Fukuoka
 kind: series
 maker: "海洋堂"

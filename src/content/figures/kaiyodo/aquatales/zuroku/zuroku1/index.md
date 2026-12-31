@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/aquatales/zuroku/zuroku2
+  - kaiyodo/aquatales/enosui/enosui1
 titleId: kaiyodo/aquatales/zuroku/zuroku1
 kind: series
 maker: "海洋堂"

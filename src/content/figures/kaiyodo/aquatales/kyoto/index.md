@@ -2,6 +2,9 @@
 title: "京都水族館フィギュアコレクション"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/sunshine
+  - kaiyodo/aquatales/sumida
 titleId: kaiyodo/aquatales/kyoto
 kind: series
 maker: "海洋堂"

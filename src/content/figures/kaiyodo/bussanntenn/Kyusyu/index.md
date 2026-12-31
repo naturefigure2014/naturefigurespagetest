@@ -4,6 +4,9 @@ title: "[フィギュア版]九州物産展"
 filterTags: ["九州・沖縄"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/bussanntenn/Michinoku
+  - kaiyodo/bussanntenn/HokkaidoHuyu
 titleId: kaiyodo/bussanntenn/Kyusyu
 kind: series
 maker: "海洋堂"

@@ -2,6 +2,9 @@
 title: "ホビー館四万十 土佐弁キャラクター35 第一弾"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/umanosuke
+  - kaiyodo/capsule/shimannto
 titleId: kaiyodo/capsule/tosaben1
 kind: series
 maker: "海洋堂"

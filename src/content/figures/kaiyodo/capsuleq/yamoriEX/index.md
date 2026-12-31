@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsuleq/yamori3
+  - kaiyodo/capsuleq/yamori2
 kind: series
 maker: "海洋堂"
 genre:

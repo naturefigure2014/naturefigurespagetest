@@ -2,6 +2,9 @@
 title: "ミドリガメ マグネット＆ストラップ"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/nihonn_kame
+  - ikimon/mono/amagaeru_kai
 titleId: ikimon/mono/midorigame
 kind: series
 maker: "奇譚クラブ"

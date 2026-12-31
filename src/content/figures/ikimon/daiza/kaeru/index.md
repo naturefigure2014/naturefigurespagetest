@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/daiza/kaeru_tokuso
+  - ikimon/daiza/sabanna
 titleId: ikimon/daiza/kaeru
 kind: series
 maker: "奇譚クラブ"

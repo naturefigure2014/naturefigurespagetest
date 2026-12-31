@@ -4,6 +4,9 @@ title: "ズーラシアランチ・ジャングルクラッカー"
 shortTitle: "ズーラシアランチ"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/lunch/penguinslunch1
+  - kaiyodo/lunch/HamstersLunchi
 titleId: kaiyodo/lunch/zoorasia
 kind: series
 maker: "海洋堂"

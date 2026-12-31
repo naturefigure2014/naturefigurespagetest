@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/daiza/ogasawara
+  - ikimon/daiza/koseibutsu
 titleId: ikimon/daiza/ogasawara_tokuso
 kind: series
 maker: "いきもん"

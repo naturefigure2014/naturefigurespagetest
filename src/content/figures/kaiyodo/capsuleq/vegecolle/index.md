@@ -2,6 +2,9 @@
 title: "ベジコレ！～野菜ストラップコレクション～"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/magnet_aquarium
+  - kaiyodo/capsuleq/uokore
 kind: series
 maker: "海洋堂"
 series:

@@ -2,6 +2,9 @@
 title: "クモコレ！"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kopanda2
+  - kaiyodo/shokugann/fabre
 genre:
   - animals
 kind: series

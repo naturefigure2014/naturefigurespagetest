@@ -2,6 +2,9 @@
 title: "一度は行きたい 世界の博物館 公認レプリカ & BOOK 付属レプリカ"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/syutenn
+  - kaiyodo/daiei
 titleId: kaiyodo/sekainohakubutsukan
 kind: series
 maker: "海洋堂"

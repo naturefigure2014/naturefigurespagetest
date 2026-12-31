@@ -2,6 +2,9 @@
 title: "ふしぎペットコレクション"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/birdgarden
+  - kaiyodo/capsuleq/yamori1
 genre:
   - animals
 kind: series

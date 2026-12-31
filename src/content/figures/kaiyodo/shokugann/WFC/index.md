@@ -2,6 +2,9 @@
 title: "小学二年生付録 ワンダーフィギュアコレクション"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/syutenn
+  - kaiyodo/animatales/chocoq_zassi
 titleId: kaiyodo/shokugann/WFC
 kind: series
 maker: "海洋堂"

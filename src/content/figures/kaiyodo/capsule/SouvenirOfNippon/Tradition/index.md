@@ -2,6 +2,9 @@
 title: "海洋堂 日本のお土産 伝統文化コレクション Souvenir of Nippon [Traditional Culture Collection]"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/kahaku_official
+  - kaiyodo/capsule/kokuritsu_capsule
 titleId: kaiyodo/capsule/SouvenirOfNippon/Tradition
 kind: series
 maker: "海洋堂"

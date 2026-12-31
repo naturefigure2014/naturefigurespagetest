@@ -4,6 +4,9 @@ title: "信州フィギュアみやげ"
 filterTags: ["中部"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_japVIII
+  - kaiyodo/capsule/cap_miyage/Yamaguchi
 titleId: kaiyodo/capsule/cap_miyage/Shinsyu
 kind: series
 maker: "海洋堂"

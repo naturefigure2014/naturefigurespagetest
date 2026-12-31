@@ -2,6 +2,9 @@
 title: "キタンクラブ サイエンステクニカラー 人体模型ストラップ I / II"
 description: ""
 contentType: title
+relatedTitles:
+  - yujin/jintaikaibo1
+  - yujin/jintaikaibo3
 titleId: ikimon/STC/jintaimoke2
 kind: series
 maker: "-"

@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai2
+  - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan
 titleId: kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai
 kind: series
 maker: "海洋堂"

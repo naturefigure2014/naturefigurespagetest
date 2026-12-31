@@ -2,6 +2,9 @@
 title: "恐竜博2016 展覧会オリジナルカプセルフィギュア"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kosedai
+  - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai
 titleId: kaiyodo/capsule/kyoryuhaku2016
 kind: series
 maker: "海洋堂"

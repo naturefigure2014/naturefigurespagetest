@@ -3,6 +3,9 @@ title: "横浜開港150周年記念公式カプセルフィギュア 「たね�
 filterTags: ["関東"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/uminoegypt
+  - kaiyodo/capsule/sentokun
 titleId: kaiyodo/capsule/tanemaru
 kind: series
 maker: "海洋堂"

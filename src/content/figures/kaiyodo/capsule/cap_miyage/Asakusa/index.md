@@ -4,6 +4,9 @@ title: "浅草フィギュアみやげ"
 filterTags: ["関東"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/TokyoLandmark
+  - kaiyodo/capsule/cap_miyage/Tokyo
 titleId: kaiyodo/capsule/cap_miyage/Asakusa
 kind: series
 maker: "海洋堂"

@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/mono/yadoku2
+  - ikimon/mono/yadoku1
 titleId: ikimon/mono/yadoku_best
 kind: series
 maker: "いきもん"

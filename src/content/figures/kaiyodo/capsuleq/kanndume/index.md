@@ -2,6 +2,9 @@
 title: "カプセルQフィギュアの缶詰"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/animatales/anima_japI
+  - kaiyodo/animatales/anima_japII
 kind: series
 maker: "海洋堂"
 series:

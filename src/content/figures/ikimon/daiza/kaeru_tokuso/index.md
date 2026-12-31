@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/daiza/kaeru
+  - ikimon/daiza/kaiyo1_tokuso
 titleId: ikimon/daiza/kaeru_tokuso
 kind: series
 maker: "いきもん"

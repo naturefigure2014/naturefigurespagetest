@@ -6,6 +6,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/lunch/penguinslunch2
+  - kaiyodo/lunch/HamstersLunchi
 titleId: kaiyodo/lunch/penguinslunch1
 kind: series
 maker: "海洋堂"

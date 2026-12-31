@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/aquatales/komekko1
+  - kaiyodo/bussanntenn/Hokkaido
 titleId: kaiyodo/aquatales/komekko2
 kind: series
 maker: "海洋堂"

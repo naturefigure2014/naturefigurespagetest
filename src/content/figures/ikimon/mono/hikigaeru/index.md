@@ -3,6 +3,9 @@ title: "ヒキガエルとアマガエル"
 titleSubtitle: "ボールチェーン＆マグネット"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/mono/tonosamagaeru
+  - ikimon/mono/shinkaiseibutsu1
 titleId: ikimon/mono/hikigaeru
 kind: series
 maker: "いきもん"

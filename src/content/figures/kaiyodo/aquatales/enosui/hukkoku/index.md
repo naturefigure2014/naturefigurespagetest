@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/aquatales/enosui/enosui1
+  - kaiyodo/aquatales/enosui/enosui2
 titleId: kaiyodo/aquatales/enosui/hukkoku
 kind: series
 maker: "海洋堂"

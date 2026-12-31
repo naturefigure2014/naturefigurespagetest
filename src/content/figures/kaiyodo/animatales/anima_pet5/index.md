@@ -5,6 +5,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/animatales/anima_pet4
+  - kaiyodo/animatales/anima_jap11
 titleId: kaiyodo/animatales/anima_pet5
 kind: series
 maker: "海洋堂"

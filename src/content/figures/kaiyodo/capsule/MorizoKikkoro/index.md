@@ -2,6 +2,9 @@
 title: "北陸製菓 モリゾー＆キッコロ 森のリーフビスケット 海洋堂ミニヴィネットフィギュアコレクション"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/lunch/zoorasia
+  - kaiyodo/kyoryuhaku2005
 titleId: kaiyodo/capsule/MorizoKikkoro
 kind: series
 maker: "海洋堂"

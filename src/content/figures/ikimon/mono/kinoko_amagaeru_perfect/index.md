@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/mono/kinoko_amagaeru
+  - ikimon/mono/kinoko_amagaeru_newcolour
 titleId: ikimon/mono/kinoko_amagaeru_perfect
 kind: series
 maker: "いきもん"

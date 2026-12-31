@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsuleq/kopanda
+  - kaiyodo/capsule/cap_miyage/Ueno
 genre:
   - animals
 kind: series

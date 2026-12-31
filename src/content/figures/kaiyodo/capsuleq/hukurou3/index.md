@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsuleq/hukurou2
+  - kaiyodo/capsuleq/hukurou
 kind: series
 maker: "海洋堂"
 genre:

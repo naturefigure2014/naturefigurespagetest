@@ -3,6 +3,9 @@ title: "くまもとカプセル紀行 阿蘇ファームランドの土産"
 filterTags: ["九州・沖縄"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Hokkaido1
+  - kaiyodo/capsule/koukogaku1
 titleId: kaiyodo/capsule/kumamoto_kiko
 kind: series
 maker: "海洋堂"

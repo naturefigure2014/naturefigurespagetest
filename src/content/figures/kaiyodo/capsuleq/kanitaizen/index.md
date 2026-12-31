@@ -2,6 +2,9 @@
 title: "日本カニ大全"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/komekko2
+  - kaiyodo/aquatales/zuroku/zuroku5
 genre:
   - animals
   - aquatic

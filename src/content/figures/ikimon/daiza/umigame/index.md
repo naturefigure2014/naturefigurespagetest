@@ -2,6 +2,9 @@
 title: "日本のうみがめ"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/nihonn_kame
+  - ikimon/daiza/kaiyo1
 titleId: ikimon/daiza/umigame
 kind: series
 maker: "日本ウミガメ協議会"

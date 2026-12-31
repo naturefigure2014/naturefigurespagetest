@@ -4,6 +4,9 @@ title: "上信越フィギュアみやげ"
 filterTags: ["関東", "中部"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Shinsyu
+  - kaiyodo/capsule/cap_miyage/Tokaido1
 titleId: kaiyodo/capsule/cap_miyage/Joshinetsu
 kind: series
 maker: "海洋堂"

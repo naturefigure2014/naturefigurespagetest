@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/aquatales/miu1
+  - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/shinnkai
 titleId: kaiyodo/aquatales/miu2
 kind: series
 maker: "海洋堂"

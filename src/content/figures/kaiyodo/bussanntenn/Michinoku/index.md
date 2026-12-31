@@ -4,6 +4,9 @@ title: "[フィギュア版]みちのく物産展"
 filterTags: ["東北"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/bussanntenn/Hokkaido
+  - kaiyodo/bussanntenn/Kyusyu
 titleId: kaiyodo/bussanntenn/Michinoku
 kind: series
 maker: "海洋堂"

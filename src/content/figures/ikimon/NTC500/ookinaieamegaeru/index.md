@@ -2,6 +2,9 @@
 title: "大きなイエアメガエル"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/nature_of_japan/noj1
+  - ikimon/nature_of_japan/noj2
 titleId: ikimon/NTC500/ookinaieamegaeru
 kind: series
 maker: "いきもん"

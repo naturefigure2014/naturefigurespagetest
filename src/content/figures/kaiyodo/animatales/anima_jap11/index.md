@@ -5,6 +5,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/animatales/anima_jap10
+  - kaiyodo/birdtales/birdtales3
 titleId: kaiyodo/animatales/anima_jap11
 kind: series
 maker: "海洋堂"

@@ -5,6 +5,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/mono/kinoko_amagaeru
+  - ikimon/mono/imori_oosannsyouuo
 titleId: ikimon/mono/kinoko_amagaeru2
 kind: series
 maker: "いきもん"

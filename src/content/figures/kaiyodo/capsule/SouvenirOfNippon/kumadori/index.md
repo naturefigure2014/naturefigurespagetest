@@ -2,6 +2,9 @@
 title: "海洋堂 日本のお土産 歌舞伎 隈取根付 / 隈取り根付"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/SouvenirOfNippon/Tradition
+  - kaiyodo/capsule/SouvenirOfNippon/matsumotokoshiro
 titleId: kaiyodo/capsule/SouvenirOfNippon/kumadori
 kind: series
 maker: "海洋堂"

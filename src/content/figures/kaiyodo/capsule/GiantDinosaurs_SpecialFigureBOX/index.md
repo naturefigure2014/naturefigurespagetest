@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsule/GiantDinosaurs
+  - kaiyodo/capsule/kyoryuhaku2019
 titleId: kaiyodo/capsule/GiantDinosaurs_SpecialFigureBOX
 kind: series
 maker: "ニュートラルコーポレーション"

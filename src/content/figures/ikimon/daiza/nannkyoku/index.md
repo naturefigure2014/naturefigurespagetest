@@ -2,6 +2,9 @@
 title: "南極"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/daiza/ogasawara
+  - ikimon/daiza/koseibutsu
 titleId: ikimon/daiza/nannkyoku
 kind: series
 maker: "奇譚クラブ"

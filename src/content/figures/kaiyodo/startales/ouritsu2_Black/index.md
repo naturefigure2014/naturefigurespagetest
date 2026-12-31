@@ -4,6 +4,9 @@ title: "THE ROYAL MUSEUM OF SCIENCE 王立科学博物館 第二展示場【黒�
 shortTitle: "王立科学博物館 第二展示場【黒のフロンティア】"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/startales/ouritsu1
+  - kaiyodo/startales/ouritsu2_White
 titleId: kaiyodo/startales/ouritsu2_Black
 kind: series
 maker: "海洋堂"

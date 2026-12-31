@@ -2,6 +2,9 @@
 title: "日本の水族館（2019）"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan
+  - kaiyodo/aquatales/zuroku/zuroku1
 titleId: kaiyodo/aquatales/AQUARIUMFIGURECOLLECTION/aquarium_of_japan_2019
 kind: series
 maker: "海洋堂"

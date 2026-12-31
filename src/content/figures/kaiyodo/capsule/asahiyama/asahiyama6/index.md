@@ -5,6 +5,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsule/asahiyama/asahiyama5
+  - kaiyodo/capsule/higashiyama
 titleId: kaiyodo/capsule/asahiyama/asahiyama6
 kind: series
 maker: "海洋堂"

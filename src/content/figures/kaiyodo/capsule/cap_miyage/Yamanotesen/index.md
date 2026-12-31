@@ -6,6 +6,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsule/cap_miyage/Yamanotesen2
+  - kaiyodo/capsule/cap_miyage/Ueno
 titleId: kaiyodo/capsule/cap_miyage/Yamanotesen
 kind: series
 maker: "海洋堂"

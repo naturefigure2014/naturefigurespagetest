@@ -2,6 +2,9 @@
 title: "クジラとイルカ"
 description: ""
 contentType: title
+relatedTitles:
+  - ikimon/NTC400/same
+  - epoch/kuzira2
 titleId: ikimon/NTC400/kujira
 kind: series
 maker: "いきもん"

@@ -4,6 +4,9 @@ title: "京都フィギュアみやげ"
 filterTags: ["近畿"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Hokkaido1
+  - kaiyodo/capsule/cap_miyage/Tokyo
 titleId: kaiyodo/capsule/cap_miyage/Kyoto
 kind: series
 maker: "海洋堂"

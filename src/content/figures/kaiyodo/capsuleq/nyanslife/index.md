@@ -2,6 +2,9 @@
 title: "ニャンズ・ライフ"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsuleq/kopanda2
+  - kaiyodo/animatales/anima_japI
 genre:
   - animals
 kind: series

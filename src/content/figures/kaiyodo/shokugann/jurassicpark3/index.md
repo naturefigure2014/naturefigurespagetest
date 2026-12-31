@@ -3,6 +3,9 @@ titleEyebrow: "海洋堂×コカコーラ"
 title: "ジュラシックパーク3 スペシャルフィギュアコレクション"
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/dinotales/dinotales_jurassic
+  - kaiyodo/capsuleq/kyoryuhakkutsuki/hakuaki
 titleId: kaiyodo/shokugann/jurassicpark3
 kind: series
 maker: "海洋堂"

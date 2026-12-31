@@ -6,6 +6,7 @@ description: ""
 contentType: title
 relatedTitles:
   - kaiyodo/capsule/cap_miyage/Tokaido2
+  - kaiyodo/capsule/cap_miyage/Chiba
 titleId: kaiyodo/capsule/cap_miyage/Tokaido1
 kind: series
 maker: "海洋堂"

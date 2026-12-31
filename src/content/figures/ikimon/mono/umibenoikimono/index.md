@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/mono/umibenoikimono2
+  - ikimon/mono/shinkaiseibutsu1
 titleId: ikimon/mono/umibenoikimono
 kind: series
 maker: "いきもん"

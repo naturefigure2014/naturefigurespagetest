@@ -4,6 +4,9 @@ title: "沖縄フィギュアみやげ"
 filterTags: ["九州・沖縄"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/bussanntenn/Okinawa
+  - kaiyodo/capsule/cap_miyage/Hokkaido4
 titleId: kaiyodo/capsule/cap_miyage/Okinawa
 kind: series
 maker: "海洋堂"

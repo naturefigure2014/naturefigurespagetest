@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/daiza/nihonn_kame_tokuso
+  - ikimon/daiza/sabanna
 titleId: ikimon/daiza/nihonn_kame
 kind: series
 maker: "奇譚クラブ"

@@ -4,6 +4,7 @@ description: ""
 contentType: title
 relatedTitles:
   - ikimon/mono/yadoku2
+  - ikimon/mono/yadoku_best
 titleId: ikimon/mono/yadoku1
 kind: series
 maker: "奇譚クラブ、いきもん"

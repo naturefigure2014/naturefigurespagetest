@@ -4,6 +4,9 @@ title: "北海道フィギュアみやげ ALL STARS"
 filterTags: ["北海道"]
 description: ""
 contentType: title
+relatedTitles:
+  - kaiyodo/capsule/cap_miyage/Hokkaido4
+  - kaiyodo/capsule/cap_miyage/Michinoku1
 titleId: kaiyodo/capsule/cap_miyage/HokkaidoALLSTARS
 kind: series
 maker: "海洋堂"
