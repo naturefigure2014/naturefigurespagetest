@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/tamaoyamori
 figureId: "001"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "蟹蟲修造"
 species: "サメハダタマオヤモリ"
 speciesGroup: "トカゲ類"
 price: "660円（ブラインドボックス）/500円（ガチャ）"

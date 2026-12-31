@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/suichusaikyo
 figureId: "004"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "蟹蟲修造"
 species: "アノマロカリス"
 speciesGroup: "古代の節足動物"
 price: "-"

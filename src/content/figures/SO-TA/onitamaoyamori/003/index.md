@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/onitamaoyamori
 figureId: "003"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "蟹蟲修造"
 species: ""
 price: "500円"
 releaseStart: "2021.06"

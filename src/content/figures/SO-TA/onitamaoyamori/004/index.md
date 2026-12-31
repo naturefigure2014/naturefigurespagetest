@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/onitamaoyamori
 figureId: "004"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "蟹蟲修造"
 species: "アルマジロトカゲ"
 speciesGroup: "トカゲ類"
 price: "500円"

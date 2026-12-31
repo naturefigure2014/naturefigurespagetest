@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/suichusaikyo
 figureId: "005"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "蟹蟲修造"
 species: "エラスモサウルス"
 speciesGroup: "古代の海生爬虫類"
 price: "-"

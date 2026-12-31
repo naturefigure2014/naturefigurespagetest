@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/jacksonschameleon
 figureId: "005"
 maker: "スタジオソータ"
-sculptor: "-"
+sculptor: "蟹蟲修造"
 species: "-"
 speciesGroup: "-"
 price: "660円（ボックス）/500円（ガチャ）"
