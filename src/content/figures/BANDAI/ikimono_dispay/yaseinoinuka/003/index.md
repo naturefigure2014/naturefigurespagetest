@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_dispay/yaseinoinuka
 figureId: "003"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "樹山"
 species: "キタキツネ"
 price: "1,000円"
 releaseStart: "2024.10"
