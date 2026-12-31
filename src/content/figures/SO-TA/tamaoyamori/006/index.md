@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/tamaoyamori
 figureId: "006"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "蟹蟲修造"
 species: ""
 price: "660円（ブラインドボックス）/500円（ガチャ）"
 releaseStart: "2023.02"

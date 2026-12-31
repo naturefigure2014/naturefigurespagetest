@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/sauvagii
 figureId: "003"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "蟹蟲修造"
 species: "アメフクラガエル"
 speciesGroup: "カエル類"
 price: "500円"

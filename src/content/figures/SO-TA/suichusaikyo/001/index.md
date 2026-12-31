@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/suichusaikyo
 figureId: "001"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "蟹蟲修造"
 species: "メガロドン"
 speciesGroup: "古代の魚類"
 price: "-"
