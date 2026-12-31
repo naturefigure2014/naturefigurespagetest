@@ -7,6 +7,7 @@ figureId: "001"
 species: "イチゴヤドクガエル"
 speciesGroup: "カエル類"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "yudoku014.jpg"
 coverImage: "yudoku014.jpg"
 topics:

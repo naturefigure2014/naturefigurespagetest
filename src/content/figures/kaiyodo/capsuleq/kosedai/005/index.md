@@ -7,6 +7,7 @@ figureId: "005"
 species: "オパビニア"
 speciesGroup: "古代の節足動物"
 maker: "海洋堂"
+sculptor: "寺岡邦明"
 figureTopImage: "kosedai004.jpg"
 coverImage: "kosedai004.jpg"
 topics:

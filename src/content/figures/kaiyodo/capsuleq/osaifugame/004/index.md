@@ -7,6 +7,7 @@ figureId: "004"
 species: "モンキヨコクビガメ"
 speciesGroup: "カメ類"
 maker: "海洋堂"
+sculptor: "寺岡邦明"
 figureTopImage: "osaifukame011.jpg"
 coverImage: "osaifukame011.jpg"
 topics:

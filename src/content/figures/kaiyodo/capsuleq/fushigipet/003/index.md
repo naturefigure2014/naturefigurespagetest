@@ -7,6 +7,7 @@ figureId: "003"
 species: "ヨツユビハリネズミ"
 speciesGroup: "食虫類"
 maker: "海洋堂"
+sculptor: "竹内しんぜん"
 figureTopImage: "fushigipet007.jpg"
 coverImage: "fushigipet007.jpg"
 topics:

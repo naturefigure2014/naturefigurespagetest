@@ -1,5 +1,6 @@
 ---
 sculptor: "My Favorite Animals"
+sculptorIndexName: "判治靖郎"
 title: 'My Favorite Animals'
 description: ''
 contentType: 'title'

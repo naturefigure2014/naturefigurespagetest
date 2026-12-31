@@ -7,6 +7,7 @@ figureId: "002"
 themes:
   - "中南米の古代文明"
 maker: "海洋堂"
+sculptor: "古田悟郎"
 figureTopImage: "occult007.jpg"
 coverImage: "occult007.jpg"
 topics:

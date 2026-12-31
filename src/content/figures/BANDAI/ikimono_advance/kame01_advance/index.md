@@ -7,6 +7,7 @@ relatedTitles:
 titleId: BANDAI/ikimono_advance/kame01_advance
 kind: series
 maker: "バンダイ"
+sculptor: "佐藤真啓"
 figureIds:
   - BANDAI/ikimono_advance/kame01_advance/001
   - BANDAI/ikimono_advance/kame01_advance/002

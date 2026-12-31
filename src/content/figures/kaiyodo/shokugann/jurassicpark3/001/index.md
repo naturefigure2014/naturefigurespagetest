@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/jurassicpark3
 figureId: "001"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "山本聖士"
 executiveProducer: "-"
 species: "スピノサウルス"
 speciesGroup: "獣脚類"

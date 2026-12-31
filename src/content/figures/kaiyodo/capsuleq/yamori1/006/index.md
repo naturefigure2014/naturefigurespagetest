@@ -7,6 +7,7 @@ figureId: "006"
 species: "エダハヘラオヤモリ"
 speciesGroup: "トカゲ類"
 maker: "海洋堂"
+sculptor: "寺岡邦明"
 figureTopImage: "yamori1_010.jpg"
 coverImage: "yamori1_010.jpg"
 topics:

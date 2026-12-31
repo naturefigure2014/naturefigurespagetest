@@ -7,6 +7,7 @@ figureId: "003"
 species: "トビイカ"
 speciesGroup: "イカ類"
 maker: "海洋堂"
+sculptor: "菅谷中"
 figureTopImage: "ikakore2_003.jpg"
 coverImage: "ikakore2_003.jpg"
 topics:

@@ -19,6 +19,11 @@ export interface SculptorIndexSetting {
   pickup: boolean;
 }
 
+export interface SculptorLink {
+  name: string;
+  href: string;
+}
+
 // sculptor欄は単名（文字列）と複数名（配列）の両方を受ける。
 export const sculptorNames = (sculptor?: string | string[]): string[] =>
   (Array.isArray(sculptor) ? sculptor : sculptor ? [sculptor] : [])
@@ -83,4 +88,19 @@ export function sculptorIndexSettings(
 
 export function sculptorIndexHref(sculptor: SculptorEntry, setting?: SculptorIndexSetting): string {
   return setting?.page ? `/figures/${setting.page}/` : `/sculptors/by/${sculptor.slug}/`;
+}
+
+export function sculptorLinkTargets(sculptors: SculptorEntry[], settings: SculptorIndexSetting[]): Map<string, string> {
+  const settingsByName = new Map(settings.map((setting) => [setting.name, setting]));
+  return new Map(sculptors.map((sculptor) =>
+    [sculptor.name, sculptorIndexHref(sculptor, settingsByName.get(sculptor.name))]
+  ));
+}
+
+export function sculptorLinks(sculptor: string | string[] | undefined, targets: Map<string, string>): SculptorLink[] {
+  return sculptorNames(sculptor).map((name) => {
+    const href = targets.get(normalizeSculptorName(name));
+    if (!href) throw new Error(`Sculptor index entry not found: "${name}"`);
+    return { name, href };
+  });
 }

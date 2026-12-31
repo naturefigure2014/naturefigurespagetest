@@ -7,6 +7,7 @@ figureId: "004"
 species: "ダンゴイカ"
 speciesGroup: "イカ類"
 maker: "海洋堂"
+sculptor: "田熊勝夫"
 figureTopImage: "ikakore001.jpg"
 coverImage: "ikakore001.jpg"
 topics:

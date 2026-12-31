@@ -7,6 +7,7 @@ figureId: "005"
 species: "クサガメ"
 speciesGroup: "カメ類"
 maker: "海洋堂"
+sculptor: "田熊勝夫"
 figureTopImage: "osaifukame014.jpg"
 coverImage: "osaifukame014.jpg"
 topics:

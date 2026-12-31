@@ -5,7 +5,7 @@ description: ""
 contentType: figure
 date: 2024-11-22
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "松村しのぶ"
 executiveProducer: "-"
 seriesName: "-"
 species: "ティラノサウルス"

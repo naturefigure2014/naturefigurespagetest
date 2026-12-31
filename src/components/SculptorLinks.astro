@@ -1,0 +1,14 @@
+---
+import type { SculptorLink } from "../lib/sculptor-index";
+import { siteUrl } from "../lib/site-url";
+
+interface Props {
+  links: SculptorLink[];
+}
+
+const { links } = Astro.props;
+---
+
+{links.map((link, index) => (
+  <>{index > 0 && "、"}<a class="sculptor-link" href={siteUrl(link.href)}>{link.name}</a></>
+))}

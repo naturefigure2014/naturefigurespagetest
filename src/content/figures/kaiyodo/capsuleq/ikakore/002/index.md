@@ -7,6 +7,7 @@ figureId: "002"
 species: "アオリイカ"
 speciesGroup: "イカ類"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "ikakore011.jpg"
 coverImage: "ikakore011.jpg"
 topics:

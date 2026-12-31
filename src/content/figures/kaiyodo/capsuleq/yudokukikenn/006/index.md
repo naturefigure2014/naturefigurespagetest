@@ -7,6 +7,7 @@ figureId: "006"
 species: "メキシカンレッドニータランチュラ"
 speciesGroup: "偶蹄類"
 maker: "海洋堂"
+sculptor: "山本聖士"
 figureTopImage: "yudoku031.jpg"
 coverImage: "yudoku031.jpg"
 topics:

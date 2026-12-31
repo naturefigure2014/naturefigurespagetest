@@ -7,6 +7,7 @@ figureId: "002"
 species: "クレステッドゲッコー"
 speciesGroup: "トカゲ類"
 maker: "海洋堂"
+sculptor: "寺岡邦明"
 figureTopImage: "yamori2_006.jpg"
 coverImage: "yamori2_006.jpg"
 topics:

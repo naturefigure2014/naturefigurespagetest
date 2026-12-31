@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/jurassicpark3
 figureId: "010"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "田熊勝夫"
 executiveProducer: "-"
 species: "パラサウロロフス"
 speciesGroup: "鳥脚類"

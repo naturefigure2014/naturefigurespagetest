@@ -1,5 +1,6 @@
 ---
 sculptor: "はにわや工房"
+sculptorIndexName: "田辺高憲"
 title: 'はにわや工房'
 description: ''
 contentType: 'title'

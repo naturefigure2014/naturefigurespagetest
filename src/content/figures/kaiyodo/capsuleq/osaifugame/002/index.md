@@ -7,6 +7,7 @@ figureId: "002"
 species: "ワニガメ"
 speciesGroup: "カメ類"
 maker: "海洋堂"
+sculptor: "菅谷中"
 figureTopImage: "osaifukame008.jpg"
 coverImage: "osaifukame008.jpg"
 topics:

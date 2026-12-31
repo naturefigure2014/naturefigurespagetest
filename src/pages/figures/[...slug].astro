@@ -8,7 +8,9 @@ import { resolveFigureImage } from "../../lib/figure-images";
 import { resolveBlogCoverImage } from "../../lib/blog-images";
 import { isWork } from "../../lib/works";
 import { formatFigureId } from "../../lib/figure-id";
-import { formatSculptors } from "../../lib/sculptor-index";
+import { load } from "js-yaml";
+import sculptorConfig from "../../data/sculptor-index.yaml?raw";
+import { sculptorIndex, sculptorIndexSettings, sculptorLinkTargets, sculptorLinks } from "../../lib/sculptor-index";
 import { makerBadgeClass, makerNames } from "../../lib/maker";
 import { siteUrl } from "../../lib/site-url";
 import { renderTopicComment } from "../../lib/topic-comment";
@@ -17,9 +19,12 @@ import { cacheKeyFor } from "../../lib/cache-key.mjs";
 import { getSpeciesEntries, UNCLASSIFIED_GROUP } from "../../lib/species";
 import { makerBreadcrumbSegment, isCreatorPageId } from "../../lib/breadcrumb";
 import RelatedTitlesCard from "../../components/RelatedTitlesCard.astro";
+import SculptorLinks from "../../components/SculptorLinks.astro";
 
 export async function getStaticPaths() {
   const entries = await getCollection("figures");
+  const sculptors = sculptorIndex(entries);
+  const sculptorTargets = sculptorLinkTargets(sculptors, sculptorIndexSettings(load(sculptorConfig), sculptors, entries));
   const works = (await getCollection("works")).filter(isWork);
   const blogs = await getCollection("blog");
   const normalizeId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
@@ -83,15 +88,16 @@ export async function getStaticPaths() {
       const deps = [...depByKey.values()].sort((a, b) =>
         (a as { id: string }).id < (b as { id: string }).id ? -1 : 1
       );
+      const links = sculptorLinks(entry.data.sculptor, sculptorTargets);
       return {
         params: { slug: normalizeId(entry.id) },
-        props: { entry },
-        cacheKey: cacheKeyFor(deps as never)
+        props: { entry, links },
+        cacheKey: cacheKeyFor(deps as never, [JSON.stringify(links)])
       };
     });
 }
 
-const { entry } = Astro.props;
+const { entry, links } = Astro.props;
 const { Content } = await render(entry);
 const hasBody = Boolean(entry.body?.trim());
 const normalizeContentId = (id: string) => id.replace(/\/index(?:\.md)?$/, "");
@@ -455,7 +461,7 @@ const resourceSections = [
             <><dt>販売開始</dt><dd>{title?.data.releaseStart ?? entry.data.releaseStart}</dd></>
           )}
           {(title?.data.price ?? entry.data.price) && <><dt>価格</dt><dd>{title?.data.price ?? entry.data.price}</dd></>}
-          {formatSculptors(entry.data.sculptor) && <><dt>原型制作</dt><dd>{formatSculptors(entry.data.sculptor)}</dd></>}
+          {links.length > 0 && <><dt>原型制作</dt><dd><SculptorLinks links={links} /></dd></>}
           {titleSeriesNames.length > 0 && (
             <>
               <dt>シリーズ名</dt>

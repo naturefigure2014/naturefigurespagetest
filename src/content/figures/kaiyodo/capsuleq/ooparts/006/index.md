@@ -7,6 +7,7 @@ figureId: "006"
 themes:
   - "中南米の古代文明"
 maker: "海洋堂"
+sculptor: "白井武士"
 figureTopImage: "occult003.jpg"
 coverImage: "occult003.jpg"
 topics:

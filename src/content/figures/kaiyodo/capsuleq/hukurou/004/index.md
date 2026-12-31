@@ -7,6 +7,7 @@ figureId: "004"
 species: "アフリカオオコノハズク"
 speciesGroup: "猛禽類"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "hukuro018.jpg"
 coverImage: "hukuro018.jpg"
 topics:

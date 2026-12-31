@@ -1,5 +1,6 @@
 ---
 sculptor: "ねんど星人（RYO）"
+sculptorIndexName: "ねんど星人（RYO）"
 title: 'ねんど星人'
 description: ''
 contentType: 'title'

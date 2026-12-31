@@ -1,5 +1,6 @@
 ---
 sculptor: "KAME HOUSE"
+sculptorIndexName: "佐藤真啓"
 title: 'KAME HOUSE'
 description: ''
 contentType: 'title'

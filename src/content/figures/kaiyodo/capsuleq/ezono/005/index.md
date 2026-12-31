@@ -8,6 +8,7 @@ speciesEntries:
   - species: "銀の匙"
   - species: "ニホンネコ"
 maker: "海洋堂"
+sculptor: "寺岡邦明"
 figureTopImage: "ezono010.jpg"
 coverImage: "ezono010.jpg"
 topics:

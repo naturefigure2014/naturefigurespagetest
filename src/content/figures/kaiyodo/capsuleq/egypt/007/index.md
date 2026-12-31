@@ -7,6 +7,7 @@ figureId: "007"
 themes:
   - "ミイラ・棺"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "egypt005.jpg"
 coverImage: "egypt005.jpg"
 topics:

@@ -1,5 +1,6 @@
 ---
 sculptor: "蟹蟲修造"
+sculptorIndexName: "蟹蟲修造"
 title: '「生物部」蟹蟲修造'
 description: ''
 contentType: 'title'

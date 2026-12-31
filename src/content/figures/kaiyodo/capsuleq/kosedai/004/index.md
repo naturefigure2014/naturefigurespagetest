@@ -7,6 +7,7 @@ figureId: "004"
 species: "ボスリオレピス"
 speciesGroup: "古代の魚類"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "kosedai008.jpg"
 coverImage: "kosedai008.jpg"
 topics:

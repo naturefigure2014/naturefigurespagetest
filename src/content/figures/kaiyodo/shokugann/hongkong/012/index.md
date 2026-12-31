@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/hongkong
 figureId: "012"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "松本栄一郎"
 executiveProducer: "-"
 species: "-"
 speciesGroup: "-"

@@ -7,6 +7,7 @@ figureId: "004"
 species: "アオバズク"
 speciesGroup: "猛禽類"
 maker: "海洋堂"
+sculptor: "吉良かずや"
 figureTopImage: "hukurou3_022.jpg"
 coverImage: "hukurou3_022.jpg"
 topics:

@@ -7,6 +7,7 @@ figureId: "005"
 species: "フクロモモンガ"
 speciesGroup: "有袋類"
 maker: "海洋堂"
+sculptor: "菅谷中"
 figureTopImage: "fushigipet011.jpg"
 coverImage: "fushigipet011.jpg"
 topics:

@@ -7,6 +7,7 @@ figureId: "008"
 species: "サンゴヘビ"
 speciesGroup: "ヘビ類"
 maker: "海洋堂"
+sculptor: "田熊勝夫"
 figureTopImage: "yudoku040.jpg"
 coverImage: "yudoku040.jpg"
 topics:

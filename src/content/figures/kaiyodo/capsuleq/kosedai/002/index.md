@@ -7,6 +7,7 @@ figureId: "002"
 species: "プテリゴトゥス"
 speciesGroup: "古代の節足動物"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "kosedai012.jpg"
 coverImage: "kosedai012.jpg"
 topics:

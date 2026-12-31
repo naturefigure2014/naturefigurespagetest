@@ -7,6 +7,7 @@ figureId: "005"
 species: "モロクトカゲ"
 speciesGroup: "トカゲ類"
 maker: "海洋堂"
+sculptor: "古田悟郎"
 figureTopImage: "ReptilesLounge008.jpg"
 coverImage: "ReptilesLounge008.jpg"
 topics:

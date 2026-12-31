@@ -7,6 +7,7 @@ figureId: "003"
 species: "コブシメ"
 speciesGroup: "イカ類"
 maker: "海洋堂"
+sculptor: "菅谷中"
 figureTopImage: "ikakore006.jpg"
 coverImage: "ikakore006.jpg"
 topics:

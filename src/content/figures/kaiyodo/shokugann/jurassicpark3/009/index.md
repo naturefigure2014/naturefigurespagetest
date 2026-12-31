@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/jurassicpark3
 figureId: "009"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "中澤博之"
 executiveProducer: "-"
 species: "ブラキオサウルス"
 speciesGroup: "竜脚類"

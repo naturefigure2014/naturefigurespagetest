@@ -7,6 +7,7 @@ figureId: "005"
 species: "ハナイカ"
 speciesGroup: "イカ類"
 maker: "海洋堂"
+sculptor: "山本聖士"
 figureTopImage: "ikakore009.jpg"
 coverImage: "ikakore009.jpg"
 topics:

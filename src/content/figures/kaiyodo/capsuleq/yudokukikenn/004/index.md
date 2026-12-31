@@ -7,6 +7,7 @@ figureId: "004"
 species: "アカズムカデ"
 speciesGroup: "ムカデ・ヤスデ類"
 maker: "海洋堂"
+sculptor: "寺岡邦明"
 figureTopImage: "yudoku022.jpg"
 coverImage: "yudoku022.jpg"
 topics:

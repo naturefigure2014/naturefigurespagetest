@@ -8,6 +8,7 @@ figureId: "005"
 species: "イエバエ"
 speciesGroup: "ハエ類"
 maker: "海洋堂"
+sculptor: "田熊勝夫"
 figureTopImage: "hittuki012.jpg"
 coverImage: "hittuki012.jpg"
 topics:

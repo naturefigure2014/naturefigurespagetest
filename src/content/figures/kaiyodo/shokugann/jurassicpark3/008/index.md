@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/jurassicpark3
 figureId: "008"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "松村しのぶ"
 executiveProducer: "-"
 species: "パキケファロサウルス"
 speciesGroup: "堅頭竜類"

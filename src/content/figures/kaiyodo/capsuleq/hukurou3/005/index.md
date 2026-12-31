@@ -7,6 +7,7 @@ figureId: "005"
 species: "シロフクロウ"
 speciesGroup: "猛禽類"
 maker: "海洋堂"
+sculptor: "吉良かずや"
 figureTopImage: "hukurou3_013.jpg"
 coverImage: "hukurou3_013.jpg"
 topics:

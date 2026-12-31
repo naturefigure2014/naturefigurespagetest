@@ -7,6 +7,7 @@ figureId: "004"
 themes:
   - "その他世界の歴史"
 maker: "海洋堂"
+sculptor: "白州工房"
 figureTopImage: "occult011.jpg"
 coverImage: "occult011.jpg"
 topics:

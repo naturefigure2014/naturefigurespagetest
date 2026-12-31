@@ -7,6 +7,7 @@ figureId: "006"
 themes:
   - "ミイラ・棺"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "egypt020.jpg"
 coverImage: "egypt020.jpg"
 topics:

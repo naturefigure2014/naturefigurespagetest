@@ -7,6 +7,7 @@ figureId: "001"
 themes:
   - "土偶"
 maker: "海洋堂"
+sculptor: "寺岡邦明"
 figureTopImage: "occult005.jpg"
 coverImage: "occult005.jpg"
 topics:

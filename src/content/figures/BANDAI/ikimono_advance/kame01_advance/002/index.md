@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_advance/kame01_advance
 figureId: "002"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "佐藤真啓"
 species: "ミシシッピアカミミガメ"
 speciesGroup: "カメ類"
 price: "1,500円"

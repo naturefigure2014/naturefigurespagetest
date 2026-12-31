@@ -7,6 +7,7 @@ figureId: "003"
 species: "ユーステノプテロン"
 speciesGroup: "古代の魚類"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "kosedai016.jpg"
 coverImage: "kosedai016.jpg"
 topics:

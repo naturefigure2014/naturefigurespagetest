@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/jurassicpark3
 figureId: "007"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "田熊勝夫"
 executiveProducer: "-"
 species: "トリケラトプス"
 speciesGroup: "角竜類"

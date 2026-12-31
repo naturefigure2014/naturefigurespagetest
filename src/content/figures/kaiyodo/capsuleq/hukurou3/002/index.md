@@ -7,6 +7,7 @@ figureId: "002"
 species: "フクロウ"
 speciesGroup: "猛禽類"
 maker: "海洋堂"
+sculptor: "山崎太久也"
 figureTopImage: "hukurou3_010.jpg"
 coverImage: "hukurou3_010.jpg"
 topics:

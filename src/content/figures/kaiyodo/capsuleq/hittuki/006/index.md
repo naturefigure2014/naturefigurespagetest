@@ -7,6 +7,7 @@ figureId: "006"
 species: "クロゴキブリ"
 speciesGroup: "その他昆虫"
 maker: "海洋堂"
+sculptor: "山本聖士"
 figureTopImage: "hittuki005.jpg"
 coverImage: "hittuki005.jpg"
 topics:

@@ -7,6 +7,7 @@ figureId: "005"
 species: "ホタルイカ"
 speciesGroup: "イカ類"
 maker: "海洋堂"
+sculptor: "松村しのぶ"
 figureTopImage: "ikakore2_009.jpg"
 coverImage: "ikakore2_009.jpg"
 topics:

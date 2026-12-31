@@ -8,6 +8,7 @@ speciesEntries:
   - species: "銀の匙"
   - species: "ウマ"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "ezono003.jpg"
 coverImage: "ezono003.jpg"
 topics:

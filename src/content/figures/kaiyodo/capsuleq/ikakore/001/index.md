@@ -7,6 +7,7 @@ figureId: "001"
 species: "スルメイカ"
 speciesGroup: "イカ類"
 maker: "海洋堂"
+sculptor: "木下隆志"
 figureTopImage: "surumeika001.jpg"
 coverImage: "surumeika001.jpg"
 topics:

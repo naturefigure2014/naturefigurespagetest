@@ -3,14 +3,15 @@ import "../../../styles/global.css";
 import TitleDetail from "../../../components/TitleDetail.astro";
 import { getCollection } from "astro:content";
 import { cacheKeyFor } from "../../../lib/cache-key.mjs";
-import { getSculptorIndexEntry, sculptorIndex } from "../../../lib/sculptor-index";
+import { load } from "js-yaml";
+import sculptorConfig from "../../../data/sculptor-index.yaml?raw";
+import { getSculptorIndexEntry, sculptorIndex, sculptorIndexSettings, sculptorLinkTargets, sculptorLinks } from "../../../lib/sculptor-index";
 
 export async function getStaticPaths() {
   const entries = await getCollection("figures");
   const normalizeId = (id) => id.replace(/\/index(?:\.md)?$/, "");
-  const sculptors = entries.some((entry) => entry.data.sculptorIndexName)
-    ? sculptorIndex(entries)
-    : [];
+  const sculptors = sculptorIndex(entries);
+  const sculptorTargets = sculptorLinkTargets(sculptors, sculptorIndexSettings(load(sculptorConfig), sculptors, entries));
   return entries
     .filter((entry) => entry.data.contentType === "title")
     .map((entry) => {
@@ -40,14 +41,17 @@ export async function getStaticPaths() {
       const sculptorIndexEntry = entry.data.sculptorIndexName
         ? getSculptorIndexEntry(sculptors, entry.data.sculptorIndexName)
         : undefined;
+      const links = normalizeId(entry.id).startsWith("sculptors/")
+        ? []
+        : sculptorLinks(entry.data.sculptor, sculptorTargets);
       return {
         params: { slug: normalizeId(entry.id) },
-        props: { entry, sculptorIndexEntry },
-        cacheKey: cacheKeyFor(deps, sculptorIndexEntry ? [JSON.stringify(sculptorIndexEntry)] : [])
+        props: { entry, sculptorIndexEntry, links },
+        cacheKey: cacheKeyFor(deps, [JSON.stringify(sculptorIndexEntry), JSON.stringify(links)])
       };
     });
 }
 
-const { entry, sculptorIndexEntry } = Astro.props;
+const { entry, sculptorIndexEntry, links } = Astro.props;
 ---
-<TitleDetail entry={entry} sculptorIndexEntry={sculptorIndexEntry} />
+<TitleDetail entry={entry} sculptorIndexEntry={sculptorIndexEntry} links={links} />

@@ -1,5 +1,6 @@
 ---
 sculptor: "アクアプラント"
+sculptorIndexName: "守亜"
 title: 'アクアプラント'
 description: ''
 contentType: 'title'

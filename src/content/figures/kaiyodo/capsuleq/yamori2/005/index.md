@@ -7,6 +7,7 @@ figureId: "005"
 species: "マダガスカルヒルヤモリ"
 speciesGroup: "トカゲ類"
 maker: "海洋堂"
+sculptor: "木下隆志"
 figureTopImage: "yamori2_001.jpg"
 coverImage: "yamori2_001.jpg"
 topics:

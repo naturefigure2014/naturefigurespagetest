@@ -7,6 +7,7 @@ figureId: "002"
 species: "キオビヤドクガエル"
 speciesGroup: "カエル類"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "yudoku018.jpg"
 coverImage: "yudoku018.jpg"
 topics:

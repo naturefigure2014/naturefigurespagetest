@@ -1,5 +1,6 @@
 ---
 sculptor: "タートルブレイク TURTLEBREAK"
+sculptorIndexName: "現代美術二等兵"
 title: 'タートルブレイク TURTLEBREAK'
 description: ''
 contentType: 'title'

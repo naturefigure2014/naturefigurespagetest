@@ -8,6 +8,7 @@ figureId: "005"
 species: "デスストーカー"
 speciesGroup: "サソリ類"
 maker: "海洋堂"
+sculptor: "木下隆志"
 figureTopImage: "yudoku027.jpg"
 coverImage: "yudoku027.jpg"
 topics:

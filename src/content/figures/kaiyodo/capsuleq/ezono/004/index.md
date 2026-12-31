@@ -8,6 +8,7 @@ speciesEntries:
   - species: "銀の匙"
   - species: "ニワトリ"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "ezono008.jpg"
 coverImage: "ezono008.jpg"
 topics:

@@ -7,6 +7,7 @@ figureId: "003"
 species: "アカウミガメ"
 speciesGroup: "カメ類"
 maker: "海洋堂"
+sculptor: "山本聖士"
 figureTopImage: "osaifukame005.jpg"
 coverImage: "osaifukame005.jpg"
 topics:

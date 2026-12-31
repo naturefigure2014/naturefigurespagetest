@@ -7,6 +7,7 @@ figureId: "003"
 species: "アフリカオオコノハズク"
 speciesGroup: "猛禽類"
 maker: "海洋堂"
+sculptor: "菅谷中"
 figureTopImage: "hukurou3_019.jpg"
 coverImage: "hukurou3_019.jpg"
 topics:

@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/jurassicpark3
 figureId: "003"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "菅谷中"
 executiveProducer: "-"
 species: "ヴェロキラプトル（ジュラシック・パーク）"
 speciesGroup: "獣脚類"

@@ -8,6 +8,7 @@ speciesEntries:
   - species: "銀の匙"
   - species: "ブタ"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "ezono012.jpg"
 coverImage: "ezono012.jpg"
 topics:

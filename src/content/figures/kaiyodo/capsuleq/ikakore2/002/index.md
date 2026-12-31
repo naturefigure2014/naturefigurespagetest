@@ -7,6 +7,7 @@ figureId: "002"
 species: "ヤリイカ"
 speciesGroup: "イカ類"
 maker: "海洋堂"
+sculptor: "菅谷中"
 figureTopImage: "ikakore2_013.jpg"
 coverImage: "ikakore2_013.jpg"
 topics:

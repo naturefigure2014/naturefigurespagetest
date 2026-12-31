@@ -7,6 +7,7 @@ figureId: "003"
 themes:
   - "石像"
 maker: "海洋堂"
+sculptor: "田熊勝夫"
 figureTopImage: "egypt007.jpg"
 coverImage: "egypt007.jpg"
 topics:

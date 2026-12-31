@@ -1,5 +1,6 @@
 ---
 sculptor: "RBen studio"
+sculptorIndexName: "RBen"
 title: 'RBen studio / BEASTORE'
 description: ''
 contentType: 'title'

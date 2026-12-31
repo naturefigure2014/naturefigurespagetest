@@ -8,6 +8,7 @@ speciesEntries:
   - species: "銀の匙"
   - species: "ブタ"
 maker: "海洋堂"
+sculptor: "香川雅彦"
 figureTopImage: "ezono006.jpg"
 coverImage: "ezono006.jpg"
 topics:

@@ -7,6 +7,7 @@ figureId: "007"
 species: "ヒョウモンダコ"
 speciesGroup: "タコ類"
 maker: "海洋堂"
+sculptor: "田熊勝夫"
 figureTopImage: "yudoku035.jpg"
 coverImage: "yudoku035.jpg"
 topics:

@@ -468,6 +468,7 @@ body:has(.detail-style) { background: #f8faf8; }
 .info-list a { color: #365e50; text-decoration: none; }
 .info-list a.title-link { text-decoration: underline; }
 .info-list a.freetag-link { text-decoration: underline; }
+.info-list a.sculptor-link { text-decoration: underline; }
 .info-list .series-names { display: flex; flex-wrap: wrap; column-gap: .65em; min-width: 0; }
 .info-list .series-names span { max-width: 100%; }
 .tag-list { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 13px; }

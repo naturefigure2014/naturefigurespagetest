@@ -7,6 +7,9 @@ figureId: "002"
 themes:
   - "装飾品"
 maker: "海洋堂"
+sculptor:
+  - "寺岡邦明"
+  - "松本栄一郎"
 figureTopImage: "egypt003.jpg"
 coverImage: "egypt003.jpg"
 topics:

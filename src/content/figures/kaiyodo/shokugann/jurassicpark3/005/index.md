@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/jurassicpark3
 figureId: "005"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "松本栄一郎"
 executiveProducer: "-"
 species: "プテラノドン"
 speciesGroup: "翼竜類"

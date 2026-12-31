@@ -7,6 +7,7 @@ figureId: "005"
 species: "ナメハダタマオヤモリ"
 speciesGroup: "トカゲ類"
 maker: "海洋堂"
+sculptor: "山本聖士"
 figureTopImage: "yamori1_012.jpg"
 coverImage: "yamori1_012.jpg"
 topics:

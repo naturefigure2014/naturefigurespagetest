@@ -7,6 +7,7 @@ figureId: "004"
 species: "カイコガ"
 speciesGroup: "チョウ・ガ類"
 maker: "海洋堂"
+sculptor: "山本聖士"
 figureTopImage: "hittuki015.jpg"
 coverImage: "hittuki015.jpg"
 topics:

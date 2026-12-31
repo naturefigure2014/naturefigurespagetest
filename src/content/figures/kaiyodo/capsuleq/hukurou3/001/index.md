@@ -7,6 +7,7 @@ figureId: "001"
 species: "ワシミミズク"
 speciesGroup: "猛禽類"
 maker: "海洋堂"
+sculptor: "山崎太久也"
 figureTopImage: "hukurou3_016.jpg"
 coverImage: "hukurou3_016.jpg"
 topics:

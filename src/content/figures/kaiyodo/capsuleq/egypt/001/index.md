@@ -7,6 +7,7 @@ figureId: "001"
 themes:
   - "石像"
 maker: "海洋堂"
+sculptor: "寺岡邦明"
 figureTopImage: "egypt018.jpg"
 coverImage: "egypt018.jpg"
 topics:

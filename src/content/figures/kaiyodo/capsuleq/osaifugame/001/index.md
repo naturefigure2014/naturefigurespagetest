@@ -7,6 +7,7 @@ figureId: "001"
 species: "ホシガメ"
 speciesGroup: "カメ類"
 maker: "海洋堂"
+sculptor: "田熊勝夫"
 figureTopImage: "osaifukame002.jpg"
 coverImage: "osaifukame002.jpg"
 topics:

@@ -7,6 +7,7 @@ figureId: "004"
 species: "オンナダケヤモリ"
 speciesGroup: "トカゲ類"
 maker: "海洋堂"
+sculptor: "菅谷中"
 figureTopImage: "yamori2_012.jpg"
 coverImage: "yamori2_012.jpg"
 topics:

@@ -7,6 +7,7 @@ figureId: "003"
 species: "ヒョウモントカゲモドキ"
 speciesGroup: "トカゲ類"
 maker: "海洋堂"
+sculptor: "松本栄一郎"
 figureTopImage: "yamori2_010.jpg"
 coverImage: "yamori2_010.jpg"
 topics:

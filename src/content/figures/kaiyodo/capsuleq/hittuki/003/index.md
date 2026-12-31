@@ -7,6 +7,7 @@ figureId: "003"
 species: "アダンソンハエトリグモ"
 speciesGroup: "クモ類"
 maker: "海洋堂"
+sculptor: "田熊勝夫"
 figureTopImage: "hittuki002.jpg"
 coverImage: "hittuki002.jpg"
 topics:

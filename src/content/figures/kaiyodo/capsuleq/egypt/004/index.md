@@ -7,6 +7,7 @@ figureId: "004"
 themes:
   - "石像"
 maker: "海洋堂"
+sculptor: "木下隆志"
 figureTopImage: "egypt008.jpg"
 coverImage: "egypt008.jpg"
 topics:

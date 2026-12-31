@@ -7,6 +7,7 @@ figureId: "001"
 species: "トリアルツルス"
 speciesGroup: "古代の節足動物"
 maker: "海洋堂"
+sculptor: "田熊勝夫"
 figureTopImage: "kosedai023.jpg"
 coverImage: "kosedai023.jpg"
 topics:

@@ -7,6 +7,7 @@ figureId: "001"
 species: "ナミテントウ"
 speciesGroup: "その他の甲虫類"
 maker: "海洋堂"
+sculptor: "菅谷中"
 figureTopImage: "hittuki017.jpg"
 coverImage: "hittuki017.jpg"
 topics:

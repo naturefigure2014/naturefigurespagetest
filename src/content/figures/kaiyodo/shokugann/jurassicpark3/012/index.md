@@ -5,7 +5,7 @@ contentType: figure
 titleId: kaiyodo/shokugann/jurassicpark3
 figureId: "012"
 maker: "海洋堂"
-sculptor: "-"
+sculptor: "中澤博之"
 executiveProducer: "-"
 species: "ステゴサウルス"
 speciesGroup: "装盾類"
