@@ -112,11 +112,15 @@ test("deploy handles unchanged files, failed transfers, dry runs, and full recov
   await writeFile(path.join(root, "index.html"), "third");
   failMirror = true;
   await assert.rejects(deploy(options), /Simulated interrupted transfer/);
-  assert.equal(parseState(readFileSync(path.join(remote, "fc2-deploy-state.json"), "utf8")), null);
-  await writeFile(path.join(root, "index.html"), "other");
+  const interrupted = parseState(readFileSync(path.join(remote, "fc2-deploy-state.json"), "utf8"));
+  assert.equal(interrupted.complete, false);
+  assert.deepEqual(Object.keys(interrupted.files), ["sub/image.jpg"]);
   failMirror = false;
   await deploy(options);
-  assert.deepEqual(transferred.sort(), ["index.html", "sub/image.jpg"]);
+  assert.deepEqual(transferred, ["index.html"]);
+  assert.equal(readFileSync(path.join(remote, "index.html"), "utf8"), "third");
+  await writeFile(path.join(root, "index.html"), "other");
+  await deploy(options);
   assert.equal(readFileSync(path.join(remote, "index.html"), "utf8"), "other");
 
   const legacyState = await buildManifest(root);
@@ -134,19 +138,19 @@ test("deploy handles unchanged files, failed transfers, dry runs, and full recov
   await writeFile(path.join(root, "index.html"), "wrong destination");
   wrongDestination = true;
   await assert.rejects(deploy(options), /ENOENT/);
-  assert.equal(parseState(readFileSync(path.join(remote, "fc2-deploy-state.json"), "utf8")), null);
+  assert.deepEqual(Object.keys(parseState(readFileSync(path.join(remote, "fc2-deploy-state.json"), "utf8")).files), ["sub/image.jpg"]);
   wrongDestination = false;
   await deploy(options);
-  assert.deepEqual(transferred.sort(), ["index.html", "sub/image.jpg"]);
+  assert.deepEqual(transferred, ["index.html"]);
   assert.equal(readFileSync(path.join(remote, "index.html"), "utf8"), "wrong destination");
 
   await writeFile(path.join(root, "index.html"), "probe mismatch");
   corruptProbe = true;
   await assert.rejects(deploy(options), /destination probe did not match/);
-  assert.equal(parseState(readFileSync(path.join(remote, "fc2-deploy-state.json"), "utf8")), null);
+  assert.equal(parseState(readFileSync(path.join(remote, "fc2-deploy-state.json"), "utf8")).complete, false);
   corruptProbe = false;
   await deploy(options);
-  assert.deepEqual(transferred.sort(), ["index.html", "sub/image.jpg"]);
+  assert.deepEqual(transferred, ["index.html"]);
 
   writeFileSync(path.join(remote, "fc2-deploy-state.json"), "{");
   await deploy(options);

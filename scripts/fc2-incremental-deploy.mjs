@@ -53,7 +53,7 @@ export function parseState(text) {
     console.warn("Previous FC2 deployment state predates the destination fix; transferring all files.");
     return null;
   }
-  if (!state.complete) {
+  if (!state.complete && !state.files) {
     console.warn("Previous FC2 deployment was incomplete; transferring all files.");
     return null;
   }
@@ -198,7 +198,9 @@ export async function deploy({ root, manifest: providedManifest = null, dryRun =
     if (Object.hasOwn(manifest.files, probeName)) throw new Error(`Reserved deployment filename: ${probeName}`);
     const probeText = randomBytes(32).toString("hex");
     await writeFile(path.join(stage, probeName), probeText, "utf8");
-    await writeAndVerifyState(statePath, JSON.stringify({ version: stateVersion, complete: false }), ftpClient);
+    // An interrupted transfer leaves only the files known to be intact in the state, so the next run resends just the rest.
+    const intact = Object.fromEntries(Object.entries(previous?.files ?? {}).filter(([file, hash]) => manifest.files[file] === hash));
+    await writeAndVerifyState(statePath, JSON.stringify({ version: stateVersion, complete: false, files: intact }), ftpClient);
     ftpClient(`mirror --reverse --verbose --no-perms --transfer-all ${quote(stage)} /test`);
     const downloadedProbe = path.join(temp, "probe.download");
     ftpClient(`get /test/${probeName} -o ${quote(downloadedProbe)}`);
