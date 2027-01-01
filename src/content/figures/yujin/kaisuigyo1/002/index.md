@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kaisuigyo1
 figureId: "002"
 maker: "ユージン"
-sculptor: "-"
+sculptor: "KOW"
 species: "ミスジリュウキュウスズメダイ"
 price: "100円"
 releaseStart: "2004.09"

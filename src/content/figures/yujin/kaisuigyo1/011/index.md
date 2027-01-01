@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kaisuigyo1
 figureId: "011"
 maker: "ユージン"
-sculptor: "-"
+sculptor: "KOW"
 species: "ハリセンボン"
 price: "100円"
 releaseStart: "2004.09"

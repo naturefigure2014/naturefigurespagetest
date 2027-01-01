@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kaisuigyo1
 figureId: "005"
 maker: "ユージン"
-sculptor: "-"
+sculptor: "KOW"
 species: "キイロハギ"
 price: "100円"
 releaseStart: "2004.09"

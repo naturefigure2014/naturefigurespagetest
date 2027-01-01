@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kaisuigyo1
 figureId: "016"
 maker: "ユージン"
-sculptor: "-"
+sculptor: "KOW"
 speciesEntries:
   - species: "ニセゴイシウツボ"
     speciesGroup: "ウナギ・ナマズ類"

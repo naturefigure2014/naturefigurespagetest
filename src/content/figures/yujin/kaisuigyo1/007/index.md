@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kaisuigyo1
 figureId: "007"
 maker: "ユージン"
-sculptor: "-"
+sculptor: "KOW"
 species: "ハタタテハゼ"
 price: "100円"
 releaseStart: "2004.09"

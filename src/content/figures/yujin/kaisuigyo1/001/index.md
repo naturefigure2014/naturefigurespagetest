@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kaisuigyo1
 figureId: "001"
 maker: "ユージン"
-sculptor: "-"
+sculptor: "KOW"
 species: "カクレクマノミ"
 price: "100円"
 releaseStart: "2004.09"
