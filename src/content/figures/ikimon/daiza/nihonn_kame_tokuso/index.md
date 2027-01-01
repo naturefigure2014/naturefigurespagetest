@@ -15,8 +15,6 @@ figureIds:
   - ikimon/daiza/nihonn_kame_tokuso/004
   - ikimon/daiza/nihonn_kame_tokuso/005
   - ikimon/daiza/nihonn_kame_tokuso/006
-  - ikimon/daiza/nihonn_kame_tokuso/007
-  - ikimon/daiza/nihonn_kame_tokuso/008
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2024.06"
 price: "500円"
@@ -25,6 +23,17 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: ""
+    images:
+      - "img/nihonn_kame_tokuso037.jpg"
+    comment: |
+      5ちゃんねる情報によると、アカミミガメが2/20、タイマイとリュウキュウヤマガメが3/20、他は4/20だったそうです。
+  - title: ""
+    images:
+      - "img/nihonn_kame_tokuso038.jpg"
+    comment: |
+      またいつか、会える日が来るでしょう。
 freetag:
   - label: "監修"
     value: "豊平両生爬虫類研究所"

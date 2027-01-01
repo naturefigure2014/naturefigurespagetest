@@ -15,8 +15,6 @@ figureIds:
   - ikimon/mono/oumiuma/006
   - ikimon/mono/oumiuma/007
   - ikimon/mono/oumiuma/008
-  - ikimon/mono/oumiuma/009
-  - ikimon/mono/oumiuma/010
 seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2024.05"
 price: "400円"
@@ -25,6 +23,15 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: "ラインナップされなかったものたち"
+    images:
+      - "img/oumiuma011.jpg"
+    comment: |
+      残念ながら復刻できなかったものたち。またの機会を期待しましょう。
+  - title: "カプセルカラー"
+    images:
+      - "img/oumiuma001.jpg"
 freetag:
   - label: "公式サイト"
     value: "コチラ"

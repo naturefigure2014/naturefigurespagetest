@@ -13,7 +13,13 @@ figureIds:
   - ikimon/NTC500/ookinaieamegaeru/002
   - ikimon/NTC500/ookinaieamegaeru/003
   - ikimon/NTC500/ookinaieamegaeru/004
-  - ikimon/NTC500/ookinaieamegaeru/005
+topics:
+  - title: ""
+    images:
+      - "img/ookinaieamegaeru025.jpg"
+    comment: |
+      まずは実物を。 どこかの水族館で撮影した個体（うしろ姿）。 アマガエルみたいな緑色だけど、なんかデカい・・・という印象でした。
+      本作はそんなイエアメガエルをテーマにしています。
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2025.03"
 price: "500円"

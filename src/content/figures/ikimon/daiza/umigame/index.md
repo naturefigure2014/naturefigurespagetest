@@ -13,7 +13,6 @@ figureIds:
   - ikimon/daiza/umigame/002
   - ikimon/daiza/umigame/003
   - ikimon/daiza/umigame/004
-  - ikimon/daiza/umigame/005
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2010.11"
 price: "400円"
@@ -22,6 +21,14 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: "台座"
+    images:
+      - "img/umigame026.jpg"
+      - "img/umigame025.jpg"
+    comment: |
+      まずは本作の特徴である台座から見てみましょう。 通常の台座シリーズでは、ネームプレートのプリントは「和名」「英名」「学名」ですが、本作は「和名」「学名」「日本ウミガメ協会」となっています。 これは、他の限定タイトルである「海遊館ミュージアム」や「鳥羽水族館立体コレクション３」も同じ。
+      台座のクリーム色は成型色ではなく、通常の茶色い成型色のものにクリーム色が塗装されています。
 freetag:
   - label: "企画総指揮"
     value: "佐藤純也"

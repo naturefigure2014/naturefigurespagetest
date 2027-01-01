@@ -14,7 +14,6 @@ figureIds:
   - ikimon/mono/kinoko_amagaeru2/002
   - ikimon/mono/kinoko_amagaeru2/003
   - ikimon/mono/kinoko_amagaeru2/004
-  - ikimon/mono/kinoko_amagaeru2/005
 seriesName: "ネイチャーテクニカラーMONO PLUS"
 releaseStart: "2016.10"
 price: "400円"
@@ -23,6 +22,10 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: "キノコたちとアマガエルたち"
+    images:
+      - "img/kinoama2_009.jpg"
 freetag:
   - label: "企画総指揮"
     value: "佐藤純也"

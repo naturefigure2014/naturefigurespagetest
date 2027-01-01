@@ -1,40 +1,41 @@
 ---
-title: "ニホンザル"
+title: "ヒグマ"
 description: ""
 contentType: figure
-speciesImagePriority: 10
 titleId: ikimon/nature_of_japan/noj1
 figureId: "003"
 maker: "いきもん"
 sculptor: "KOW"
-species: "ニホンザル"
+species: "ヒグマ"
 price: "500円"
 releaseStart: "2025.04"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "noj1_102.jpg"
-coverImage: "noj1_102.jpg"
+figureTopImage: "noj1_103.jpg"
+coverImage: "noj1_103.jpg"
 topics:
   - title: ""
     images:
-      - "noj1_102.jpg"
-      - "noj1_097.jpg"
+      - "noj1_103.jpg"
+      - "noj1_104.jpg"
     comment: |
-      原型制作：KOW 2013年当時、NTCのフラグシップシリーズであった「台座シリーズ」がディスプレイフィギュアであった一方、本作は台座無しで、手に取って様々な方向から楽しめるのがコンセプト。
-      特徴である赤い尻をあえて下向きにすることで、裏返した際の楽しさを提供しています。
+      原型制作：KOW フィギュアの手触りや重さを感じられるのも、「台座無し」である本作ならではの体験。 このフィギュアを持ったときのずっしり感は、ヒグマが日本最大の陸上生物であることを体感させてくれます。
   - title: ""
     images:
-      - "noj1_099.jpg"
-      - "noj1_098.jpg"
+      - "noj1_105.jpg"
+      - "noj1_106.jpg"
     comment: |
-      姿勢は左右非対称な、自然な座りポーズ。
-      初版（右）と比較。
+      「毛モノ」の命、毛並みの造形が細かく成形されています。
   - title: ""
     images:
-      - "noj1_101.jpg"
-      - "noj1_100.jpg"
+      - "noj1_107.jpg"
+      - "noj1_108.jpg"
     comment: |
-      若干、肌の赤みが増しているような気がします。
+      肉球が可愛い。
+      初版（右）と比較。 初版よりも若干、額の赤みが増したような気もします。
+  - title: ""
+    images:
+      - "noj1_109.jpg"
 ---

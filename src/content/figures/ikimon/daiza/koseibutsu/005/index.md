@@ -1,59 +1,55 @@
 ---
-title: "トリケラトプス"
+title: "フタバスズキリュウ"
 description: ""
 contentType: figure
 speciesImagePriority: 10
 titleId: ikimon/daiza/koseibutsu
 figureId: "005"
 maker: "いきもん"
-sculptor: "現代美術二等兵"
-species: "トリケラトプス"
+sculptor: "KOW"
+species: "フタバスズキリュウ"
 price: "500円"
 releaseStart: "2025.06"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "koseibutsu012.jpg"
-coverImage: "koseibutsu012.jpg"
+figureTopImage: "koseibutsu022.jpg"
+coverImage: "koseibutsu022.jpg"
 topics:
   - title: ""
     images:
-      - "koseibutsu012.jpg"
-      - "koseibutsu013.jpg"
+      - "koseibutsu022.jpg"
+      - "koseibutsu023.jpg"
     comment: |
-      原型制作：現代美術二等兵 ティラノに並ぶ、白亜紀の二大巨頭のひとつ。 このサイズ、この出来栄えのトリケラ骨格フィギュアがガチャで手に入るのは驚異的。
+      原型制作：KOW 1968年に福島県いわき市で見つかった海生爬虫類。 ドラえもんの映画に出たり、日本産クビナガリュウとして必ず恐竜図鑑に載っていたりと、我々日本人に大変馴染みのある古生物。
   - title: ""
     images:
-      - "koseibutsu014.jpg"
-      - "koseibutsu015.jpg"
+      - "koseibutsu024.jpg"
+      - "koseibutsu025.jpg"
     comment: |
-      台座から降りるような動き（体重移動）を感じられる造形。
+      フタバスズキリュウは2006年にフタバサウルス・スズキィと命名されましたが、本作では知れ渡っている「フタバスズキリュウ」のままラインナップ。
   - title: ""
     images:
-      - "koseibutsu016.jpg"
-      - "koseibutsu017.jpg"
+      - "koseibutsu026.jpg"
+      - "koseibutsu049.jpg"
     comment: |
-      身をかがめて、下から突き上げるようなポーズ。 どんな相手でも、ノドをキメれば一撃なのだ。
-      肋骨の塗分けが美しい。
+      原型制作は多くのネイチャーテクニカラー製品を担当してきたKOWさん。 両生類、爬虫類から魚類、哺乳類までこなす多才な原型師さんなので、ホネまでイケてしまうことには今更驚きません。
   - title: ""
     images:
-      - "koseibutsu043.jpg"
+      - "koseibutsu027.jpg"
     comment: |
-      ラインナップにこの２種がいたらやらねばならない。 白亜紀の対決！
+      陸上に棲む恐竜たちは、その巨体を支えるためにホネの軽量化を進めてきました。 一方で、海の中に棲む彼らにその必要は無く、シンプルな構造のホネが高い密度で連なっています。
   - title: ""
     images:
-      - "koseibutsu018.jpg"
+      - "koseibutsu047.jpg"
+      - "koseibutsu048.jpg"
     comment: |
-      片脚だけでも台座に乗っけてたらセーフでしょ、と言いたげなポーズは「サバンナ」のアフリカゾウを思い出します。 重量級の草食動物という点で共通している2種。
+      フタバスズキリュウの骨格フィギュアは製品化される機会が少なく、手持ちのコレクションとしては唯一、海洋堂の「国立科学博物館カプセルミュージアム」(2007)がありました。
   - title: ""
     images:
-      - "koseibutsu044.jpg"
+      - "koseibutsu045.jpg"
+      - "koseibutsu046.jpg"
     comment: |
-      NTC古生物のトリケラは、海洋堂の「恐竜発掘記2」（2013）のトリケラ骨格とほぼ同サイズ。
-  - title: ""
-    images:
-      - "koseibutsu034.jpg"
-    comment: |
-      本作は肋骨のスキマを黒塗りで「影」として表現する一方、海洋堂はクリア素材を活用することで「ないこと」を表現しています。 同じ題材でも表現方法は様々。
+      本作も国立科学博物館に展示されている標本をベースとしていますが、生き物として、より生き生きとしたポーズとなっていることがわかります。
 ---

@@ -14,7 +14,6 @@ figureIds:
   - ikimon/daiza/sabanna_tokuso/003
   - ikimon/daiza/sabanna_tokuso/004
   - ikimon/daiza/sabanna_tokuso/005
-  - ikimon/daiza/sabanna_tokuso/006
 seriesName: "-"
 releaseStart: "2019.03"
 price: "500円"
@@ -23,6 +22,13 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: ""
+    images:
+      - "img/sabanna_tokusou044.jpg"
+      - "img/sabanna_tokusou021.jpg"
+    comment: |
+      印刷は「清流特装版」と同じですが、何かが隠してあります。 剥がしてみると奇譚クラブのとき（小笠原・南極の初版）に作られたものと同じ印刷が隠されていました。
 freetag:
   - label: "監修"
     value: "豊平両生爬虫類研究所"

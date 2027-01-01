@@ -1,30 +1,30 @@
 ---
-title: "トリケラトプス（骨格標本色）"
+title: "フタバスズキリュウ（骨格標本色）"
 description: ""
 contentType: figure
 titleId: ikimon/daiza/koseibutsu
 figureId: "006"
 maker: "いきもん"
-sculptor: "現代美術二等兵"
-species: "トリケラトプス"
+sculptor: "KOW"
+species: "フタバスズキリュウ"
 price: "500円"
 releaseStart: "2025.06"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "koseibutsu019.jpg"
-coverImage: "koseibutsu019.jpg"
+figureTopImage: "koseibutsu028.jpg"
+coverImage: "koseibutsu028.jpg"
 themes:
   - "化石"
 topics:
   - title: ""
     images:
-      - "koseibutsu019.jpg"
-      - "koseibutsu020.jpg"
+      - "koseibutsu028.jpg"
+      - "koseibutsu029.jpg"
     comment: |
-      原型制作：現代美術二等兵 令和の子どもたちの勉強机には、このフィギュアが飾られるのでしょう。 なんと羨ましいことか。
+      原型制作：KOW 多くの「恐竜図鑑」に「恐竜ではない生き物」が載っていても、「それはそういうモノ」、というコンセンサスがあります。 ネイチャーテクニカラーではそれは許さず、厳密には恐竜に分類されないフタバスズキリュウを含む、ラインナップの３種すべてを包含するタイトル、「古生物」となっています。
   - title: ""
     images:
-      - "koseibutsu021.jpg"
+      - "koseibutsu030.jpg"
 ---

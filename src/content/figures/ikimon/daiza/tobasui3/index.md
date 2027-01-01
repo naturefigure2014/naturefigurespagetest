@@ -17,7 +17,6 @@ figureIds:
   - ikimon/daiza/tobasui3/006
   - ikimon/daiza/tobasui3/007
   - ikimon/daiza/tobasui3/008
-  - ikimon/daiza/tobasui3/009
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2012.04"
 price: "300円"
@@ -26,6 +25,12 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: "立体コレクション1"
+    images:
+      - "img/tobasui3_080.jpg"
+    comment: |
+      画像下部が「鳥羽水族館立体コレクション」第１弾。 上部は「原色鳥羽水族館立体図鑑」ですね。 どちらも現在入手困難のため、「名古屋港ガチャミュージアム」で撮影。
 freetag:
   - label: "監修"
     value: "鳥羽水族館"

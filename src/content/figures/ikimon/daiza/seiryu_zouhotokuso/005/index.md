@@ -1,30 +1,40 @@
 ---
-title: "オイカワ"
+title: "カジカ"
 description: ""
 contentType: figure
 titleId: ikimon/daiza/seiryu_zouhotokuso
 figureId: "005"
 maker: "いきもん"
 sculptor: "KOW"
-species: "オイカワ"
+species: "カジカ"
 price: "500円"
 releaseStart: "2024.09"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "seiryu_zouhotokuso013.jpg"
-coverImage: "seiryu_zouhotokuso013.jpg"
+figureTopImage: "seiryu_zouhotokuso017.jpg"
+coverImage: "seiryu_zouhotokuso017.jpg"
 topics:
   - title: ""
     images:
-      - "seiryu_zouhotokuso013.jpg"
-      - "seiryu_zouhotokuso014.jpg"
+      - "seiryu_zouhotokuso017.jpg"
+      - "seiryu_zouhotokuso034.jpg"
     comment: |
-      オイカワも前作「特装版」で復刻したため、２度目の復刻。 地味だと思っていた日本の淡水魚でしたが、このオイカワを知ってからはそうは思わなくなりました。
-      「特装版」（右）と比較。 若干色が濃くなったような・・・。
+      「特装版」ではラインナップされなかったため、13年ぶりの復刻です。
   - title: ""
     images:
-      - "seiryu_zouhotokuso015.jpg"
-      - "seiryu_zouhotokuso016.jpg"
+      - "seiryu_zouhotokuso018.jpg"
+      - "seiryu_zouhotokuso036.jpg"
+    comment: |
+      初版を集めていた時の私は、見た目とアソート（7/50で出やすかった）から、こいつを「ハズレ」だと思っていましたが、今はそうは思いません。 ヒレの斑点、複雑な胴体の模様、決してハズレではない。
+  - title: ""
+    images:
+      - "seiryu_zouhotokuso035.jpg"
+    comment: |
+      初版（右）と比較。 13年たっても変わらぬ品質に驚愕。
+  - title: ""
+    images:
+      - "seiryu_zouhotokuso019.jpg"
+      - "seiryu_zouhotokuso020.jpg"
 ---

@@ -17,7 +17,6 @@ figureIds:
   - ikimon/daiza/ogasawara/006
   - ikimon/daiza/ogasawara/007
   - ikimon/daiza/ogasawara/008
-  - ikimon/daiza/ogasawara/009
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2013.06"
 price: "400円"
@@ -26,6 +25,19 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: "2017年再販"
+    images:
+      - "img/ogasawara103.jpg"
+    comment: |
+      実は2017年に再販していますが、流通したのは少量だったようです。 2016年に「いきもん」へと分社化したため、台座やDP、MPは「いきもん」表記に変更されています。
+      台座裏。右が再販版。
+      ミニパンフ。右が再販版。 「いきもん」表記になったほか、印刷の色合いがかなり変わっています。
+  - title: ""
+    images:
+      - "img/ogasawara104.jpg"
+    comment: |
+      ちなみに、「アオウミガメ」と「ムラサキオカヤドカリ」で、ミニパンフ裏面（「小笠原8大情報」の面）が入れ替わっています。ミスプリ？
 freetag:
   - label: "監修"
     value: "豊平両生爬虫類研究所"

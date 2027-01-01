@@ -18,8 +18,36 @@ figureIds:
   - ikimon/nature_of_japan/noj1/008
   - ikimon/nature_of_japan/noj1/009
   - ikimon/nature_of_japan/noj1/010
-  - ikimon/nature_of_japan/noj1/011
-  - ikimon/nature_of_japan/noj1/012
+topics:
+  - title: "解説書"
+    images:
+      - "img/noj1_092.jpg"
+      - "img/noj1_093.jpg"
+    comment: |
+      サイズが変更されました。 MONO+グソクムシあたりから使用されているサイズですが、いつの間にか多くのタイトルで採用されていますね。
+      全10種カラバリ無しというだけでなく、フルカラー個別解説書付きというのも、令和の時代のネイチャーフィギュアとしては異次元すぎるのだ。
+      解説内容に大きな変更はありませんが、左上のカラーバーは変更されています。
+  - title: ""
+    images:
+      - "img/noj1_096.jpg"
+    comment: |
+      「小笠原」以降の台座シリーズの解説書では、哺乳類はピンク、鳥類は黄色、のようにカラーが決められており、今回の再販で「日本のいきもの」もその法則に従うよう変更されています。
+  - title: "刻印"
+    images:
+      - "img/noj1_154.jpg"
+      - "img/noj1_153.jpg"
+    comment: |
+      刻印は「KITAN」→「IKIMON」へ変更されています。 （初版/再販）
+      ちなみに、1月に「MONO+」として復刻した「ウミウシ」は「KITAN」刻印のままであったため、いつも使える技とは思わない方が良さそう。
+  - title: ""
+    images:
+      - "img/noj1_book2.jpg"
+      - "img/noj1_book3.jpg"
+    comment: |
+      なぜか、「01. ミンククジラ」以外にはNTCロゴマークが見当たりませんでした。 再生産で修正されるかも？
+  - title: ""
+    images:
+      - "img/noj1_095.jpg"
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2025.04"
 price: "500円"

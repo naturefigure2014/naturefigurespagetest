@@ -1,36 +1,35 @@
 ---
-title: "ハンドウイルカ"
+title: "アオウミガメ"
 description: ""
 contentType: figure
 titleId: ikimon/daiza/kaiyo1_tokuso
 figureId: "004"
 maker: "いきもん"
 sculptor: "KOW"
-species: "バンドウイルカ"
+species: "アオウミガメ"
 price: "500円"
 releaseStart: "2024.04"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "kaiyo1_tokuso016.jpg"
-coverImage: "kaiyo1_tokuso016.jpg"
+figureTopImage: "kaiyo1_tokuso022.jpg"
+coverImage: "kaiyo1_tokuso022.jpg"
 topics:
   - title: ""
     images:
-      - "kaiyo1_tokuso016.jpg"
-      - "kaiyo1_tokuso017.jpg"
+      - "kaiyo1_tokuso022.jpg"
+      - "kaiyo1_tokuso023.jpg"
     comment: |
-      イルカと言えばハンドウイルカ。 支柱を使わずに成り立たせるための構図が素晴らしいですよね。
+      「海洋1」の中でも特に人気のひとつ（と、勝手に思っている）。 こちらも堂々復活です。
+      左が本作、右が初版のもの。 甲羅のフチが明るくなりました。
   - title: ""
     images:
-      - "kaiyo1_tokuso018.jpg"
-      - "kaiyo1_tokuso019.jpg"
+      - "kaiyo1_tokuso024.jpg"
+      - "kaiyo1_tokuso025.jpg"
     comment: |
-      特装版の解説書には「制作ノート」として裏話が記載されています。 これだけでも500円払う価値ありますね（？） ハンドウイルカは「2匹でコスト2倍になった」と書かれていました。 そりゃそうだ。
-      左が本作、右が初版のもの。 若干色が濃くなったような気もします。
+      頭部のウロコの印刷は造形とズレちゃってますね・・・。 以前のものもズレてるので、難しいのでしょう。
   - title: ""
     images:
-      - "kaiyo1_tokuso020.jpg"
-      - "kaiyo1_tokuso021.jpg"
+      - "kaiyo1_tokuso026.jpg"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "アカウミガメ"
+title: "アオウミガメ"
 description: ""
 contentType: figure
 titleId: ikimon/daiza/umigame
@@ -7,33 +7,41 @@ figureId: "002"
 maker: "日本ウミガメ協議会"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
-species: "アカウミガメ"
+species: "アオウミガメ"
 price: "400円"
 releaseStart: "2010.11"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "umigame014.jpg"
-coverImage: "umigame014.jpg"
+figureTopImage: "umigame009.jpg"
+coverImage: "umigame009.jpg"
 topics:
   - title: ""
     images:
-      - "umigame014.jpg"
-      - "umigame015.jpg"
+      - "umigame009.jpg"
+      - "umigame010.jpg"
     comment: |
-      日本列島はアカウミガメの生息域の北限になっており、日本のいくつかの海岸で産卵にやってくるのが見られます。 特に、静岡と徳島の産卵地は天然記念物に指定されています。
-      日本の海岸で生まれたアカウミガメは、海流によって東へ流されながら成長し、産卵のために戻ってきます。 甲羅には、旅の中でくっついたフジツボ。
+      日本では南西諸島や小笠原諸島など、暖かい海域に生息しています。 アカウミガメと同じく、多くの日本の水族館で見られますね。
   - title: ""
     images:
-      - "umigame016.jpg"
-      - "umigame017.jpg"
+      - "umigame011.jpg"
     comment: |
-      手持ちのアカウミガメは3タイプ。 左から「日本のうみがめ」、「日本のカメ」、「海遊館ミュージアム」。 他にも、持っていませんが「屋久島のうみがめ」版が存在します。
+      左から「日本のうみがめ」、「海遊館ミュージアム」、「海洋1」、「鳥羽水族館立体コレクション3」。 こちらも、「屋久島のうみがめ」版が存在しますが、持っていません。
   - title: ""
     images:
-      - "umigame019.jpg"
-      - "umigame018.jpg"
+      - "umigame012.jpg"
+      - "umigame013.jpg"
     comment: |
-      「日本のうみがめ」と「日本のカメ」のものはほぼ同じ。 若干、前者の方が色が明るめのような気もします。
+      そういえば、「小笠原」でもラインナップされていました。
+  - title: ""
+    images:
+      - "umigame020.jpg"
+    comment: |
+      ネイチャーテクニカラー台座シリーズのお家芸（？） アカウミガメとアオウミガメの「土台合体ギミック」は本作でも健在。
+  - title: ""
+    images:
+      - "umigame021.jpg"
+    comment: |
+      左から、「日本のウミガメ」、「海洋1×日本のカメ」、「海遊館ミュージアム」。 「屋久島のうみがめ」もできるハズ・・・。
 ---

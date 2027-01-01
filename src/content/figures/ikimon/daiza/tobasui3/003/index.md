@@ -1,5 +1,5 @@
 ---
-title: "アオウミガメ(カメ吉)"
+title: "コブシメ"
 description: ""
 contentType: figure
 titleId: ikimon/daiza/tobasui3
@@ -7,56 +7,42 @@ figureId: "003"
 maker: "奇譚クラブ"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
-species: "アオウミガメ"
+species: "コブシメ"
 price: "300円"
 releaseStart: "2012.04"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "tobasui3_011.jpg"
-coverImage: "tobasui3_011.jpg"
+figureTopImage: "tobasui3_020.jpg"
+coverImage: "tobasui3_020.jpg"
 topics:
   - title: ""
     images:
-      - "tobasui3_011.jpg"
-      - "tobasui3_073.jpg"
+      - "tobasui3_020.jpg"
+      - "tobasui3_027.jpg"
     comment: |
-      セレナの隣の水槽で展示されているのが、アオウミガメのカメ吉。 現在は限られた時間にのみ、セレナと同じ水槽で泳いでいるそうです。 そんなわけで土台はセレナと同じ。
-      甲羅のカラーはもちろん、カメ吉に似せたブラウン。
+      当初はなぜコブシメがラインナップに？と思っていましたが、 フィギュアリリースの2年前、2010年ごろから鳥羽水族館ではコブシメの繁殖に成功しています。 現在も繁殖は続いており、コブシメの成長過程を見ることが出来ます。
   - title: ""
     images:
-      - "tobasui3_012.jpg"
-  - title: ""
-    images:
-      - "tobasui3_013.jpg"
-      - "tobasui3_014.jpg"
-  - title: ""
-    images:
-      - "tobasui3_015.jpg"
-      - "tobasui3_016.jpg"
+      - "tobasui3_084.jpg"
+      - "tobasui3_085.jpg"
     comment: |
-      台座シリーズの他のアオウミガメはツヤのある甲羅ですが、本作はツヤおさえ目。 セレナに合わせて、水中にいることを表現するためだと思われます。 （水中では「濡れ感」≒「ツヤ」が無くなる）
+      フィギュアは成体。 波打つようにヒレを動かす様子を表現しています。
   - title: ""
     images:
-      - "umigame012.jpg"
+      - "tobasui3_021.jpg"
+      - "tobasui3_022.jpg"
     comment: |
-      初版(左)と再販（右）の比較。
+      胴体は褐色に白い斑点、側面には白い線というカラーリング。
   - title: ""
     images:
-      - "tobasui3_018.jpg"
-      - "tobasui3_019.jpg"
-    comment: |
-      カメ吉には２種類の前ヒレが付属します。 甲羅を分解せずに付け替えられるのがGood。
+      - "tobasui3_023.jpg"
+      - "tobasui3_024.jpg"
   - title: ""
     images:
-      - "tobasui3_017.jpg"
+      - "tobasui3_025.jpg"
+      - "tobasui3_026.jpg"
     comment: |
-      そして、セレナと合体することで「人魚の海」のワンシーンを再現することができます。
-  - title: ""
-    images:
-      - "tobasui3_082.jpg"
-      - "tobasui3_083.jpg"
-    comment: |
-      鳥羽水族館は何度も行っていますが、いつもタイミングが悪く、私はセレナとカメ吉が一緒に泳いでいる姿を見たことがありません・・・。
+      2014年の復刻でラインナップから削除されてしまったため、現在ではプレ値で出品されています。 ネットでの取引価格は、2018年では20,000～30,000円、2025年現在は・・・70,000円!? カプセルフィギュアに払う値段じゃねえぞこれ…。
 ---

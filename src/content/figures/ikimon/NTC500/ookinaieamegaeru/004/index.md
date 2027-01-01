@@ -1,5 +1,5 @@
 ---
-title: "イエアメガエル 青色"
+title: "イエアメガエル 灰色"
 description: ""
 contentType: figure
 titleId: ikimon/NTC500/ookinaieamegaeru
@@ -14,20 +14,20 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "ookinaieamegaeru013.jpg"
-coverImage: "ookinaieamegaeru013.jpg"
+figureTopImage: "ookinaieamegaeru018.jpg"
+coverImage: "ookinaieamegaeru018.jpg"
 topics:
   - title: ""
     images:
-      - "ookinaieamegaeru013.jpg"
-      - "ookinaieamegaeru014.jpg"
+      - "ookinaieamegaeru018.jpg"
+      - "ookinaieamegaeru019.jpg"
     comment: |
-      おそらく、ここからの２種は「ノーマル」の体色変化ではなく、品種改良で固定されたカラーだと思われます。
+      少し青みがかったグレーの品種。
   - title: ""
     images:
-      - "ookinaieamegaeru015.jpg"
-      - "ookinaieamegaeru016.jpg"
+      - "ookinaieamegaeru020.jpg"
+      - "ookinaieamegaeru021.jpg"
   - title: ""
     images:
-      - "ookinaieamegaeru017.jpg"
+      - "ookinaieamegaeru022.jpg"
 ---

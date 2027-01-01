@@ -1,71 +1,58 @@
 ---
-title: "ニシキエビ"
+title: "ミノカサゴ"
 description: ""
 contentType: figure
-speciesImagePriority: 10
 titleId: ikimon/daiza/tobasui3
 figureId: "005"
 maker: "奇譚クラブ"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
-species: "ニシキエビ"
+species: "ミノカサゴ"
 price: "300円"
 releaseStart: "2012.04"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "tobasui3_028.jpg"
-coverImage: "tobasui3_028.jpg"
+figureTopImage: "tobasui3_042.jpg"
+coverImage: "tobasui3_042.jpg"
 topics:
   - title: ""
     images:
-      - "tobasui3_028.jpg"
-      - "tobasui3_074.jpg"
+      - "tobasui3_042.jpg"
+      - "tobasui3_075.jpg"
     comment: |
-      大型のイセエビの仲間であるニシキエビ。 美しいサンゴ礁に住む生き物たちも、景色に紛れるために美しい体色をしています。
+      台座シリーズの中でも、特に気に入っている一作。 背ビレに毒を持っており、 美しい体色そのアピール。 クリアパーツを使いこなし、その体色を完全に再現しています。
   - title: ""
     images:
-      - "tobasui3_034.jpg"
-      - "tobasui3_035.jpg"
+      - "tobasui3_044.jpg"
+      - "tobasui3_045.jpg"
+  - title: ""
+    images:
+      - "tobasui3_046.jpg"
     comment: |
-      ネイチャーテクニカラーでも屈指の出来栄え。
+      特に、胸ビレの裏表で模様がズレないようにするのが困難だったそうです。
   - title: ""
     images:
-      - "tobasui3_036.jpg"
-      - "tobasui3_037.jpg"
+      - "tobasui3_047.jpg"
+      - "tobasui3_048.jpg"
     comment: |
-      カプセルフィギュアでここまでやるのか、と当時驚愕しました。 こんな限定ガチャがまた水族館に欲しい。
-      頭部の細かな模様がすごい。
+      組み立てという面でも、左右の胸ビレがワンパーツになっているのが嬉しい。 （原色図鑑では左右で分かれていたので、組み立てがちょっとメンドイ）
+      胸ビレもすごいが、胴体もすごい。 太い線と細い線が交互に並び、こまかなウロコも造形されています。
   - title: ""
     images:
-      - "tobasui3_039.jpg"
-      - "tobasui3_040.jpg"
-  - title: ""
-    images:
-      - "tobasui3_041.jpg"
+      - "tobasui3_049.jpg"
     comment: |
-      足や触覚の縞模様。
+      しかも、エラに沿った分割線がかなり目立ちづらいという点も素晴らしい。
+      一方で、台座は不自然にここで分割されています。
   - title: ""
     images:
-      - "tobasui3_038.jpg"
-      - "tobasui3_030.jpg"
-  - title: ""
-    images:
-      - "tobasui3_031.jpg"
+      - "tobasui3_050.jpg"
     comment: |
-      尻尾のカラーリングもすごいですね。
-  - title: ""
-    images:
-      - "tobasui3_029.jpg"
-    comment: |
-      初版ではシークレット並の混入率というウワサで、私も現地でなかなか出ず、泣きそうになった覚えがあります…。 尽きかける現金、増え続けるジュゴン。 あのヒリヒリ感、また味わいたい（←！？）
+      何か今後、（別のタイトルで復活して）合体ギミックがあるのではないかなと期待してしまいます。
       初版(左)と再販（右）の比較。
   - title: ""
     images:
-      - "tobasui3_032.jpg"
-      - "tobasui3_033.jpg"
-    comment: |
-      再販では混入率が上がったようで、割と簡単に出た覚えがあります。
-      ページ2へ続きます>>
+      - "tobasui3_051.jpg"
+      - "tobasui3_043.jpg"
 ---

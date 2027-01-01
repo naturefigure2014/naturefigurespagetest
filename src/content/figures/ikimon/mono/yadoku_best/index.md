@@ -17,7 +17,6 @@ figureIds:
   - ikimon/mono/yadoku_best/006
   - ikimon/mono/yadoku_best/007
   - ikimon/mono/yadoku_best/008
-  - ikimon/mono/yadoku_best/009
 seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2020.01"
 price: "300円"
@@ -26,6 +25,13 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: "旧版との差異"
+    images:
+      - "img/yadokuBEST001.jpg"
+      - "img/yadokuBEST002.jpg"
+    comment: |
+      刻印はKITAN→IKIMONに（見づらい）。 葉っぱは透明度が増しました。今回は簡単に本体と葉が分離できます。
 freetag:
   - label: "公式サイト"
     value: "コチラ"

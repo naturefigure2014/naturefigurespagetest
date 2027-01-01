@@ -17,7 +17,6 @@ figureIds:
   - ikimon/daiza/kaeru/006
   - ikimon/daiza/kaeru/007
   - ikimon/daiza/kaeru/008
-  - ikimon/daiza/kaeru/009
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2009.02"
 price: "300円"
@@ -26,6 +25,13 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: "解説書(初版/再版)"
+    images:
+      - "img/kaerubook2.jpg"
+  - title: ""
+    images:
+      - "img/kaerubook1.jpg"
 freetag:
   - label: "監修"
     value: "豊平両生爬虫類研究所"

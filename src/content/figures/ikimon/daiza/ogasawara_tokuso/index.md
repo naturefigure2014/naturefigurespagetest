@@ -15,7 +15,6 @@ figureIds:
   - ikimon/daiza/ogasawara_tokuso/004
   - ikimon/daiza/ogasawara_tokuso/005
   - ikimon/daiza/ogasawara_tokuso/006
-  - ikimon/daiza/ogasawara_tokuso/007
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2025.07"
 price: "500円"
@@ -24,6 +23,12 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: ""
+    images:
+      - "img/ogasawara_tokuso037.jpg"
+    comment: |
+      今回の驚きポイント。 これまでの特装版の台座は、どれも初版（赤）とは違った色でしたが、今回は初版と同じ赤。
 freetag:
   - label: "監修"
     value: "豊平両生爬虫類研究所"

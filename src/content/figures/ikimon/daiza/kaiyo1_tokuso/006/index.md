@@ -1,35 +1,39 @@
 ---
-title: "メガネモチノウオ"
+title: "カクレクマノミ"
 description: ""
 contentType: figure
 titleId: ikimon/daiza/kaiyo1_tokuso
 figureId: "006"
 maker: "いきもん"
 sculptor: "KOW"
-species: "メガネモチノウオ"
+speciesEntries:
+  - species: "カクレクマノミ"
+    speciesGroup: "クマノミ・スズメダイ類"
+  - species: "ルリスズメダイ"
+    speciesGroup: "クマノミ・スズメダイ類"
 price: "500円"
 releaseStart: "2024.04"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "kaiyo1_tokuso027.jpg"
-coverImage: "kaiyo1_tokuso027.jpg"
+figureTopImage: "kaiyo1_tokuso032.jpg"
+coverImage: "kaiyo1_tokuso032.jpg"
 topics:
   - title: ""
     images:
-      - "kaiyo1_tokuso027.jpg"
-      - "kaiyo1_tokuso028.jpg"
+      - "kaiyo1_tokuso032.jpg"
+      - "kaiyo1_tokuso033.jpg"
     comment: |
-      正直、復刻するなら「ジンベエザメ」、「アオウミガメ」、「メガネモチノウオ」のどれかがラインナップから削除されると思っていました。 まさか令和に復活するなんて・・・。
-      ボディの黒い模様に目が行きがちですが、顔面の模様もすごいぞ！
+      「サバンナ特装版」と同じく、初版でシークレットだったものがノーマル枠で復活。 初版でベンダーからこれが出てきたとき、うれしかったなぁ・・・。
   - title: ""
     images:
-      - "kaiyo1_tokuso029.jpg"
+      - "kaiyo1_tokuso034.jpg"
+      - "kaiyo1_tokuso035.jpg"
     comment: |
-      左が本作、右が初版のもの。 胸ビレの付け根が明るくなってます。 土台のピンク色でドライブラシ塗装された位置は微妙に変更されています。
+      左が本作、右が初版のもの。 目立った違いは見つけられませんでした。
   - title: ""
     images:
-      - "kaiyo1_tokuso030.jpg"
-      - "kaiyo1_tokuso031.jpg"
+      - "kaiyo1_tokuso036.jpg"
+      - "kaiyo1_tokuso037.jpg"
 ---

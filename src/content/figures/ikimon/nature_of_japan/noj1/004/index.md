@@ -1,41 +1,38 @@
 ---
-title: "ヒグマ"
+title: "カワセミ"
 description: ""
 contentType: figure
 titleId: ikimon/nature_of_japan/noj1
 figureId: "004"
 maker: "いきもん"
 sculptor: "KOW"
-species: "ヒグマ"
+species: "カワセミ"
 price: "500円"
 releaseStart: "2025.04"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "noj1_103.jpg"
-coverImage: "noj1_103.jpg"
+figureTopImage: "noj1_110.jpg"
+coverImage: "noj1_110.jpg"
 topics:
   - title: ""
     images:
-      - "noj1_103.jpg"
-      - "noj1_104.jpg"
+      - "noj1_110.jpg"
+      - "noj1_111.jpg"
     comment: |
-      原型制作：KOW フィギュアの手触りや重さを感じられるのも、「台座無し」である本作ならではの体験。 このフィギュアを持ったときのずっしり感は、ヒグマが日本最大の陸上生物であることを体感させてくれます。
+      原型制作：KOW できるだけ分割線を目立たせないようにしようという、開発側の想いが感じられます。 「愛のある分割」ってやつですね。
   - title: ""
     images:
-      - "noj1_105.jpg"
-      - "noj1_106.jpg"
+      - "noj1_112.jpg"
+      - "noj1_113.jpg"
     comment: |
-      「毛モノ」の命、毛並みの造形が細かく成形されています。
+      美しいカワセミが、再販でも漏れなくラインナップされていて嬉しい。 全10種を並べたとき、色が偏らないようにバランスよくラインナップ選定されていると言えます。
+      初版（右）と比較。
   - title: ""
     images:
-      - "noj1_107.jpg"
-      - "noj1_108.jpg"
+      - "noj1_114.jpg"
+      - "noj1_115.jpg"
     comment: |
-      肉球が可愛い。
-      初版（右）と比較。 初版よりも若干、額の赤みが増したような気もします。
-  - title: ""
-    images:
-      - "noj1_109.jpg"
+      特に言うことは無いかな。
 ---

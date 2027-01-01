@@ -1,47 +1,44 @@
 ---
-title: "ハブ"
+title: "オオサンショウウオ"
 description: ""
 contentType: figure
-speciesImagePriority: 10
 titleId: ikimon/nature_of_japan/noj1
 figureId: "007"
 maker: "いきもん"
 sculptor: "平田隆行"
-species: "ハブ"
+species: "オオサンショウウオ"
 price: "500円"
 releaseStart: "2025.04"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "noj1_123.jpg"
-coverImage: "noj1_123.jpg"
+figureTopImage: "noj1_130.jpg"
+coverImage: "noj1_130.jpg"
 topics:
   - title: ""
     images:
-      - "noj1_123.jpg"
-      - "noj1_124.jpg"
+      - "noj1_130.jpg"
+      - "noj1_133.jpg"
     comment: |
-      原型制作：平田隆行 ヘビは身体が長く、身体に対して顔が小さいという点で、フィギュア化されずらい・・・と思っています。 そんなわけで貴重なハブフィギュア。
+      原型制作：平田隆行 動きのあるポージングですが、台座無しのため、どんなシチュエーションなのかは我々買い手の想像に委ねられています。
+      私のようなフィールドに出ない人は「水中を泳いでいるんだなぁ」程度の認識ですが、本物を見てきた人たちならば、より具体的な情景を想像できるのでしょう。
   - title: ""
     images:
-      - "noj1_125.jpg"
-      - "noj1_126.jpg"
-    comment: |
-      複雑な模様、鋭い眼球の塗装が細かい。 日本にも派手な毒ヘビがいるということを、再認識させられます。
+      - "noj1_131.jpg"
+      - "noj1_132.jpg"
   - title: ""
     images:
-      - "noj1_127.jpg"
-      - "noj1_128.jpg"
+      - "noj1_134.jpg"
+      - "noj1_136.jpg"
     comment: |
-      初版（右）と比較。 今回の方が、若干ウロコのモールドが深いような気がしていますが・・・。 気のせいかも。
+      体側のヒダやイボも細かく造型されていますね。
   - title: ""
     images:
-      - "noj1_129.jpg"
+      - "noj1_135.jpg"
     comment: |
-      NTCの発足前にリリースされていた「ご当地解剖図鑑」では、全く同じポーズのハブ（こちらはKOWさんによるもの）がラインナップされています。
+      初版（右）と比較。 今回の方が、若干明るい印象。
   - title: ""
     images:
-      - "../../../../kitanclub/gotochi/076/gotochi076_012.jpg"
-      - "../../../../kitanclub/gotochi/076/gotochi076_013.jpg"
+      - "noj1_137.jpg"
 ---

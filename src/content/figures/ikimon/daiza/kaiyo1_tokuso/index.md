@@ -15,7 +15,6 @@ figureIds:
   - ikimon/daiza/kaiyo1_tokuso/004
   - ikimon/daiza/kaiyo1_tokuso/005
   - ikimon/daiza/kaiyo1_tokuso/006
-  - ikimon/daiza/kaiyo1_tokuso/007
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2024.04"
 price: "500円"
@@ -24,6 +23,13 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: ""
+    images:
+      - "img/kaiyo1_tokuso001.jpg"
+      - "img/kaiyo1_tokuso002.jpg"
+    comment: |
+      右側の初版と比べると、ネームプレートの印刷がシャープになっています。 15年で技術も進歩しているのでしょう。 台座裏の布は緑色。
 freetag:
   - label: "企画総指揮"
     value: "佐藤純也"

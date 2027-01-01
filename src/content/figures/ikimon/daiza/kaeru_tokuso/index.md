@@ -15,8 +15,6 @@ figureIds:
   - ikimon/daiza/kaeru_tokuso/004
   - ikimon/daiza/kaeru_tokuso/005
   - ikimon/daiza/kaeru_tokuso/006
-  - ikimon/daiza/kaeru_tokuso/007
-  - ikimon/daiza/kaeru_tokuso/008
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2024.06"
 price: "500円"
@@ -25,6 +23,17 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: ""
+    images:
+      - "img/kaeru_tokuso039.jpg"
+    comment: |
+      またいつか、カエって来る日を待ちましょう。
+  - title: ""
+    images:
+      - "img/kaeru_tokuso041.jpg"
+    comment: |
+      5ちゃんねる情報によると、トウキョウダルマガエルが2/20、ヒキガエルとイシカワガエルが3/20、他は4/20だったそうです。
 freetag:
   - label: "監修"
     value: "豊平両生爬虫類研究所"

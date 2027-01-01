@@ -1,5 +1,5 @@
 ---
-title: "イエアメガエル"
+title: "イエアメガエル 緑色"
 description: ""
 contentType: figure
 titleId: ikimon/NTC500/ookinaieamegaeru
@@ -14,13 +14,32 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "ookinaieamegaeru025.jpg"
-coverImage: "ookinaieamegaeru025.jpg"
+figureTopImage: "ookinaieamegaeru007.jpg"
+coverImage: "ookinaieamegaeru007.jpg"
 topics:
   - title: ""
     images:
-      - "ookinaieamegaeru025.jpg"
+      - "ookinaieamegaeru007.jpg"
     comment: |
-      まずは実物を。 どこかの水族館で撮影した個体（うしろ姿）。 アマガエルみたいな緑色だけど、なんかデカい・・・という印象でした。
-      本作はそんなイエアメガエルをテーマにしています。
+      サイズを除けば日本のアマガエルと似ている・・・と思いきや、鼻～目の黒いラインがないため、印象はけっこう違いますね。
+      こんなにデカいアマガエルの仲間がいるのか！と世界の広さを思い知らされます。
+      これまでのカエルと同様、細部も丁寧に塗装されています。 口のラインや手足への墨入れ、メタリックな眼。
+  - title: ""
+    images:
+      - "ookinaieamegaeru001.jpg"
+      - "ookinaieamegaeru002.jpg"
+    comment: |
+      どっしりした体形やたるみなど、イエアメガエルらしさを十分に表現しています。
+  - title: ""
+    images:
+      - "ookinaieamegaeru003.jpg"
+      - "ookinaieamegaeru004.jpg"
+  - title: ""
+    images:
+      - "ookinaieamegaeru005.jpg"
+    comment: |
+      カエルフィギュアは腹を見るべし。 無数のブツブツが細かく造型されています。
+  - title: ""
+    images:
+      - "ookinaieamegaeru006.jpg"
 ---

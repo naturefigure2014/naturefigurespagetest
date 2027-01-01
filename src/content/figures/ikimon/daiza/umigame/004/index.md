@@ -1,5 +1,5 @@
 ---
-title: "タイマイ"
+title: "アオウミガメ仔"
 description: ""
 contentType: figure
 titleId: ikimon/daiza/umigame
@@ -7,19 +7,19 @@ figureId: "004"
 maker: "日本ウミガメ協議会"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
-species: "タイマイ"
+species: "アオウミガメ"
 price: "400円"
 releaseStart: "2010.11"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "umigame022.jpg"
-coverImage: "umigame022.jpg"
+figureTopImage: "umigame023.jpg"
+coverImage: "umigame023.jpg"
 topics:
   - title: ""
     images:
-      - "umigame022.jpg"
+      - "umigame023.jpg"
     comment: |
       未入手のため、「奇譚クラブ10周年展」で撮影したものを掲載。
 ---

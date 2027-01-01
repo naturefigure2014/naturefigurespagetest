@@ -14,7 +14,6 @@ figureIds:
   - ikimon/daiza/seiryu_tokuso/003
   - ikimon/daiza/seiryu_tokuso/004
   - ikimon/daiza/seiryu_tokuso/005
-  - ikimon/daiza/seiryu_tokuso/006
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2016.01"
 price: "400円"
@@ -23,6 +22,17 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: ""
+    images:
+      - "img/seiryu_tokuso_021.jpg"
+    comment: |
+      赤い布が貼られました。
+  - title: ""
+    images:
+      - "img/seiryu_tokuso019.jpg"
+    comment: |
+      「南極」のものと比べると、クレジットが「いきもん」に変更されています。
 freetag:
   - label: "監修"
     value: "豊平両生爬虫類研究所"

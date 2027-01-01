@@ -1,5 +1,5 @@
 ---
-title: "イエアメガエル 深緑色"
+title: "イエアメガエル 青色"
 description: ""
 contentType: figure
 titleId: ikimon/NTC500/ookinaieamegaeru
@@ -14,22 +14,20 @@ genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "ookinaieamegaeru008.jpg"
-coverImage: "ookinaieamegaeru008.jpg"
+figureTopImage: "ookinaieamegaeru013.jpg"
+coverImage: "ookinaieamegaeru013.jpg"
 topics:
   - title: ""
     images:
-      - "ookinaieamegaeru008.jpg"
-      - "ookinaieamegaeru009.jpg"
+      - "ookinaieamegaeru013.jpg"
+      - "ookinaieamegaeru014.jpg"
     comment: |
-      日本のアマガエルと同じく、温度や環境変化で体色を変えます。
+      おそらく、ここからの２種は「ノーマル」の体色変化ではなく、品種改良で固定されたカラーだと思われます。
   - title: ""
     images:
-      - "ookinaieamegaeru010.jpg"
-      - "ookinaieamegaeru011.jpg"
-    comment: |
-      この「深緑色」は、先ほどの「緑色」が体色を変化させたものかもしれないし、このような色の個体なのかもしれない・・・。
+      - "ookinaieamegaeru015.jpg"
+      - "ookinaieamegaeru016.jpg"
   - title: ""
     images:
-      - "ookinaieamegaeru012.jpg"
+      - "ookinaieamegaeru017.jpg"
 ---

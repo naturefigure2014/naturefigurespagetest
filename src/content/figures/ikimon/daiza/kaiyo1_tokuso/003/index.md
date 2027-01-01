@@ -1,38 +1,36 @@
 ---
-title: "ジンベエザメ"
+title: "ハンドウイルカ"
 description: ""
 contentType: figure
 titleId: ikimon/daiza/kaiyo1_tokuso
 figureId: "003"
 maker: "いきもん"
 sculptor: "KOW"
-species: "ジンベエザメ"
+species: "バンドウイルカ"
 price: "500円"
 releaseStart: "2024.04"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "kaiyo1_tokuso010.jpg"
-coverImage: "kaiyo1_tokuso010.jpg"
+figureTopImage: "kaiyo1_tokuso016.jpg"
+coverImage: "kaiyo1_tokuso016.jpg"
 topics:
   - title: ""
     images:
-      - "kaiyo1_tokuso010.jpg"
-      - "kaiyo1_tokuso011.jpg"
+      - "kaiyo1_tokuso016.jpg"
+      - "kaiyo1_tokuso017.jpg"
     comment: |
-      今回の特装版の特筆すべき点は、ジンベエザメの塗装がブルーに変わっているところでしょう。
+      イルカと言えばハンドウイルカ。 支柱を使わずに成り立たせるための構図が素晴らしいですよね。
   - title: ""
     images:
-      - "kaiyo1_tokuso012.jpg"
-      - "kaiyo1_tokuso013.jpg"
+      - "kaiyo1_tokuso018.jpg"
+      - "kaiyo1_tokuso019.jpg"
     comment: |
-      初版のものはグレー系でした。 クリアパーツ部分も青みが増しているように見えますね。
-      この青いジンベエザメは、「海遊館ミュージアム」とよく似た色になっています
+      特装版の解説書には「制作ノート」として裏話が記載されています。 これだけでも500円払う価値ありますね（？） ハンドウイルカは「2匹でコスト2倍になった」と書かれていました。 そりゃそうだ。
+      左が本作、右が初版のもの。 若干色が濃くなったような気もします。
   - title: ""
     images:
-      - "kaiyo1_tokuso014.jpg"
-      - "kaiyo1_tokuso015.jpg"
-    comment: |
-      黄金版も含めると、バリエーション豊か。
+      - "kaiyo1_tokuso020.jpg"
+      - "kaiyo1_tokuso021.jpg"
 ---

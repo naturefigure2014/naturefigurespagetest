@@ -1,5 +1,5 @@
 ---
-title: "ジュゴン(セレナ)"
+title: "アオウミガメ(カメ吉)"
 description: ""
 contentType: figure
 titleId: ikimon/daiza/tobasui3
@@ -7,53 +7,56 @@ figureId: "002"
 maker: "奇譚クラブ"
 sculptor: "KOW"
 executiveProducer: "佐藤純也"
-species: "ジュゴン"
+species: "アオウミガメ"
 price: "300円"
 releaseStart: "2012.04"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "tobasui3_001.jpg"
-coverImage: "tobasui3_001.jpg"
+figureTopImage: "tobasui3_011.jpg"
+coverImage: "tobasui3_011.jpg"
 topics:
   - title: ""
     images:
-      - "tobasui3_001.jpg"
-      - "tobasui3_072.jpg"
+      - "tobasui3_011.jpg"
+      - "tobasui3_073.jpg"
     comment: |
-      ジュゴンは鳥羽水族館を代表する生き物のひとつ。 日本でジュゴンを飼育・展示する唯一の水族館です。
-      鳥羽水族館ではアマモや他の海草などを給餌しているそうです。 フィギュアではそのアマモらしき海藻が土台になっています。 水族館で見た情景を、そのまま持って帰る。これこそ水族館限定フィギュアのあるべき姿。
+      セレナの隣の水槽で展示されているのが、アオウミガメのカメ吉。 現在は限られた時間にのみ、セレナと同じ水槽で泳いでいるそうです。 そんなわけで土台はセレナと同じ。
+      甲羅のカラーはもちろん、カメ吉に似せたブラウン。
   - title: ""
     images:
-      - "tobasui3_004.jpg"
-      - "tobasui3_006.jpg"
-    comment: |
-      セレナはフィリピン沖で母親とはぐれ、ひとり漂っていたところを保護されました。 1987年に鳥羽水族館へ入館し、もうすぐ40年経とうとしています。
+      - "tobasui3_012.jpg"
   - title: ""
     images:
-      - "tobasui3_005.jpg"
-      - "tobasui3_007.jpg"
-    comment: |
-      フィギュアの塗装は単なるグレーと思うなかれ。 絶妙にピンクがかっており、再現度が非常に高い。
+      - "tobasui3_013.jpg"
+      - "tobasui3_014.jpg"
   - title: ""
     images:
-      - "tobasui3_008.jpg"
-      - "tobasui3_009.jpg"
+      - "tobasui3_015.jpg"
+      - "tobasui3_016.jpg"
     comment: |
-      初版(左)と再販（右）の比較です。 他の台座シリーズの復刻版と同じく、仕上がりに全く違いは無いです。
+      台座シリーズの他のアオウミガメはツヤのある甲羅ですが、本作はツヤおさえ目。 セレナに合わせて、水中にいることを表現するためだと思われます。 （水中では「濡れ感」≒「ツヤ」が無くなる）
   - title: ""
     images:
-      - "tobasui3_010.jpg"
-      - "tobasui3_002.jpg"
+      - "umigame012.jpg"
     comment: |
-      復刻版は台座裏に青色の布が貼ってあります。
+      初版(左)と再販（右）の比較。
   - title: ""
     images:
-      - "tobasui3_081.jpg"
+      - "tobasui3_018.jpg"
+      - "tobasui3_019.jpg"
     comment: |
-      成形色は変更されていました。
+      カメ吉には２種類の前ヒレが付属します。 甲羅を分解せずに付け替えられるのがGood。
   - title: ""
     images:
-      - "tobasui3_003.jpg"
+      - "tobasui3_017.jpg"
+    comment: |
+      そして、セレナと合体することで「人魚の海」のワンシーンを再現することができます。
+  - title: ""
+    images:
+      - "tobasui3_082.jpg"
+      - "tobasui3_083.jpg"
+    comment: |
+      鳥羽水族館は何度も行っていますが、いつもタイミングが悪く、私はセレナとカメ吉が一緒に泳いでいる姿を見たことがありません・・・。
 ---

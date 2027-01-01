@@ -16,7 +16,6 @@ figureIds:
   - ikimon/mono/moriaogaeru/005
   - ikimon/mono/moriaogaeru/006
   - ikimon/mono/moriaogaeru/007
-  - ikimon/mono/moriaogaeru/008
 seriesName: "ネイチャーテクニカラーMONO"
 releaseStart: "2013.04"
 price: "300円"
@@ -25,6 +24,10 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: ""
+    images:
+      - "img/moriaogaeru014.jpg"
 freetag:
   - label: "公式サイト"
     value: "コチラ"

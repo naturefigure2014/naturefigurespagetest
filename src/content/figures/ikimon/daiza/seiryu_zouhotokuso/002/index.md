@@ -1,29 +1,40 @@
 ---
-title: "アユ"
+title: "ヤマトイワナ"
 description: ""
 contentType: figure
 titleId: ikimon/daiza/seiryu_zouhotokuso
 figureId: "002"
 maker: "いきもん"
 sculptor: "KOW"
-species: "アユ"
+species: "ヤマトイワナ"
 price: "500円"
 releaseStart: "2024.09"
 genre:
   - "-"
 tags:
   - "-"
-figureTopImage: "seiryu_zouhotokuso002.jpg"
-coverImage: "seiryu_zouhotokuso002.jpg"
+figureTopImage: "seiryu_zouhotokuso005.jpg"
+coverImage: "seiryu_zouhotokuso005.jpg"
 topics:
   - title: ""
     images:
-      - "seiryu_zouhotokuso002.jpg"
-      - "seiryu_zouhotokuso004.jpg"
+      - "seiryu_zouhotokuso005.jpg"
+      - "seiryu_zouhotokuso006.jpg"
     comment: |
-      「アユ」は「特装版」にも収録されたため、２度目の復刻。 岩場のハミ跡、そして２匹いるためコスト２倍、というところが注目すべき点。 他のフィギュアにも共通していますが、台座シリーズは土台への固定方法にこだわっており、支柱無しで自然に見えるようになっています。
-      念のため前作「特装版」（右）と比較。 鬼のような編集長の監修により、毎回ほぼ同じ品質を保っています。
+      ヤマトイワナも再び復刻。 本州のわずかな地域でしか見られないヤマトイワナ。 それがフィギュアなら、気軽にじっくり見られるのだ。
+      そんなレア生物ですが、「アクアトトぎふ」では常設展示としていつでも見られます。水族館に感謝。
   - title: ""
     images:
-      - "seiryu_zouhotokuso003.jpg"
+      - "seiryu_zouhotokuso037.jpg"
+    comment: |
+      ３度目のレビューですが、改めて実物と比べてみても非常によく出来ていますね。
+  - title: ""
+    images:
+      - "seiryu_zouhotokuso007.jpg"
+    comment: |
+      「特装版」（右）と比較。 若干、「パーマーク」が薄いような気もします。
+  - title: ""
+    images:
+      - "seiryu_zouhotokuso008.jpg"
+      - "seiryu_zouhotokuso012.jpg"
 ---

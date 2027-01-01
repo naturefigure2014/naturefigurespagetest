@@ -15,7 +15,6 @@ figureIds:
   - ikimon/daiza/seiryu_zouhotokuso/004
   - ikimon/daiza/seiryu_zouhotokuso/005
   - ikimon/daiza/seiryu_zouhotokuso/006
-  - ikimon/daiza/seiryu_zouhotokuso/007
 seriesName: "ネイチャーテクニカラー"
 releaseStart: "2024.09"
 price: "500円"
@@ -24,6 +23,12 @@ genre:
   - "-"
 tags:
   - "-"
+topics:
+  - title: "台座の違い"
+    images:
+      - "img/seiryu_zouhotokuso001.jpg"
+    comment: |
+      「特装版」(2016)は赤い布でした。今回は緑色。
 freetag:
   - label: "監修"
     value: "豊平両生爬虫類研究所"
