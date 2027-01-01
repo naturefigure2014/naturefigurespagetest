@@ -1,6 +1,6 @@
 ---
 title: "トリケラトプス"
-sculptor: "月村悠貴(C.S.Model Design)"
+sculptor: "田中寛晃(C.S.Model Design)"
 description: ""
 contentType: figure
 titleId: sculptors/CSModelDesign
