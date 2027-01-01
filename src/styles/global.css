@@ -371,6 +371,16 @@ body:has(.detail-style) { background: #f8faf8; }
 .figure-layout.detail-style .figure-heading .maker-kaiyodo,
 .figure-layout.detail-style .figure-heading > div > p:first-child.maker-kaiyodo,
 .title-layout.detail-style .title-heading .eyebrow.maker-kaiyodo { background: #1976b9; border: 0; }
+.figure-layout.detail-style .figure-heading .maker-bandai,
+.title-layout.detail-style .title-heading .eyebrow.maker-bandai { background: #d94b3d; border: 0; }
+.figure-layout.detail-style .figure-heading .maker-takaratomy,
+.title-layout.detail-style .title-heading .eyebrow.maker-takaratomy { background: #005ca3; border: 0; }
+.figure-layout.detail-style .figure-heading .maker-re-ment,
+.title-layout.detail-style .title-heading .eyebrow.maker-re-ment { background: #7b5aa6; border: 0; }
+.figure-layout.detail-style .figure-heading .maker-kitan-club,
+.title-layout.detail-style .title-heading .eyebrow.maker-kitan-club { background: #c62828; border: 0; }
+.figure-layout.detail-style .figure-heading .maker-yujin,
+.title-layout.detail-style .title-heading .eyebrow.maker-yujin { background: #c62828; border: 0; }
 .figure-layout.detail-style .figure-heading h1 { position: relative; display: block; align-self: stretch; margin: 0; padding: 10px 9px 10px 25px; border-radius: 4px; background: #eaf3ee; color: #173d30; font-size: clamp(1.4rem, 3vw, 2rem); }
 .figure-layout.detail-style .figure-heading h1::before { content: ""; position: absolute; top: 10px; bottom: 10px; left: 9px; width: 6px; background: #2c7a55; }
 .figure-layout.detail-style .figure-standalone-title-banner h1 { position: static; display: block; margin: 3px 0 2px; padding: 0; border-radius: 0; background: transparent; color: #fff; font-size: clamp(.93rem, 1.87vw, 1.45rem); }
