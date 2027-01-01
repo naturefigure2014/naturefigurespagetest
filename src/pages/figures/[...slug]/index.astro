@@ -38,9 +38,14 @@ export async function getStaticPaths() {
       const deps = [entry, ...children, ...related, ...(creator ? [creator] : [])].sort(
         (a, b) => (a.id < b.id ? -1 : 1)
       );
-      const sculptorIndexEntry = entry.data.sculptorIndexName
-        ? getSculptorIndexEntry(sculptors, entry.data.sculptorIndexName)
-        : undefined;
+      const sculptorIndexNames = entry.data.sculptorIndexName
+        ? Array.isArray(entry.data.sculptorIndexName)
+          ? entry.data.sculptorIndexName
+          : [entry.data.sculptorIndexName]
+        : [];
+      const sculptorIndexEntry = sculptorIndexNames
+        .map((name) => getSculptorIndexEntry(sculptors, name))
+        .filter((item) => item !== undefined);
       const links = normalizeId(entry.id).startsWith("sculptors/")
         ? []
         : sculptorLinks(entry.data.sculptor, sculptorTargets);
