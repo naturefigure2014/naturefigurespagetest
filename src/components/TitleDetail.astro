@@ -278,19 +278,21 @@ const resourceSections = [
         ))}
       </div>
 
-      {sculptorIndexEntry && (
+      {sculptorIndexEntry?.length > 0 && (
         <section class="title-section">
           <div class="title-section-header">
             <span class="topic-marker"></span>
             <h2>製品原型含むすべてのフィギュア</h2>
           </div>
           <ul class="sculptor-list">
-            <li>
-              <a href={siteUrl(`/sculptors/by/${sculptorIndexEntry.slug}/`)}>
-                <span class="sculptor-list-name">{sculptorIndexEntry.name}</span>
-                <span class="sculptor-list-count">{sculptorIndexEntry.count.toLocaleString()}件</span>
-              </a>
-            </li>
+            {sculptorIndexEntry.map((item) => (
+              <li>
+                <a href={siteUrl(`/sculptors/by/${item.slug}/`)}>
+                  <span class="sculptor-list-name">{item.name}</span>
+                  <span class="sculptor-list-count">{item.count.toLocaleString()}件</span>
+                </a>
+              </li>
+            ))}
           </ul>
         </section>
       )}

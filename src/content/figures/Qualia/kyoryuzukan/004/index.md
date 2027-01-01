@@ -5,7 +5,7 @@ contentType: figure
 titleId: Qualia/kyoryuzukan
 figureId: "004"
 maker: "Qualia"
-sculptor: "タナカ(C.SModel Design)"
+sculptor: "田中寛晃(C.S.Model Design)"
 species: "ランベオサウルス"
 speciesGroup: "鳥脚類"
 price: "400円 公式サイト： コチラ"
