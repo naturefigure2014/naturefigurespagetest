@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kame_kai_sai
 figureId: "009"
 maker: "ユージン"
-sculptor: "-"
+sculptor: "KOW"
 species: "インドホシガメ"
 price: "200円"
 releaseStart: "2013.10"

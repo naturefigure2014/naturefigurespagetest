@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kame_kai_sai
 figureId: "008"
 maker: "ユージン"
-sculptor: "-"
+sculptor: "KOW"
 species: "マタマタ"
 price: "200円"
 releaseStart: "2013.10"

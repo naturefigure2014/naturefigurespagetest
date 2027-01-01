@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kame_kai_sai
 figureId: "015"
 maker: "ユージン"
-sculptor: "-"
+sculptor: "KOW"
 species: "ヒメウミガメ"
 price: "200円"
 releaseStart: "2013.10"

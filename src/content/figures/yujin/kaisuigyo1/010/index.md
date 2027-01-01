@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/kaisuigyo1
 figureId: "010"
 maker: "ユージン"
-sculptor: "-"
+sculptor: "KOW"
 species: "モンガラカワハギ"
 price: "100円"
 releaseStart: "2004.09"
