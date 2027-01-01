@@ -16,19 +16,19 @@ figureIds:
   - 'sculptors/CSModelDesign/deinocheirus'
   - 'sculptors/CSModelDesign/triceratops'
 lineupGroups:
-  - title: "タナカ"
+  - title: "タナカさん"
     figureIds:
       - 'sculptors/CSModelDesign/008'
       - 'sculptors/CSModelDesign/009'
       - 'sculptors/CSModelDesign/010'
       - 'sculptors/CSModelDesign/011'
       - 'sculptors/CSModelDesign/012'
-  - title: "ツキムラ"
+      - 'sculptors/CSModelDesign/triceratops'
+  - title: "ツキムラさん"
     figureIds:
       - 'sculptors/CSModelDesign/013'
       - 'sculptors/CSModelDesign/Tsukimura/Tyranno2021'
       - 'sculptors/CSModelDesign/deinocheirus'
-      - 'sculptors/CSModelDesign/triceratops'
 sculptorIndexName:
   - "田中寛晃(C.S.Model Design)"
   - "月村悠貴(C.S.Model Design)"

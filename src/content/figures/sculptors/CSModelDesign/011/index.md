@@ -1,5 +1,6 @@
 ---
 title: 'アカウミガメ（幼体）'
+sculptor: "田中寛晃(C.S.Model Design)"
 description: ''
 contentType: 'figure'
 titleId: 'sculptors/CSModelDesign'

@@ -1,5 +1,6 @@
 ---
 title: 'サウロロフス'
+sculptor: "月村悠貴(C.S.Model Design)"
 description: ''
 contentType: 'figure'
 titleId: 'sculptors/CSModelDesign'

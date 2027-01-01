@@ -1,5 +1,6 @@
 ---
 title: 'ティラノサウルス（2021）'
+sculptor: "月村悠貴(C.S.Model Design)"
 description: ''
 contentType: 'figure'
 species: 'ティラノサウルス'
