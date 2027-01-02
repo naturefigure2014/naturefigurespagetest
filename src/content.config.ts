@@ -55,6 +55,9 @@ const figures = defineCollection({
     genre: z.array(z.string()).default([]),
     seriesName: z.union([z.string(), z.array(z.string())]).optional(),
     releaseStart: z.string().optional(),
+    // 購入年月・撮影年月（"YYYY" / "YYYY.MM" / "YYYY.MM.DD"）。基本情報に表示し、並び替えにも使う。
+    purchaseDate: z.string().regex(/^\d{4}(\.\d{1,2})?(\.\d{1,2})?$/).optional(),
+    photographedDate: z.string().regex(/^\d{4}(\.\d{1,2})?(\.\d{1,2})?$/).optional(),
     collectionStatus: z.enum(["owned", "notOwned", "exibition"]).optional(),
     speciesImagePriority: z.number().optional(),
     salesPeriod: z.string().regex(/^\d{4}\.\d{2}\.\d{2}-\d{4}\.\d{2}\.\d{2}$/).optional(),

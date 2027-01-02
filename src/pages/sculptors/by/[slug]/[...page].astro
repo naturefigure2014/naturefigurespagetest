@@ -6,6 +6,8 @@ import { getSortedCollection as getCollection } from "../../../../lib/content";
 import { resolveFigureImage } from "../../../../lib/figure-images";
 import { normalizeSculptorName, sculptorIndex, sculptorNames } from "../../../../lib/sculptor-index";
 import { siteUrl } from "../../../../lib/site-url";
+import { compareFiguresByDateDesc } from "../../../../lib/figure-date.mjs";
+import { isTitleForFigure } from "../../../../lib/figure-title.mjs";
 
 export async function getStaticPaths({ paginate }) {
   const figures = await getCollection("figures");
@@ -16,13 +18,7 @@ export async function getStaticPaths({ paginate }) {
           figure.data.contentType === "figure" &&
           sculptorNames(figure.data.sculptor).some((name) => normalizeSculptorName(name) === sculptor.name),
       )
-      .sort((a, b) => {
-        const year = (f) => {
-          const m = String(f.data.releaseStart ?? "").match(/\d{4}/);
-          return m ? Number(m[0]) : -1;
-        };
-        return year(b) - year(a);
-      });
+      .sort(compareFiguresByDateDesc((figure) => figures.find((entry) => isTitleForFigure(entry, figure))));
     return paginate(works, {
       params: { slug: sculptor.slug },
       pageSize: 100,
