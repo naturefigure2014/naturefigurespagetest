@@ -5,7 +5,7 @@ contentType: figure
 titleId: yujin/tannsuigyo_strap
 figureId: "001"
 maker: "タカラトミーアーツ"
-sculptor: "-"
+sculptor: "KOW"
 species: "コイ"
 price: "-"
 releaseStart: "-"
