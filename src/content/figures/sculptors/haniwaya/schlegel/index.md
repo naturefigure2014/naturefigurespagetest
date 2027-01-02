@@ -2,7 +2,7 @@
 title: 'シュレーゲルアオガエル'
 description: ''
 contentType: 'figure'
-sculptor: 'はにわや工房'
+sculptor: "田辺高憲"
 species: 'シュレーゲルアオガエル'
 freetag:
   - label: '購入'

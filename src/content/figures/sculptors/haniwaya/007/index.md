@@ -1,5 +1,6 @@
 ---
 title: 'アルマジロトカゲ'
+sculptor: "田辺高憲"
 description: ''
 contentType: 'figure'
 titleId: 'sculptors/haniwaya'

@@ -1,6 +1,6 @@
 ---
 title: "ワニガメ根付"
-sculptor: "はにわや工房"
+sculptor: "田辺高憲"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
