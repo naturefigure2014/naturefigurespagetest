@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/oohiratakuwagata
 figureId: "001"
 maker: "スタジオソータ"
-sculptor: "-"
+sculptor: "福井敬貴"
 speciesEntries:
   - species: "パラワンオオヒラタクワガタ"
     speciesGroup: "カブトムシ・クワガタ類"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: FOR/lightupfigure2
 figureId: "008"
 maker: "フォー・コーポレーション"
-sculptor: "-"
+sculptor: "シャロン コック"
 species: "ノコギリエイ"
 speciesGroup: "サメ・エイ類"
 price: "時価？"

@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/oohiratakuwagata
 figureId: "007"
 maker: "スタジオソータ"
-sculptor: "-"
+sculptor: "福井敬貴"
 species: "-"
 speciesGroup: "-"
 price: "660円（ボックス）/500円（ガチャ）"

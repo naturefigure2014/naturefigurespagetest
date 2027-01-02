@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_advance/berutsuno
 figureId: "003"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "カエル工房"
 species: "クランウェルツノガエル"
 price: "1,500円"
 releaseStart: "2022.11"

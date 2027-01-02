@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/mamehachidori
 figureId: "002"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "樹山"
 species: "マメハチドリ"
 speciesGroup: "ハチドリ類"
 price: "500円"

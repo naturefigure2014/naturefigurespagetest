@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_advance/berutsuno
 figureId: "001"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "カエル工房"
 species: "ベルツノガエル"
 speciesGroup: "カエル類"
 price: "1,500円"

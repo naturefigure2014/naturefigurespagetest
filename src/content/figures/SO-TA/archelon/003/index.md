@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/archelon
 figureId: "003"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "現代美術二等兵"
 species: ""
 price: "500円"
 releaseStart: "2022.10"

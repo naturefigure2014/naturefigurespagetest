@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_advance/tonosamagaeru
 figureId: "001"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "カエル工房"
 species: "-"
 speciesGroup: "-"
 price: "1,500円"

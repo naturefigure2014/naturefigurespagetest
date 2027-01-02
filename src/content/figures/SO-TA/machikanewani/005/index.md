@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/machikanewani
 figureId: "005"
 maker: "スタジオソータ"
-sculptor: "-"
+sculptor: "現代美術二等兵"
 species: "-"
 speciesGroup: "-"
 price: "660円（ボックス）/500円（ガチャ）"

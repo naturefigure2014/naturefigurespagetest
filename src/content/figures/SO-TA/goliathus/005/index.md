@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/goliathus
 figureId: "005"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "福井敬貴"
 species: "ゴライアスオオツノハナムグリ"
 speciesGroup: "その他の甲虫類"
 price: "660円（ブラインドボックス） 500円（ガチャ）"
