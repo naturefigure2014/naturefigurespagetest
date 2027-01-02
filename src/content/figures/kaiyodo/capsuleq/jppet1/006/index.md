@@ -1,5 +1,6 @@
 ---
 title: "6. 日本猫[茶虎]"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1

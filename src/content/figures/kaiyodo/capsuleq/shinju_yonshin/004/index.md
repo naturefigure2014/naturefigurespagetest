@@ -1,5 +1,6 @@
 ---
 title: "玄武"
+sculptor: "村田明玄"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/shinju_yonshin

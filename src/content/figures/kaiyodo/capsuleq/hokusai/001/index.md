@@ -1,5 +1,6 @@
 ---
 title: "神奈川沖浪裏"
+sculptor: "村田明玄"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/hokusai

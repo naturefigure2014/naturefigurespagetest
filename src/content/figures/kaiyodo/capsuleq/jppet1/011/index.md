@@ -1,5 +1,6 @@
 ---
 title: "11. 銭亀（ゼニガメ）[色彩変異]"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1

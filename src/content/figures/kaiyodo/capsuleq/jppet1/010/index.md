@@ -1,5 +1,6 @@
 ---
 title: "10. 銭亀（ゼニガメ）[通常色]"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1

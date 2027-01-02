@@ -1,5 +1,6 @@
 ---
 title: "雪中虎図"
+sculptor: "村田明玄"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/hokusai

@@ -1,5 +1,6 @@
 ---
 title: "白"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/nyanslife
