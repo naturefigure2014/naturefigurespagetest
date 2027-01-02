@@ -1,5 +1,6 @@
 ---
 title: "仔カワウソ"
+photographedDate: "2024.12"
 sculptor: "竹内しんぜん"
 description: ""
 contentType: figure

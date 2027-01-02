@@ -1,5 +1,6 @@
 ---
 title: "ハリスホーク"
+photographedDate: "2022.12"
 sculptor: "蟹蟲修造"
 collectionStatus: "exibition"
 description: ""

@@ -1,5 +1,6 @@
 ---
 title: "カムイサウルス"
+photographedDate: "2023.11"
 collectionStatus: "exibition"
 description: ""
 contentType: figure

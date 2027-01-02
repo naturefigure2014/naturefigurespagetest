@@ -1,5 +1,6 @@
 ---
 title: "干し鮭"
+photographedDate: "2020.02"
 sculptor: "竹谷隆之"
 description: ""
 contentType: figure

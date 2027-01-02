@@ -1,5 +1,6 @@
 ---
 title: "カスモサウルス"
+photographedDate: "2025.12"
 sculptor: "ogyhara"
 collectionStatus: "exibition"
 description: ""

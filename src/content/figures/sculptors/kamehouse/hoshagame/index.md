@@ -1,5 +1,6 @@
 ---
 title: "ホウシャガメ"
+photographedDate: "2023.12"
 description: ""
 contentType: figure
 titleId: sculptors/kamehouse

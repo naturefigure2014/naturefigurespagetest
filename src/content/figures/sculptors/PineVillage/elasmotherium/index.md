@@ -1,5 +1,6 @@
 ---
 title: "エラスモテリウム"
+photographedDate: "2022.12"
 sculptor: "パインヴィレッジ"
 collectionStatus: "exibition"
 description: ""

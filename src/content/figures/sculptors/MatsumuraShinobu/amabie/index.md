@@ -1,5 +1,6 @@
 ---
 title: "アマビエ"
+photographedDate: "2025.09"
 collectionStatus: "exibition"
 description: ""
 contentType: figure

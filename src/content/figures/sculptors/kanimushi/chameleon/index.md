@@ -1,5 +1,6 @@
 ---
 title: "カメレオン"
+photographedDate: "2024.12"
 sculptor: "蟹蟲修造"
 collectionStatus: "exibition"
 description: ""

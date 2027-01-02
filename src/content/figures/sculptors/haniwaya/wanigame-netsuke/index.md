@@ -1,5 +1,6 @@
 ---
 title: "ワニガメ根付"
+photographedDate: "2020.02"
 sculptor: "田辺高憲"
 collectionStatus: "exibition"
 description: ""

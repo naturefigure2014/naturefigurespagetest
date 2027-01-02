@@ -1,5 +1,6 @@
 ---
 title: "カラス"
+photographedDate: "2019.12"
 sculptor: "樹山"
 collectionStatus: "exibition"
 description: ""

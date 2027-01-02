@@ -1,5 +1,6 @@
 ---
 title: "デイノケイルス"
+photographedDate: "2024.09"
 sculptor: "月村悠貴(C.S.Model Design)"
 collectionStatus: "exibition"
 description: ""

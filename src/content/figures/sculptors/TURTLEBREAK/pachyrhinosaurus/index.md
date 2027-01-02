@@ -1,5 +1,6 @@
 ---
 title: "パキリノサウルス骨格"
+photographedDate: "2020.02"
 sculptor: "タートルブレイク TURTLEBREAK"
 collectionStatus: "exibition"
 description: ""

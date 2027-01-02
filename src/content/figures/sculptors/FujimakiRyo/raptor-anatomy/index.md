@@ -1,5 +1,6 @@
 ---
 title: "ラプトル半身アナトミーモデル"
+photographedDate: "2024.09"
 sculptor: "藤巻嶺"
 description: ""
 contentType: figure

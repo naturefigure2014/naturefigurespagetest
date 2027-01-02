@@ -1,5 +1,6 @@
 ---
 title: "ナガクビガメ"
+photographedDate: "2020.02"
 sculptor: "蟹蟲修造"
 collectionStatus: "exibition"
 description: ""

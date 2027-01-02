@@ -1,5 +1,6 @@
 ---
 title: "ヤドカリ"
+photographedDate: "2022.12"
 sculptor: "田辺高憲"
 collectionStatus: "exibition"
 description: ""

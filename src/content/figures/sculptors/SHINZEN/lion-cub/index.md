@@ -1,5 +1,6 @@
 ---
 title: "仔ライオン"
+photographedDate: "2020.02"
 sculptor: "竹内しんぜん"
 collectionStatus: "exibition"
 description: ""

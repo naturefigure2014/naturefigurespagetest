@@ -1,5 +1,6 @@
 ---
 title: "タガメ"
+photographedDate: "2024.09"
 sculptor: "田辺高憲"
 description: ""
 contentType: figure

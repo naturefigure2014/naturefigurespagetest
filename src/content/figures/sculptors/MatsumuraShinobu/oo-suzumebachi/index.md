@@ -1,5 +1,6 @@
 ---
 title: "雑木林の収穫祭"
+photographedDate: "2023.11"
 collectionStatus: "exibition"
 description: ""
 contentType: figure

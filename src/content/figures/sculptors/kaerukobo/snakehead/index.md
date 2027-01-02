@@ -1,5 +1,6 @@
 ---
 title: "スネークヘッド"
+photographedDate: "2018.12"
 sculptor: "カエル工房"
 collectionStatus: "exibition"
 description: ""

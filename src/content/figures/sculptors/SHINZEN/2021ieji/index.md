@@ -1,5 +1,6 @@
 ---
 title: "家路"
+photographedDate: "2024.01"
 collectionStatus: "exibition"
 description: ""
 contentType: figure

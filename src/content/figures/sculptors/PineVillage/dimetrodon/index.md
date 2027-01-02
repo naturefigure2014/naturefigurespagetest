@@ -1,5 +1,6 @@
 ---
 title: "ディメトロドン"
+photographedDate: "2024.12"
 sculptor: "パインヴィレッジ"
 description: ""
 contentType: figure

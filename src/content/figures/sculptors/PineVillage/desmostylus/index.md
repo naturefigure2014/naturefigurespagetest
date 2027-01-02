@@ -1,5 +1,6 @@
 ---
 title: "デスモスチルス"
+photographedDate: "2025.12"
 sculptor: "パインヴィレッジ"
 collectionStatus: "exibition"
 description: ""
