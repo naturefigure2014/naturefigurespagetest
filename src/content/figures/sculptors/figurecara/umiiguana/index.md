@@ -1,5 +1,6 @@
 ---
 title: "ウミイグアナ"
+photographedDate: "2024.12"
 sculptor: "ごいち"
 collectionStatus: "exibition"
 description: ""

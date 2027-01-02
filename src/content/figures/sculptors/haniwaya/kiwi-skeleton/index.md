@@ -1,5 +1,6 @@
 ---
 title: "キーウィ骨格"
+photographedDate: "2022.12"
 sculptor: "田辺高憲"
 description: ""
 contentType: figure

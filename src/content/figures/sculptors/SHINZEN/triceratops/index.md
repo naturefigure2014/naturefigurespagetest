@@ -1,5 +1,6 @@
 ---
 title: "トリケラトプス"
+photographedDate: "2022.12"
 sculptor: "竹内しんぜん"
 collectionStatus: "exibition"
 description: ""

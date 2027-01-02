@@ -1,5 +1,6 @@
 ---
 title: "オオスズメバチ"
+photographedDate: "2020.02"
 sculptor: "MUSHIBUCHI"
 collectionStatus: "exibition"
 description: ""

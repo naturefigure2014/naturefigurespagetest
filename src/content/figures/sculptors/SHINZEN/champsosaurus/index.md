@@ -1,5 +1,6 @@
 ---
 title: "チャンプソサウルス"
+photographedDate: "2022.12"
 sculptor: "竹内しんぜん"
 description: ""
 contentType: figure

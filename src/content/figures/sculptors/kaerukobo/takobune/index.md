@@ -1,5 +1,6 @@
 ---
 title: "タコブネ"
+photographedDate: "2024.12"
 sculptor: "カエル工房"
 collectionStatus: "exibition"
 description: ""

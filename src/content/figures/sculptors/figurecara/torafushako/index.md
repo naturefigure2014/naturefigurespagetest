@@ -1,5 +1,6 @@
 ---
 title: "トラフシャコ"
+photographedDate: "2024.12"
 sculptor: "ごいち"
 description: ""
 contentType: figure

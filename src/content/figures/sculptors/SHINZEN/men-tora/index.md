@@ -1,5 +1,6 @@
 ---
 title: "面虎"
+photographedDate: "2020.02"
 sculptor: "竹内しんぜん"
 collectionStatus: "exibition"
 description: ""

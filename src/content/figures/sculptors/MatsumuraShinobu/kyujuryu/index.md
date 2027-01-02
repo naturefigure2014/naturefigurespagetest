@@ -1,5 +1,6 @@
 ---
 title: "九十龍"
+photographedDate: "2024.08"
 collectionStatus: "exibition"
 description: ""
 contentType: figure

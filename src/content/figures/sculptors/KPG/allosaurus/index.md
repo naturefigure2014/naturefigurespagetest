@@ -1,5 +1,6 @@
 ---
 title: "アロサウルス"
+photographedDate: "2024.12"
 sculptor: "ogyhara"
 description: ""
 contentType: figure

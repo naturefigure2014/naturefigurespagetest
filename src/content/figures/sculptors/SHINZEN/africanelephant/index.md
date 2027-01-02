@@ -1,5 +1,6 @@
 ---
 title: "アフリカゾウ親子"
+photographedDate: "2024.01"
 collectionStatus: "exibition"
 description: ""
 contentType: figure

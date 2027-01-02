@@ -1,5 +1,6 @@
 ---
 title: "グリプトノトゥス・アンタルクティクス"
+photographedDate: "2025.12"
 sculptor: "ごいち"
 collectionStatus: "exibition"
 description: ""

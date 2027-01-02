@@ -1,5 +1,6 @@
 ---
 title: "トリケラトプス"
+photographedDate: "2024.09"
 sculptor: "田中寛晃(C.S.Model Design)"
 description: ""
 contentType: figure

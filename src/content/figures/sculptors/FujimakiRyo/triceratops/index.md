@@ -1,5 +1,6 @@
 ---
 title: "トリケラトプス"
+photographedDate: "2025.12"
 sculptor: "藤巻嶺"
 collectionStatus: "exibition"
 description: ""

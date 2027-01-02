@@ -1,5 +1,6 @@
 ---
 title: "ゴルゴサウルス"
+photographedDate: "2023.12"
 collectionStatus: "exibition"
 description: ""
 contentType: figure

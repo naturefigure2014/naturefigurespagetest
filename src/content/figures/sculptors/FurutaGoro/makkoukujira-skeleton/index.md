@@ -2,6 +2,7 @@
 filterTags: ["その他"]
 collectionStatus: "exibition"
 title: "マッコウクジラ骨格"
+photographedDate: "2023.11"
 description: ""
 contentType: figure
 titleId: sculptors/FurutaGoro

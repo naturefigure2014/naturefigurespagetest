@@ -1,5 +1,6 @@
 ---
 title: "龍(文化庁メディア芸術祭受賞記念)"
+photographedDate: "2024.08"
 collectionStatus: "exibition"
 description: ""
 contentType: figure
