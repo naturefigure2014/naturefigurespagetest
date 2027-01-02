@@ -1,5 +1,6 @@
 ---
 title: "2. 紀州犬[赤]"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1

@@ -1,5 +1,6 @@
 ---
 title: "アシダカグモ"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/kumokore

@@ -1,5 +1,6 @@
 ---
 title: "4. 日本猫[黒]"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1

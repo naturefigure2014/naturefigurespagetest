@@ -1,5 +1,6 @@
 ---
 title: "1. 紀州犬[白]"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1

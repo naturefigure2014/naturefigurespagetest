@@ -1,5 +1,8 @@
 ---
 title: "よつばとアデリーペンギン"
+sculptor:
+  - "松村しのぶ"
+  - "村田明玄"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/yotsubato2

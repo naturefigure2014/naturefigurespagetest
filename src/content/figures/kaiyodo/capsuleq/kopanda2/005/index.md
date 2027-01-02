@@ -1,5 +1,6 @@
 ---
 title: "ミニブック"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/kopanda2

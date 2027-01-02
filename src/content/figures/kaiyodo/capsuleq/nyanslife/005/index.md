@@ -1,5 +1,6 @@
 ---
 title: "キジトラ白ぶち"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/nyanslife

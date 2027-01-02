@@ -1,5 +1,6 @@
 ---
 title: "5. 日本猫[三毛]"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1

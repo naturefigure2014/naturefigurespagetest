@@ -1,5 +1,6 @@
 ---
 title: "お岩さん"
+sculptor: "村田明玄"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/hokusai

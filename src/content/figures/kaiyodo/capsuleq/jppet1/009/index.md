@@ -1,5 +1,6 @@
 ---
 title: "9. 飼いうさぎ[パンダうさぎ]"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1

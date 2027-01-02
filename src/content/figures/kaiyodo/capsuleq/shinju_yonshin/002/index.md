@@ -1,5 +1,6 @@
 ---
 title: "朱雀"
+sculptor: "村田明玄"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/shinju_yonshin

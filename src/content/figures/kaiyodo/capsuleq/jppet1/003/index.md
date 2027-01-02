@@ -1,5 +1,6 @@
 ---
 title: "3. 紀州犬[胡麻毛]"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1

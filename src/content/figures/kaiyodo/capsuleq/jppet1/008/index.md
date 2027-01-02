@@ -1,5 +1,6 @@
 ---
 title: "8. 飼いうさぎ[白/灰]"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/jppet1

@@ -1,5 +1,6 @@
 ---
 title: "アカイロトリノフンダマシ（黒）"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/kumokore

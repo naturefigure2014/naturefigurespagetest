@@ -1,5 +1,6 @@
 ---
 title: "三毛"
+sculptor: "松村しのぶ"
 description: ""
 contentType: figure
 titleId: kaiyodo/capsuleq/nyanslife
