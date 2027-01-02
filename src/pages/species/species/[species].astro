@@ -6,6 +6,8 @@ import { getSortedCollection as getCollection } from "../../../lib/content";
 import { getSpeciesEntries, UNCLASSIFIED_GROUP } from "../../../lib/species";
 import { cacheKeyFor, dataFileHash } from "../../../lib/cache-key.mjs";
 import { siteUrl } from "../../../lib/site-url";
+import { compareFiguresByDateDesc } from "../../../lib/figure-date.mjs";
+import { isTitleForFigure } from "../../../lib/figure-title.mjs";
 
 const allEntries = await getCollection("figures");
 const figures = allEntries.filter(
@@ -40,6 +42,9 @@ if (!rawSpecies) throw new Error("Missing species name");
 const speciesName = rawSpecies;
 const speciesFigures = figures.filter((figure) =>
   getSpeciesEntries(figure.data).some((entry) => entry.species === speciesName)
+);
+speciesFigures.sort(
+  compareFiguresByDateDesc((figure) => allEntries.find((entry) => isTitleForFigure(entry, figure)))
 );
 const speciesGroups = Array.from(new Set(speciesFigures.flatMap((figure) =>
   getSpeciesEntries(figure.data)

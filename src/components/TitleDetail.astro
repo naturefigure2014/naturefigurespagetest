@@ -400,6 +400,8 @@ const resourceSections = [
           {entry.data.salesPeriod && <><dt>販売時期</dt><dd>{entry.data.salesPeriod}</dd></>}
           {entry.data.releaseStart && <><dt>販売開始</dt><dd>{entry.data.releaseStart}</dd></>}
           {entry.data.price && <><dt>価格</dt><dd>{entry.data.price}</dd></>}
+          {entry.data.purchaseDate && <><dt>購入</dt><dd>{entry.data.purchaseDate}</dd></>}
+          {entry.data.photographedDate && <><dt>撮影</dt><dd>{entry.data.photographedDate}</dd></>}
           {links.length > 0 && <><dt>原型制作</dt><dd><SculptorLinks links={links} /></dd></>}
           {seriesNames.length > 0 && (
             <>
