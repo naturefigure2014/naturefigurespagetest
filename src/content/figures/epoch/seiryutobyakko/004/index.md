@@ -5,7 +5,7 @@ contentType: figure
 titleId: epoch/seiryutobyakko
 figureId: "004"
 maker: "ターリン"
-sculptor: "-"
+sculptor: "判治靖郎"
 species: "北方の玄武"
 speciesGroup: "幻獣"
 price: "300円"

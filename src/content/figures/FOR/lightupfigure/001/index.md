@@ -5,7 +5,7 @@ contentType: figure
 titleId: FOR/lightupfigure
 figureId: "001"
 maker: "フォー・コーポレーション"
-sculptor: "-"
+sculptor: "シャロン コック"
 species: "ゴウギョウ"
 speciesGroup: "スズキ目の魚類"
 price: "-"

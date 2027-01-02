@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_advance/betta
 figureId: "002"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: ""
 price: "1,500円"
 releaseStart: "2023.11"

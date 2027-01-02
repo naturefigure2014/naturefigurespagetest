@@ -5,7 +5,7 @@ contentType: figure
 titleId: FOR/lightupfigure2
 figureId: "005"
 maker: "フォー・コーポレーション"
-sculptor: "-"
+sculptor: "シャロン コック"
 species: "ハコフグ"
 speciesGroup: "フグ・カワハギ類"
 price: "時価？"

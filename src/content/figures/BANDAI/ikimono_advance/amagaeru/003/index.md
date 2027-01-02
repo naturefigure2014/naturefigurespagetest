@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_advance/amagaeru
 figureId: "003"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "佐藤真啓"
 species: "ニホンアマガエル"
 speciesGroup: "カエル類"
 price: "1,000円"

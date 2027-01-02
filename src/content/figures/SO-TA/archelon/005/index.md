@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/archelon
 figureId: "005"
 maker: "SO-TA"
-sculptor: "-"
+sculptor: "現代美術二等兵"
 species: "-"
 speciesGroup: "-"
 price: "500円"

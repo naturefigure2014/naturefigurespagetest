@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_repti/osanshouo_repti
 figureId: "003"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "メキシコサラマンダー"
 price: "500円"
 releaseStart: "2023.05"

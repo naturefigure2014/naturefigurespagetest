@@ -5,7 +5,7 @@ contentType: figure
 titleId: FOR/lightupfigure2
 figureId: "004"
 maker: "フォー・コーポレーション"
-sculptor: "-"
+sculptor: "シャロン コック"
 species: "アオウミガメ"
 speciesGroup: "カメ類"
 price: "時価？"

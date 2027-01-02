@@ -5,7 +5,7 @@ contentType: figure
 titleId: etc/dioramasaurus
 figureId: "001"
 maker: "-"
-sculptor: "-"
+sculptor: "荒木一成"
 species: "セイスモサウルス"
 speciesGroup: "竜脚類"
 price: "1,000円"

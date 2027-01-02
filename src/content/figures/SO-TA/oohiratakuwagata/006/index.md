@@ -5,7 +5,7 @@ contentType: figure
 titleId: SO-TA/oohiratakuwagata
 figureId: "006"
 maker: "スタジオソータ"
-sculptor: "-"
+sculptor: "福井敬貴"
 species: "パラワンオオヒラタクワガタ"
 speciesGroup: "カブトムシ・クワガタ類"
 price: "660円（ボックス）/500円（ガチャ）"

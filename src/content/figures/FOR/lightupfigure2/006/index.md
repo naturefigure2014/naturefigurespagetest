@@ -5,7 +5,7 @@ contentType: figure
 titleId: FOR/lightupfigure2
 figureId: "006"
 maker: "フォー・コーポレーション"
-sculptor: "-"
+sculptor: "シャロン コック"
 species: "シナウスイロイルカ"
 speciesGroup: "クジラ・イルカ類"
 price: "時価？"

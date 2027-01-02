@@ -5,7 +5,7 @@ contentType: figure
 titleId: BANDAI/ikimono_repti/osanshouo_repti
 figureId: "002"
 maker: "バンダイ"
-sculptor: "-"
+sculptor: "守亜"
 species: "オオサンショウウオ"
 speciesGroup: "イモリ・サンショウウオ類"
 price: "500円"
